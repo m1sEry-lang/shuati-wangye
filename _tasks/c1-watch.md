@@ -1,0 +1,29 @@
+# C1 值守日志（题库页 + 题目页）
+
+- 2026-10-29 10:16 C0 未就绪：app/ 目录尚不存在，缺 app/src/index.html、app/src/js/app.js、app/src/js/store.js 等 6 个核心文件（清单第 1 条未满足）
+- 2026-10-29 10:17 C0 未就绪：app/src 全部 11 个必备文件仍缺失（index.html、app.js、store.js、data.js、plan.js、base.css 与 data/ 下 5 个数据文件），app/ 下无源码；清单第 1、2 条未满足，本轮不实现。
+- 2026-10-29 10:18 C0 未就绪：app/ 目录仍不存在，检查项 1（6 个核心源码文件）与 2（data/ 下 5 个数据文件）全部未满足，检查项 3（index.html script 列表）无从检查；本轮不实现代码、不改 app/ 任何文件。备注：本日志存在第二个写入方（会话 9165c74b-0d77-41e0-9da6-ed5534a7ae39），按用户决定不做协调。
+- 2026-10-29 10:19 C0 未就绪：`app/` 目录仍不存在（find 无输出），检查项 1、2、3 全部未满足；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:20 C0 未就绪：app/ 目录仍不存在，检查项 1（6 个核心源码文件）、2（data/ 下 5 个数据文件）、3（index.html script 列表）全部未满足；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:21 C0 未就绪：app/ 目录仍不存在（`app/src`、`app/feature-reports` 均为空），检查项 1、2、3 全部未满足；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:22 C0 未就绪：app/ 目录仍不存在（检查项 1/2/3 全未满足，本日志由两个值守会话共同追加，属预期）；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:23 C0 未就绪：app/ 目录仍不存在，检查项 1（6 个核心源码文件）、2（data/ 下 5 个数据文件）、3（index.html script 列表）全未满足；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:24 C0 未就绪：app/src 目录仍不存在，app/src/index.html、app/src/js/app.js、app/src/js/store.js、app/src/js/data.js、app/src/js/plan.js、app/src/css/base.css、app/src/data/exam1-data.js、app/src/data/exam2-data.js、app/src/data/bank-data.js、app/src/data/kp-data.js、app/src/data/kp-teach.js；检查项 1/2/3 未满足，本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:24 C0 未就绪：项目根下仍无 app/ 目录，检查项 1（6 个核心源码文件）、2（data/ 下 5 个数据文件）、3（index.html 的 script 列表）全未满足；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:26 C0 未就绪：app/src/data/ 5 个数据文件已就位，但缺 app/src/index.html、js/app.js、js/store.js、js/data.js、js/plan.js、css/base.css（检查项 1、3 未满足）；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:26 C0 未就绪：app/src/data/ 5 个数据文件已就位，缺 app/src/index.html、js/app.js、js/store.js、js/data.js、js/plan.js、css/base.css（检查项 1、3 未满足）；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:28 C0 未就绪：app/src/index.html 刚写入（<90s），且缺 app/src/js/app.js、js/store.js、js/data.js、js/plan.js、css/base.css（检查项 1、4 未满足）；本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:29 C0 未就绪：缺 app/src/js/app.js、js/data.js、js/plan.js（检查项 1）；app/src/js/store.js 写入仅 3 秒（检查项 4 <90s）。index.html 的 script 已含 bank.js/question.js，data/ 5 个数据文件与 css/base.css 已就位。本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:29 C0 未就绪：缺 app/src/js/app.js、js/data.js、js/plan.js（检查项 1）；app/src/js/store.js 刚写入仅 6 秒（检查项 4 <90s）。已就位：index.html（script 含 bank.js/question.js）、css/base.css、data/ 下 5 个数据文件。本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:31 C0 未就绪：缺 app/src/js/app.js、js/plan.js（检查项 1）；store.js 写入 46s、data.js 16s（检查项 4 <90s），C0 仍在写核心文件。已就位：index.html（script 含 bank.js/question.js）、css/base.css、data/ 下 5 个数据文件。本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:32 C0 未就绪：仍缺 app/src/js/app.js（检查项 1）；data.js 写入 81s、plan.js 25s、store.js 111s（检查项 4：plan.js/data.js <90s），C0 正在写 plan.js。已就位：index.html（script 含 bank.js/question.js，并已 link css/bank.css）、css/base.css、data/ 下 5 个数据文件（检查项 2、3 满足）。本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:33 C0 未就绪：刚写入：js/app.js 1s（检查项 4 <90s）；检查项 2（data/ 5 个数据文件）、3（index.html 含 bank.js/question.js）已满足，css/base.css、store.js、data.js、plan.js 已就位。本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:34:14 C0 未就绪：app/src/js/app.js 最后修改距今 48s（<90s），其余文件齐全，index.html 已含 bank.js/question.js/bank.css
+- 10:35:25 C0 未就绪：app/src/js/app.js 最后修改距今 48s（<90s，检查项 4），C0 仍在写核心文件；其余已就位（index.html 含 bank.js/question.js/bank.css、store.js、data.js、plan.js、base.css、data/ 5 个数据文件）。本轮不实现代码、不改 app/ 任何文件。
+- 2026-10-29 10:36:17 C0 未就绪：app/src/js/app.js 最后修改距今 68s（<90s，检查项 4），C0 仍在写核心文件；检查项 1、2、3 已满足（index.html 的 script 已含 js/views/bank.js 与 js/views/question.js，并已 link css/bank.css）。本轮不实现代码、不改 app/ 任何文件。
+- 10:38 C0 未就绪：app/src/js/app.js 40s 前刚被修改（<90s），其余骨架文件与 index.html 的 bank/question script 均已就位
+- 2026-10-29 10:39:35 C1 开工（认领）：检查项 1/2/3 满足，core+data 全部 ≥90s；C0 已于 10:37:58 写完各模块占位 stub，开始实现 bank.js/question.js/bank.css
+- 2026-10-29 11:11:58 C1 完成：bank.js/question.js/bank.css 落地，app/feature-reports/bank.md 已写（18 个断言场景 + 20 张截图全绿，唯一控制台错误是 sw.js 404）；未碰任何共享文件
+- 2026-10-29 11:56:06 C2 开工（认领，主会话 8551ac4b）：C0 骨架与 C1 产物已核验，开始实现 js/plan.js + views/kp.js + views/plan.js + css/kp.css + css/plan.css
+- 2026-10-29 13:05:00 C2 完成（主会话 8551ac4b）：js/plan.js 排期算法重写 + views/kp.js + views/plan.js + css/kp.css + css/plan.css 落地，app/feature-reports/kp-plan.md 已写（headless Chrome/CDP 27 场景 89 断言全绿，9 张截图 c2-01..c2-09）；未碰 index.html/app.js/store.js/data.js/base.css，未跑 build，未发布。dist/ 待 C0 重建。
+- 2026-10-30 08:40:18 C6 完成（含 C4 配合项收尾）：functions/router.mjs 末尾只追加 4 行 AI 路由块（C4 的 functions/ 自 2026-10-29 13:50 静默、其 45 条用例全绿后执行，C4 其余代码一字未改）；新增 app/tests/ai-router.test.mjs（18 条集成用例：401/403/503 Origin 门、真题库上下文、同类题不计数、存疑题拒绝、额度耗尽 429+retry-after、上游错误映射、泄漏复查、失败关闭），并做真实前端联调（C1 题目页 #/q/:id 动作行、C3 教学页 FAB + Teach.current()、C5 道具入口共存、C4 Auth.fetch 只发同源 POST /functions/v1/app/api/ai）。回归：node --test ai-backend(24)+ai-router(18)+account-backend/flow/merge(45) = 87/87。未碰 index.html/app.js/store.js/data.js/base.css，未跑 build.mjs，未写 dist/，未 prepare/publish。阻塞项：站点 backend.status=disabled、database.status=disabled，db/schema-ai.sql（外键依赖 C4 的 app.users）与 LLM_API_KEY Secret 必须在 C0 启用后端、应用 schema-auth.sql 之后执行——详见 app/feature-reports/ai.md 第 8/9/11 节。另：C4 的 app/feature-reports/account-sync.md 至今未落地，若 C4 后续重写 router.mjs 请保留末尾 C6 追加（ai-router.test.mjs 的依赖门会报警）。

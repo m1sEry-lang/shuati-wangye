@@ -1,0 +1,115 @@
+/* account.css — C4：账号页与顶栏同步标记（统一 .account- 前缀，不改 base.css） */
+
+.account-card { padding-bottom: 12px; }
+
+.account-lead {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* 本地模式 / 服务未就绪提示 */
+.account-notice {
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--warn-soft);
+  border: 1px solid var(--line);
+}
+
+/* 登录 / 注册切换 */
+.account-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.account-tab {
+  flex: 1;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.account-tab.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.account-form .field { margin-bottom: 12px; }
+
+/* 错误条：只显示稳定错误码与中文说明，不显示服务端细节 */
+.account-error { display: none; }
+
+.account-error.show {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: var(--bad-soft);
+  border: 1px solid var(--bad);
+}
+
+.account-error-text {
+  flex: 1;
+  min-width: 160px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--bad);
+}
+
+.account-code {
+  flex: none;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+}
+
+/* 信息行 */
+.account-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.account-row:last-of-type { border-bottom: none; }
+
+.account-row-label {
+  flex: none;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.account-row-value {
+  flex: 1;
+  text-align: right;
+  font-size: 14px;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.account-st-idle { color: var(--ok); font-weight: 700; }
+.account-st-pending, .account-st-syncing { color: var(--warn); font-weight: 700; }
+.account-st-error { color: var(--bad); font-weight: 700; }
+.account-st-offline, .account-st-local { color: var(--muted); }
+
+.account-btn-gap { margin-top: 8px; }

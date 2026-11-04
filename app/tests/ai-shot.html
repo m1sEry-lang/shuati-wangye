@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI 抽屉截图夹具</title>
+<link rel="stylesheet" href="../src/css/base.css">
+<link rel="stylesheet" href="../src/css/bank.css">
+<link rel="stylesheet" href="../src/css/kp.css">
+<link rel="stylesheet" href="../src/css/plan.css">
+<link rel="stylesheet" href="../src/css/teach.css">
+<link rel="stylesheet" href="../src/css/account.css">
+<link rel="stylesheet" href="../src/css/run.css">
+<link rel="stylesheet" href="../src/css/ai.css">
+</head>
+<body>
+<div class="app-shell">
+  <header id="topbar" class="topbar">
+    <div id="topbar-title" class="topbar-title">铁路备考</div>
+    <div id="topbar-actions" class="topbar-actions"></div>
+  </header>
+  <main id="main" class="main">
+    <div id="view-root" class="view-root"></div>
+    <div id="home-shortcuts" class="home-shortcuts hidden"></div>
+  </main>
+  <nav id="bottom-nav" class="bottom-nav" aria-label="主导航"></nav>
+  <div id="fab-slot" class="fab-slot"></div>
+</div>
+<div id="modal-root"></div>
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+<pre id="shot-metrics" hidden></pre>
+
+<script src="../src/data/exam1-data.js"></script>
+<script src="../src/data/exam2-data.js"></script>
+<script src="../src/data/bank-data.js"></script>
+<script src="../src/data/kp-data.js"></script>
+<script src="../src/data/kp-teach.js"></script>
+<script src="../src/js/store.js"></script>
+<script src="../src/js/data.js"></script>
+<script src="../src/js/plan.js"></script>
+<script src="../src/js/app.js"></script>
+<script src="../src/js/views/home.js"></script>
+<script src="../src/js/views/me.js"></script>
+<script src="../src/js/views/bank.js"></script>
+<script src="../src/js/views/question.js"></script>
+<script src="../src/js/views/kp.js"></script>
+<script src="../src/js/views/plan.js"></script>
+<script src="../src/js/views/teach.js"></script>
+<script src="../src/js/views/mistakes.js"></script>
+<script src="../src/js/views/account.js"></script>
+<script src="../src/js/views/run.js"></script>
+<script src="../src/js/views/honor.js"></script>
+<script src="../src/js/auth.js"></script>
+<script src="../src/js/sync.js"></script>
+<script src="../src/js/items.js"></script>
+<script src="../src/js/ai.js"></script>
+<script src="./ai-front-mock.js"></script>
+<script>App.start();</script>
+<script>
+/* 只用于本地截图与几何校验：?shot=chat390 之类，见 app/tests/ 说明。 */
+(function () {
+  'use strict';
+
+  var q = new URLSearchParams(location.search);
+  var shot = q.get('shot') || 'empty';
+  var Q_ID = 'exam2-001';
+  var KP_CODE = 'KP-M08';
+
+  function nap(ms) { return new Promise(function (r) { setTimeout(r, ms || 0); }); }
+
+  // headless 里 CSS 动画不随 --virtual-time-budget 前进，会把面板冻在 translateY(14%) 首帧
+  if (q.get('noanim') === '1') {
+    var st = document.createElement('style');
+    st.textContent = '.ai-panel{animation:none!important}';
+    document.head.appendChild(st);
+  }
+
+  function openFromQuestion() {
+    var b = document.querySelector('#question-actions .q-extra[data-action-id="ai"]');
+    if (b) b.click();
+  }
+
+  function openFromTeachFab() {
+    var b = Array.prototype.slice.call(document.querySelectorAll('#fab-slot .fab')).filter(function (n) {
+      return n.textContent === '问 AI';
+    })[0];
+    if (b) b.click();
+  }
+
+  function chip(i) {
+    var list = document.querySelectorAll('.ai-quick-item');
+    if (list[i]) list[i].click();
+  }
+
+  function ask(text) {
+    var input = document.querySelector('.ai-input');
+    input.value = text;
+    document.querySelector('.ai-send').click();
+  }
+
+  var STEPS = {
+    empty: [['route', '/q/' + Q_ID], ['mock', 'ok'], ['openQ']],
+    chat: [['route', '/q/' + Q_ID], ['mock', 'ok'], ['openQ'], ['chip', 0]],
+    similar: [['route', '/q/' + Q_ID], ['mock', 'similar'], ['openQ'], ['chip', 2]],
+    similarOne: [['route', '/q/' + Q_ID], ['mock', 'similar_one'], ['openQ'], ['chip', 2]],
+    chatSimilar: [['route', '/q/' + Q_ID], ['mock', 'ok'], ['openQ'], ['chip', 0], ['mock', 'similar'], ['chip', 2]],
+    thinking: [['route', '/q/' + Q_ID], ['mock', 'defer'], ['openQ'], ['ask', '这道题的第二步我没看懂，能再说说吗？']],
+    outOfScope: [['route', '/q/' + Q_ID], ['mock', 'out_of_scope'], ['openQ'], ['ask', '帮我写作文']],
+    noKey: [['route', '/q/' + Q_ID], ['mock', 'not_configured'], ['openQ'], ['ask', '这题怎么入手？']],
+    rateLimited: [['route', '/q/' + Q_ID], ['mock', 'rate_limited'], ['openQ'], ['ask', '这题怎么入手？']],
+    flagged: [['route', '/q/' + Q_ID], ['mock', 'flagged'], ['openQ'], ['ask', '这题答案是不是错了？']],
+    login: [['route', '/q/' + Q_ID], ['mock', 'unauth'], ['openQ'], ['ask', '这题怎么入手？']],
+    dataMissing: [['route', '/q/' + Q_ID], ['mock', 'data_missing'], ['openQ'], ['ask', '这题怎么入手？']],
+    teachKp: [['route', '/teach/' + KP_CODE], ['mock', 'ok'], ['openFab'], ['chip', 1]],
+    actionRow: [['route', '/q/' + Q_ID], ['scrollActions']],
+    desktopChat: [['route', '/q/' + Q_ID], ['mock', 'ok'], ['openQ'], ['chip', 0], ['mock', 'similar'], ['chip', 2]]
+  };
+
+  function r2(v) { return Math.round(v * 10) / 10; }
+
+  function metrics() {
+    var panel = document.querySelector('.ai-panel');
+    var root = document.querySelector('.ai-root');
+    var box = panel ? panel.getBoundingClientRect() : null;
+    var rbox = root ? root.getBoundingClientRect() : null;
+    var targets = Array.prototype.slice.call(document.querySelectorAll('.ai-root button, .ai-root textarea'));
+    var small = targets.filter(function (n) {
+      var r = n.getBoundingClientRect();
+      return r.height > 0 && r.height < 43.5;
+    }).map(function (n) { return n.className + '=' + r2(n.getBoundingClientRect().height); });
+    var heights = targets.map(function (n) { return n.className.split(' ').slice(-1)[0] + '=' + r2(n.getBoundingClientRect().height); });
+    return {
+      innerWidth: window.innerWidth,
+      innerHeight: window.innerHeight,
+      clientHeight: document.documentElement.clientHeight,
+      rootBox: rbox ? { y: Math.round(rbox.y), h: Math.round(rbox.height) } : null,
+      scrollWidth: document.documentElement.scrollWidth,
+      overflowX: document.documentElement.scrollWidth > window.innerWidth + 1,
+      panelBox: box ? { x: Math.round(box.x), w: Math.round(box.width), h: Math.round(box.height) } : null,
+      panelBottomGap: box ? Math.round(window.innerHeight - box.bottom) : null,
+      panelTransform: panel ? getComputedStyle(panel).transform : null,
+      inputFont: (function () { var i = document.querySelector('.ai-input'); return i ? getComputedStyle(i).fontSize : null; })(),
+      logScrollable: (function () { var l = document.querySelector('.ai-log'); return l ? l.scrollHeight >= l.clientHeight : null; })(),
+      smallTargets: small,
+      targetHeights: heights,
+      lockBody: document.body.classList.contains('ai-lock'),
+      rootZ: (function () { var r = document.querySelector('.ai-root'); return r ? getComputedStyle(r).zIndex : null; })(),
+      navZ: (function () { var n = document.querySelector('.bottom-nav'); return n ? getComputedStyle(n).zIndex : null; })(),
+      fabZ: (function () { var n = document.querySelector('.fab-slot'); return n ? getComputedStyle(n).zIndex : null; })(),
+      bubbles: document.querySelectorAll('.ai-bubble').length,
+      cards: document.querySelectorAll('.ai-sim-card').length,
+      quota: (document.querySelector('.ai-quota') || {}).textContent,
+      notice: (document.querySelector('.ai-notice-text') || {}).textContent,
+      thinking: !!document.querySelector('.ai-thinking')
+    };
+  }
+
+  async function run() {
+    var steps = STEPS[shot] || STEPS.empty;
+    for (var i = 0; i < steps.length; i++) {
+      var s = steps[i];
+      if (s[0] === 'route') { location.hash = '#' + s[1]; await nap(60); }
+      else if (s[0] === 'mock') { window.installAiMock(s[1], { plain: true }); await nap(10); }
+      else if (s[0] === 'openQ') { openFromQuestion(); await nap(30); }
+      else if (s[0] === 'openFab') { openFromTeachFab(); await nap(30); }
+      else if (s[0] === 'chip') { chip(s[1]); await nap(40); }
+      else if (s[0] === 'ask') { ask(s[1]); await nap(40); }
+      else if (s[0] === 'scrollActions') {
+        var a = document.querySelector('#question-actions');
+        if (a) a.scrollIntoView({ block: 'center' });
+        await nap(40);
+      }
+    }
+    // 入场动画 180ms，等它跑完再量几何，否则 rect 里带着 translateY(14%)
+    await nap(400);
+    document.getElementById('shot-metrics').textContent = JSON.stringify(metrics());
+    document.documentElement.setAttribute('data-shot-ready', '1');
+  }
+
+  window.__aiShotMetrics = function () { return document.getElementById('shot-metrics').textContent; };
+  run();
+})();
+</script>
+</body>
+</html>

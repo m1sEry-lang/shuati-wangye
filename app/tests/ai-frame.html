@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AI 抽屉 390 视口夹具</title>
+</head>
+<body style="margin:0;background:#20242c">
+<iframe id="f" width="390" height="844" style="border:0;display:block" title="390 视口"></iframe>
+<pre id="frame-metrics" hidden></pre>
+<script>
+/* headless Chrome 的最小窗口宽度约 500px，直接 --window-size=390 会按 500 布局；
+   用 390 宽的 iframe 才能拿到真实的 390 CSS 视口，截图后按 390x844 裁切。 */
+(function () {
+  'use strict';
+  var q = new URLSearchParams(location.search);
+  var shot = q.get('shot') || 'empty';
+  var frame = document.getElementById('f');
+  frame.src = 'ai-shot.html?shot=' + encodeURIComponent(shot) +
+    (q.get('noanim') === '1' ? '&noanim=1' : '');
+  var timer = setInterval(function () {
+    var m = null;
+    try { m = frame.contentDocument.getElementById('shot-metrics'); } catch (e) { return; }
+    if (m && m.textContent) {
+      clearInterval(timer);
+      document.getElementById('frame-metrics').textContent = m.textContent;
+    }
+  }, 100);
+})();
+</script>
+</body>
+</html>

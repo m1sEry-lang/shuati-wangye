@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-label="图1 2023—2025年某客运段列车正点率">
+<rect width="720" height="440" fill="#ffffff"/>
+<text x="360" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#000000">图1 2023—2025年某客运段列车正点率</text>
+<line x1="76" y1="378.0" x2="690" y2="378.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="68" y="382.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">90</text>
+<line x1="76" y1="317.2" x2="690" y2="317.2" stroke="#d9d9d9" stroke-width="1"/>
+<text x="68" y="321.2" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">92</text>
+<line x1="76" y1="256.4" x2="690" y2="256.4" stroke="#d9d9d9" stroke-width="1"/>
+<text x="68" y="260.4" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">94</text>
+<line x1="76" y1="195.6" x2="690" y2="195.6" stroke="#d9d9d9" stroke-width="1"/>
+<text x="68" y="199.6" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">96</text>
+<line x1="76" y1="134.8" x2="690" y2="134.8" stroke="#d9d9d9" stroke-width="1"/>
+<text x="68" y="138.8" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">98</text>
+<line x1="76" y1="74.0" x2="690" y2="74.0" stroke="#d9d9d9" stroke-width="1"/>
+<text x="68" y="78.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">100</text>
+<line x1="76" y1="62" x2="76" y2="378" stroke="#000000" stroke-width="1.5"/>
+<line x1="76" y1="378" x2="690" y2="378" stroke="#000000" stroke-width="1.5"/>
+<text x="690" y="54" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">单位：%</text>
+<text x="110.0" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">23Q1</text>
+<text x="160.7" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">23Q2</text>
+<text x="211.5" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">23Q3</text>
+<text x="262.2" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">23Q4</text>
+<text x="312.9" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">24Q1</text>
+<text x="363.6" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">24Q2</text>
+<text x="414.4" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">24Q3</text>
+<text x="465.1" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">24Q4</text>
+<text x="515.8" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">25Q1</text>
+<text x="566.5" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">25Q2</text>
+<text x="617.3" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">25Q3</text>
+<text x="668.0" y="400" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">25Q4</text>
+<polyline points="110.0,219.9 160.7,195.6 211.5,171.3 262.2,159.1 312.9,165.2 363.6,150.0 414.4,131.8 465.1,128.7 515.8,134.8 566.5,119.6 617.3,110.5 668.0,104.4" fill="none" stroke="#000000" stroke-width="2"/>
+<circle cx="110.0" cy="219.9" r="3.5" fill="#000000"/>
+<text x="110.0" y="210.9" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">95.2</text>
+<circle cx="160.7" cy="195.6" r="3.5" fill="#000000"/>
+<text x="160.7" y="186.6" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">96.0</text>
+<circle cx="211.5" cy="171.3" r="3.5" fill="#000000"/>
+<text x="211.5" y="162.3" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">96.8</text>
+<circle cx="262.2" cy="159.1" r="3.5" fill="#000000"/>
+<text x="262.2" y="150.1" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">97.2</text>
+<circle cx="312.9" cy="165.2" r="3.5" fill="#000000"/>
+<text x="312.9" y="156.2" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">97.0</text>
+<circle cx="363.6" cy="150.0" r="3.5" fill="#000000"/>
+<text x="363.6" y="141.0" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">97.5</text>
+<circle cx="414.4" cy="131.8" r="3.5" fill="#000000"/>
+<text x="414.4" y="122.8" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">98.1</text>
+<circle cx="465.1" cy="128.7" r="3.5" fill="#000000"/>
+<text x="465.1" y="119.7" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">98.2</text>
+<circle cx="515.8" cy="134.8" r="3.5" fill="#000000"/>
+<text x="515.8" y="125.8" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">98.0</text>
+<circle cx="566.5" cy="119.6" r="3.5" fill="#000000"/>
+<text x="566.5" y="110.6" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">98.5</text>
+<circle cx="617.3" cy="110.5" r="3.5" fill="#000000"/>
+<text x="617.3" y="101.5" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">98.8</text>
+<circle cx="668.0" cy="104.4" r="3.5" fill="#000000"/>
+<text x="668.0" y="95.4" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#000000">99.0</text>
+</svg>

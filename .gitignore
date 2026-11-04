@@ -1,0 +1,17 @@
+# 忽略：体积大、原始材料、构建产物、临时文件
+_source/
+app/dist/
+app/dist-t15/
+_build/assets/
+_legacy/
+_tmp_shot/
+
+# 部署凭据与打包件
+.netlify-token
+*.zip
+*.7z
+
+# 通用
+node_modules/
+.DS_Store
+Thumbs.db

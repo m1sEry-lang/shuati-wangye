@@ -1,0 +1,511 @@
+{
+  "version": 1,
+  "map": {
+    "exam1-001": {
+      "primary": "KP-M04",
+      "secondary": [
+        "KP-M11"
+      ],
+      "note": "极限，用了偶数求和"
+    },
+    "exam1-002": {
+      "primary": "KP-M04",
+      "secondary": [
+        "KP-M11"
+      ],
+      "note": "极限，用了 1+…+n 求和"
+    },
+    "exam1-003": {
+      "primary": "KP-M24",
+      "secondary": [],
+      "note": "理想气体内能"
+    },
+    "exam1-004": {
+      "primary": "KP-M25",
+      "secondary": [],
+      "note": "全反射临界角"
+    },
+    "exam1-005": {
+      "primary": "KP-X16",
+      "secondary": [],
+      "note": "气候类型多选"
+    },
+    "exam1-006": {
+      "primary": "KP-X15",
+      "secondary": [],
+      "note": "春秋战国变法"
+    },
+    "exam1-007": {
+      "primary": "KP-X01",
+      "secondary": [],
+      "note": "近义词褒贬"
+    },
+    "exam1-008": {
+      "primary": "KP-X14",
+      "secondary": [
+        "KP-M20"
+      ],
+      "note": "表格观点判断"
+    },
+    "exam1-009": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "图形序列"
+    },
+    "exam1-010": {
+      "primary": "KP-M17",
+      "secondary": [],
+      "note": "两集合容斥"
+    },
+    "exam1-011": {
+      "primary": "KP-X03",
+      "secondary": [],
+      "note": "病句"
+    },
+    "exam1-012": {
+      "primary": "KP-X04",
+      "secondary": [],
+      "note": "语句排序"
+    },
+    "exam1-013": {
+      "primary": "KP-M15",
+      "secondary": [
+        "KP-M02"
+      ],
+      "note": "三变量整数解，也可归方程"
+    },
+    "exam1-014": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "立方体截面"
+    },
+    "exam1-015": {
+      "primary": "KP-X06",
+      "secondary": [],
+      "note": "片段细节"
+    },
+    "exam1-016": {
+      "primary": "KP-X06",
+      "secondary": [],
+      "note": "细节判断（不准确）"
+    },
+    "exam1-017": {
+      "primary": "KP-X06",
+      "secondary": [],
+      "note": "细节推断"
+    },
+    "exam1-018": {
+      "primary": "KP-X05",
+      "secondary": [],
+      "note": "主旨概括"
+    },
+    "exam1-019": {
+      "primary": "KP-X02",
+      "secondary": [],
+      "note": "选词填空"
+    },
+    "exam1-020": {
+      "primary": "KP-X07",
+      "secondary": [],
+      "note": "夸张定义判断"
+    },
+    "exam1-021": {
+      "primary": "KP-X10",
+      "secondary": [],
+      "note": "加强"
+    },
+    "exam1-022": {
+      "primary": "KP-X07",
+      "secondary": [],
+      "note": "自我意识定义"
+    },
+    "exam1-023": {
+      "primary": "KP-X09",
+      "secondary": [],
+      "note": "前提假设；与 exam2-029 同题"
+    },
+    "exam1-024": {
+      "primary": "KP-M06",
+      "secondary": [
+        "KP-M10"
+      ],
+      "note": "递推型数字推理"
+    },
+    "exam1-025": {
+      "primary": "KP-M07",
+      "secondary": [],
+      "note": "三角形数阵"
+    },
+    "exam1-026": {
+      "primary": "KP-M06",
+      "secondary": [],
+      "note": "差分递增"
+    },
+    "exam1-027": {
+      "primary": "KP-M07",
+      "secondary": [],
+      "note": "三行数阵"
+    },
+    "exam1-028": {
+      "primary": "KP-X10",
+      "secondary": [],
+      "note": "削弱项计数"
+    },
+    "exam1-029": {
+      "primary": "KP-M07",
+      "secondary": [],
+      "note": "三行数阵"
+    },
+    "exam1-030": {
+      "primary": "KP-X08",
+      "secondary": [],
+      "note": "类比推理"
+    },
+    "exam1-031": {
+      "primary": "KP-M21",
+      "secondary": [
+        "KP-M02"
+      ],
+      "note": "月份×13+日期×36=660"
+    },
+    "exam1-032": {
+      "primary": "KP-M16",
+      "secondary": [
+        "KP-M02"
+      ],
+      "note": "和差倍/方程"
+    },
+    "exam1-033": {
+      "primary": "KP-M11",
+      "secondary": [
+        "KP-M08"
+      ],
+      "note": "交错数列求和"
+    },
+    "exam1-034": {
+      "primary": "KP-M09",
+      "secondary": [
+        "KP-M10"
+      ],
+      "note": "等比构造"
+    },
+    "exam1-035": {
+      "primary": "KP-M23",
+      "secondary": [],
+      "note": "正态分布 3σ"
+    },
+    "exam1-036": {
+      "primary": "KP-M23",
+      "secondary": [
+        "KP-M22"
+      ],
+      "note": "古典概率"
+    },
+    "exam1-037": {
+      "primary": "KP-M13",
+      "secondary": [],
+      "note": "往返平均速度"
+    },
+    "exam1-038": {
+      "primary": "KP-M20",
+      "secondary": [],
+      "note": "增长率"
+    },
+    "exam1-039": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "正三棱锥俯视图"
+    },
+    "exam1-040": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "正四棱锥截面"
+    },
+    "exam1-041": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "图形序列"
+    },
+    "exam1-042": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "展开图折叠"
+    },
+    "exam1-043": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "线条数规律"
+    },
+    "exam1-044": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "展开图"
+    },
+    "exam1-045": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "圆柱相交俯视图"
+    },
+    "exam2-001": {
+      "primary": "KP-M03",
+      "secondary": [],
+      "note": "奇函数性质"
+    },
+    "exam2-002": {
+      "primary": "KP-M04",
+      "secondary": [
+        "KP-M11"
+      ],
+      "note": "极限"
+    },
+    "exam2-003": {
+      "primary": "KP-M24",
+      "secondary": [],
+      "note": "卡诺热机效率"
+    },
+    "exam2-004": {
+      "primary": "KP-M25",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "光栅衍射级数"
+    },
+    "exam2-005": {
+      "primary": "KP-X15",
+      "secondary": [],
+      "note": "春秋战国军事"
+    },
+    "exam2-006": {
+      "primary": "KP-X16",
+      "secondary": [],
+      "note": "地球运动地理意义"
+    },
+    "exam2-007": {
+      "primary": "KP-X01",
+      "secondary": [],
+      "note": "反义词"
+    },
+    "exam2-008": {
+      "primary": "KP-X14",
+      "secondary": [
+        "KP-M20"
+      ],
+      "note": "表格观点判断"
+    },
+    "exam2-009": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "汉字图形规律"
+    },
+    "exam2-010": {
+      "primary": "KP-X04",
+      "secondary": [],
+      "note": "语句填空"
+    },
+    "exam2-011": {
+      "primary": "KP-M17",
+      "secondary": [],
+      "note": "三集合容斥"
+    },
+    "exam2-012": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "正四面体截面"
+    },
+    "exam2-013": {
+      "primary": "KP-M13",
+      "secondary": [],
+      "note": "环形追及"
+    },
+    "exam2-014": {
+      "primary": "KP-X08",
+      "secondary": [],
+      "note": "类比推理"
+    },
+    "exam2-015": {
+      "primary": "KP-X02",
+      "secondary": [],
+      "note": "成语选词"
+    },
+    "exam2-016": {
+      "primary": "KP-X05",
+      "secondary": [],
+      "note": "标题选择"
+    },
+    "exam2-017": {
+      "primary": "KP-X02",
+      "secondary": [],
+      "note": "成语选词"
+    },
+    "exam2-018": {
+      "primary": "KP-X05",
+      "secondary": [],
+      "note": "主旨/意图"
+    },
+    "exam2-019": {
+      "primary": "KP-X03",
+      "secondary": [],
+      "note": "古诗句式关系"
+    },
+    "exam2-020": {
+      "primary": "KP-X05",
+      "secondary": [],
+      "note": "作者观点"
+    },
+    "exam2-021": {
+      "primary": "KP-X04",
+      "secondary": [],
+      "note": "语句填空"
+    },
+    "exam2-022": {
+      "primary": "KP-X04",
+      "secondary": [],
+      "note": "接语"
+    },
+    "exam2-023": {
+      "primary": "KP-X11",
+      "secondary": [],
+      "note": "假言推理"
+    },
+    "exam2-024": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "图形规律"
+    },
+    "exam2-025": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "图形规律"
+    },
+    "exam2-026": {
+      "primary": "KP-X05",
+      "secondary": [],
+      "note": "意图判断"
+    },
+    "exam2-027": {
+      "primary": "KP-M06",
+      "secondary": [],
+      "note": "分式数列"
+    },
+    "exam2-028": {
+      "primary": "KP-X07",
+      "secondary": [],
+      "note": "移情定义判断"
+    },
+    "exam2-029": {
+      "primary": "KP-X09",
+      "secondary": [],
+      "note": "前提假设；与 exam1-023 同题"
+    },
+    "exam2-030": {
+      "primary": "KP-X09",
+      "secondary": [],
+      "note": "前提假设，不是加强削弱"
+    },
+    "exam2-031": {
+      "primary": "KP-M23",
+      "secondary": [],
+      "note": "古典概率"
+    },
+    "exam2-032": {
+      "primary": "KP-M10",
+      "secondary": [
+        "KP-M08"
+      ],
+      "note": "平方数列，按递推处理"
+    },
+    "exam2-033": {
+      "primary": "KP-M20",
+      "secondary": [],
+      "note": "归一/比例"
+    },
+    "exam2-034": {
+      "primary": "KP-M13",
+      "secondary": [],
+      "note": "火车相遇"
+    },
+    "exam2-035": {
+      "primary": "KP-M14",
+      "secondary": [
+        "KP-M13"
+      ],
+      "note": "流水行船"
+    },
+    "exam2-036": {
+      "primary": "KP-M18",
+      "secondary": [
+        "KP-M02"
+      ],
+      "note": "损耗与总花费"
+    },
+    "exam2-037": {
+      "primary": "KP-M15",
+      "secondary": [],
+      "note": "鸡兔同笼"
+    },
+    "exam2-038": {
+      "primary": "KP-M18",
+      "secondary": [
+        "KP-M02"
+      ],
+      "note": "利润"
+    },
+    "exam2-039": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "图形规律"
+    },
+    "exam2-040": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "正五棱柱切面"
+    },
+    "exam2-041": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "正四棱锥平行底面切割后的俯视图"
+    },
+    "exam2-042": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "正方体展开图"
+    },
+    "exam2-043": {
+      "primary": "KP-X13",
+      "secondary": [
+        "KP-M05"
+      ],
+      "note": "立体图形从 B 面看（三视图）；low，规律不唯一"
+    },
+    "exam2-044": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "月相序列规律"
+    },
+    "exam2-045": {
+      "primary": "KP-X12",
+      "secondary": [],
+      "note": "柱形高度序列规律"
+    }
+  }
+}

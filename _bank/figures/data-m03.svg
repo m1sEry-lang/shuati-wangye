@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-label="图1 2025年某线路货运品类构成">
+<rect width="720" height="440" fill="#ffffff"/>
+<text x="360" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#000000">图1 2025年某线路货运品类构成</text>
+<path d="M 268 246 L 268.0 124.0 A 122 122 0 0 1 283.3 367.0 Z" fill="#2f2f2f" stroke="#ffffff" stroke-width="2"/>
+<path d="M 268 246 L 283.3 367.0 A 122 122 0 0 1 196.3 344.7 Z" fill="#5a5a5a" stroke="#ffffff" stroke-width="2"/>
+<path d="M 268 246 L 196.3 344.7 A 122 122 0 0 1 146.0 246.0 Z" fill="#808080" stroke="#ffffff" stroke-width="2"/>
+<path d="M 268 246 L 146.0 246.0 A 122 122 0 0 1 216.1 135.6 Z" fill="#a9a9a9" stroke="#ffffff" stroke-width="2"/>
+<path d="M 268 246 L 216.1 135.6 A 122 122 0 0 1 268.0 124.0 Z" fill="#d2d2d2" stroke="#ffffff" stroke-width="2"/>
+<line x1="389.8" y1="238.3" x2="409.7" y2="237.1" stroke="#000000" stroke-width="1"/>
+<text x="423.7" y="240.2" text-anchor="start" font-family="sans-serif" font-size="12" fill="#000000">48.0%</text>
+<line x1="237.7" y1="364.2" x2="232.7" y2="383.5" stroke="#000000" stroke-width="1"/>
+<text x="229.2" y="401.1" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">12.0%</text>
+<line x1="159.3" y1="301.4" x2="141.5" y2="310.5" stroke="#000000" stroke-width="1"/>
+<text x="129.0" y="320.8" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">15.0%</text>
+<line x1="165.0" y1="180.6" x2="148.1" y2="169.9" stroke="#000000" stroke-width="1"/>
+<text x="136.3" y="166.4" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">18.0%</text>
+<line x1="241.4" y1="126.9" x2="237.0" y2="107.4" stroke="#000000" stroke-width="1"/>
+<text x="234.0" y="97.8" text-anchor="end" font-family="sans-serif" font-size="12" fill="#000000">7.0%</text>
+<rect x="470" y="152" width="16" height="16" fill="#2f2f2f" stroke="#000000" stroke-width="0.8"/>
+<text x="495" y="165" font-family="sans-serif" font-size="13" fill="#000000">煤炭 4800万吨</text>
+<text x="495" y="183" font-family="sans-serif" font-size="12" fill="#333333">占比 48.0%</text>
+<rect x="470" y="190" width="16" height="16" fill="#5a5a5a" stroke="#000000" stroke-width="0.8"/>
+<text x="495" y="203" font-family="sans-serif" font-size="13" fill="#000000">焦炭 1200万吨</text>
+<text x="495" y="221" font-family="sans-serif" font-size="12" fill="#333333">占比 12.0%</text>
+<rect x="470" y="228" width="16" height="16" fill="#808080" stroke="#000000" stroke-width="0.8"/>
+<text x="495" y="241" font-family="sans-serif" font-size="13" fill="#000000">钢铁 1500万吨</text>
+<text x="495" y="259" font-family="sans-serif" font-size="12" fill="#333333">占比 15.0%</text>
+<rect x="470" y="266" width="16" height="16" fill="#a9a9a9" stroke="#000000" stroke-width="0.8"/>
+<text x="495" y="279" font-family="sans-serif" font-size="13" fill="#000000">金属矿石 1800万吨</text>
+<text x="495" y="297" font-family="sans-serif" font-size="12" fill="#333333">占比 18.0%</text>
+<rect x="470" y="304" width="16" height="16" fill="#d2d2d2" stroke="#000000" stroke-width="0.8"/>
+<text x="495" y="317" font-family="sans-serif" font-size="13" fill="#000000">集装箱 700万吨</text>
+<text x="495" y="335" font-family="sans-serif" font-size="12" fill="#333333">占比 7.0%</text>
+<text x="470" y="140" font-family="sans-serif" font-size="12" fill="#000000">合计 10000万吨</text>
+</svg>
