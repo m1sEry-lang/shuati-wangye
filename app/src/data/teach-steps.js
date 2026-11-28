@@ -1643,8 +1643,7 @@
       "solution": "「谨慎」指对外界事物或自己的言行密切注意，以免发生不利后果。四个选项中只有「小心」同义，其余为反义或无关。",
       "practice": [
         "exam2-007",
-        "exam3-009",
-        "exam3-010"
+        "exam1-007"
       ],
       "steps": [
         {
@@ -1707,7 +1706,7 @@
       "practice": [
         "bank-verbal-0001",
         "bank-verbal-0002",
-        "exam3-001"
+        "bank-verbal-0003"
       ],
       "steps": [
         {
@@ -2652,7 +2651,7 @@
       "practice": [
         "bank-common-0001",
         "bank-common-0002",
-        "exam3-036"
+        "bank-common-0003"
       ],
       "steps": [
         {
