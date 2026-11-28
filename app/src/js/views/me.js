@@ -364,7 +364,7 @@
     var about = el('div', 'card');
     about.appendChild(el('div', 'card-title', '关于'));
     about.appendChild(el('div', 'muted', '版本 ' + App.version));
-    about.appendChild(el('div', 'muted', '数据来源：两套铁路校招机考真题（各 45 题）+ 自建题库 ' + (stats.bySource.bank || 390) + ' 题，共 ' + stats.total + ' 题；42 个知识点。'));
+    about.appendChild(el('div', 'muted', '数据来源：真题一 ' + (stats.bySource.exam1 || 0) + ' 题 + 真题二 ' + (stats.bySource.exam2 || 0) + ' 题 + 开源真题库 ' + (stats.bySource.exam4 || 0) + ' 题，共 ' + stats.total + ' 题；' + Data.kps().length + ' 个知识点。'));
     about.appendChild(el('div', 'hint', '免责声明：题目答案与解析经独立复核，仍可能有误；标“存疑”的题不计分。AI 助手只作学习参考，一切以题目解析为准。'));
     view.appendChild(about);
   }

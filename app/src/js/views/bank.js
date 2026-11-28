@@ -26,7 +26,7 @@
     half: { label: '半掌握', cls: 'badge warn' },
     mastered: { label: '已掌握', cls: 'badge ok' }
   };
-  var SOURCE_LABEL = { exam1: '真题一', exam2: '真题二', exam3: '2019真题', bank: '题库', 'bank-extra': '自编补题' };
+  var SOURCE_LABEL = { exam1: '真题一', exam2: '真题二', exam3: '2019真题', exam4: '真题四', bank: '题库', 'bank-extra': '自编补题' };
 
   var st = emptyFilters();
   var shown = PAGE_SIZE;

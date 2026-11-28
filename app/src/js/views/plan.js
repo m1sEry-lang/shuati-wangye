@@ -281,7 +281,7 @@
 
     if (!p || !p.days.length || !p.order.length) {
       var miss = el('div', 'card');
-      miss.appendChild(el('div', 'empty', '数据未就绪：还没读到 42 个知识点，无法排 30 天计划。'));
+      miss.appendChild(el('div', 'empty', '数据未就绪：还没读到知识点数据，无法排 30 天计划。'));
       view.appendChild(miss);
       return;
     }

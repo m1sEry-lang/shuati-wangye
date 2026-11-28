@@ -638,7 +638,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 5 题（exam1-018、exam2-016/018/020/026）。",
-    "question_count": 63,
+    "question_count": 62,
     "anchor_ids": [
       "exam1-018",
       "exam2-016",
@@ -946,7 +946,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "low",
     "note": "真题无锚题；T08 的政治法律/经济/科技/铁路常识归此。",
-    "question_count": 17,
+    "question_count": 18,
     "anchor_ids": [],
     "teach_ready": true
   }

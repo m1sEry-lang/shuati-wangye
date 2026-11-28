@@ -92,7 +92,7 @@
         if (prereqOf(k).every(function (c) { return placed[c]; })) ready.push(k);
       });
     }
-    /* 拓扑走不通（成环）时按权重补齐，保证 42 个 KP 一个不丢 */
+    /* 拓扑走不通（成环）时按权重补齐，保证知识点一个不丢 */
     while (pending.length) {
       var rest = pending.filter(function (k) { return !placed[k.code]; });
       if (!rest.length) break;
@@ -103,7 +103,7 @@
     return out;
   }
 
-  /* 42 个分配到 25 个学习日：前 17 天各 2 个 + 后 8 天各 1 个 */
+  /* 知识点分配到学习日：尽量每天 2 个，余下的补到后面的日子 */
   function allocate(learnDayNums, ordered) {
     var byDay = {};
     var caps = {};

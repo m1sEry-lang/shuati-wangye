@@ -332,7 +332,7 @@
     if (!kp) {
       var miss = el('div', 'card');
       miss.appendChild(el('div', 'card-title', '找不到这个知识点'));
-      miss.appendChild(el('div', 'muted', '代码 ' + (code || '（空）') + ' 不在 42 个知识点里，可能是链接过期或数据未更新。'));
+      miss.appendChild(el('div', 'muted', '代码 ' + (code || '（空）') + ' 不在现有 ' + Data.kps().length + ' 个知识点里，可能是链接过期或数据未更新。'));
       miss.appendChild(button('返回知识点地图', 'btn btn-block', function () { App.navigate('kp'); }));
       view.appendChild(miss);
       return;

@@ -45,13 +45,13 @@
 
     view.appendChild(entryCard(
       '知识点',
-      '42 个知识点的掌握度图谱。点进任意知识点，可以看要求、做专项题、进教学。',
+      Data.kps().length + ' 个知识点的掌握度图谱。点进任意知识点，可以看要求、做专项题、进教学。',
       '查看知识点',
       function () { App.navigate('kp'); }
     ));
     view.appendChild(entryCard(
       '例题教学',
-      '步骤化引导：先看题，再一步一步带你分析，每步都要你作答。42 个知识点都已配好脚本。',
+      '步骤化引导：先看题，再一步一步带你分析，每步都要你作答。' + Data.kps().length + ' 个知识点都已配好脚本。',
       '选知识点开始学',
       function () { App.navigate('kp'); }
     ));

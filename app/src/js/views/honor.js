@@ -93,7 +93,7 @@
 
   function kpTotal() {
     var n = Data.kps().length;
-    return n > 0 ? n : 42;
+    return n > 0 ? n : 40;
   }
 
   /* ---------- 称号定义（条件只读 state） ---------- */
