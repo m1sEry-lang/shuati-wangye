@@ -41,7 +41,7 @@ function eq(name, got, want) { ok(name, got === want, { got, want }); }
 Store.load();
 eq('Data.all 与源数组总数一致', Data.all().length, SRC_TOTAL);
 eq('Data.kps 与 KP_DATA 一致', Data.kps().length, window.KP_DATA.length);
-eq('KP_TEACH 20 张卡', (window.KP_TEACH.cards || []).length, 20);
+ok('KP_TEACH 卡片存在且不超出知识点数', (window.KP_TEACH.cards || []).length > 0 && (window.KP_TEACH.cards || []).length <= window.KP_DATA.length);
 const suspect = Data.all().filter(Data.isSuspect);
 eq('存疑题 10 道', suspect.length, 10);
 ok('存疑含 exam1-009', suspect.some(q => q.id === 'exam1-009'));

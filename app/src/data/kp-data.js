@@ -12,57 +12,29 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "high",
     "note": "基础中的基础；真题无 primary 锚题，靠题库补。",
-    "question_count": 10,
+    "question_count": 14,
     "anchor_ids": [],
     "teach_ready": true
   },
   {
     "code": "KP-M03",
-    "name": "函数与图象",
+    "name": "函数与导数",
     "domain": "数学类",
     "subject": "数学基础",
-    "weight": 0.012051,
-    "target_count": 11,
+    "weight": 0.03462,
+    "target_count": 22,
     "prereq": [
-      "KP-M01",
-      "KP-M02"
+      "KP-M01"
     ],
-    "scope": "函数概念、定义域/值域、奇偶性、一次/二次/指数/对数函数的图象与性质；不涉及导数与极限计算。",
+    "scope": "函数概念与性质、一次/二次/指数/对数函数图象、极限与导数基本应用。",
     "anchors": [
       "exam2-001"
     ],
     "teaching_priority": "high",
-    "note": "exam2-001 考奇函数性质。",
-    "question_count": 1,
+    "note": "exam2-001 考奇函数性质。（2026-11-28 合并 KP-M04 极限与导数）",
+    "question_count": 4,
     "anchor_ids": [
       "exam2-001"
-    ],
-    "teach_ready": true
-  },
-  {
-    "code": "KP-M04",
-    "name": "极限与导数",
-    "domain": "数学类",
-    "subject": "数学基础",
-    "weight": 0.022569,
-    "target_count": 11,
-    "prereq": [
-      "KP-M03",
-      "KP-M11"
-    ],
-    "scope": "数列与函数的简单极限、无穷等比求和、导数基本公式与单调性；不涉及积分与复杂级数。",
-    "anchors": [
-      "exam1-001",
-      "exam1-002",
-      "exam2-002"
-    ],
-    "teaching_priority": "high",
-    "note": "两套真题 3 题（exam1-001/002、exam2-002）。",
-    "question_count": 3,
-    "anchor_ids": [
-      "exam1-001",
-      "exam1-002",
-      "exam2-002"
     ],
     "teach_ready": true
   },
@@ -80,7 +52,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "high",
     "note": "立体截面/展开/三视图统一归 X13，避免与 T06 题库重复。",
-    "question_count": 9,
+    "question_count": 13,
     "anchor_ids": [],
     "teach_ready": true
   },
@@ -138,67 +110,21 @@ const KP_DATA = [
   },
   {
     "code": "KP-M09",
-    "name": "等比数列",
+    "name": "数列",
     "domain": "数学类",
     "subject": "数量关系",
-    "weight": 0.011029,
-    "target_count": 10,
-    "prereq": [
-      "KP-M08"
-    ],
-    "scope": "等比数列通项、公比、前 n 项和及简单构造；不含无穷级数极限（KP-M04）。",
+    "weight": 0.033087,
+    "target_count": 30,
+    "prereq": [],
+    "scope": "等差数列、等比数列、递推数列与数列求和；数阵/图形填数归 KP-M07。",
     "anchors": [
       "exam1-034"
     ],
     "teaching_priority": "medium",
-    "note": "exam1-034 考等比构造。",
-    "question_count": 1,
+    "note": "exam1-034 考等比构造。（2026-11-28 合并 KP-M10 递推数列）（2026-11-28 合并 KP-M11 数列求和）",
+    "question_count": 3,
     "anchor_ids": [
       "exam1-034"
-    ],
-    "teach_ready": true
-  },
-  {
-    "code": "KP-M10",
-    "name": "递推数列",
-    "domain": "数学类",
-    "subject": "数量关系",
-    "weight": 0.011029,
-    "target_count": 10,
-    "prereq": [
-      "KP-M08"
-    ],
-    "scope": "由前项递推式求后续项、构造新数列；不含等差/等比标准公式的直接套用（KP-M08/M09）。",
-    "anchors": [
-      "exam2-032"
-    ],
-    "teaching_priority": "high",
-    "note": "exam1-024 为 secondary，exam2-032 为 primary。",
-    "question_count": 1,
-    "anchor_ids": [
-      "exam2-032"
-    ],
-    "teach_ready": true
-  },
-  {
-    "code": "KP-M11",
-    "name": "数列求和",
-    "domain": "数学类",
-    "subject": "数量关系",
-    "weight": 0.011029,
-    "target_count": 10,
-    "prereq": [
-      "KP-M08"
-    ],
-    "scope": "分组、裂项、错位相减、奇偶项求和；不含极限（KP-M04）。",
-    "anchors": [
-      "exam1-033"
-    ],
-    "teaching_priority": "high",
-    "note": "exam1-033 为交错数列求和。",
-    "question_count": 1,
-    "anchor_ids": [
-      "exam1-033"
     ],
     "teach_ready": true
   },
@@ -217,7 +143,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "high",
     "note": "真题无锚题；T04 题库安排 7 题。",
-    "question_count": 12,
+    "question_count": 18,
     "anchor_ids": [],
     "teach_ready": true
   },
@@ -240,7 +166,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-037、exam2-013/034）。",
-    "question_count": 26,
+    "question_count": 36,
     "anchor_ids": [
       "exam1-037",
       "exam2-013",
@@ -264,53 +190,27 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "exam2-035 为流水行船。",
-    "question_count": 12,
+    "question_count": 13,
     "anchor_ids": [
       "exam2-035"
     ],
     "teach_ready": true
   },
   {
-    "code": "KP-M15",
-    "name": "鸡兔同笼",
-    "domain": "数学类",
-    "subject": "数量关系",
-    "weight": 0.017872,
-    "target_count": 11,
-    "prereq": [
-      "KP-M02"
-    ],
-    "scope": "两种对象按两个总量列方程/假设法，含得失分、不定方程整数解；不含三对象以上的复杂方程。",
-    "anchors": [
-      "exam1-013",
-      "exam2-037"
-    ],
-    "teaching_priority": "high",
-    "note": "真题 2 题（exam1-013、exam2-037）。",
-    "question_count": 2,
-    "anchor_ids": [
-      "exam1-013",
-      "exam2-037"
-    ],
-    "teach_ready": true
-  },
-  {
     "code": "KP-M16",
-    "name": "和差倍与盈亏",
+    "name": "和差倍与盈亏（含鸡兔同笼）",
     "domain": "数学类",
     "subject": "数量关系",
-    "weight": 0.013174,
-    "target_count": 11,
-    "prereq": [
-      "KP-M02"
-    ],
-    "scope": "和差倍、盈亏、分配差额、两人年龄差等经典应用题；不含利润折扣（KP-M18）。",
+    "weight": 0.031046,
+    "target_count": 22,
+    "prereq": [],
+    "scope": "和差、和倍、差倍、盈亏、鸡兔同笼等应用题的数量关系推演。",
     "anchors": [
       "exam1-032"
     ],
     "teaching_priority": "medium",
-    "note": "旧应用的“盈亏”与“和差倍”合并；exam1-032 为锚题。",
-    "question_count": 13,
+    "note": "旧应用的“盈亏”与“和差倍”合并；exam1-032 为锚题。（2026-11-28 合并 KP-M15 鸡兔同笼）",
+    "question_count": 46,
     "anchor_ids": [
       "exam1-032"
     ],
@@ -333,7 +233,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 2 题（exam1-010、exam2-011）。",
-    "question_count": 18,
+    "question_count": 25,
     "anchor_ids": [
       "exam1-010",
       "exam2-011"
@@ -358,7 +258,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 2 题（exam2-036/038）。",
-    "question_count": 20,
+    "question_count": 28,
     "anchor_ids": [
       "exam2-036",
       "exam2-038"
@@ -380,7 +280,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "medium",
     "note": "真题无锚题；T04 题库安排 5 题。",
-    "question_count": 7,
+    "question_count": 10,
     "anchor_ids": [],
     "teach_ready": true
   },
@@ -401,7 +301,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 2 题（exam1-038、exam2-033）；资料分析的前置。",
-    "question_count": 20,
+    "question_count": 28,
     "anchor_ids": [
       "exam1-038",
       "exam2-033"
@@ -424,7 +324,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "exam1-031 考日期推算。",
-    "question_count": 11,
+    "question_count": 16,
     "anchor_ids": [
       "exam1-031"
     ],
@@ -444,7 +344,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "medium",
     "note": "真题无锚题；T04 题库安排 6 题。",
-    "question_count": 8,
+    "question_count": 11,
     "anchor_ids": [],
     "teach_ready": true
   },
@@ -467,7 +367,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-035/036、exam2-031）；统计题也归此。",
-    "question_count": 25,
+    "question_count": 35,
     "anchor_ids": [
       "exam1-035",
       "exam1-036",
@@ -477,94 +377,43 @@ const KP_DATA = [
   },
   {
     "code": "KP-M24",
-    "name": "物理·热学",
+    "name": "物理常识",
     "domain": "数学类",
     "subject": "物理",
-    "weight": 0.015727,
-    "target_count": 10,
-    "prereq": [
-      "KP-M01"
-    ],
-    "scope": "理想气体内能、等容/等压过程、卡诺热机效率；不考电磁学与近代物理。",
-    "anchors": [
-      "exam1-003",
-      "exam2-003"
-    ],
-    "teaching_priority": "low",
-    "note": "真题 2 题（exam1-003、exam2-003）；题库任务未安排物理，需补题。",
-    "question_count": 2,
-    "anchor_ids": [
-      "exam1-003",
-      "exam2-003"
-    ],
-    "teach_ready": true
-  },
-  {
-    "code": "KP-M25",
-    "name": "物理·光学",
-    "domain": "数学类",
-    "subject": "物理",
-    "weight": 0.015727,
-    "target_count": 10,
-    "prereq": [
-      "KP-M01",
-      "KP-M05"
-    ],
-    "scope": "折射定律、全反射临界角、光栅衍射级数；不考波动光学干涉/偏振的复杂计算。",
-    "anchors": [
-      "exam1-004",
-      "exam2-004"
-    ],
-    "teaching_priority": "low",
-    "note": "真题 2 题（exam1-004、exam2-004）；题库任务未安排物理，需补题。",
-    "question_count": 2,
-    "anchor_ids": [
-      "exam1-004",
-      "exam2-004"
-    ],
-    "teach_ready": true
-  },
-  {
-    "code": "KP-X01",
-    "name": "近义与反义",
-    "domain": "行测类",
-    "subject": "言语理解",
-    "weight": 0.051675,
-    "target_count": 12,
+    "weight": 0.031454,
+    "target_count": 20,
     "prereq": [],
-    "scope": "近义词、反义词、褒贬色彩、语义轻重；不涉及成语典故与语法结构。",
+    "scope": "热学与光学基本概念（内能、热传递、折射与透镜成像等）；不含电磁学与近代物理。",
     "anchors": [
-      "exam1-007",
-      "exam2-007"
+      "exam1-003",
+      "exam2-003"
     ],
-    "teaching_priority": "high",
-    "note": "真题 2 题（exam1-007、exam2-007）。",
-    "question_count": 2,
+    "teaching_priority": "low",
+    "note": "真题 2 题（exam1-003、exam2-003）；题库任务未安排物理，需补题。（2026-11-28 合并 KP-M25 物理·光学）",
+    "question_count": 4,
     "anchor_ids": [
-      "exam1-007",
-      "exam2-007"
+      "exam1-003",
+      "exam2-003"
     ],
     "teach_ready": true
   },
   {
     "code": "KP-X02",
-    "name": "选词填空",
+    "name": "选词填空（含近义辨析）",
     "domain": "行测类",
     "subject": "言语理解",
-    "weight": 0.047488,
-    "target_count": 13,
-    "prereq": [
-      "KP-X01"
-    ],
-    "scope": "实词/成语/关联词在语境中的搭配与辨析；不含近义反义的孤立判断（KP-X01）。",
+    "weight": 0.099163,
+    "target_count": 25,
+    "prereq": [],
+    "scope": "实词/成语/关联词在语境中的搭配与辨析，含近义、反义、褒贬色彩；不含整句语法判断（KP-X03）。",
     "anchors": [
       "exam1-019",
       "exam2-015",
       "exam2-017"
     ],
     "teaching_priority": "high",
-    "note": "真题 3 题；T07 题库安排逻辑填空 20 题。",
-    "question_count": 49,
+    "note": "真题 3 题；T07 题库安排逻辑填空 20 题。（2026-11-28 合并 KP-X01 近义与反义）",
+    "question_count": 140,
     "anchor_ids": [
       "exam1-019",
       "exam2-015",
@@ -587,7 +436,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 2 题（exam1-011、exam2-019）。",
-    "question_count": 29,
+    "question_count": 40,
     "anchor_ids": [
       "exam1-011",
       "exam2-019"
@@ -611,7 +460,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 4 题；T07 的排序/接语题归此。",
-    "question_count": 35,
+    "question_count": 50,
     "anchor_ids": [
       "exam1-012",
       "exam2-010",
@@ -638,7 +487,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 5 题（exam1-018、exam2-016/018/020/026）。",
-    "question_count": 62,
+    "question_count": 88,
     "anchor_ids": [
       "exam1-018",
       "exam2-016",
@@ -666,7 +515,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-015/016/017）。",
-    "question_count": 26,
+    "question_count": 37,
     "anchor_ids": [
       "exam1-015",
       "exam1-016",
@@ -690,7 +539,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-020/022、exam2-028）。",
-    "question_count": 38,
+    "question_count": 54,
     "anchor_ids": [
       "exam1-020",
       "exam1-022",
@@ -713,7 +562,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 2 题（exam1-030、exam2-014）。",
-    "question_count": 22,
+    "question_count": 32,
     "anchor_ids": [
       "exam1-030",
       "exam2-014"
@@ -736,7 +585,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 3 题（exam1-023、exam2-029/030）。",
-    "question_count": 31,
+    "question_count": 43,
     "anchor_ids": [
       "exam1-023",
       "exam2-029",
@@ -761,7 +610,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 2 题（exam1-021/028）。",
-    "question_count": 39,
+    "question_count": 55,
     "anchor_ids": [
       "exam1-021",
       "exam1-028"
@@ -782,7 +631,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "exam2-023 考假言推理。",
-    "question_count": 18,
+    "question_count": 26,
     "anchor_ids": [
       "exam2-023"
     ],
@@ -810,7 +659,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 7 题；T06 题库主力。",
-    "question_count": 65,
+    "question_count": 90,
     "anchor_ids": [
       "exam1-009",
       "exam1-041",
@@ -850,7 +699,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 8 题；截面/展开/三视图全部归此。",
-    "question_count": 71,
+    "question_count": 97,
     "anchor_ids": [
       "exam1-014",
       "exam1-039",
@@ -883,7 +732,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 2 题；T05 题库 50 题。",
-    "question_count": 23,
+    "question_count": 34,
     "anchor_ids": [
       "exam1-008",
       "exam2-008"
@@ -905,7 +754,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 2 题（exam1-006、exam2-005）。",
-    "question_count": 21,
+    "question_count": 30,
     "anchor_ids": [
       "exam1-006",
       "exam2-005"
@@ -927,7 +776,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 2 题（exam1-005、exam2-006）。",
-    "question_count": 21,
+    "question_count": 29,
     "anchor_ids": [
       "exam1-005",
       "exam2-006"
@@ -946,7 +795,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "low",
     "note": "真题无锚题；T08 的政治法律/经济/科技/铁路常识归此。",
-    "question_count": 18,
+    "question_count": 25,
     "anchor_ids": [],
     "teach_ready": true
   }

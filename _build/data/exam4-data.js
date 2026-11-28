@@ -1,6 +1,6 @@
 /* exam4 — 从开源真题库（考公脑库 27,506 题，Apache-2.0）导入的真实考试题
  * 导入器：_build/import-exam4.py（2026-11-28 v2：含材料关联与严格闸门）
- * 共 710 题；剔除原因见导入日志
+ * 共 1110 题；剔除原因见导入日志
  * 图片已复制到 app/src/assets/exam4/
  */
 const EXAM4_DATA = [
@@ -337,6 +337,138 @@ const EXAM4_DATA = [
   {
     "id": "exam4-011",
     "source": "exam4",
+    "origin": "2024年广东省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M01",
+    "kp_name": "整数与分数运算",
+    "stem": "某社区计划组织志愿者为社区内的独居老人提供服务。按已有志愿者的数量，如果每位志愿者服务10位老人，则有5位老人无人提供服务；如果增加2位志愿者，则每位志愿者最多服务8位老人就能为所有老人提供服务。那么该社区最多有（    ）位独居老人。",
+    "options": [
+      "50",
+      "55",
+      "60",
+      "65"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 55",
+    "answer_letters": "B",
+    "explanation": "本题为余数问题，优先用代入排除法。题干所求为最多多少人，故从最大项依次代入。\nD项：当独居老人为65人时，志愿者人数为（65-5）÷10=6人，按照题意增加2人后变为6+2=8人，8×8=64＜65，服务人员数＜独居老人数，排除；\nC项：当独居老人为60人时，志愿者人数为（60-5）÷10=5.5人，求得人数为非整数，排除；\nB项：当独居老人为55人时，志愿者人数为（55-5）÷10=5人，按照题意增加2人后变为5+2=7人，7×8=56＞55，满足题干所有条件，当选。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16593264",
+    "region": "广东",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-012",
+    "source": "exam4",
+    "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M01",
+    "kp_name": "整数与分数运算",
+    "stem": "某公司共有甲、乙、丙三类工作人员，人数比例2：1：3，现发放新年礼品，若每人发10个，总礼品剩余100个；若每人发20个，会缺少80个。现按照甲、乙、丙三类工作人员每人1：2：2的数量比例发放，问礼品最少剩余多少个？",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "14"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 10",
+    "answer_letters": "C",
+    "explanation": "设甲、乙、丙三类工作人员人数分别为2x人、x人、3x人，则总人数为6x人。根据新年礼品总数不变，可列式：10×6x+100=20×6x-80，解得x=3，可知，甲、乙、丙三类工作人员人数分别为6人、3人、9人，新年礼品总数为10×6×3+100=280个。\n设现甲、乙、丙三类工作人员每人发放的数量分别为y个，2y个，2y个，根据题意可知：，解得。若要礼品剩余最少，则每人分的数量尽可能多且为整数。当y=9时，剩余数量最少，此时剩余数量=280-30×9=10个。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833879",
+    "region": "内蒙古",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-013",
+    "source": "exam4",
+    "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M01",
+    "kp_name": "整数与分数运算",
+    "stem": "某水果商根据草莓的品质，把草莓分装为精品、高质、普通三种包装，单价分别为45元/袋、30元/袋、20元/袋。某天上午，该水果商共售出15袋草莓（每种包装的草莓均有售出），销售额为400元，则售出的精品与普通包装的袋数之比是：",
+    "options": [
+      "1：3",
+      "1：4",
+      "2：3",
+      "2：5"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 1：4",
+    "answer_letters": "B",
+    "explanation": "设精品、高质、普通三种包装的草莓分别售出x袋、y袋、z袋。根据题意可列式：x+y+z=15······①，45x+30y+20z=400，即9x+6y+4z=80······②，①×6-②可得：2z-3x=10，根据奇偶特性，2z与10均为偶数，则3x必为偶数，即x为偶数。由于每种包装的草莓均有售出，即x>0，当x=2时，解得z=8，此时y=5，满足题意；当x取其他值时，y均不符合题意。故售出精品包装2袋，普通包装8袋，售出的精品与普通包装的袋数之比为1：4。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11542765",
+    "region": "湖北",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-014",
+    "source": "exam4",
+    "origin": "2021年上海市行政执法类考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M01",
+    "kp_name": "整数与分数运算",
+    "stem": "小明和小红两人玩石头剪刀布的游戏，两人共玩了36次，每次都只有输和赢两种结果，则小明获胜次数和小红获胜次数的比不可能是（    ）。",
+    "options": [
+      "1：2",
+      "2：3",
+      "1：5",
+      "5：7"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 2：3",
+    "answer_letters": "B",
+    "explanation": "根据题意可知，每次游戏只有输赢两种结果，故小明获胜次数+小红获胜次数=36。对于每个选项的比例a：b，总份数为a+b，若该比例成立，则总份数a+b必须是36的因数，即36能被a+b整除。代入选项验证如下：\nA项，a+b=1+2=3，36÷3=12，整数，可能；\nB项，a+b=2+3=5，36÷5=7.2，非整数，不可能；\nC项，a+b=1+5=6，36÷6=6，整数，可能；\nD项，a+b=5+7=12，36÷12=3，整数，可能。\n本题为选非题，故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16540206",
+    "region": "上海",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-015",
+    "source": "exam4",
     "origin": "2016年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
     "subject": "数学基础",
@@ -368,7 +500,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-012",
+    "id": "exam4-016",
     "source": "exam4",
     "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -401,7 +533,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-013",
+    "id": "exam4-017",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -434,7 +566,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-014",
+    "id": "exam4-018",
     "source": "exam4",
     "origin": "2022年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -467,7 +599,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-015",
+    "id": "exam4-019",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -500,7 +632,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-016",
+    "id": "exam4-020",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（安徽卷）（网友回忆版）",
     "type": "single",
@@ -533,7 +665,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-017",
+    "id": "exam4-021",
     "source": "exam4",
     "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -566,7 +698,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-018",
+    "id": "exam4-022",
     "source": "exam4",
     "origin": "2024年山西省县级纪委监委公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -599,7 +731,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-019",
+    "id": "exam4-023",
     "source": "exam4",
     "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
     "type": "single",
@@ -632,7 +764,149 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-020",
+    "id": "exam4-024",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M05",
+    "kp_name": "几何基础",
+    "stem": "将一个高度为x的实心圆锥体零件尖部朝下放入密度为1的液体A中，浮出液面的高度为0.1x。如将其尖部朝上放入密度为1.5的液体B中，浮出液面的高度将在以下哪个范围内？",
+    "options": [
+      "超过0.8x",
+      "0.7x~0.8x之间",
+      "0.6x~0.7x之间",
+      "不到0.6x"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 超过0.8x",
+    "answer_letters": "A",
+    "explanation": "由于实心圆锥体零件的质量不变且放入液体A、B中均为漂浮状态，则两种放置方式所受浮力相等。根据物理学中浮力公式：，令尖部朝下放入时排出的液体体积为，尖部朝上放入时排出的液体体积为，则，化简得。由于尖部朝下时浮出液面的高度为0.1x，则液体中零件的高度为x-0.1x=0.9x，此时液面下方零件为实心圆锥体， 。根据相似图形结论：当图形相似比为1：k时，其体积之比为，故，赋值零件总体积为1000，则液面下方零件的体积，则。当实心圆锥体零件尖部朝上放入液体中，液面上方零件为实心圆锥体（其与实心圆锥零件整体相似），则体积为1000-486=514。则此时，则，则浮出液体的高度。（，则）\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445926",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-025",
+    "source": "exam4",
+    "origin": "安徽省2020年面向全国重点高校定向招录选调生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M05",
+    "kp_name": "几何基础",
+    "stem": "三组对棱长分别相等的四面体叫等腰四面体。已知一个等腰四面体的三组棱长分别为1、2、3，则其外接球的半径为：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-025-optA.webp",
+      "assets/exam4/exam4-025-optB.webp",
+      "assets/exam4/exam4-025-optC.webp",
+      "assets/exam4/exam4-025-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "C",
+    "answer_letters": "C",
+    "explanation": "方法一：由题意，构造一个长方体ABCD- A'B'C'D'，使得，，，则等腰四面体AB'CD'正好满足对棱相等，棱长分别为1，2，3；该等腰四面体的外接球即长方体的外接球，长方体外接球的半径为体对角线的一半，即。\n由勾股定理可得：\n\n,\n,\n三式相加除以2,可得：，由于，则，那么。\n因此该三棱锥外接球的半径为。\n\n方法二：等腰四面体模型公式，外接球半径，其中、、为等腰四面体的三组棱长。由题意，，，，代入公式，。\n故正确答案为C。\n备注：由于四面体的面为三角形，那么等腰四面体的三组棱长应该也可以构成三角形，但是本题出题人在设置数据时未考虑到这点，所以导致三组棱长1、2、3无法构成三角形。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2456442",
+    "region": "安徽",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-026",
+    "source": "exam4",
+    "origin": "2025年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M05",
+    "kp_name": "几何基础",
+    "stem": "某地考古出土了一种呈长方体的青铜器，测得其长、宽、高分别为60cm、40cm、60cm。为了防止氧化，有关部门为其做个半球形的保护罩，则该保护罩（厚度忽略不计）的表面积至少为（    ）。",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-026-optA.webp",
+      "assets/exam4/exam4-026-optB.webp",
+      "assets/exam4/exam4-026-optC.webp",
+      "assets/exam4/exam4-026-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "C",
+    "answer_letters": "C",
+    "explanation": "如图所示，使半球形保护罩既能罩住长方体又表面积最小，则长方体顶点A、B、C、D均与球面相切，O为底面中点，连接OA即为球体的半径。连接，则是长方形对角线的一半，且，，则根据勾股定理，，。因为三角形为直角三角形，且，则根据勾股定理，。根据公式：球体表面积，可得该保护罩的表面积为。\n故正确答案为C。\n备注： ①本题所求保护罩的表面积不包含底面。因为通常所说的“罩子”是没有底面的，即使罩子有底面，往往底面材质和罩子材质也不一样，会更厚一些，和题目中厚度忽略不计矛盾，故本题答案不能为A。\n②由于本题的长方体是文物，因此不能随意调整摆放的情况，即不能以40cm为高算最值，故本题答案不能为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13319486",
+    "region": "江苏",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-027",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数学基础",
+    "kp": "KP-M05",
+    "kp_name": "几何基础",
+    "stem": "小陆参加植树活动，他到达植树地点时，第一排预设点位中的9个已有人在植树，若他在第一排剩余的任意点位上植树，都恰好有一个相邻点位有人在植树，则该植树点第一排的预设点位最多有：",
+    "options": [
+      "27个",
+      "28个",
+      "29个",
+      "30个"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 27个",
+    "answer_letters": "A",
+    "explanation": "根据题意，小陆在第一排剩余的任意点位上植树，都恰好有一个相邻点位有人在植树，且要求预设点位数尽可能多，则每个已有人在植树的点位之间应该有两个无人植树的点位，如下图所示。（圆形和三角形分别代表无人植树和已有人在植树的点位）\n\n为使预设点位数尽可能多，则第一个已有人在植树的点位左侧最多可安排一个无人植树的点位，最后一个已有人在植树的点位右侧最多可安排一个无人植树的点位，如下图所示。\n\n即相当于每3个点位为一个周期，每个周期中有1个已有人在植树的点位，且位于中间位置。根据已有人在植树的点位有9个，则该植树点第一排最多有9×3=27个预设点位。\n\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5919101",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-028",
     "source": "exam4",
     "origin": "2019年新疆生产建设兵团面向社会招录公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -665,7 +939,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-021",
+    "id": "exam4-029",
     "source": "exam4",
     "origin": "2021年北京市公务员录用考试《行测》题（区级及以上卷）（网友回忆版）",
     "type": "single",
@@ -698,7 +972,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-022",
+    "id": "exam4-030",
     "source": "exam4",
     "origin": "2018年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -731,7 +1005,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-023",
+    "id": "exam4-031",
     "source": "exam4",
     "origin": "2017年重庆市公务员录用考试《行测》题（下半年）",
     "type": "single",
@@ -764,7 +1038,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-024",
+    "id": "exam4-032",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（内蒙古卷）（网友回忆版）",
     "type": "single",
@@ -797,7 +1071,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-025",
+    "id": "exam4-033",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -830,7 +1104,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-026",
+    "id": "exam4-034",
     "source": "exam4",
     "origin": "2019深圳市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -863,7 +1137,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-027",
+    "id": "exam4-035",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（江西卷）（网友回忆版）",
     "type": "single",
@@ -896,7 +1170,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-028",
+    "id": "exam4-036",
     "source": "exam4",
     "origin": "2021年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -929,7 +1203,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-029",
+    "id": "exam4-037",
     "source": "exam4",
     "origin": "2018年山东省选调应届优秀高校毕业生到基层工作笔试行政职业能力测验",
     "type": "single",
@@ -962,7 +1236,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-030",
+    "id": "exam4-038",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -995,7 +1269,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-031",
+    "id": "exam4-039",
     "source": "exam4",
     "origin": "2018年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -1028,7 +1302,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-032",
+    "id": "exam4-040",
     "source": "exam4",
     "origin": "2016年广州市公务员录用考试《行测》题",
     "type": "single",
@@ -1061,7 +1335,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-033",
+    "id": "exam4-041",
     "source": "exam4",
     "origin": "2019年重庆市法检系统招录考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1094,7 +1368,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-034",
+    "id": "exam4-042",
     "source": "exam4",
     "origin": "2019年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -1127,7 +1401,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-035",
+    "id": "exam4-043",
     "source": "exam4",
     "origin": "2020年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -1160,7 +1434,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-036",
+    "id": "exam4-044",
     "source": "exam4",
     "origin": "2019年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1175,9 +1449,9 @@ const EXAM4_DATA = [
       "184"
     ],
     "images": [
-      "assets/exam4/exam4-036-1.webp",
-      "assets/exam4/exam4-036-2.webp",
-      "assets/exam4/exam4-036-3.webp"
+      "assets/exam4/exam4-044-1.webp",
+      "assets/exam4/exam4-044-2.webp",
+      "assets/exam4/exam4-044-3.webp"
     ],
     "option_images": [],
     "material": null,
@@ -1197,7 +1471,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-037",
+    "id": "exam4-045",
     "source": "exam4",
     "origin": "2025年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -1212,8 +1486,8 @@ const EXAM4_DATA = [
       "111"
     ],
     "images": [
-      "assets/exam4/exam4-037-1.webp",
-      "assets/exam4/exam4-037-2.webp"
+      "assets/exam4/exam4-045-1.webp",
+      "assets/exam4/exam4-045-2.webp"
     ],
     "option_images": [],
     "material": null,
@@ -1233,7 +1507,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-038",
+    "id": "exam4-046",
     "source": "exam4",
     "origin": "2021年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -1248,9 +1522,9 @@ const EXAM4_DATA = [
       "15"
     ],
     "images": [
-      "assets/exam4/exam4-038-1.webp",
-      "assets/exam4/exam4-038-2.webp",
-      "assets/exam4/exam4-038-3.webp"
+      "assets/exam4/exam4-046-1.webp",
+      "assets/exam4/exam4-046-2.webp",
+      "assets/exam4/exam4-046-3.webp"
     ],
     "option_images": [],
     "material": "截至2019年底，广东省常住人口11521万人，比上年底增加175万人。其中，男性6022.03万人、女性5498.97万人，人口密度为641人/平方公里。2019年底，全省城镇化率（城镇常住人口占常住人口的比重）为，同比提高0.70个百分点。其中，珠三角九市的城镇化率为。",
@@ -1270,7 +1544,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-039",
+    "id": "exam4-047",
     "source": "exam4",
     "origin": "2018年新疆生产建设兵团面向社会招录公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1285,13 +1559,13 @@ const EXAM4_DATA = [
       ""
     ],
     "images": [
-      "assets/exam4/exam4-039-1.webp"
+      "assets/exam4/exam4-047-1.webp"
     ],
     "option_images": [
-      "assets/exam4/exam4-039-optA.webp",
-      "assets/exam4/exam4-039-optB.webp",
-      "assets/exam4/exam4-039-optC.webp",
-      "assets/exam4/exam4-039-optD.webp"
+      "assets/exam4/exam4-047-optA.webp",
+      "assets/exam4/exam4-047-optB.webp",
+      "assets/exam4/exam4-047-optC.webp",
+      "assets/exam4/exam4-047-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -1310,7 +1584,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-040",
+    "id": "exam4-048",
     "source": "exam4",
     "origin": "2021年湖南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1343,7 +1617,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-041",
+    "id": "exam4-049",
     "source": "exam4",
     "origin": "2022年四川省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1376,7 +1650,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-042",
+    "id": "exam4-050",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -1409,7 +1683,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-043",
+    "id": "exam4-051",
     "source": "exam4",
     "origin": "2019年辽宁省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1442,7 +1716,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-044",
+    "id": "exam4-052",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -1475,7 +1749,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-045",
+    "id": "exam4-053",
     "source": "exam4",
     "origin": "2018年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -1508,7 +1782,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-046",
+    "id": "exam4-054",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -1541,7 +1815,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-047",
+    "id": "exam4-055",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -1574,7 +1848,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-048",
+    "id": "exam4-056",
     "source": "exam4",
     "origin": "2020年广东省公务员录用考试《行测》试题（县级卷）（网友回忆版）",
     "type": "single",
@@ -1607,7 +1881,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-049",
+    "id": "exam4-057",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -1640,7 +1914,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-050",
+    "id": "exam4-058",
     "source": "exam4",
     "origin": "2017年天津滨海新区公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1673,7 +1947,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-051",
+    "id": "exam4-059",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -1706,7 +1980,205 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-052",
+    "id": "exam4-060",
+    "source": "exam4",
+    "origin": "2023年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M12",
+    "kp_name": "工程问题",
+    "stem": "某牧场的草，匀速生长。如果20头牛来吃，20天可将草吃光；如果10头牛和10只羊来吃，30天可以恰好吃光。已知一头牛每天的吃草量是一只羊的2倍，则30只羊吃该牧场的草，多少天可以吃光？",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 30",
+    "answer_letters": "C",
+    "explanation": "方法一：设牧场原有草量为Y，每天生长草量为X，一只羊每天吃草量为1，则根据“一头牛每天的吃草量是一只羊的2倍”，可知一头牛每天吃草量为1×2=2。由牛吃草公式：Y=（N-X）×T，可得：Y=（2×20-X）×20······①，Y=（2×10+1×10-X）×30······②，解得X=10，Y=600。设30只羊吃牧场的草，t天可以吃光，则有600=（30-10）×t，解得t=30，即30只羊吃该牧场的草，30天可以吃光。\n方法二：由于一头牛每天吃草的量是一只羊的2倍，则10头牛和10只羊吃草的量=10×2+10=30头羊吃草的量，故30只羊吃该牧场的草，30天可以吃完。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510224",
+    "region": "广东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-061",
+    "source": "exam4",
+    "origin": "2019年甘肃省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M12",
+    "kp_name": "工程问题",
+    "stem": "有甲乙两个工程队负责某小区主干道维修及墙面粉刷。主干道维修，如果两个工程队合作，30天完成，若乙工程队单独进行，105天完成；粉刷墙面，若两个工程队合作，28天完成，若甲工程队单独做，140天完成。如果两项工作两个工程队共同分工合作，最少需要多少天？",
+    "options": [
+      "34",
+      "35",
+      "40",
+      "41"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 40",
+    "answer_letters": "C",
+    "explanation": "赋值主干道维修的工程总量为30和105的最小公倍数210，则甲乙合作的效率为，乙的效率为，则甲的效率为；\n赋值粉刷墙面的工程总量为28和140的最小公倍数140，则甲乙合作的效率为，甲的效率为，则乙的效率为。\n需要两个工程队分工合作以最少的天数完成两项工作，则优先让两个工程队单独完成自己效率较高的工作，即甲优先进行主干道维修，乙优先进行粉刷墙面，先完成的一方去帮助另一方完成剩余的工作。\n乙单独完成粉刷墙面的工作需要天，完成后去与甲共同完成主干道维修的工作，此时甲已完成工作量，剩余的工作量为，由甲、乙共同完成，需要天。\n因此，两项工作两个工程队共同分工合作，最少需要天。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2423386",
+    "region": "甘肃",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-062",
+    "source": "exam4",
+    "origin": "2025年广东省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M12",
+    "kp_name": "工程问题",
+    "stem": "甲、乙两个工程队合作实施某项工程，原计划30天完成，但工作5天后甲被抽调到其他工程，又过了15天该工程正好完成一半，此时丙工程队加入，3天后甲工程队返回，最终该工程比原计划提前2天完成，则丙工程队的效率是甲工程队的（    ）倍。",
+    "options": [
+      "1.5",
+      "2",
+      "2.5",
+      "3"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 3",
+    "answer_letters": "D",
+    "explanation": "根据题意可知：工作总量=30（甲+乙）=2×[5×（甲+乙）+15乙]，整理可得：20甲=10乙，即甲：乙=1：2。赋值甲、乙的效率分别为1、2，则工作总量=30×（1+2）=90。\n根据题干“该工程比原计划提前2天完成”可知，实际完成该项工程需要30-2=28天，当丙工程队加入时，时间已经过了5+15=20天，即完成工程的后一半中乙、丙工程队的工作时间为28-20=8天，根据“3天后甲工程队返回”可知，甲工程队的工作时间为28-20-3=5天。\n综上可列式：，整理可得：8×（2+丙）+5×1=45，解得：丙=3，则丙工程队的效率是甲工程队的倍。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12881935",
+    "region": "广东",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-063",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M12",
+    "kp_name": "工程问题",
+    "stem": "甲、乙、丙三人合作完成一项任务。乙先做9天，再和甲合作6天，完成了任务的60%，剩下的任务，若由丙做，恰好10天完成。甲、乙、丙三人的工作效率之比是：",
+    "options": [
+      "5：4：6",
+      "6：4：5",
+      "10：15：12",
+      "12：15：10"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 5：4：6",
+    "answer_letters": "A",
+    "explanation": "根据题意可得，9×乙+6×（甲+乙）=60%×工作总量······①，10×丙=（1-60%）×工作总量······②，①÷②可得：，则2甲+5乙=5丙，依次代入选项：\nA项：赋值甲、乙、丙三人的工作效率分别为5、4、6，则2×5+5×4=30=5×6，满足题干条件，当选；\nB项：赋值甲、乙、丙三人的工作效率分别为6、4、5，则，不满足题干条件，排除；\nC项：赋值甲、乙、丙三人的工作效率分别为10、15、12，则，不满足题干条件，排除；\nD项：赋值甲、乙、丙三人的工作效率分别为12、15、10，则，不满足题干条件，排除。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5919099",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-064",
+    "source": "exam4",
+    "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M12",
+    "kp_name": "工程问题",
+    "stem": "在一块玉米地中使用甲、乙两台自动播种机进行播种。如只使用甲播种机需要12小时，只使用乙播种机需要20小时，计划同时使用两台播种机完成播种任务。两台播种机共同播种3小时后，乙播种机出现故障用时2小时维修，修好后的效率降低了20%，之后两台播种机共同工作直到任务完成。问实际播种时间比原计划多多长时间？",
+    "options": [
+      "不到1小时",
+      "1小时-1小时20分之间",
+      "1小时20分-1小时40分之间",
+      "1小时40分以上"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 1小时-1小时20分之间",
+    "answer_letters": "B",
+    "explanation": "赋值工作总量为60（12和20的最小公倍数），则甲播种机工作效率为，乙播种机工作效率为，根据题干“计划同时使用两台播种机完成播种任务”，则原计划完成播种任务共需小时。两台播种机3小时共播种（5+3）×3=24，乙播种机维修的2小时中甲播种机播种了5×2=10，剩余60-24-10=26个工作量由甲播种机和修好后的乙播种机共同完成，根据题干“修好后的效率降低了20%”，则此时乙播种机的效率为3×（1-20%）=2.4，剩余工作量还需要小时，则实际完成播种任务所用时间为小时，故所求为小时小时，在B项范围内。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12536417",
+    "region": "四川",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-065",
+    "source": "exam4",
+    "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M12",
+    "kp_name": "工程问题",
+    "stem": "某单位实行“前台受理、后台办理”经办模式。某天早上，甲、乙、丙三名后台经办人员的待办事项数量之比为1：2：3，当天不再新增待办事项。三人同时开工，经过2小时后，甲完成的事项数量是乙未完成的二分之一，乙完成的事项数量是丙未完成的三分之一，丙完成的事项数量等于甲未完成的。那么再经过多少分钟，甲可以完成自己的所有待办事项？",
+    "options": [
+      "60",
+      "75",
+      "90",
+      "120"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 90",
+    "answer_letters": "C",
+    "explanation": "设开工前甲、乙、丙三名后台经办人员的待办事项数量分别为x、2x、3x，三人同时开工2小时后，甲未完成的事项数量为a，则甲完成的事项数量为x-a，乙未完成的事项数量为2(x-a)，乙完成的事项数量为2x-2(x-a)=2a，丙完成的事项数量为a，丙未完成的事项数量为2a×3=6a，如下表所示：\n\n则有a+6a=3x，整理可得，即开工2小时（120分钟）后，甲未完成的事项数量为，完成的事项数量为。设再经过t分钟甲可以完成自己的所有待办事项，根据工作效率不变，工作总量和工作时间成正比，可得，解得t=90。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11542807",
+    "region": "湖北",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-066",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -1739,7 +2211,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-053",
+    "id": "exam4-067",
     "source": "exam4",
     "origin": "2021年广西区考公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1772,7 +2244,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-054",
+    "id": "exam4-068",
     "source": "exam4",
     "origin": "2018深圳市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -1805,7 +2277,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-055",
+    "id": "exam4-069",
     "source": "exam4",
     "origin": "2016年河南省公务员录用考试《行测》题",
     "type": "single",
@@ -1838,7 +2310,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-056",
+    "id": "exam4-070",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -1871,7 +2343,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-057",
+    "id": "exam4-071",
     "source": "exam4",
     "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -1904,7 +2376,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-058",
+    "id": "exam4-072",
     "source": "exam4",
     "origin": "2020年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -1937,7 +2409,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-059",
+    "id": "exam4-073",
     "source": "exam4",
     "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -1970,7 +2442,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-060",
+    "id": "exam4-074",
     "source": "exam4",
     "origin": "2023年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -2003,7 +2475,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-061",
+    "id": "exam4-075",
     "source": "exam4",
     "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -2036,7 +2508,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-062",
+    "id": "exam4-076",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -2069,7 +2541,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-063",
+    "id": "exam4-077",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -2102,7 +2574,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-064",
+    "id": "exam4-078",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -2135,7 +2607,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-065",
+    "id": "exam4-079",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -2168,7 +2640,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-066",
+    "id": "exam4-080",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -2201,7 +2673,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-067",
+    "id": "exam4-081",
     "source": "exam4",
     "origin": "2024年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -2234,7 +2706,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-068",
+    "id": "exam4-082",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -2267,7 +2739,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-069",
+    "id": "exam4-083",
     "source": "exam4",
     "origin": "安徽省2019年面向全国重点高校定向招录选调生《行测》题（网友回忆版）",
     "type": "single",
@@ -2300,7 +2772,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-070",
+    "id": "exam4-084",
     "source": "exam4",
     "origin": "2023年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -2333,7 +2805,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-071",
+    "id": "exam4-085",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -2366,7 +2838,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-072",
+    "id": "exam4-086",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -2399,7 +2871,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-073",
+    "id": "exam4-087",
     "source": "exam4",
     "origin": "2019年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -2432,7 +2904,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-074",
+    "id": "exam4-088",
     "source": "exam4",
     "origin": "2025年云南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -2448,10 +2920,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-074-optA.webp",
-      "assets/exam4/exam4-074-optB.webp",
-      "assets/exam4/exam4-074-optC.webp",
-      "assets/exam4/exam4-074-optD.webp"
+      "assets/exam4/exam4-088-optA.webp",
+      "assets/exam4/exam4-088-optB.webp",
+      "assets/exam4/exam4-088-optC.webp",
+      "assets/exam4/exam4-088-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -2470,7 +2942,337 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-075",
+    "id": "exam4-089",
+    "source": "exam4",
+    "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "从甲地到乙地为下坡路，从乙地到丙地为上坡路。小张从甲地开车经过乙地前往丙地，此后原路返回。其上坡速度是下坡的60%。已知他从甲地到乙地用时正好是去程全程用时的一半，则他返程全程用时比去程全程用时：",
+    "options": [
+      "少不到10%",
+      "少10%以上",
+      "多不到10%",
+      "多10%以上"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 多10%以上",
+    "answer_letters": "D",
+    "explanation": "方法一：赋值上坡速度为60km/h，下坡速度为100km/h，赋值去程从甲地到乙地时间为1h，则去程全程时间为2h。根据公式：S=VT，可知，，返程全程的时间，所以，在D项范围内。\n\n方法二：根据比例行程，若S相同，则V与T成反比，可知甲地到乙地：；乙地到丙地：。根据题意，去程从甲地到乙地的时间为去程全程的一半，则设去程从甲地到乙地的时间为15x，全程时间为30x，返程从丙地到乙地的时间为9x，从乙地到甲地的时间为25x，全程时间为34x，故，在D项范围内。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10297176",
+    "region": "天津",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-090",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "某人以每小时10公里的速度从甲地骑车前往乙地，中午12:30到达。若以每小时15公里的速度行驶，上午11:00到达，则他出发的时间是：",
+    "options": [
+      "上午7:15",
+      "上午7:30",
+      "上午7:45",
+      "上午8:00"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 上午8:00",
+    "answer_letters": "D",
+    "explanation": "方法一：设速度为10公里/小时时所用时间为t小时，则速度为15公里/小时时所用时间为（t-1.5）小时。根据S=V×T，可得：10t=15（t-1.5），解得t=4.5。故出发时间为12:30前推4.5小时，即上午8:00。\n方法二：甲地到乙地的路程一定，则速度与时间成反比。速度之比为10：15=2：3，对应时间之比为3：2。相差的1份对应1.5小时。当速度为10公里/小时，所用时间为3×1.5=4.5小时，中午12:30到达，对应出发时间为上午8:00。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651679",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-091",
+    "source": "exam4",
+    "origin": "2021年新疆生产建设兵团行政执法类公务员考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "小王平时骑摩托车上班，如果他提速20%，那么他到公司的时间比平时要提早10分钟。假如他提速25%，则他到公司的时间比平时早多长时间？",
+    "options": [
+      "16分钟",
+      "15分钟",
+      "13分钟",
+      "12分钟"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 12分钟",
+    "answer_letters": "D",
+    "explanation": "方法一：赋值小王平时的速度为20，则提速后速度为。假设小王平时到公司的时间为，由于路程不变，则，解得分钟。提速后速度为，由于路程不变，则提速后的时间为分钟，则他到公司的时间比平时早分钟。\n方法二：设小王平时的速度为，提速后速度为，速度比为。根据路程一定，速度与时间成反比，设小王平时到公司的时间为，可得平时与提速后的时间比为，解得分钟。若提速，设提速后到公司的时间为，则平时与提速后的速度比，平时与提速后的时间比为，解得分钟，则他到公司的时间比平时早分钟。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4004806",
+    "region": "新疆",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-092",
+    "source": "exam4",
+    "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "甲和乙同时出发，在长360米的环形道路上沿同一方向各自匀速散步。甲出发2圈后第一次追上乙，又走了4圈半第二次追上乙。则甲出发后走了多少米第一次到达乙的出发点？",
+    "options": [
+      "160",
+      "200",
+      "240",
+      "280"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 160",
+    "answer_letters": "A",
+    "explanation": "结合题干条件，只给出了距离，未给出速度和时间的具体值，考虑赋值。由第一次追上到第二次追上这个过程，是同点同时出发的环形追及问题，米，结合题干条件“甲出发2圈后第一次追上乙，又走了4圈半第二次追上乙”，所以乙的路程为360×4.5-360=360×3.5米，又因时间相同，可得速度之比=路程之比，即，赋值甲的速度为9米/分钟，乙的速度为7米/分钟，再分析出发到第一次追上过程，追及时间为：分钟，甲比乙多走的距离即为甲出发点到乙出发点的距离：米。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4652147",
+    "region": "北京",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-093",
+    "source": "exam4",
+    "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "甲、乙两人以相同速度一起骑车从A地前往B地。同行1小时后，两人休息20分钟，然后甲继续原速出发，此时乙发现有重要物品未带，原速返回A地去取，到达A地后立即开车前往B地。最终乙比甲提前12分钟到达B地。已知开车速度是骑行速度的5倍，那么甲全程用了多少分钟？",
+    "options": [
+      "165",
+      "175",
+      "185",
+      "195"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 185",
+    "answer_letters": "C",
+    "explanation": "题干中只给出时间，没有具体的速度和路程，考虑用赋值法解题，赋值甲、乙两人骑车的速度均为1，则乙开车的速度为5。根据“乙原速返回A地”，可知乙返回A地需要1小时，此时甲骑行了1+1=2小时=120分钟。设从A地前往B地乙开车的时间为t分钟，则甲骑行的时间为（120+t+12）分钟，根据公式：路程=速度×时间，可得1×（120+t+12）=5×t，解得t=33，则甲全程用时=骑行时间+休息时间=（120+33+12）+20=185分钟。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5911203",
+    "region": "浙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-094",
+    "source": "exam4",
+    "origin": "2016年山东省公务员录用考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "上午8点，甲、乙两车同时从A站出发开往1000公里外的B站。甲车初始速度为40公里/小时，且在行驶过程中均匀加速，1小时后速度为42公里/小时；乙车初始速度为50公里/小时，且在行驶过程中均匀减速，1小时后速度为48公里/小时。问中午12点前，两车最大距离为多少公里？",
+    "options": [
+      "8",
+      "12.5",
+      "16",
+      "25"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 12.5",
+    "answer_letters": "B",
+    "explanation": "本题考查行程问题。甲、乙两车同时同点同向出发，一个做匀减速运动，另一个做匀加速运动，当时，两人之间的距离在扩大，直到时，距离为两车相遇前最大；之后两车距离会缩小，直到，再后来两车距离又会增加。\n设小时后两车速度相等，则有，解得，此时两车速度为45公里小时，此时两车距离公里。\n同理，再经过2.5小时两车的距离减小为零，即截至到13点之前两车的距离都在缩小，因此只需考虑一种情况。综上所述，中午12点之前，两车最大距离为12.5公里。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1797246",
+    "region": "山东",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-095",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "一辆汽车从甲地开往乙地，先以40千米/小时的速度匀速行驶一半的路程，然后均匀加速；行驶完剩下路程的一半时，速度达到80千米/小时；此后均匀减速，到达乙地时的速度正好降为0。问其全程的平均速度在以下哪个范围内？",
+    "options": [
+      "不到44千米/小时",
+      "在44~45千米/小时之间",
+      "在45~46千米/小时之间",
+      "超过46千米/小时"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 不到44千米/小时",
+    "answer_letters": "A",
+    "explanation": "如下图所示，A地为甲、乙两地的中点，B地为A地、乙地的中点。由A地到B地汽车均匀加速，则该段的平均速度为千米/小时；由B地到乙地汽车均匀减速，则该段的平均速度为千米/小时。因B地为A地、乙地的中点，根据等距离平均速度公式，可得汽车从A地到乙地的平均速度为千米/小时；又因A地为甲、乙两地的中点，根据等距离平均速度公式，可得汽车全程的平均速度为千米/小时，在A项范围内。\n\n故正确答案为A。\n注：匀变速运动的平均速度公式为，等距离平均速度公式为。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445731",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-096",
+    "source": "exam4",
+    "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "电子狗和机器猫以4：3的速度同时从走廊的A、B两端出发相向而行，相遇后，电子狗的速度降低25％，机器猫的速度增加25％。当电子狗到达走廊B端时，机器猫离走廊A端还有1.5米，那么走廊的A、B两端相距多少米？",
+    "options": [
+      "21",
+      "27",
+      "35",
+      "42"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 42",
+    "answer_letters": "D",
+    "explanation": "电子狗和机器猫以4：3的速度相向而行，从出发至相遇所用时间相等。根据“时间一定，路程与速度成正比”可得，电子狗和机器猫从出发至相遇所走路程比=速度比=4∶3。设电子狗和机器猫从出发至相遇所走路程分别为4S米、3S米。从相遇至电子狗到达走廊B端这一时间段内，电子狗所走路程为3S米，机器猫所走路程为（4S-1.5）米，电子狗与机器猫的速度比，故可列式：，解得：S=6，则走廊的A、B两端相距4S+3S=7S=7×6=42米。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5832339",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-097",
+    "source": "exam4",
+    "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "A、B两地分别与某个半径150米的圆形池塘边缘相距100米、且AB的连线经过池塘的圆心，张某从A地出发以1米/秒的速度匀速行走。全程除转向1次外均保持直线行进。问他从A地到B地的最短用时在以下哪个范围内？",
+    "options": [
+      "不到9分30秒",
+      "9分30秒~10分之间",
+      "10分~10分30秒之间",
+      "10分30秒以上"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 10分~10分30秒之间",
+    "answer_letters": "C",
+    "explanation": "如下图所示，张某需从A地绕过池塘（圆O），通过外部路径到达B地。过A点作圆的切线AD、过B点作圆的切线BE，延长AD、BE交于C点，此时（AC＋BC）为外部最短路径。，，A、B、C三点连线构成等腰三角形。AO＝100+150=250米，OD为半径150米，根据勾股定理可知，在直角中，米。因与均为直角三角形且为公共角，则，，则米，全程最短为AC+BC=312.5×2=625米，用时为秒＝10分25秒，在C项范围内。\n\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4924238",
+    "region": "选调",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-098",
+    "source": "exam4",
+    "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M13",
+    "kp_name": "行程问题",
+    "stem": "小王骑自行车从A地出发去B地，1路公交车同时从B地出发往返于AB两地，55分钟后两者相遇。之后又经10分钟，小王被从A地返回的公交车追上。问小王到达B地时共被公交车追上多少次？",
+    "options": [
+      "5",
+      "6",
+      "10",
+      "12"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 6",
+    "answer_letters": "B",
+    "explanation": "下图所示，小王与公交车55分钟后在C地相遇，又经过10分钟公交车在D地追上小王，则，解得。题目求小王到达B地时被公交车追上的次数，意味着小王与公交车所用时间相同，根据时间一定，路程与速度成正比，可知，则小王到达B地时，公交车行驶了12个AB的距离。公交车每次从A地开往B地，都会追上小王一次，由于公交车起始位置为B地，则公交车BA行驶了6次，AB行驶了6次，最终到达B地，因此小王到达B地时共被公交车追上6次。\n\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5832369",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-099",
     "source": "exam4",
     "origin": "2023年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -2503,7 +3305,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-076",
+    "id": "exam4-100",
     "source": "exam4",
     "origin": "2021年新疆公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -2536,7 +3338,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-077",
+    "id": "exam4-101",
     "source": "exam4",
     "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -2569,7 +3371,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-078",
+    "id": "exam4-102",
     "source": "exam4",
     "origin": "2018年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -2602,7 +3404,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-079",
+    "id": "exam4-103",
     "source": "exam4",
     "origin": "2017年四川省公务员考试《行测》题（定向乡镇）",
     "type": "single",
@@ -2635,7 +3437,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-080",
+    "id": "exam4-104",
     "source": "exam4",
     "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -2668,7 +3470,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-081",
+    "id": "exam4-105",
     "source": "exam4",
     "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -2701,7 +3503,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-082",
+    "id": "exam4-106",
     "source": "exam4",
     "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -2734,7 +3536,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-083",
+    "id": "exam4-107",
     "source": "exam4",
     "origin": "2016年上海市公务员录用考试《行测》题（A类）",
     "type": "single",
@@ -2767,7 +3569,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-084",
+    "id": "exam4-108",
     "source": "exam4",
     "origin": "2020年广东省公务员录用考试《行测》试题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -2800,7 +3602,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-085",
+    "id": "exam4-109",
     "source": "exam4",
     "origin": "2017年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -2833,13 +3635,49 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-086",
+    "id": "exam4-110",
+    "source": "exam4",
+    "origin": "2019年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M14",
+    "kp_name": "流水行船",
+    "stem": "甲乙2艘帆船从A地到B地。无风时，甲需要12小时，乙需要15小时。如果逆风，甲的速度下降，乙的速度下降。两船同时从A地出发，中途遇逆风，但同时到达B地。那么行船过程逆风行驶        小时。",
+    "options": [
+      "10",
+      "8",
+      "6",
+      "5"
+    ],
+    "images": [
+      "assets/exam4/exam4-110-1.webp",
+      "assets/exam4/exam4-110-2.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 10",
+    "answer_letters": "A",
+    "explanation": "赋值AB两地的距离为12、15的最小公倍数60，则甲、乙无风时的速度分别为，。则根据条件，逆风时二者的速度分别为，。设从A到B的过程中无风时间为，逆风时间为，则，，联立①②式解得，，故逆风时间为10小时。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2443104",
+    "region": "辽宁",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-111",
     "source": "exam4",
     "origin": "2016年上海市公务员录用考试《行测》题（B类）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "某电影公司准备在1-10月中选择两个不同的月份，在其当月的首日分别上映两部电影。为了避免档期冲突影响票房，现决定两部电影中间相隔至少3个月，则有（  ）种不同的排法。",
     "options": [
       "21",
@@ -2866,13 +3704,13 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-087",
+    "id": "exam4-112",
     "source": "exam4",
     "origin": "2017年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "以下说法中正确的是        。",
     "options": [
       "2013年j国普通家庭在税费上的支出高于在衣、食、住上的支出，且相比50年前，此情况有所加剧",
@@ -2899,13 +3737,13 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-088",
+    "id": "exam4-113",
     "source": "exam4",
     "origin": "2017年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "50年来，j国普通家庭的收入与支出变化，错误的说法是        。",
     "options": [
       "收入的增长幅度高于消费者价格指数的增长幅度",
@@ -2932,13 +3770,13 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-089",
+    "id": "exam4-114",
     "source": "exam4",
     "origin": "2020年浙江公务员考试《行测》（A类）试题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "企业对25名应聘者进行面试。已知所有应聘者的能力都不相同，面试采取5人一组的无领导小组讨论形式，每次面试都能对小组内5个人的能力进行排名。问至少要进行多少次面试才能保证选出能力最强的4个人？",
     "options": [
       "7",
@@ -2965,13 +3803,13 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-090",
+    "id": "exam4-115",
     "source": "exam4",
     "origin": "2026年河南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "小刘在某APP上学习党史知识，第一天有若干道题，答完8道后，剩下未答完的题目数量自动增加一倍；第二天答8道题，剩下未答完的题目数量又增加一倍；第三天答8道题后正好答完，问第一天开始时有多少道题？",
     "options": [
       "14",
@@ -2998,13 +3836,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-091",
+    "id": "exam4-116",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "某快递站点有14件快递需要称重运输，经统计，这14件快递平均每件重量为80kg。已知最重的快递不超过110kg，在满足该条件的情况下，请问重量不超过60kg的快递最多有几件?",
     "options": [
       "6",
@@ -3031,13 +3869,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-092",
+    "id": "exam4-117",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "关于2018-2020年期间B市中心城区工作日不同交通出行方式，下列说法错误的是：",
     "options": [
       "出行量先增后减的只有轨道、步行",
@@ -3064,13 +3902,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-093",
+    "id": "exam4-118",
     "source": "exam4",
     "origin": "2018年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "以下关于2016年四季度的情况，说法错误的是        。",
     "options": [
       "79%的工业企业表示该季度盈利状况处于“正常水平”或“好于正常水平”",
@@ -3097,13 +3935,13 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-094",
+    "id": "exam4-119",
     "source": "exam4",
     "origin": "2019年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "某研究机构有40名研究人员。上半年发表论文数量最多的人发表了4篇，发表3篇论文的人比发表2篇的多，比发表4篇的少；发表1篇论文的人比发表2篇的少，且所有人都发表了论文。如所有人全年共发表论文205篇，则上半年发表的论文数量至少比下半年多：",
     "options": [
       "9篇",
@@ -3130,13 +3968,13 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-095",
+    "id": "exam4-120",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "将20台相同的笔记本电脑分配给甲、乙、丙3个办公室，要求甲分配的数量在3台到7台之间，且不能是分配数量最少的办公室之一。问有多少种不同的分配方式？",
     "options": [
       "30",
@@ -3163,13 +4001,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-096",
+    "id": "exam4-121",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "某学院艺术特长生招生，学员平均成绩88分，其中男生的平均成绩86分，女生的平均成绩92分。后扩招了2名女生，使得男、女生平均成绩相同，已知扩招的女生的成绩均不超过70分，问扩招后，至少有几名学员？",
     "options": [
       "12",
@@ -3196,13 +4034,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-097",
+    "id": "exam4-122",
     "source": "exam4",
     "origin": "2018年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "数量关系",
     "kp": "KP-M16",
-    "kp_name": "和差倍与盈亏",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
     "stem": "根据该材料分析，以下说法正确的是        。",
     "options": [
       "2017年一季度制造业的行业景气指数中，景气指数在130以下的行业个数小于130以上的行业个数",
@@ -3229,7 +4067,1035 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-098",
+    "id": "exam4-123",
+    "source": "exam4",
+    "origin": "2024年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "有只松鼠在某处发现了90粒松子，欲搬回25米远的家中储存，但这只松鼠每次最多只能携带45粒，且其往返途中每走1米必须要吃1粒松子。那么松鼠最多能搬（    ）粒松子回家。",
+    "options": [
+      "0",
+      "10",
+      "35",
+      "40"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 35",
+    "answer_letters": "C",
+    "explanation": "方法一：根据题意可知，松鼠在搬运的往返途中始终要消耗松子，要使松鼠搬回家的松子尽量多，则松鼠需每次出发时携带最多数量的松子，且累计路程尽量少。若松鼠第一次携带45粒松子直接返回家中，则剩余45-25=20粒，不足以返回发现处，故松鼠需在中途中转一次，放下一些松子，再返回发现处搬运剩余的45粒松子。\n设松鼠在距离发现处x米处A点中转，第一次携带45粒松子到A点还剩余（45-x）粒松子，返回发现处还需x粒松子，则此时在A点放置（45-2x）粒松子；第二次从发现处携带剩余45粒返回A点，还剩余（45-x）粒松子。此时A地松子累计量为（45-2x）+（45-x）=90-3x，该累计量为松鼠能携带的最大值45粒时，可使剩余量最大，即90-3x=45，解得x=15，则距离家剩余25-15=10米，还需消耗10粒松子，那么松鼠最多能搬45-10=35粒松子回家。\n方法二：设松鼠在距离发现松子处x米中转。松鼠总共搬运90粒松子，途中共消耗（2x+25）粒松子。则最多搬运到家的松子数为90-（2x+25）=（65-2x）粒，其中2x为偶数，则（65-2x）一定为奇数，只有C项满足。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12536559",
+    "region": "深圳市考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-124",
+    "source": "exam4",
+    "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "小周早上8点多开始处理公文，此时发现时钟的时针和分针夹角不超过30度。处理完公文时，发现已经上午10点多，时钟的时针和分针正好重合。那么小周处理公文的时长可能为以下哪个结果？",
+    "options": [
+      "2小时5分钟",
+      "2小时15分钟",
+      "2小时25分钟",
+      "2小时35分钟"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 2小时15分钟",
+    "answer_letters": "B",
+    "explanation": "分针每分钟转，时针每分钟转，则分针每分钟比时针多转。\n方法一：早上8点分针与时针的夹角为，设8点x分开始处理公文，根据此时的时针和分针夹角不超过30度，可知有2种情况：若分针未追上时针，则有，解得；若分针已追上时针，则有，解得，即开始处理公文的时间在8点38.2分~8点49.1分之间。上午10点时针和分针的夹角为，设10点y分时针与分针重合，根据此时的分针比时针多转，可列式：5.5y=300，解得，即处理完公文的时间在10点54.5分。因此，处理公文的时长在10点54.5分-8点49.1分=2小时5.4分钟，到10点54.5分-8点38.2分=2小时16.3分钟之间，结合选项，只有B项满足。\n方法二：假设开始处理公文时，时针和分针也重合，则从开始处理公文到处理完，分针比时针恰好多走了2圈（上午8点多到10点多），即。但实际开始处理公文时，时针和分针夹角不超过30度，可知实际分针比时针多走的度数在（）到（）之间。则处理公文的时长在（）分钟到（）分钟之间，即2小时5.5分钟到2小时16.4分钟之间，结合选项，只有B项满足。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12536412",
+    "region": "四川",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-125",
+    "source": "exam4",
+    "origin": "2020年四川省公务员考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "高校某教研室某年承接部级科研项目5个，经费总额为500万元，且每个项目经费都是整数万元。已知经费最多的两个项目平均经费与经费最少的两个项目经费之和相同，问经费排名第三的项目可能的最低经费金额为多少万元？",
+    "options": [
+      "145",
+      "142",
+      "74",
+      "71"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 74",
+    "answer_letters": "C",
+    "explanation": "方法一：设排名第三的项目经费为万元，经费最多的两个项目的平均经费为万元。则经费最多的两个项目经费之和为万元，经费最少的两个项目经费之和为万元。根据经费总额为500万元，有。要值最小，则从最小的选项开始代入：\n代入D项，，则万元，经费最少的两个项目必然有一个高于71万元，不符合题意，排除；\n代入C项，，则万元，经费最少的两个项目平均有71万元，小于74万元，符合题意，当选。\n方法二：设经费最多的两个项目的平均经费为万元，推出经费最多的两个项目经费之和为万元，经费最少的两个项目经费之和为万元，则经费最多的两个项目和经费最少的两个项目经费之和为万元，一定是3的倍数，因此500减去选项是3的倍数。A项：，不是3的倍数，排除；B项：，不是3的倍数，排除；C项：，是3的倍数，保留；D项：，是3的倍数，保留。\n剩余C、D两项，题目问最低，从最小的开始代入，代入D项，排名第三的项目经费为71万元，那么其他四个之和为万元，429是3的倍数，说明经费最少的两个项目经费之和为万元，其中一项明显会大于71万元，不符合71万元排名第三，排除。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2578700",
+    "region": "四川",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-126",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "下列图形中，阴影部分面积为2的是：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-126-optA.webp",
+      "assets/exam4/exam4-126-optB.webp",
+      "assets/exam4/exam4-126-optC.webp",
+      "assets/exam4/exam4-126-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B",
+    "answer_letters": "B",
+    "explanation": "方法一：根据微积分原理，如果f(x)是区间[a，b]上的连续函数，并且，则。\nA项：直线x=-1，x=1，以及曲线和x轴围成的图形的面积可表示，x在[-1，1]上的积分，被积函数为，所以所求面积，不符合题意；\nB项：直线，，以及曲线和x轴围成的图形的面积可表示，x在[，]上的积分，被积函数为，所以所求面积，符合题意；\nC项：直线x=0，x=4，以及曲线和x轴围成的图形的面积可表示，x在[0，4]上的积分，被积函数为，所以所求面积，不符合题意；\nD项：直线x=0，x=2，以及曲线和x轴围成的图形的面积可表示，x在[0，2]上的积分，被积函数为，所以所求面积，不符合题意。\n方法二：A项：\n\n如图长方形的面积为2，多余的阴影部分面积明显超过长方形中多算的空白面积，即所求函数阴影面积不为2，不符合题意；\nC项：\n\n如图长方形的面积为4×2=8，所求函数阴影面积明显超过长方形面积的一半，即超过2，不符合题意；\nD项：\n\n如图长方形的面积为4×2=8，所求函数阴影面积明显超过长方形面积的，即超过2，不符合题意。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651510",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-127",
+    "source": "exam4",
+    "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某集团甲、乙、丙三个分公司共有100多人，甲、乙、丙分公司销售人员分别占总人数的40%、44%和34%，且甲分公司销售人员比乙分公司多13人，问销售人员最多和最少的分公司，非销售人员相差多少人？",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 22",
+    "answer_letters": "D",
+    "explanation": "根据“甲、乙、丙分公司销售人员分别占总人数的40%、44%和34%”，可得；；。假设甲分公司销售人员人数为2x人，乙分公司销售人员人数为11y人，又因“甲分公司销售人员比乙分公司多13人”，可列式2x-11y=13，2x为偶数，13为奇数，则11y为奇数，y可取1，3，5，······，当y=1时，x=12，即甲分公司销售人员人数为24人，甲分公司总人数为60人；乙分公司销售人员人数为11人，乙分公司总人数为25人，那么丙分公司的总人数为50人或100人都满足题意；\n当y=3时，x=23，即甲分公司销售人员人数为46人，甲分公司总人数为115人；乙分公司销售人员人数为33人，乙分公司总人数为75人，那么丙分公司的总人数为50人时，不满足题意。因此当y取3及以上时，皆不满足题意。\n综上，若甲分公司销售人员人数为24人、乙分公司销售人员人数为11人、丙分公司销售人员人数为17人时，销售人员最多的是甲公司，最少的是乙公司，则所求为（60-24）-（25-11）=22人。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "14096253",
+    "region": "选调",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-128",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "小张每周二、周五和周日固定参加骑行社团活动。某年9月和10月，小张分别参加了13次和14次活动。问当年他最后一次参加活动是在哪一天？",
+    "options": [
+      "12月31日",
+      "12月30日",
+      "12月29日",
+      "12月28日"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 12月31日",
+    "answer_letters": "A",
+    "explanation": "由题意可知，小张连续7天参加3次社团活动，9月有30天，前28天参加次社团活动，则后2天需参加13-12=1次；同理，10月有31天，后28天也参加12次社团活动，则前3天需满足参加14-12=2次，即9月29日-10月3日连续5天内需满足参加3次社团活动。\n若9月29日为周一，连续5天内只有2天参加社团活动，不满足题意；\n若9月29日为周二，连续5天内只有2天参加社团活动，不满足题意；\n若9月29日为周三，连续5天内只有2天参加社团活动，不满足题意；\n若9月29日为周四，连续5天内只有2天参加社团活动，不满足题意；\n若9月29日为周五，连续5天内有3天参加社团活动，满足题意；\n若9月29日为周六，连续5天内只有2天参加社团活动，不满足题意；\n若9月29日为周日，连续5天内只有2天参加社团活动，不满足题意。\n综上可知，9月29日只能是周五，则9月30日为周六，10-12月共31+30+31=92天，天，则12月31日为周日，恰好为当年小张最后一次参加社团活动。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893551",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-129",
+    "source": "exam4",
+    "origin": "2021年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "考试的综合成绩=（能力测试成绩×0.6+专业测试成绩×0.4）×0.4+面试成绩×0.6。已知小张的能力测试成绩、专业测试成绩分别比小黄高出4分、3分，则小黄的面试成绩至少要超过小张多少分，他的综合成绩才可能超过小张？",
+    "options": [
+      "2.4",
+      "3",
+      "4.8",
+      "7"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 2.4",
+    "answer_letters": "A",
+    "explanation": "方法一：设小黄能力测试成绩为a分，专业测试成绩为b分，面试成绩为c分，小张的面试成绩为d分。则小黄考试的综合成绩=（a×0.6+b×0.4）×0.4+c×0.6······①，小张考试的综合成绩=[（a+4）×0.6+（b+3）×0.4]×0.4+d×0.6······②。要想小黄的综合成绩超过小张，则①＞②，化简可得：c-d＞2.4，即小黄的面试成绩至少要超过小张2.4分。\n方法二：考试的综合成绩是各部分成绩加权计算的结果。考试的综合成绩=（能力测试成绩×0.6+专业测试成绩×0.4）×0.4+面试成绩×0.6=能力测试成绩×0.24+专业测试成绩×0.16+面试成绩×0.6。小张的能力测试成绩比小黄高出4分，加权后小张比小黄高4×0.24=0.96分；小张的专业测试成绩比小黄高出3分，加权后小张比小黄高3×0.16=0.48分。要想小黄的综合成绩超过小张，则面试成绩加权后，小黄至少超过小张0.96+0.48=1.44分，未加权的面试成绩至少超过分。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5518402",
+    "region": "湖北",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-130",
+    "source": "exam4",
+    "origin": "2023年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某角色对战游戏的规则如下：对战双方依次轮流进攻，造成的伤害为进攻方攻击能力减去防御方防御能力且最少伤害为0；生命值先降至0或更低则失败。已知你控制的角色“生命值100，攻击能力10，防御能力10”，那么下面哪个角色你无法战胜？",
+    "options": [
+      "生命值90，攻击能力16，防御能力5",
+      "生命值5，攻击能力150，防御能力0",
+      "生命值100，攻击能力21，防御能力0",
+      "生命值144，攻击能力12，防御能力7"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 生命值90，攻击能力16，防御能力5",
+    "answer_letters": "A",
+    "explanation": "代入各选项，依次进行验证：\nA项：我的角色每次进攻对其造成的伤害为10-5=5，需次进攻可将其战胜；对方角色每次对我的角色进攻造成的伤害为16-10=6，生命值，需17次进攻可战胜我的角色。18>17，则我的角色无法战胜该角色，当选。\n故正确答案为A。\n备注：对其他选项进行代入验证如下。\nB项：我的角色每次进攻对其造成的伤害为10-0=10，，需1次进攻可将其战胜；对方角色每次对我的角色进攻造成的伤害为150-10=140，，需1次进攻可战胜我的角色。若我的角色先攻击则可战胜该角色；\nC项：我的角色每次进攻对其造成的伤害为10-0=10，需次进攻可将其战胜；对方角色每次对我的角色进攻造成的伤害为21-10=11，生命值，需10次进攻可战胜我的角色。若我的角色先攻击则可战胜该角色；\nD项：我的角色每次进攻对其造成的伤害为10-7=3，需次进攻可将其战胜；对方角色每次对我的角色进攻造成的伤害为12-10=2，需次进攻可战胜我的角色。48<50，则我的角色可战胜该角色。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5801971",
+    "region": "浙江",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-131",
+    "source": "exam4",
+    "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某县通过发展旅游业来实现乡村振兴，引进了甲、乙、丙、丁、戊和己6名专家。其中甲、乙、丙是环境保护专家，丁、戊、己是旅游行业专家，甲、丁、戊熟悉社交媒体宣传。现要将6名专家平均分成2个小组，每个小组都要有环境保护专家、旅游行业专家和熟悉社交媒体宣传的人，问有多少种不同的分组方式？",
+    "options": [
+      "12",
+      "24",
+      "4",
+      "8"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 8",
+    "answer_letters": "D",
+    "explanation": "方法一：由题意可知，6名专家平均分成2个小组，因分组为平均分组，故对应总情况数为种。考虑不满足题目要求的情况为：①小组3人不含有环境保护专家（丁戊己），②小组3人不含有旅游行业专家（甲乙丙），③小组不含有熟悉社交媒体宣传的人（乙丙己），由于①和②其实是同一种分组下的两组，故不满足题目要求的情况为2种。故满足要求的情况数为10-2=8种。\n方法二：将熟悉社交媒体宣传的甲、丁、戊分成两部分：\n①甲一组，丁、戊一组，要满足要求，剩下的乙、丙、己需选在乙、丙两人中选出一人与丁戊一组，只有（甲乙己、丙丁戊）和（甲丙己、乙丁戊）2种情况；\n②丁一组，甲、戊一组，剩下的乙、丙、己选一个与甲、戊一组即可满足要求，有（丙丁己、甲乙戊）、（乙丁己、甲丙戊）、（乙丙丁、甲戊己）3种情况；\n③戊一组，甲、丁一组，剩下的乙、丙、己选一个与甲、丁一组即可满足要求，有（丙戊己、甲乙丁）、（乙戊己、甲丙丁）、（乙丙戊、甲丁己）3种情况。\n共2+3+3=8种情况满足要求。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4637431",
+    "region": "国考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-132",
+    "source": "exam4",
+    "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "小成下午2点有课，出门前他发现寝室的挂钟因电池耗尽停在12点，于是匆匆换了新电池但是忘了校准时间就离开寝室，到达教室时发现离上课还有15分钟，课后小成在教室自习到晚上9点才动身离开，到达寝室时发现挂钟显示为7点45分，若小成在寝室与教室之间往返用时相同，则其离开寝室的实际时间为下午（    ）。",
+    "options": [
+      "1点15分",
+      "1点26分",
+      "1点30分",
+      "1点36分"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 1点30分",
+    "answer_letters": "C",
+    "explanation": "方法一：根据题意可知，小成到达教室的实际时间为下午1：45，离开教室的实际时间为晚上9：00，故小成在教室共待了7小时15分钟；又因为，小成从寝室出发时挂钟显示12：00，小成回到寝室时挂钟显示为7：45，故小成从寝室出发到回到寝室的总时间为7小时45分钟，则小成往返于寝室和教室的总时间为7小时45分钟7小时15分钟分钟，即单程时间分钟，则其离开寝室的实际时间为下午1：30。\n方法二：考虑代入排除，先代入便于运算的。\n代入C项：“下午1点30分”，即离开寝室的实际时间为下午1：30，而此时挂钟显示12：00，则挂钟比实际时间慢1小时30分钟。由题意可知，小成到达教室的实际时间为下午1：45，则从寝室到教室路上所用时间为15分钟。小成上完晚自习离开教室的实际时间为晚上9：00，且小成在寝室与教室之间往返用时相同，故小成到达寝室的实际时间为晚上9：15，此时挂钟显示7：45，恰好挂钟比实际时间慢1小时30分钟，符合题意，无需验证其他选项。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2730462",
+    "region": "深圳市考",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-133",
+    "source": "exam4",
+    "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某车间原计划生产产品M（290<M<300）件，平均分装成若干箱，已知M为奇数且不是3的倍数。现扩大产能，产品增加到900件，装箱增加12箱，每箱比原计划多装N件，问N是多少？（    ）",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 13",
+    "answer_letters": "D",
+    "explanation": "根据题意可知，290<M<300，M为奇数且不是3的倍数，则符合的情况有293、295、299。因产品可平均分装成若干箱，故可将这三个数因式分解为：293=1×293；295=1×295=5×59；299=1×299=13×23。设原计划每箱装x件，装有y箱。根据题意可列式为：（x+N）×（y+12）=900。结合选项可知N最小为10，则x和y取这三个数中任意一个数的1和其本身的约数时，结果都远大于900，不符合题意，故只有295=5×59和299=13×23两种情况，分别讨论如下：\n①295=5×59：当x=5，y=59时，则有（5+N)×（59+12）=900，解得，排除；当x=59，y=5时，则有（59+N）×(5+12）=900，解得，排除；\n②299=13×23：当x=13，y=23时，则有（13+N）×（23+12）=900，解得，排除；当x=23，y=13时，则有（23+N）×（13+12）=900，解得N=13。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "14993556",
+    "region": "选调",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-134",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "甲、乙两名职工负责国庆7天长假的值班工作，每天安排1人值班。已知乙至少值了2天班，且在国庆期间任一天结束后，甲的累计值班天数都比乙的多。问两人的值班日期安排有多少种不同的可能？",
+    "options": [
+      "6",
+      "9",
+      "10",
+      "14"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 14",
+    "answer_letters": "D",
+    "explanation": "因乙至少值了2天班，且在国庆期间任一天结束后，甲的累计值班天数都比乙的多，则乙值班2天或者3天，且乙最早从第三天开始值班。分情况讨论如下：\n①乙值班2天：当乙从第三天开始值班时，则剩下的1天可以从第五天、第六天和第七天中选1天，有3种情况；当乙从第四天开始值班时，则剩下的1天可以从第五天、第六天和第七天中选1天，有3种情况；当乙从第五天开始值班时，则剩下的1天可以从第六天和第七天中选1天，有2种情况；当乙从第六天开始值班时，则剩下的1天为第七天，有1种情况，共有3+3+2+1=9种情况；\n②乙值班3天：当乙从第三天开始值班时，则剩下的2天可以为第五天和第七天、第六天和第七天，有2种情况；当乙从第四天开始值班时，则剩下的2天可以为第五天和第七天、第六天和第七天，有2种情况；当乙从第五天开始值班时，则剩下的2天为第六天和第七天，有1种情况，共有2+2+1=5种情况。\n因此，两人的值班日期安排有9+5=14种不同的可能。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445882",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-135",
+    "source": "exam4",
+    "origin": "2017年422联考《行测》题（安徽卷）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "体育彩票22选5中使用的22个彩球除编号不同外，其余完全一样。由于生产过程疏忽，22个彩球中有一个球的重量略重于其它球。现需用天平将该球找出，那么，在最优方案下，最多要使用天平：",
+    "options": [
+      "3次",
+      "4次",
+      "5次",
+      "6次"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 3次",
+    "answer_letters": "A",
+    "explanation": "方法一：将22个彩球分为3堆，每堆分别有7、7、8个。取两堆7个的进行称量（第一次），会分为两种情况：\n\n①若两堆7个的相等，则特殊彩球应在8个的里面。将8个彩球再次分成三小堆，每小堆分为2、3、3个，取两小堆3个的进行称量（第二次），若不等，取重的一堆两个小球进行称量（第三次），如果这两个小球一样重，则剩余的为特殊小球，如果这两个小球不一样重，则重的为特殊小球；若相等则特殊小球在2个的小堆里面。\n②若两堆7个的不等，则特殊彩球应在重的那7个里面。取其中6个，三三进行称量（第二次），若相等，则剩余的一个为特殊小球；若不等，从重的一堆3个小球中取出两个进行称量（第三次），若相等，剩下的一个必为特殊小球，若不等，则重的为特殊小球。\n\n方法二：类似题目有固定结论：使用n次天平最多可以判定个球。故使用2次天平可以判定最多9个球，使用3次天平可以判定最多27个球，此题球数为22，不超过27个，所以最多3次一定可以找出。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2049762",
+    "region": "安徽",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-136",
+    "source": "exam4",
+    "origin": "2022年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某公司共有60人参加行业考试，考试共设5道必答题，满分为100分，每题答对得20分，答错不扣分，总分60分即为及格。经统计，第1至5题分别有52人、56人、48人、42人、30人答对，则该公司至少有（    ）人及格。",
+    "options": [
+      "30",
+      "36",
+      "38",
+      "40"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 36",
+    "answer_letters": "B",
+    "explanation": "要及格的人数少，则不及格的人数应尽可能多。根据题意，总分低于60分为不及格，即答错60÷20=3题及以上不及格。第1题答错60-52=8人，第2题答错60-56=4人，第3题答错60-48=12人，第4题答错60-42=18人，第5题答错60-30=30人。要让不及格人数尽可能多，则每个不及格的人的错题数尽可能少，即错3道。根据选项推测不及格的人数在20-30人之间，所以每个不及格的人一定都错了第5题，则不及格的人在前四个题中还需错2个。在1-4题中，总的答错题数为8+4+12+18=42道，最多有人，即不及格的人最多为21人，所以该公司至少有60-21=39人及格。本题无正确答案。\n备注：根据选项分析，本题的考查思路可能是：要让不及格人数尽可能多，则每个不及格的人的错题数尽可能少，即错3道，总的答错题数为8+4+12+18+30=72道，不及格人数最多为72÷3=24人，所以该公司至少有60-24=36人及格。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651876",
+    "region": "深圳市考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-137",
+    "source": "exam4",
+    "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "结合材料，关于全球脑科学领域论文发表情况，能够推出的是：",
+    "options": [
+      "2016-2020年，就论文发表量来看，表中排名第二和排名第三的国家论文发表量总和是排名第一的一半",
+      "2016-2020年，CNS及其子刊论文数占比最高的国家，其论文发表量在全球的占比不足5%",
+      "2016-2020年，论文篇均被引频次最高的国家，其总被引频次也最高",
+      "2016-2020年，日本论文发表量约是我国的2.4倍，但其中ESI高水平论文数只有我国的56%"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 2016-2020年，日本论文发表量约是我国的2.4倍，但其中ESI高水平论文数只有我国的56%",
+    "answer_letters": "D",
+    "explanation": "A项：定位统计表可知，2016-2020年论文发表量排名第一的国家是美国（149978篇），排名第二和第三的是德国（36010篇）、加拿大（25790篇）。。则排名第二和排名第三的国家论文发表量总和不足排名第一的一半，错误；\nB项：定位统计表可知，2016-2020年CNS及其子刊论文数占比最高的国家是日本（19.37%），其论文发表量为23912篇；定位统计图可知，2016-2020年全球论文发表量为451472篇。则日本的论文发表量占全球的比重为，错误；\nC项：定位统计表可知，2016-2020年论文篇均被引频次最高的国家是英国（14.39），其总被引频次为197768，并非最高，错误；\nD项：定位统计表可知，2016-2020年日本论文发表量为23912篇，我国为9861篇，日本是我国的倍；2016-2020年日本ESI高水平论文数126篇，我国为225篇，日本是我国的，正确。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651957",
+    "region": "上海",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-138",
+    "source": "exam4",
+    "origin": "2023年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "小王阅读一本小说，每天均阅读偶数页，前3天共阅读了34页，且第一天、第二天和第三天阅读的页数分别为5的倍数、4的倍数和3的倍数。那前3天他阅读页数最多的一天最多可能阅读了多少页？",
+    "options": [
+      "16",
+      "18",
+      "20",
+      "24"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 20",
+    "answer_letters": "C",
+    "explanation": "小王每天均阅读偶数页且第一天、第二天和第三天阅读的页数分别为5的倍数、4的倍数和3的倍数，则小王第一天、第二天和第三天阅读的页数应分别为2×5=10的倍数、4的倍数和2×3=6的倍数。细分情况较多，考虑从多到少代入进行验证：\nD项：小王阅读页数最多的一天最多阅读了24页，这一天可能是第二天，则第一天和第三天共阅读了34-24=10页，无法满足第一天、第三天阅读的页数分别为5的倍数、3的倍数；这一天可能是第三天，则第一天和第二天共阅读了34-24=10页，无法满足第一天、第二天阅读的页数分别为5的倍数、4的倍数，不符合题意，排除；\nC项：小王阅读页数最多的一天最多阅读了20页，这一天可能是第一天，则第二天和第三天共阅读了34-20=14页，当第二天阅读8页、第三天阅读6页时总和恰为14页，符合题意，当选。\n因本题所问为阅读页数最多的一天最多可能阅读了多少页，所以无需再验证其他答案。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5801974",
+    "region": "浙江",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-139",
+    "source": "exam4",
+    "origin": "2018年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某测验包含10道选择题，评分标准为答对得3分，答错扣1分，不答得0分，且分数可以为负数。如所有参加测验的人得分都不相同，问最多有多少名测验对象？",
+    "options": [
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 38",
+    "answer_letters": "A",
+    "explanation": "根据题意设答对道，答错道，则不答的为道。因“如所有参加测验的人得分都不相同”，则有多少种得分即有多少名测验对象。又“评分标准为答对得3分，答错扣1分，不答得0分”，则得分等于，因“且分数可以为负数”，则最低分为答错10道即分，最高分为答对10道即分，分至30分一共41种得分，接下来我们分析这41种得分是否均可以得到。\n当、时，得30分；\n因一共10道题，不存在、与、这两种情况，因此得不到29分和28分；\n当、时，得分；\n当、时，得分；\n因一共10道题，不存在、这种情况，因此得不到25分；\n当、时，得分。\n到此时我们会发现得不到29、28、25分，则最多可以得到种分数，结合选项发现，B、C、D三项一定错误，没有比38再小的数，因此只有A项符合。\n故正确答案为A。\n备注：本题采用枚举法来做，但是并不需要枚举出所有情况，只需要根据选项得到正确答案即可，在枚举时一定要注意一共有10道选择题这个范围。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2144493",
+    "region": "浙江",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-140",
+    "source": "exam4",
+    "origin": "2017年上海市行政执法类考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "关于2013年j国普通家庭的税费支出，错误的说法是        。",
+    "options": [
+      "平均税费支出为32369元",
+      "家庭税费支出占收入的百分比为43.8%",
+      "家庭税费支出占收入的比重大于在衣、食、住方面的花销占收入的比重",
+      "家庭税费支出比家庭在衣、食、住方面的花销多4400元左右"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "有关研究表明，2013年j国普通家庭平均收入为77381元，平均税费支出32369元，家庭在衣、食、住方面的花销占总收入的36.1%。50年前，j国普通家庭的平均收入约5000元，其中56.5%用在衣、食、住上面，而税费支出只占收入的33.5%。50年来，j国普通家庭在住房上的支出共增加了1375%，衣服和食物的支出分别增加了620%和546%。这些年来，j国的消费者价格指数增长了682%。",
+    "material_title": null,
+    "answer": "B 家庭税费支出占收入的百分比为43.8%",
+    "answer_letters": "B",
+    "explanation": "A项：定位材料可得：2013年j国普通家庭平均税费支出32369元，正确；\nB项：定位材料可得：2013年j国普通家庭平均收入为77381元，平均税费支出32369元。根据公式：比重，则家庭税费支出占收入的比重，并非43.8%，错误；\nC项：定位材料可得：2013年j国普通家庭在衣、食、住方面的花销占总收入的36.1%；根据B项可知家庭税费支出占收入的比重约为41.8%。则家庭税费支出占收入的比重大于在衣、食、住方面的花销占收入的比重，正确；\nD项：定位材料可得：2013年j国普通家庭平均收入为77381元，平均税费支出32369元，家庭在衣、食、住方面的花销占总收入的36.1%。根据公式：部分=整体×比重，则2013年j国普通家庭在衣、食、住方面的花销元，则家庭税费支出比家庭在衣、食、住方面的花销多32369-28000=4369元，即4400元左右，正确。\n本题为选非题，故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5692301",
+    "region": "上海",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-141",
+    "source": "exam4",
+    "origin": "2026年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "随着新型清洁能源、现代生态农牧的发展，昔日戈壁荒滩不仅成为光伏“蓝海”，还变成了养殖数万只“光伏羊”的繁茂草原。牧民甲、乙家中都有若干只“光伏羊”，乙若给甲20只羊，甲的羊数将是乙的K倍；甲若给乙K只羊，乙的羊数将是甲的一半；若K为正整数，那么K的值可能有多少个？",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 8",
+    "answer_letters": "D",
+    "explanation": "设牧民甲、乙家中的光伏羊分别有x只、y只。根据题意可列方程组：，将①式x=k（y-20）-20代入②式可得：k（y-20）-20-k=2（y+k），整理可得，变形后可得，根据题意y为正整数，且k为正整数，则k-2为66的约数。对66进行因式分解：66=1×66=2×33=3×22=6×11，因此66的约数共8个，k-2共8种情况：\n当k-2=1时，k=3，y=89只，x=187只；\n当k-2=2时，k=4，y=56只，x=124只；\n当k-2=3时，k=5，y=45只，x=105只；\n当k-2=6时，k=8，y=34只，x=92只；\n当k-2=11时，k=13，y=29只，x=97只；\n当k-2=22时，k=24，y=26只，x=124只；\n当k-2=33时，k=35，y=25只，x=155只；\n当k-2=66时，k=68，y=24只，x=252只。\n则k值共有8种可能。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070163",
+    "region": "吉林",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-142",
+    "source": "exam4",
+    "origin": "广东省2019年选调优秀大学毕业生笔试 思维能力测验（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某部门有甲、乙、丙、丁4名干部，只有一个人同时有硕士学位、注册会计师证和高级职称，有三个人有硕士学位，两个人有注册会计师证，只有一个人有高级职称，但每个人至少具备这三个条件中的一项。已知甲和丁要么都有硕士学位，要么都没有；乙和丙要么都有注册会计师证，要么都没有；丙和丁只有一个人有硕士学位。\n那么，该部门同时有硕士学位、注册会计师证和高级职称的是（  ）。",
+    "options": [
+      "甲",
+      "乙",
+      "丙",
+      "丁"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 乙",
+    "answer_letters": "B",
+    "explanation": "第一步：分析题干。\n① 只有一个人同时有硕士学位、注册会计师证和高级职称\n②有三个人有硕士学位\n③两个人有注册会计师证\n④只有一个人有高级职称\n⑤每个人至少具备这三个条件中的一项\n⑥甲和丁要么都有硕士学位，要么都没有\n⑦乙和丙要么都有注册会计师证，要么都没有\n⑧丙和丁只有一个人有硕士学位\n第二步：根据题干条件进行推理。\n根据②⑥，得出甲和丁都具有硕士学位；再根据②⑧得出丙没有硕士学位，乙有硕士学位；根据③⑦，假设乙和丙都没有注册会计师证，那么丙既没有硕士学位也没有注册会计师证，又根据⑤，丙必须拥有高级职称，根据④，其他人均没有高级职称，此时并没有一个人同时拥有这三个特征，与①矛盾，那么假设不成立，得出乙和丙都有注册会计师证，此时只有乙同时有硕士学位和注册会计师证，再根据①，乙必须也有高级职称，因此该部门同时有硕士学位、注册会计师证和高级职称的是乙。表格如下：\n\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2262009",
+    "region": "广东",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-143",
+    "source": "exam4",
+    "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "甲、乙、丙、丁4个车间工人人数比为5：4：3：2。现乙调1人去甲，丙调3人去丁，此时甲工人数是丙的2倍。问此时乙至少再调多少人去其他车间，其工人数才能少于其余任何一个车间？",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 7",
+    "answer_letters": "C",
+    "explanation": "根据比例设原来甲、乙、丙、丁4个车间工人人数分别为5x、4x、3x、2x。根据调动之后甲工人数是丙的2倍，可得5x+1=2（3x-3），解得x=7。故原来甲、乙、丙、丁4个车间工人人数分别为35、28、21、14，调动之后甲、乙、丙、丁4个车间工人人数分别为36、27、18、17。\n题干问至少，从最小的选项代入验证：\n代入A项，则此时乙车间为27-5=22人，乙可调5人去丙，此时丙工人数为18+5=23，丁工人数不变为17人，不满足乙工人数少于丁，排除；\n代入B项，则此时乙车间为27-6=21人，乙可调4人去丙，调2人去丁，此时丙工人数为18+4=22，丁工人数为17+2=19，不满足乙工人数少于丁，排除；\n代入C项，则此时乙车间为27-7=20人，乙可调3人去丙，调4人去丁，此时丙工人数为18+3=21，丁工人数为17+4=21，满足题意，当选。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643632",
+    "region": "天津",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-144",
+    "source": "exam4",
+    "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "维修工小周从13：00开始修理①、②、③、④、⑤共5部手机，15：30修完第3部手机后休息10分钟继续工作，并于17：00完成修理。已知①的修理用时65分钟，②的修理用时比③长10分钟，比④短20分钟，⑤的修理时长是③的2倍，且修理时间均无重合。则他16：20正在修理的手机：",
+    "options": [
+      "可能是①、②或⑤",
+      "可能是③或④",
+      "只可能是①",
+      "只可能是④"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 只可能是④",
+    "answer_letters": "D",
+    "explanation": "设③的修理用时为x分钟，则②的修理用时为（x+10）分钟，④的修理用时=x+10+20=（x+30）分钟，⑤的修理时长为2x分钟。根据题意可知，小周修理5部手机共用时为17：00-13：00-10分钟=230分钟，则65+（x+10）+x+（x+30）+2x=230，解得x=25，则②、③、④、⑤的修理时长分别为35、25、55、50分钟。小周修理前3部手机共用时15：30-13：00=150分钟，后两部手机共用时230-150=80分钟，则只能是①（65分钟）、②（35分钟）、⑤（50分钟）作为前3部修理的手机，③（25分钟）、④（55分钟）作为后两部修理的手机。后两部手机从15：40开始修理，故问题中16：20正在修理的手机是在开始40分钟后。若先修理③只需25分钟，16：20一定正在修理④；若先修理④需要55分钟，16：20也一定正在修理④。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643776",
+    "region": "天津",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-145",
+    "source": "exam4",
+    "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "甲和乙两个乡村图书室共有5000本藏书，其中甲图书室的藏书比乙图书室多3x本。现从甲图书室中取出150本书放入乙图书室后，甲图书室的藏书仍比乙图书室多2x本。问甲图书室原有图书多少本？",
+    "options": [
+      "2500",
+      "2750",
+      "2950",
+      "3500"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 2950",
+    "answer_letters": "C",
+    "explanation": "方法一：设甲图书室原有藏书y本，则乙图书室藏书为（y-3x）本，由题意可列方程：y+y-3x=5000······①；甲图书室中取出150本书放入乙图书室，此时甲图书室有藏书（y-150）本，则乙图书室藏书为（y-3x+150）本，由题意可列方程：（y-150）-（y-3x+150）=2x······②。通过②式解得x=300，代入①式，解得y=2950，即甲图书室原有图书2950本。\n方法二：结合盈亏思想分析：从甲图书室中取出150本书放入乙图书室后，甲乙两个图书室的藏书之差从3x本变为2x本，即150×2=3x-2x，解得x=300。则原来甲图书室的藏书比乙图书室多3×300=900本，即原来甲-乙=900······①，又知甲和乙两个图书室共有5000本藏书，即甲+乙=5000······②，联立①②，解得甲，即甲图书室原有图书2950本。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4639355",
+    "region": "国考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-146",
+    "source": "exam4",
+    "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "小张五次输入四位数的手机密码均错误：3850、6409、4965、9576、7694。已知他每次输入的密码中均有两位数字正确，但位置都不对。\n问正确的手机密码是多少？",
+    "options": [
+      "5047",
+      "5346",
+      "5743",
+      "8743"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 5047",
+    "answer_letters": "A",
+    "explanation": "方法一：观察这五个四位数发现，数字6和9均在四个位置上分别出现一次。若6和9是正确数字但位置不对，则没有其他位置可选，说明6和9一定不是正确的数字。观察6409、4965、9576、7694这四个数字，6、9不是正确数字，则4、0、5、7是正确密码的四个数字，结合选项，只有A项符合。\n方法二：代入排除法。\nA项：若正确的手机密码是5047，则五次输入的密码中两位正确数字分别为5和0、4和0、4和5、5和7、7和4，且位置都不对，符合题意，当选；\nB项：若正确的手机密码是5346，则第三次输入的密码中正确数字有4、6、5这三个数字，不符合题意，排除；\nC项：若正确的手机密码是5743，则第二次输入的密码中正确数字仅有4这一个数字，不符合题意，排除；\nD项：若正确的手机密码是8743，则第二次输入的密码中正确数字仅有4这一个数字，不符合题意，排除。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5832323",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-147",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "甲、乙两人对100个家庭进行电话调查。若甲、乙完成对1个家庭的调查需要的时间分别是12分钟和20分钟，则他们完成这次电话调查需要的时间至少是：",
+    "options": [
+      "12小时28分钟",
+      "12小时32分钟",
+      "12小时36分钟",
+      "12小时40分钟"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 12小时36分钟",
+    "answer_letters": "C",
+    "explanation": "方法一：甲、乙完成对1个家庭的调查需要的时间分别是12分钟和20分钟，因此每小时（60分钟）甲调查5个家庭，乙调查3个家庭，合计调查5+3=8个家庭。小时······4个家庭，剩余4个家庭由甲调查3个，乙调查1个，用时是最少的，需要36分钟。因此两人合计用时最少为12小时36分钟，对应C项。\n方法二：由于选项都是12小时多，且问“至少”，故可利用代入排除法。12小时调查数量为：甲个家庭，乙个家庭，合计60+36=96个家庭，还剩4个家庭未调查。问题问“至少”，从最小的开始代入。\nA项：28分钟，甲可调查2个家庭，乙可调查1个家庭，合计2+1=3个，不足4个，排除；\nB项：32分钟，甲可调查2个家庭，乙可调查1个家庭，合计2+1=3个，不足4个，排除；\nC项：36分钟，甲可调查3个家庭，乙可调查1个家庭，合计3+1=4个，当选。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651667",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-148",
+    "source": "exam4",
+    "origin": "2022年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某企业甲、乙两个分公司总计有党员96名。某次党史知识测验中，甲分公司党员平均分比乙分公司高1.2分，且比两分公司党员的平均分高0.5分，则甲分公司党员人数比乙分公司：",
+    "options": [
+      "少不到10人",
+      "多不到10人",
+      "多10人以上",
+      "少10人以上"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 多10人以上",
+    "answer_letters": "C",
+    "explanation": "方法一：根据题意，设甲分公司党员人数为x，则乙分公司党员人数为96-x；设乙分公司党员平均分为y，则甲分公司党员平均分为y+1.2，两分公司党员的平均分为（y+1.2）-0.5=y+0.7。根据：两分公司党员总分数=甲分公司党员分数+乙分公司党员分数，可得：x（y+1.2）+（96-x）y=96（y+0.7），化简得：1.2x=96×0.7，解得x=56。即甲分公司党员有56人，乙分公司党员有96-56=40人，甲分公司党员人数比乙分公司多56-40=16人，对应C项。\n方法二：设乙分公司党员平均分为x，则甲分公司党员平均分为x+1.2，两分公司党员的平均分为（x+1.2）-0.5=x+0.7。根据线段法“距离与量成反比”，可得甲、乙两个分公司的党员人数之比，则甲分公司党员人数比乙分公司多：人，对应C项。\n\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4662348",
+    "region": "山东",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-149",
+    "source": "exam4",
+    "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "甲、乙两条生产线每小时分别可以生产15000件和9000件某种零件，产品合格率分别为99%和99.8%。现接到36万件这种零件的生产任务，要求合格率不得低于99.5%，则两条生产线合作，至少需要多少小时完成?",
+    "options": [
+      "15",
+      "18",
+      "24",
+      "25"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 25",
+    "answer_letters": "D",
+    "explanation": "方法一：由题干可知，需要生产的合格产品至少为36万×99.5%=35.82万件。设甲、乙工作量分别为x万件、（36-x）万件，则有，解得x=13.5，36-x=22.5。甲完成任务时间小时，乙完成任务时间小时，综上所述，至少需要25小时完成。\n方法二：设要满足题目要求的合格率，甲、乙工作量分别为x万件、（36-x）万件。如下图所示，根据线段法原理：距离和量成反比，可得（99.5%-99%）：（99.8%-99.5%）=5：3=（36-x）：x，解得x=13.5，36-x=22.5。甲完成任务时间小时，乙完成任务时间小时，综上所述，至少需要25小时完成。\n\n故正确答案为D。\n注：由于甲、乙生产零件合格率分别为99%、99.8%，本题整体合格率限制99.5%，且甲合格率较低，故甲完成后，不能继续帮助乙工作。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4652149",
+    "region": "北京",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-150",
+    "source": "exam4",
+    "origin": "2017年422联考《行测》题（云南卷）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "小王、小张、小李3人进行了多轮比赛，比赛按名次高低计分，得分均为正整数。多轮比赛结束后，小王得22分，小张和小李各得9分且小张在其中一轮比赛中获第一名。那么，三人共进行了多少轮比赛？",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 5",
+    "answer_letters": "D",
+    "explanation": "由条件“每一轮的比赛按名次高低计分”，故每一轮的总得分为定值。多轮比赛结束后，三人总得分分。\n若进行2轮比赛，小张得了一次第一名，则第一名的得分应该小于9分。小王一共得22分，即平均每轮11分，则必有一场得分超过9分，与第一名得分应该小于9分矛盾，排除A项；\n若进行3轮比赛，则总得分应为3的倍数，40不是3的倍数，排除B项；\n若进行4轮比赛，则小王平均每轮分，则第一名的得分至少6分。每轮得分分，根据得分各不相同，则一到三名分别6、3、1分。还有另一种情况，若第一名至第三名的得分分别为7、2、1分，则小张至少得10分（），凑不出小王的22分（），排除C项；\n若进行了5轮比赛，则每轮的总得分分。假设按名次高低每人的得分分别为5、2、1分，三人得分情况可分别为：，，，D项满足构造。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2049288",
+    "region": "云南",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-151",
+    "source": "exam4",
+    "origin": "2020年新疆公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "56人参加户外拓展训练，将22人安排在A营地，34人安排在B营地。从12:01开始，每逢整点A营地派出12人前往B营地，B营地派出8人前往A营地。已知两个营地之间的单程用时为30分钟，问以下哪个时间点，位于B营地的人数正好是A营地的3倍？",
+    "options": [
+      "13:20",
+      "13:40",
+      "14:20",
+      "14:40"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 14:40",
+    "answer_letters": "D",
+    "explanation": "方法一：设当派出次且到达营地后，B营地的人数正好是A营地的3倍。由于每次整点A营派出12人，B营派出8人，可知每次到达营地后，A营地总人数少4人，B营地多4人，则列方程为：，解得，即当派出两次且到达营地后，B营地的人数是A营地的3倍。根据题意每整点派出，每半点到达营地，因为12:01开始，故第一次派出时间是13:00，第二次派出时间是14:00，则第二次到达营地时间为14:30，直至下次15:00派出前人数保持不变，结合选项，只有D项满足。\n方法二：结合选项发现，间隔时间较短，可以利用枚举法解决。由题意可知，整点派出，半点到达，故可列表为：\n\n由于，双方人数正好呈三倍关系。下次派出时间为15:00，故14:30-15:00之间人数保持三倍关系不变，结合选项，只有D项满足。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2662186",
+    "region": "新疆",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-152",
+    "source": "exam4",
+    "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "某公司举办迎新晚会，参加者每人都领取一个按入场顺序编号的号牌，晚会结束时宣布：从1号开始向后每隔6个号的号码可获得纪念品A，从最后一个号码开始向前每隔8个号的号码可获得纪念品B。最后发现没有人同时获得纪念品A和B，则参加迎新晚会的人数最多有：",
+    "options": [
+      "46人",
+      "48人",
+      "52人",
+      "54人"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 48人",
+    "answer_letters": "B",
+    "explanation": "根据“从1号开始向后每隔6个号的号码可获得纪念品A”可知，从前往后，A获奖号码成公差为7的等差数列：1、8、15、22、29、36、43、50、57······；同理，从后往前，B获奖号码成公差为9的等差数列，题目求人数最多，考虑从大到小进行代入验证。\n代入D项：若人数最多为54人，则可获得纪念品B的号码分别为54、45、36号······，此时36号同时获得纪念品A和B，不符合条件，排除；\n代入C项：若人数最多为52人，则可获得纪念品B的号码分别为52、43号······，此时43号同时获得纪念品A和B，不符合条件，排除；\n代入B项：若人数最多为48人，则可获得纪念品B的号码分别为48、39、30、21、12、3号，没有人同时获得纪念品A和B，符合条件，当选。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2741972",
+    "region": "江苏",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-153",
+    "source": "exam4",
+    "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M16",
+    "kp_name": "和差倍与盈亏（含鸡兔同笼）",
+    "stem": "观察下面数列的规律，8/88是这列数中的第几个？\n1/1；2/1，1/2；3/1，2/2，1/3；4/1，3/2，2/3，1/4；···",
+    "options": [
+      "3909",
+      "4553",
+      "4568",
+      "4659"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 4553",
+    "answer_letters": "B",
+    "explanation": "根据题意可知，第1组有1个数，内部加和为2；第2组有2个数，每个数内部加和均为3；第3组有3个数，每个数内部加和均为4；第4组有4个数，每个数内部加和均为5······即规律为第n组有n个数，每个数内部加和为n+1。8/88加和为8+88=96，属于第96-1=95组，该组有95个数。每组中数的个数构成公差为1的等差数列。\n方法一：根据等差数列求和公式：，则前94组共有个数。每组数中，第m个数的右半部分为m，则8/88是所在组中第88个数，则8/88是这列数中第4465+88=4553个数。\n方法二：前94组共有4465个数，前95组共有4465+95=4560个数，8/88在第95组数中，则8/88一定在第4466~4560个数之间，结合选项，只有B项满足。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18385398",
+    "region": "浙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-154",
     "source": "exam4",
     "origin": "2026年海南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -3262,7 +5128,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-099",
+    "id": "exam4-155",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（黑龙江县乡卷）（网友回忆版）",
     "type": "single",
@@ -3295,7 +5161,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-100",
+    "id": "exam4-156",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -3328,7 +5194,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-101",
+    "id": "exam4-157",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -3361,7 +5227,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-102",
+    "id": "exam4-158",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -3394,7 +5260,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-103",
+    "id": "exam4-159",
     "source": "exam4",
     "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -3427,7 +5293,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-104",
+    "id": "exam4-160",
     "source": "exam4",
     "origin": "2018年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -3460,7 +5326,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-105",
+    "id": "exam4-161",
     "source": "exam4",
     "origin": "2024年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -3493,7 +5359,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-106",
+    "id": "exam4-162",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -3526,7 +5392,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-107",
+    "id": "exam4-163",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -3559,7 +5425,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-108",
+    "id": "exam4-164",
     "source": "exam4",
     "origin": "2022年天津市公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -3592,7 +5458,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-109",
+    "id": "exam4-165",
     "source": "exam4",
     "origin": "2023年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -3625,7 +5491,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-110",
+    "id": "exam4-166",
     "source": "exam4",
     "origin": "2018年山东省选调应届优秀高校毕业生到基层工作笔试行政职业能力测验",
     "type": "single",
@@ -3658,7 +5524,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-111",
+    "id": "exam4-167",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -3691,7 +5557,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-112",
+    "id": "exam4-168",
     "source": "exam4",
     "origin": "2019年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -3724,7 +5590,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-113",
+    "id": "exam4-169",
     "source": "exam4",
     "origin": "2021年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -3757,7 +5623,238 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-114",
+    "id": "exam4-170",
+    "source": "exam4",
+    "origin": "2016年河南省公务员录用考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "某公司组织歌舞比赛，共68人参赛。其中，参加舞蹈比赛的有12人，参加歌唱比赛的有18人，45个人什么比赛都没有参加。问其中参加歌唱比赛但不参加舞蹈比赛的有多少人？",
+    "options": [
+      "9",
+      "11",
+      "15",
+      "17"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 11",
+    "answer_letters": "B",
+    "explanation": "由容斥原理公式可得，参加舞蹈比赛的人数+参加歌唱比赛的人数-两者都参加的人数=总人数-两者都不参加的人数，代入数字：12+18-两者都参加的人数=68-45，解得两者都参加的人数=7，则参加歌唱比赛但不参加舞蹈比赛的人数=18-7=11。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2033290",
+    "region": "河南",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-171",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "某研发小组员工中，60％的人参与了A项目，45％的人参与了B项目，两个项目都参与的人比两个项目都不参与的多2人。问该研发小组有多少人？",
+    "options": [
+      "100",
+      "50",
+      "40",
+      "20"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 40",
+    "answer_letters": "C",
+    "explanation": "设该研发小组有x人，则参与了A项目的有人，参与了B项目的有人；设两个项目都不参与的有y人，则两个项目都参与的有（y+2）人。根据两集合容斥原理公式：，可列式：0.6x+0.45x-（y+2）=x-y，解得x=40，即该研发小组有40人。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283958",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-172",
+    "source": "exam4",
+    "origin": "2016年重庆市公务员录用考试《行测》题（下半年）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "一旅行团共有50位游客到某地旅游，去A景点的游客有35位，去B景点的游客有32位，去C景点的游客有27位，去A、B景点的游客有20位，去B、C景点的游客有15位，三个景点都去的游客有8位，有2位游客去完一个景点后先行离团，还有1位游客三个景点都没去。那么，50位游客中有多少位恰好去了两个景点：",
+    "options": [
+      "29",
+      "31",
+      "35",
+      "37"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 29",
+    "answer_letters": "A",
+    "explanation": "方法一：设去A、C景点的游客有位，根据容斥原理标准公式可得：\n，可得位；\n因此恰好去了两个景点的有位（可根据尾数法选择）。\n方法二：设有位游客恰好去了两个景点，根据容斥原理非标准公式可得：\n（可根据尾数法选择），可得位。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2024110",
+    "region": "重庆",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-173",
+    "source": "exam4",
+    "origin": "2016年江西省法检系统招录考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "某单位派出80名职工参加三个项目的比赛：篮球、乒乓球、排球。其中有8个人只能参加乒乓球比赛，有52人能参加篮球比赛，62人能参加排球比赛。那么既能参加篮球比赛又能参加排球比赛的有多少人？",
+    "options": [
+      "42",
+      "28",
+      "78",
+      "34"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 42",
+    "answer_letters": "A",
+    "explanation": "如图所示，设既能参加篮球比赛又能参加排球比赛的有人，根据容斥原理可得，能参加篮球比赛的52人中有人不能参加排球，能参加排球的62人中有人不能参加篮球，可得方程：，解得人，则既能参加篮球比赛又能参加排球比赛的有42人。\n\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2255707",
+    "region": "江西",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-174",
+    "source": "exam4",
+    "origin": "河北省2019年度定向招录选调生考试《基本素质和能力测试》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "某单位26人需要安排在ABC三种不同工作岗位上，发现不能胜任A岗位的有3人，不能胜任B岗位的有2人，不能胜任C岗位的有1人，其中，不能胜任两个及以上岗位的2人，三个岗位都不能胜任的1人，该单位多少人能够胜任所有岗位工作？",
+    "options": [
+      "21人",
+      "22人",
+      "23人",
+      "24人"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 23人",
+    "answer_letters": "C",
+    "explanation": "该单位不能胜任A岗位的有3人，不能胜任B岗位的有2人，不能胜任C岗位的有1人，其中不能胜任两个岗位及以上的2人，不能胜任三个岗位的1人。根据容斥原理三集合非标准公式：。设该单位有人能胜任所有岗位工作，则，解得人。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2343370",
+    "region": "河北",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-175",
+    "source": "exam4",
+    "origin": "2019年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "某大型相亲类综艺节目举办线下联谊活动，在签到时每人可以抽取一张礼物卡，凡是抽中有编号的礼物卡均有玫瑰花赠送，抽到“谢谢参与”的则赠送一盒面巾纸。带有编号的礼物卡共100张，编号1-100，按礼物卡标签号发放奖品的规则如下：\n（1）标签号为2的倍数，领2枝玫瑰\n（2）标签号为3的倍数，领3枝玫瑰\n（3）标签号既是2的倍数，又是3的倍数可重复领奖\n（4）其他标签号均领1枝玫瑰\n那么本次联谊活动应准备玫瑰花        枝。",
+    "options": [
+      "215",
+      "232",
+      "312",
+      "416"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 232",
+    "answer_letters": "B",
+    "explanation": "已知1-100满足编号为2的倍数的有个；编号为3的倍数的有余1，有33个；编号既为2的倍数又为3的倍数即6的倍数有余4，有16个。根据二集合容斥原理，则，既非2倍数又非3倍数共有个。因此总计需准备枝玫瑰。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2443065",
+    "region": "辽宁",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-176",
+    "source": "exam4",
+    "origin": "2022年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M17",
+    "kp_name": "容斥原理",
+    "stem": "某单位计划从全部80名员工中挑选专项工作组成员，要求该组成员须同时有基层经历和计算机等级证书。已知，单位内有40人有基层经历，有46人有计算机等级证书，既没有基层经历又未获得计算机等级证书的有10人。那么能够进入工作组的员工有（    ）人。",
+    "options": [
+      "16",
+      "40",
+      "46",
+      "54"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 16",
+    "answer_letters": "A",
+    "explanation": "根据两集合容斥原理公式A+B-AB=总数-都不，可得：有基层经历+有计算机等级证书-两种都有=总人数-两种都没有，设同时有基层经历和计算机等级证书的有x人，则有40+46-x=80-10，解得x=16。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4673165",
+    "region": "广东",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-177",
     "source": "exam4",
     "origin": "2025年宁夏公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -3790,7 +5887,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-115",
+    "id": "exam4-178",
     "source": "exam4",
     "origin": "2020年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -3823,7 +5920,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-116",
+    "id": "exam4-179",
     "source": "exam4",
     "origin": "2024年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -3856,7 +5953,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-117",
+    "id": "exam4-180",
     "source": "exam4",
     "origin": "2016年山东省公务员录用考试《行测》题",
     "type": "single",
@@ -3889,7 +5986,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-118",
+    "id": "exam4-181",
     "source": "exam4",
     "origin": "2025年安徽省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -3922,7 +6019,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-119",
+    "id": "exam4-182",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -3955,7 +6052,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-120",
+    "id": "exam4-183",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -3988,7 +6085,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-121",
+    "id": "exam4-184",
     "source": "exam4",
     "origin": "2019年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4021,7 +6118,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-122",
+    "id": "exam4-185",
     "source": "exam4",
     "origin": "2019年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -4054,7 +6151,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-123",
+    "id": "exam4-186",
     "source": "exam4",
     "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4087,7 +6184,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-124",
+    "id": "exam4-187",
     "source": "exam4",
     "origin": "2022年四川省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4120,7 +6217,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-125",
+    "id": "exam4-188",
     "source": "exam4",
     "origin": "2022年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4153,7 +6250,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-126",
+    "id": "exam4-189",
     "source": "exam4",
     "origin": "2024年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4186,7 +6283,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-127",
+    "id": "exam4-190",
     "source": "exam4",
     "origin": "2018年山东省选调生优选计划笔试综合测试（节选）",
     "type": "single",
@@ -4219,7 +6316,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-128",
+    "id": "exam4-191",
     "source": "exam4",
     "origin": "2017年四川省公务员考试《行测》题（定向乡镇）",
     "type": "single",
@@ -4252,7 +6349,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-129",
+    "id": "exam4-192",
     "source": "exam4",
     "origin": "2016年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4285,7 +6382,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-130",
+    "id": "exam4-193",
     "source": "exam4",
     "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4318,7 +6415,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-131",
+    "id": "exam4-194",
     "source": "exam4",
     "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -4351,7 +6448,276 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-132",
+    "id": "exam4-195",
+    "source": "exam4",
+    "origin": "2024年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "某商家购进一批商品，每件成本为27元，最初将商品定价为每件40元，该商家经过百分率相等的连续两次降价后，每件商品的利润率不超过20%。问每次降价的百分率至少是：",
+    "options": [
+      "20%",
+      "15%",
+      "10%",
+      "5%"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 10%",
+    "answer_letters": "C",
+    "explanation": "本题问“至少”可考虑从小到大依次代入：\nD项：每次降价的百分率是5%，则第一次降价后售价为：40×（1-5%）=38元，第二次降价后售价为：38×（1-5%）=36.1元，根据公式：利润率，可得：利润率，此时利润率大于20%，不满足题意，排除；\nC项：每次降价的百分率是10%，则第一次降价后售价为：40×（1-10%）=36元，第二次降价后售价为：36×（1-10%）=32.4元，可得：利润率，此时利润率刚好为20%，满足题意，当选。无需继续验证其他选项。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10204560",
+    "region": "辽宁",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-196",
+    "source": "exam4",
+    "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "为降低碳排放，企业对生产设备进行改造，改造后日产量下降了10%，但生产每件产品的能耗成本下降了50%，其他成本和出厂价不变的情况下每天的利润提高了10%。已知单件利润=出厂价-能耗成本-其他成本，且改造前产品的出厂价是单件利润的3倍，则改造前能耗成本为其他成本的：",
+    "options": [
+      "不到",
+      "- 之间",
+      "- 之间",
+      "超过"
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-196-optA.webp",
+      "assets/exam4/exam4-196-optB.webp",
+      "assets/exam4/exam4-196-optC.webp",
+      "assets/exam4/exam4-196-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B - 之间",
+    "answer_letters": "B",
+    "explanation": "设改造前能耗成本为x、其他成本为y、日产量为10、单件利润为100，则每天利润为1000、出厂价为300。根据每件产品的能耗成本下降了50%，可知改造后成本为0.5x；每天的利润提高了10%，可知改造后每天利润为1000×（1+10%）=1100；根据改造后日产量下降了10%，可知改造后日产量为9，则改造后单件利润为。主体多可以考虑列表，表格如下图所示：\n\n已知单件利润=出厂价-能耗成本-其他成本，根据改造前后可列方程组：，解得：，所求为：，在-之间。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4637225",
+    "region": "国考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-197",
+    "source": "exam4",
+    "origin": "2020年北京市公务员录用考试《行测》题（区级及以上卷）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "某网店的甲商品定价为300元，乙商品定价为500元。小张以七折购买了甲商品，购买乙商品时参加了每满199元减50元的活动。小赵购买甲商品时在9折基础上又参加了每满100元减10元活动，则小赵通过以下哪种促销活动购买乙商品，其购买甲、乙两件商品总花销与小张一样？",
+    "options": [
+      "减50元后打八折",
+      "直接打七折",
+      "打九折后减120元",
+      "直接减120元"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 减50元后打八折",
+    "answer_letters": "A",
+    "explanation": "小张7折购买甲商品即元；乙商品定价500，购买乙商品时参加每满199元减50元的活动，500元包含两个199元，即一共减100元，故乙商品最终购买价格为元；小张两件商品总花销为元。\n现小赵购买甲商品，先打9折，即元，然后在其基础上每满100元减10元，270元包含两个100元，即一共减20元，故最终购买甲商品的价格为元。要使小张和小赵购买两件商品花销一样，则小赵购买乙商品的价格必须是元。代入A项，500元减50元为450元，再打8折即是元，符合条件。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2453190",
+    "region": "北京",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-198",
+    "source": "exam4",
+    "origin": "2025年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "甲、乙两地受灾，政府从丙、丁两地分别调集100吨和60吨救灾物资。已知甲、乙两地各需救灾物资80吨，丙地到甲地、丙地到乙地、丁地到甲地、丁地到乙地的每吨运价之比为7：4：6：5。问总运输成本可能的最高值比最低值高：",
+    "options": [
+      "不到10%",
+      "10%~15%之间",
+      "15%~20%之间",
+      "20%以上"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 10%~15%之间",
+    "answer_letters": "B",
+    "explanation": "赋值丙地到甲地、丙地到乙地、丁地到甲地、丁地到乙地的每吨运价分别为7元/吨、4元/吨、6元/吨、5元/吨，设丙运往甲地的物资为x吨，则丙运往乙地的物资为（100-x）吨，丁运往甲地的物资为（80-x）吨，丁运往乙地的物资为（x-20）吨，由题意可知：，，，，解得：。总运输成本为，当x=80时，总运输成本最高为2×80+780=940元；当x=20时，总运输成本最低为2×20+780=820元，因此所求为，在B项范围内。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10297400",
+    "region": "四川",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-199",
+    "source": "exam4",
+    "origin": "2025年安徽省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "某汽车生产基地计划生产燃油车和电动汽车2种不同的汽车，为了响应国家节能减排政策，总公司规定每生产一辆燃油车减去2个环保积分，生产一辆电动汽车增加3个环保积分，已知生产一辆燃油车、电动车的利润分别为2万元、1万元，该基地每月最多能生产3000辆汽车。那么环保积分总和不为负数的情况下，该基地一个月的最大利润是多少万元？",
+    "options": [
+      "5200",
+      "5000",
+      "4800",
+      "4000"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 4800",
+    "answer_letters": "C",
+    "explanation": "根据题意，设生产电动车x辆，燃油车y辆，根据题意可得到：······①，且······②。因题目要求总利润最大，因此需要尽可能多的生产车辆，即x+y尽量大，让x+y=3000，则x=3000-y，代入②式可得：，解得。题目要求总利润最大，则要多生产利润较大的车辆，即多生产燃油车，也就是y取最大值1800，此时x=3000-1800=1200辆。则总利润最大为x+2y=1200＋2×1800=4800万元。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13504501",
+    "region": "安徽",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-200",
+    "source": "exam4",
+    "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "某种产品的生产成本中，80%为原材料成本和人工成本，其余为其他成本。已知如人工成本上涨20%，原材料成本下降12%，总成本保持不变。问如其他成本上涨20%，人工成本上涨10%，原材料成本至少要下降多少才能保证成本不变？",
+    "options": [
+      "10%",
+      "12%",
+      "12.5%",
+      "14%"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 14%",
+    "answer_letters": "D",
+    "explanation": "假设生产1件该产品的人工成本为x，原材料成本为y。若人工成本上涨20%，原材料成本下降12%，总成本保持不变，即20%x=12%y，解得x：y=3：5。赋值x=3，y=5，则1件该产品的生产成本，其他成本=10-3-5=2。若其他成本上涨20%，人工成本上涨10%，在保证生产成本不变的情况下，此时原材料成本=10-2×（1+20%）-3×（1+10%）=10-2.4-3.3=4.3，下降了。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4924245",
+    "region": "选调",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-201",
+    "source": "exam4",
+    "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "某店开展打折促销活动：满488元打8折，满688元打7折，满988元打6折。小张两次购物分别实际支付400元和630元。问他如果一次性购买所有商品最多可能比分两次购买节省多少元?",
+    "options": [
+      "100",
+      "190",
+      "250",
+      "412"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 250",
+    "answer_letters": "C",
+    "explanation": "根据题意可知，小张实际支付400元有两种情况，按原价购买或打8折，要想节省更多的钱，则分开支付时优惠力度小，即按原价购买，原价为400元。实际支付630元也有两种情况，打7折或打6折，同理，分开支付时打7折，则原价为元。所有商品的原价为400+900=1300元＞988元，一次性购买可以打6折，需要支付1300×0.6=780元，比分两次购买最多可节省400+630-780=250元。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12536409",
+    "region": "四川",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-202",
+    "source": "exam4",
+    "origin": "2017年重庆市公务员录用考试《行测》题（下半年）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M18",
+    "kp_name": "利润与折扣",
+    "stem": "生产一件甲产品消耗4份原料A、2份原料B、3份原料C，可获得1.1万元利润；生产一件乙产品消耗3份原料A、5份原料B，可获得1.3万元利润。现有40份原料A、38份原料B、15份原料C用于生产，问最多可获得多少万元利润？",
+    "options": [
+      "10.2",
+      "12.0",
+      "12.2",
+      "12.8"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 12.2",
+    "answer_letters": "C",
+    "explanation": "，即生产甲、乙各一件需要消耗7份原料A和7份原料B。\n考虑到原料A和原料B总数量接近，因此以套装的形式生产（一套中包含1件甲和1件乙）可以保证用掉尽可能多的原料，从而利润尽可能高。通过原料C可知甲最多生产5件，故生产甲、乙各5件，利润为：万元。但此时原料还剩余5份A和3份B，而且每件乙产品的利润比甲高，考虑少生产一件甲，以此多出的2份原料B恰好足够再生产一件乙产品，可知最大利润为万元。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2097062",
+    "region": "重庆",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-203",
     "source": "exam4",
     "origin": "2024年山西省县级纪委监委公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4384,7 +6750,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-133",
+    "id": "exam4-204",
     "source": "exam4",
     "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4417,7 +6783,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-134",
+    "id": "exam4-205",
     "source": "exam4",
     "origin": "2017年新疆兵团公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4433,10 +6799,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-134-optA.webp",
-      "assets/exam4/exam4-134-optB.webp",
-      "assets/exam4/exam4-134-optC.webp",
-      "assets/exam4/exam4-134-optD.webp"
+      "assets/exam4/exam4-205-optA.webp",
+      "assets/exam4/exam4-205-optB.webp",
+      "assets/exam4/exam4-205-optC.webp",
+      "assets/exam4/exam4-205-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -4455,7 +6821,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-135",
+    "id": "exam4-206",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -4488,7 +6854,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-136",
+    "id": "exam4-207",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4521,7 +6887,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-137",
+    "id": "exam4-208",
     "source": "exam4",
     "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -4554,7 +6920,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-138",
+    "id": "exam4-209",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -4587,7 +6953,106 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-139",
+    "id": "exam4-210",
+    "source": "exam4",
+    "origin": "2023年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M19",
+    "kp_name": "浓度问题",
+    "stem": "某人甲状腺机能减退，为维持血液中甲状腺素的浓度，医生为他开了处方，每8小时服用60毫克甲状腺素片。若他的肾脏8小时后能够过滤掉60%的药量，问10天后此人体内含药量的范围？",
+    "options": [
+      "缺失",
+      "40毫克",
+      "缺失",
+      "缺失"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 40毫克",
+    "answer_letters": "B",
+    "explanation": "由题意可知，每24小时服药次，10天后共服药3×10=30次。\n第一个8小时此人体内含药量剩余60×（1-60%）=60×0.4毫克；\n第二个8小时含药量剩余毫克；\n第三个8小时含药量剩余毫克；\n······\n以此类推，可知：\n第30个8小时含药量剩余毫克；\n根据等比数列求和公式：，则所求为毫克。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510298",
+    "region": "山东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-211",
+    "source": "exam4",
+    "origin": "2024年宁夏公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M19",
+    "kp_name": "浓度问题",
+    "stem": "因自然灾害产生泄漏，某河流出现A物质污染。根据环保部门要求，自然水源中A物质的浓度不得高于x。经应急处置后，水中的A物质浓度每24小时下降一半。自应急处置时开始，环保部门每24小时对河流水质进行1次检测，在216小时后首次检测到河流中A物质浓度达标。问应急处置前A物质可能的最高浓度在以下哪个范围内？",
+    "options": [
+      "不到300x",
+      "300x~600x",
+      "600x~1200x",
+      "超过1200x"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 300x~600x",
+    "answer_letters": "B",
+    "explanation": "根据题意可知，A物质浓度每24小时下降一半，以24小时为一个周期，则216小时后首次达标时共下降了次，每次下降前是下降后的2倍。若想使应急处置前A物质的浓度最高，则应使9次检测后首次达标时的A物质浓度最高，即正好等于x，向前倒推即可得到A物质的初始浓度为512x，在B项范围内。如下表所示：\n\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10204639",
+    "region": "宁夏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-212",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M19",
+    "kp_name": "浓度问题",
+    "stem": "甲瓶中有50克浓度为80%的溶液，加水50克混合后倒出40克至空瓶乙中；再往甲瓶中加水40克，混合后又倒出40克至乙瓶中。最终乙瓶中溶液的浓度是：",
+    "options": [
+      "38%",
+      "32%",
+      "26%",
+      "20%"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 32%",
+    "answer_letters": "B",
+    "explanation": "起初甲瓶中有50克浓度为80%的溶液，加入50克水后变为100克浓度为80%÷2=40%的溶液，则首次倒入乙瓶中的为40克浓度为40%的溶液；再往甲瓶中加水40克后，甲瓶中有100-40+40=100克浓度为的溶液，则再次倒入乙瓶中的为40克浓度为24%的溶液，故最终乙瓶中溶液的浓度是。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "17900760",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-213",
     "source": "exam4",
     "origin": "2024年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -4620,7 +7085,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-140",
+    "id": "exam4-214",
     "source": "exam4",
     "origin": "2018年山东省选调生优选计划笔试综合测试（节选）",
     "type": "single",
@@ -4653,7 +7118,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-141",
+    "id": "exam4-215",
     "source": "exam4",
     "origin": "2024年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4686,7 +7151,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-142",
+    "id": "exam4-216",
     "source": "exam4",
     "origin": "2016年广东省公务员录用考试《行测》题（乡镇）",
     "type": "single",
@@ -4719,7 +7184,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-143",
+    "id": "exam4-217",
     "source": "exam4",
     "origin": "2026年辽宁省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4752,7 +7217,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-144",
+    "id": "exam4-218",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -4785,7 +7250,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-145",
+    "id": "exam4-219",
     "source": "exam4",
     "origin": "2018年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -4818,7 +7283,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-146",
+    "id": "exam4-220",
     "source": "exam4",
     "origin": "2018年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4851,7 +7316,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-147",
+    "id": "exam4-221",
     "source": "exam4",
     "origin": "2018年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -4884,7 +7349,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-148",
+    "id": "exam4-222",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -4917,7 +7382,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-149",
+    "id": "exam4-223",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -4950,7 +7415,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-150",
+    "id": "exam4-224",
     "source": "exam4",
     "origin": "2016年山东省公务员录用考试《行测》题",
     "type": "single",
@@ -4983,7 +7448,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-151",
+    "id": "exam4-225",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -5016,7 +7481,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-152",
+    "id": "exam4-226",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -5049,7 +7514,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-153",
+    "id": "exam4-227",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5082,7 +7547,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-154",
+    "id": "exam4-228",
     "source": "exam4",
     "origin": "2023年宁夏公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5115,7 +7580,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-155",
+    "id": "exam4-229",
     "source": "exam4",
     "origin": "2022年安徽省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5148,7 +7613,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-156",
+    "id": "exam4-230",
     "source": "exam4",
     "origin": "2017年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -5181,7 +7646,271 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-157",
+    "id": "exam4-231",
+    "source": "exam4",
+    "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "一位顾客购买1件A商品和3件B商品，结账时错误地按3件A商品和1件B商品的价格进行计算，总价是实际总价的0.8倍。问A商品的单价是B商品的（    ）。",
+    "options": [
+      "不到0.7倍",
+      "0.7~1.0倍之间",
+      "1.0~1.4倍之间",
+      "1.4倍以上"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 不到0.7倍",
+    "answer_letters": "A",
+    "explanation": "方法一：赋值实际总价为100，则错误总价为100×0.8=80，根据题意可列式：A+3B=100······①，3A+B=80······②，联立①②两式，解得A=17.5，B=27.5，所求倍数，在A项范围内。\n方法二：设A商品的单价为x，B商品的单价为y。“购买1件A商品和3件B商品”的实际总价=x+3y；“按3件A商品和1件B商品的价格进行计算”的错误总价=3x+y。根据题意，可列方程：0.8（x+3y）=3x+y；化简得2.2x=1.4y，故所求。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643841",
+    "region": "四川",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-232",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "某企业招聘笔试参考人员均来自甲、乙、丙三所高校。笔试结束后，在进入面试的100人中，来自甲高校人员占比从笔试时的50%下降至当前的40%，乙高校人员占比下降了15个百分点，丙高校的有50人。问笔试时来自甲、乙、丙三所高校的人员比例是多少？",
+    "options": [
+      "2：1：1",
+      "2：3：2",
+      "3：1：2",
+      "3：2：1"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 2：1：1",
+    "answer_letters": "A",
+    "explanation": "根据题意，进入面试的100人中，来自甲高校的人员占比为40%，来自丙高校的有50人，占比为，故来自乙高校的人员占比为1-40%-50%=10%。根据“乙高校人员占比下降了15个百分点”，可得笔试参考人员中来自乙高校的人员占比为10%+15%=25%。根据题意，笔试参考人员中来自甲高校的人员占比为50%，则来自丙高校的人员占比为1-50%-25%=25%，故笔试时来自甲、乙、丙三所高校的人员比例为50%：25%：25%=2：1：1。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893532",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-233",
+    "source": "exam4",
+    "origin": "2017年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "某单位组织工会活动，30名员工自愿参加做游戏。游戏规则：按1～30号编号并报数，第一次报数后，单号全部站出来，然后每次余下的人中第一个开始站出来，隔一人站出来一个人。最后站出来的人给大家唱首歌。那么给大家唱歌的员工编号是（  ）",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 16",
+    "answer_letters": "B",
+    "explanation": "第一次报数后，单号全部站出来，剩余号码为2、4、6、8、10······30，均为2的倍数；每次余下的人中第一个开始站出来，隔一人站出来一个人，剩余号码为4、8、12、16、20、24、28，均为4的倍数；再从余下的号码中第一个人开始站出来，隔一个人站出来一个人，剩余号码为8、16、24，均为8的倍数；重复上一次的步骤，剩余16号，为16的倍数。所以最后站出来给大家唱歌的员工编号是16。（结论：第n次报数后，剩下人的编号为的倍数）\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2261547",
+    "region": "选调",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-234",
+    "source": "exam4",
+    "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "2024年3-6月间，海南离岛免税购物平均每人次购物件数最多的月份是：",
+    "options": [
+      "3月",
+      "4月",
+      "5月",
+      "6月"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 3月",
+    "answer_letters": "A",
+    "explanation": "根据题干“2024年3-6月间······平均每人次购物件数最多的月份是”，结合材料给出2024年3-6月的相关数据，可判定本题为现期平均数问题。定位统计表可知2024年3-6月各月海南离岛免税购物实际人次数和免税购物件数。根据公式：平均每人次购物件数，则2024年3-6月各月海南离岛免税购物平均每人次购物件数分别为：3月，件/人次；4月，件/人次；5月，件/人次；6月，件/人次，比较可得，平均每人次购物件数最多的月份是3月。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11226617",
+    "region": "上海",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-235",
+    "source": "exam4",
+    "origin": "2022年天津市公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "一个袋子里红球、白球、蓝球的数量比例为3：8：4，再向袋子中放入14个红球和若干个蓝球后，红球、白球、蓝球的数量比例变为5：4：3。如果此时从袋子里取出10个红球、6个白球和2个蓝球后，袋子里剩余红球、白球、蓝球的数量比例为：",
+    "options": [
+      "1：2：1",
+      "2：3：1",
+      "1：1：2",
+      "1：1：1"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 1：1：1",
+    "answer_letters": "D",
+    "explanation": "设袋子里最初红球、白球、蓝球的数量分别为3x、8x、4x个，放入14个红球和若干个蓝球后，白球数量未变，根据，解得x=2，白球数量=8x=16个，此时，则蓝球数量=12个。最后从袋子里取出10个红球、6个白球和2个蓝球，此时袋子里剩余红球3x+14-10=3×2+4=10个，剩余白球16-6=10个，剩余蓝球12-2=10个，即袋子里剩余红球、白球、蓝球的数量比例=10：10：10=1：1：1。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5102593",
+    "region": "天津",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-236",
+    "source": "exam4",
+    "origin": "2021年宁夏公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "某省在新冠疫情期间派出包括传染科医生、重症科医生和护士在内的三批援鄂医疗队。三批医疗队中三者人数之比分别为4：2：4、5：2：3和4：3：3。已知第二批医疗队中医生比护士多40人，且传染科医生数逐批增加并成等差数列，三批共派出护士113人，则三批医疗队共有多少人？",
+    "options": [
+      "339",
+      "350",
+      "360",
+      "390"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 350",
+    "answer_letters": "B",
+    "explanation": "根据第二批医疗队中三者人数之比为5：2：3且医生比护士多40人，可得第二批医疗队传染科医生、重症科医生和护士人数分别为人、人、人。根据“传染科医生数逐批增加并成等差数列”，设第一批传染科医生比第二批少人，则第一批和第三批传染科医生分别为（）人、（）人，传染科医生共有人。则根据三批次人数的比例关系可得： \n\n根据“三批共派出护士113人”列方程：，解得：。则重症科医生共有人。故三批医疗队共有人。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3522679",
+    "region": "宁夏",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-237",
+    "source": "exam4",
+    "origin": "2017年422联考《行测》题（四川卷）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "甲乙两队举行智力抢答比赛，两队平均得分为92分，其中甲队平均得分为88分，乙队平均得分为94分，则甲乙两队人数之和可能是:",
+    "options": [
+      "20",
+      "21",
+      "23",
+      "25"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 21",
+    "answer_letters": "B",
+    "explanation": "方法一：设甲队有x人，乙队有y人，根据题意可列方程：92（x+y）=88x+94y，化简可得：2x=y。则甲乙两队人数之和=x+y=x+2x=3x，总人数为3的倍数，只有B项符合。\n方法二：由题干中“平均分”可知，本题为平均数问题。根据线段法距离与量成反比，甲队和乙队平均得分的距离之比，由于平均得分的距离与人数成反比，则甲队和乙队的人数之比为1:2，总人数为3的倍数，观察选项，只有B选项符合。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2051234",
+    "region": "四川",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-238",
+    "source": "exam4",
+    "origin": "2023年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M20",
+    "kp_name": "比例与增长率",
+    "stem": "甲以技术入股加入某互联网初创企业，占企业总股份的10%。随后企业先后两次引入外来投资，其中第二次投资的金额是第一次的10倍。在两次投资完成之后，甲持有的股份占企业总股份的比例先后下降到8%和5%。那么第一次投资前公司的估算价值是第二次投资前的百分之几?",
+    "options": [
+      "24%",
+      "28%",
+      "32%",
+      "36%"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 24%",
+    "answer_letters": "A",
+    "explanation": "赋值该互联网企业初始总股份为100股，其中甲持有100×10%=10股。因为两次投资完成之后，甲持有的股份占企业总股份的比例先后下降到8%和5%，所以第一次投资后企业总股数为股、第二次投资后企业总股数为股。设第一次投资前每股估算价值为x元、第二次投资前每股估算价值为y元，可列式：10×(125-100)∙x=(200-125)∙y，整理得：，则第一次投资前公司的估算价值是第二次投资前的。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5430298",
+    "region": "浙江",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-239",
     "source": "exam4",
     "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5214,7 +7943,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-158",
+    "id": "exam4-240",
     "source": "exam4",
     "origin": "2016年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
@@ -5247,7 +7976,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-159",
+    "id": "exam4-241",
     "source": "exam4",
     "origin": "2019年重庆市法检系统招录考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5280,7 +8009,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-160",
+    "id": "exam4-242",
     "source": "exam4",
     "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -5313,7 +8042,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-161",
+    "id": "exam4-243",
     "source": "exam4",
     "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5346,7 +8075,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-162",
+    "id": "exam4-244",
     "source": "exam4",
     "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -5379,7 +8108,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-163",
+    "id": "exam4-245",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5412,7 +8141,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-164",
+    "id": "exam4-246",
     "source": "exam4",
     "origin": "2023年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -5445,7 +8174,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-165",
+    "id": "exam4-247",
     "source": "exam4",
     "origin": "2017年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
@@ -5478,7 +8207,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-166",
+    "id": "exam4-248",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5511,7 +8240,172 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-167",
+    "id": "exam4-249",
+    "source": "exam4",
+    "origin": "2021年新疆公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M21",
+    "kp_name": "日期与年龄",
+    "stem": "王和张现在是同小区的邻居，3年之后，王比张年龄的3倍少2岁，再过5年王比张年龄的两倍多五岁，再在此基础上过10年王的年龄是多少岁？",
+    "options": [
+      "31",
+      "34",
+      "39",
+      "49"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 49",
+    "answer_letters": "D",
+    "explanation": "方法一：年龄问题，考虑代入排除法。结合选项设置，A和B、B和C、C和D分别差3、5、10，猜测答案可能是D选项，代入D选项验证。王再过10年为49岁，则10年前为39岁，“比张年龄的两倍多五岁”，则张的年龄为（39-5）÷2=17岁，往前推5年，即题目开头的“3年后”王39-5=34岁，张17-5=12岁，34=3×12-2，满足条件“王比张年龄的3倍少2岁”，因此D选项满足所有条件。\n故正确答案为D。\n方法二：设3年之后，张的年龄为x岁，则王的年龄为（3x-2）岁；再过5年，张的年龄为（x+5）岁，王的年龄为（3x-2+5）岁。根据题意，3x-2+5=2（x+5）+5，解得x=12，即再过5年王的年龄为3x-2+5=39岁，再在此基础上过10年王的年龄为39+10=49岁。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4629982",
+    "region": "新疆",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-250",
+    "source": "exam4",
+    "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M21",
+    "kp_name": "日期与年龄",
+    "stem": "小区保安老张的值班时间是每星期一、二、四、六。某年4月1日老张休息，5月老张总共值班17次。则当年老张最后一次值班是在：",
+    "options": [
+      "星期一",
+      "星期二",
+      "星期四",
+      "星期六"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 星期四",
+    "answer_letters": "C",
+    "explanation": "根据题意可知：老张每周值班4天即4次。5月共31天，其中5月1-28日共28天为4整周，老张需值班4×4=16次，则剩余3天（5月29-31日）中老张需要值班1次，由题意可知，这3天为星期三、星期四、星期五或星期五、星期六、星期日。分情况讨论：\n①若5月31日为星期五，则5月1日为星期三，所以4月1日为星期一，老张需要值班，与题干要求不符，排除；\n②若5月31日为星期日，则5月1日为星期五，所以4月1日为星期三，老张休息，符合题干要求。由于6月1日至12月31日共：30+31+31+30+31+30+31=214天，则（个周期）······4（天），相当于5月31日星期日再过4天即为12月31日的星期四，这天恰好需要老张值班，因此当年老张最后一次值班是在星期四。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10297095",
+    "region": "天津",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-251",
+    "source": "exam4",
+    "origin": "2022年四川省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M21",
+    "kp_name": "日期与年龄",
+    "stem": "小王打算从6月某日开始每天进行在线学习，每3天学习一次语文，每4天学习一次数学，每5天学习一次外语。已知小王8月13日学习语文，8月14日学习数学，8月15日学习外语。问他是从6月哪一天开始第一次学习的？",
+    "options": [
+      "6月12日",
+      "6月13日",
+      "6月14日",
+      "6月15日"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 6月14日",
+    "answer_letters": "C",
+    "explanation": "“每3天学习一次语文，每4天学习一次数学，每5天学习一次外语”，说明小王同时学习三科的循环周期为3、4、5的最小公倍数，即60天。小王8月13日学习语文，8月14日学习数学，8月15日学习外语，可得出8月10日小王刚好三科都学习了。8月10日再往前推一个循环周期（60天）也是三科都学习的一天。\n从8月10日往前推，8月已有9天，7月已有31天，还需往前推60-9-31=20天，可列式30-20+1=11，即6月11日应该三科都学习。\n但没有对应选项，则按该时间往后推即可。按照“每3天学习一次语文，每4天学习一次数学，每5天学习一次外语”可以推出，小王6月14日学习语文，6月15日学习数学，6月16日学习外语，所以第一次学习是6月14日。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4817754",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-252",
+    "source": "exam4",
+    "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M21",
+    "kp_name": "日期与年龄",
+    "stem": "足球小组赛时，5个足球队A、B、C、D、E分到同一个小组，进行单循环赛（每两队赛一场，胜、平、负分别积3、1、0分），结果A、B、C、D队总分分别是1、4、7、8，那么E队最多可能得多少分？",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 7",
+    "answer_letters": "C",
+    "explanation": "分析A、B、C、D四队得分：\nA队：得1分，只能为赢0场、平1场、输3场；\nB队：得4分，可能为赢1场、平1场、输2场，或赢0场、平4场、输0场；\nC队：得7分，只能为赢2场、平1场、输1场；\nD队：得8分，只能为赢2场、平2场、输0场。\nA、C、D三队输赢场次已确定，共赢4场、平4场、输4场。因各队的胜场数总和应等于负场数总和，且平局场次数为偶数，要想E队得分赢尽可能高，则确定B队为赢1场、平1场、输2场。A、B、C、D四队共赢了场、输了场，平了场。则E队赢的场次数比输的场次数大1，且平的场次数为奇数。已知E队共比了4场比赛，则E队可能为赢2场、平1场、输1场，或赢1场、平3场、输0场，得分分别为分，或分，则E队得分最多为7分。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2456361",
+    "region": "浙江",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-253",
+    "source": "exam4",
+    "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M21",
+    "kp_name": "日期与年龄",
+    "stem": "某部门规定，员工每工作4天休息1天。已知员工甲、乙、丙、丁分别在9月1日、2日、3日、4日休息，那么9月份4人同时在岗工作多少天？",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 6",
+    "answer_letters": "D",
+    "explanation": "员工每工作4天休息1天，可知员工每个工作周期（工作+休息）为5天，即每5天中休息1天。\n方法一：根据“甲、乙、丙、丁分别在9月1日、2日、3日、4日休息”，可知甲的休息日期除以5余1，乙的休息日期除以5余2，丙的休息日期除以5余3，丁的休息日期除以5余4。综合可知4人同时在岗工作的日期除以5的余数不能是1、2、3、4，日期必须为5的倍数，在9月（共30天）中，满足的日期有5日、10日、15日、20日、25日、30日，共6天。\n方法二：如下表所示（在岗以“√”表示，休息以“×”表示）：\n\n由上表可知，9月1-5日刚好为一个周期，一个周期内4人同时在岗日期为1天，9月共30天，即共有个周期，则9月份4人同时在岗工作6×1=6天。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643926",
+    "region": "浙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-254",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5544,7 +8438,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-168",
+    "id": "exam4-255",
     "source": "exam4",
     "origin": "2024年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5577,7 +8471,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-169",
+    "id": "exam4-256",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5610,7 +8504,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-170",
+    "id": "exam4-257",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5643,7 +8537,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-171",
+    "id": "exam4-258",
     "source": "exam4",
     "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -5676,7 +8570,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-172",
+    "id": "exam4-259",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -5709,7 +8603,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-173",
+    "id": "exam4-260",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
@@ -5742,7 +8636,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-174",
+    "id": "exam4-261",
     "source": "exam4",
     "origin": "2020年北京市公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -5775,7 +8669,106 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-175",
+    "id": "exam4-262",
+    "source": "exam4",
+    "origin": "2020年深圳市考公务员录用考试《思维能力测验》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M22",
+    "kp_name": "排列组合",
+    "stem": "某对新婚夫妻买了一套“月月骄”系列毛巾礼盒，内装12条，分别编号为1-12的毛巾。夫妻二人从礼盒中各选一条毛巾自用，其毛巾所选数字大小至少相差3的情形共有（    ）种。",
+    "options": [
+      "56",
+      "72",
+      "90",
+      "111"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 90",
+    "answer_letters": "C",
+    "explanation": "方法一：由题意可知，若1-12内所选数字大小相差，则被减数只能取4-12，可从大到小依次枚举，具体情况如下所示：\n\n由于丈夫与妻子任意选择毛巾数字，故内部存在顺序，因此所选毛巾数字大小至少相差3的总情况数为：种。\n方法二：由题意可知，1-12数字内相差的情况数较多，因此可考虑反面情况：满足条件情况数总情况数数字相差小于3的情况数，由于丈夫与妻子随机选择毛巾数字，故考虑内部顺序，则夫妻任意选择两数差值的总情况数为，数字差值小于3的情况共两种：\n①数字差值为2时：有（12，10）、（11，9）、(10，8)、（9，7）、（8，6）、（7，5）、（6，4）、（5，3）、（4，2）、（3，1）共10种情况； \n②数字差值为1时：1-12内相邻两个数字作差，差值为1，共有11种情况。\n则所选毛巾数字大小至少相差3的总情况数种。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2730447",
+    "region": "深圳市考",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-263",
+    "source": "exam4",
+    "origin": "2023年云南公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M22",
+    "kp_name": "排列组合",
+    "stem": "为了保护生态环境，某单位需要购买一批污水处理设备，总的预算不超过120万元。现有甲、乙两种类型设备可供选择，如果购买2台甲型设备和3台乙型设备，将超出预算10万元；若购买3台甲型设备和2台乙型设备，将结余10万元。若该单位最终购买5台污水处理设备，问共有几种购买方案？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 3",
+    "answer_letters": "C",
+    "explanation": "设甲型设备单价为x万元，乙型设备单价为y万元。\n根据题意可得方程：2x+3y=120+10①，3x+2y=120-10②；联立①②解得x=14，y=34。\n最终购买5台设备，总费用不超过总预算120万元，\n第一种购买方案：5台甲设备，14×5=70<120，符合题意；\n第二种购买方案：4台甲设备，1台乙设备，14×4+34=90<120，符合题意；\n第三种购买方案：3台甲设备，2台乙设备，14×3+34×2=110<120，符合题意；\n第四种购买方案：2台甲设备，3台乙设备，14×2+34×3=130>120，不符合题意；\n第五种购买方案：1台甲设备，4台乙设备，14+34×4=150>120，不符合题意；\n第六种购买方案：5台乙设备，34×5=170>120，不符合题意。\n因此，共有3种购买方案。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509482",
+    "region": "云南",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-264",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M22",
+    "kp_name": "排列组合",
+    "stem": "公司有六个编号依次为1—6的研发团队，现安排这6个团队参与甲、乙两个科研课题，要求每个团队参与一个课题。每个课题最少安排2个团队，每个课题安排一个团队负责，且负责团队不能是该课题所有参与团队中编号最小的团队。问有多少种不同的安排方式？",
+    "options": [
+      "300",
+      "340",
+      "150",
+      "170"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 170",
+    "answer_letters": "D",
+    "explanation": "因每个课题最少安排2个团队，可分成三大类情况：\n第一大类：甲课题由2个团队参与，有种情况，其中编号较大的团队负责该课题，有1种情况；乙课题由剩余的4个团队参与，负责团队可为编号较大的3个团队之一，有种情况。故共有15×1×3=45种安排方式。\n第二大类：乙课题由2个团队参与，有种情况，其中编号较大的团队负责该课题，有1种情况；甲课题由剩余的4个团队参与，负责团队可为编号较大的3个团队之一，有种情况。故共有15×1×3=45种安排方式。\n第三大类：甲课题由3个团队参与，有种情况，负责团队可为编号较大的2个团队之一，有种情况；乙课题由剩余的3个团队参与，负责团队为编号较大的2个团队之一，有种情况。故共有20×2×2=80种安排方式。\n分类用加法，满足条件的共有45+45+80=170种不同的安排方式。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893787",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-265",
     "source": "exam4",
     "origin": "2020年浙江公务员考试《行测》（A类）试题（网友回忆版）",
     "type": "single",
@@ -5808,7 +8801,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-176",
+    "id": "exam4-266",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -5841,7 +8834,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-177",
+    "id": "exam4-267",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -5857,10 +8850,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-177-optA.webp",
-      "assets/exam4/exam4-177-optB.webp",
-      "assets/exam4/exam4-177-optC.webp",
-      "assets/exam4/exam4-177-optD.webp"
+      "assets/exam4/exam4-267-optA.webp",
+      "assets/exam4/exam4-267-optB.webp",
+      "assets/exam4/exam4-267-optC.webp",
+      "assets/exam4/exam4-267-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -5879,7 +8872,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-178",
+    "id": "exam4-268",
     "source": "exam4",
     "origin": "2022年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5912,7 +8905,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-179",
+    "id": "exam4-269",
     "source": "exam4",
     "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5945,7 +8938,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-180",
+    "id": "exam4-270",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -5978,7 +8971,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-181",
+    "id": "exam4-271",
     "source": "exam4",
     "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -6011,7 +9004,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-182",
+    "id": "exam4-272",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -6044,7 +9037,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-183",
+    "id": "exam4-273",
     "source": "exam4",
     "origin": "2021年新疆公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -6060,10 +9053,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-183-optA.webp",
-      "assets/exam4/exam4-183-optB.webp",
-      "assets/exam4/exam4-183-optC.webp",
-      "assets/exam4/exam4-183-optD.webp"
+      "assets/exam4/exam4-273-optA.webp",
+      "assets/exam4/exam4-273-optB.webp",
+      "assets/exam4/exam4-273-optC.webp",
+      "assets/exam4/exam4-273-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -6082,7 +9075,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-184",
+    "id": "exam4-274",
     "source": "exam4",
     "origin": "2018年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -6098,10 +9091,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-184-optA.webp",
-      "assets/exam4/exam4-184-optB.webp",
-      "assets/exam4/exam4-184-optC.webp",
-      "assets/exam4/exam4-184-optD.webp"
+      "assets/exam4/exam4-274-optA.webp",
+      "assets/exam4/exam4-274-optB.webp",
+      "assets/exam4/exam4-274-optC.webp",
+      "assets/exam4/exam4-274-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -6120,7 +9113,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-185",
+    "id": "exam4-275",
     "source": "exam4",
     "origin": "2022年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -6136,10 +9129,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-185-optA.webp",
-      "assets/exam4/exam4-185-optB.webp",
-      "assets/exam4/exam4-185-optC.webp",
-      "assets/exam4/exam4-185-optD.webp"
+      "assets/exam4/exam4-275-optA.webp",
+      "assets/exam4/exam4-275-optB.webp",
+      "assets/exam4/exam4-275-optC.webp",
+      "assets/exam4/exam4-275-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -6158,7 +9151,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-186",
+    "id": "exam4-276",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -6191,7 +9184,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-187",
+    "id": "exam4-277",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -6207,10 +9200,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-187-optA.webp",
-      "assets/exam4/exam4-187-optB.webp",
-      "assets/exam4/exam4-187-optC.webp",
-      "assets/exam4/exam4-187-optD.webp"
+      "assets/exam4/exam4-277-optA.webp",
+      "assets/exam4/exam4-277-optB.webp",
+      "assets/exam4/exam4-277-optC.webp",
+      "assets/exam4/exam4-277-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -6229,7 +9222,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-188",
+    "id": "exam4-278",
     "source": "exam4",
     "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -6262,7 +9255,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-189",
+    "id": "exam4-279",
     "source": "exam4",
     "origin": "2022年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -6278,10 +9271,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-189-optA.webp",
-      "assets/exam4/exam4-189-optB.webp",
-      "assets/exam4/exam4-189-optC.webp",
-      "assets/exam4/exam4-189-optD.webp"
+      "assets/exam4/exam4-279-optA.webp",
+      "assets/exam4/exam4-279-optB.webp",
+      "assets/exam4/exam4-279-optC.webp",
+      "assets/exam4/exam4-279-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -6300,7 +9293,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-190",
+    "id": "exam4-280",
     "source": "exam4",
     "origin": "2026年河北省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -6333,7 +9326,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-191",
+    "id": "exam4-281",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -6366,7 +9359,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-192",
+    "id": "exam4-282",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -6382,10 +9375,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-192-optA.webp",
-      "assets/exam4/exam4-192-optB.webp",
-      "assets/exam4/exam4-192-optC.webp",
-      "assets/exam4/exam4-192-optD.webp"
+      "assets/exam4/exam4-282-optA.webp",
+      "assets/exam4/exam4-282-optB.webp",
+      "assets/exam4/exam4-282-optC.webp",
+      "assets/exam4/exam4-282-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -6404,7 +9397,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-193",
+    "id": "exam4-283",
     "source": "exam4",
     "origin": "2022年青海省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -6437,7 +9430,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-194",
+    "id": "exam4-284",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -6470,7 +9463,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-195",
+    "id": "exam4-285",
     "source": "exam4",
     "origin": "2019年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -6503,7 +9496,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-196",
+    "id": "exam4-286",
     "source": "exam4",
     "origin": "2020年天津市公务员考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -6536,13 +9529,388 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-197",
+    "id": "exam4-287",
+    "source": "exam4",
+    "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "棒球队招募两个位置的队员，分别为击球手和投球手，共有10人报名，其中5人只报名击球手，3人只报名投手，另外两人既报名击球手又报名投手。若球队在报名人员中随机抽取2人，则此2人报名相同位置的概率为（    ）。",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-287-optA.webp",
+      "assets/exam4/exam4-287-optB.webp",
+      "assets/exam4/exam4-287-optC.webp",
+      "assets/exam4/exam4-287-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "C",
+    "answer_letters": "C",
+    "explanation": "方法一：在报名人员中随机抽取2人，总的情况数有种。2人报名相同位置有两种情况：\n①2人都报名击球手，情况数为种；\n②2人都报名投球手，情况数为种，但其中抽取的2人均是既报名击球手又报名投球手的情况重复出现1次，故满足条件的情况数为21+10-1=30种。\n根据公式：概率，则所求概率为。\n方法二：在报名人员中随机抽取2人，总的情况数有种。要求抽取的2人报名相同位置，则反面情况为抽取的2人报名不同位置，只能为其中一人只报名击球手，另一人只报名投球手，情况数为种。根据公式：概率，则所求概率=1-反面情况概率。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12882023",
+    "region": "内蒙古",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-288",
+    "source": "exam4",
+    "origin": "2025年安徽省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "21分制的羽毛球比赛，每赢一球得1分，下一球由上一球得分方发球，20：20平局以后，先多得2分的一方获胜，若甲发球时甲得分的概率为0.6、乙发球时乙得分的概率为0.7，各球的结果相互独立，乙将比分追成20：20平后，甲最终以23：21的比分获胜的概率在以下哪个范围？",
+    "options": [
+      "0.05-0.1",
+      "0.1-0.15",
+      "0.15-0.2",
+      "0.2-0.25"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 0.05-0.1",
+    "answer_letters": "A",
+    "explanation": "根据题意可知，甲发球时甲得分的概率为0.6，则甲发球时乙得分的概率为1-0.6=0.4；乙发球时乙得分的概率为0.7，则乙发球时甲得分的概率为1-0.7=0.3。根据题意，乙将比分追成20：20平后，甲最终以23：21的比分获胜，则后续还要进行4次发球，乙将比分追平，第1次乙发球，乙仅有一次得分在第1次或第2次，甲第3次和第4次一定得分，分情况讨论如下：\n\n则乙将比分追成20：20平后，甲最终以23：21的比分获胜的概率为0.0756+0.0216=0.0972，在A项0.05-0.1的范围内。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13504498",
+    "region": "安徽",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-289",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "单位将10个培训名额分配给4个分公司，要求在每个分公司至少分配1个名额的所有分配方案中，随机选择1个方案实施，问4个分公司中有3个分配名额数量相同的概率为多少？",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-289-optA.webp",
+      "assets/exam4/exam4-289-optB.webp",
+      "assets/exam4/exam4-289-optC.webp",
+      "assets/exam4/exam4-289-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "D",
+    "answer_letters": "D",
+    "explanation": "根据题意可知，将10个相同的培训名额分配给4个不同的分公司，每个分公司至少分配1个名额，可使用插板法解题，共有种分配方案。\n方法一：4个分公司中有3个分公司分配到的名额数量相同，设3个分公司分配到的名额数量均为a个，另外一个分公司分配到的名额数量为b个，则3a+b=10，且，符合要求的情况有3大类（a=1，b=7；a=2，b=4；a=3，b=1），那么符合条件的情况数有种，则题干所求概率为。\n方法二：根据公式：概率，则题目所求概率为，即选项的分母部分为84的因子，结合选项，只有D项符合。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445723",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-290",
+    "source": "exam4",
+    "origin": "2018年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "一张纸上画了5排共30个格子，每排格子数相同。小王将1个红色和1个绿色棋子随机放入任意一个格子（2个棋子不在同一格子），则2个棋子在同一排的概率",
+    "options": [
+      "不高于",
+      "高于 但低于",
+      "正好为",
+      "高于"
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-290-optA.webp",
+      "assets/exam4/exam4-290-optB.webp",
+      "assets/exam4/exam4-290-optC.webp",
+      "assets/exam4/exam4-290-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B 高于 但低于",
+    "answer_letters": "B",
+    "explanation": "方法一：从30个格子中随机选两个格子放入红色和绿色棋子，总的情况数为。要让它们恰好放在同一排，应先从5排中选一排，再从这一排中有顺序地选2个格子，符合条件的情况数为。则满足情况的概率为，在到之间。\n方法二：要2个棋子在同一排，可以看做要选两个格子在同一排。而第一个选择的格子，任意选取都可以，所以概率为1。第二个选择的格子，需要跟第一个格子在同一排，一排有个格子，被第一个选择占去1个，还剩5个选择，而全部选择可能性还有种，所以第二个格子满足条件的概率为。故两个棋子在同一排的概率，在到之间。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2307701",
+    "region": "辽宁",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-291",
+    "source": "exam4",
+    "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "从1，2，3，4，5，6，7，8，9，10十个数中随机选择两个数，它们的最大公约数为1的概率是多少？",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-291-optA.webp",
+      "assets/exam4/exam4-291-optB.webp",
+      "assets/exam4/exam4-291-optC.webp",
+      "assets/exam4/exam4-291-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B",
+    "answer_letters": "B",
+    "explanation": "根据题意，总情况为从十个数中随机选择两个数，共有种情况。满足条件的情况为两个数的最大公约数为1，即两个数互质，正面考虑情况数较多，故从反面思考。反面情况为两个数存在大于1的公约数，分情况讨论如下：\n（1）2个数均为2的倍数，即从2、4、6、8、10中任选2个数，有种情况；\n（2）2个数均为3的倍数，即从3、6、9中任选2个数，有种情况；\n（3）2个数均为5的倍数，即从5、10中任选2个数，有1种情况。\n分类用加法，反面情况共有10+3+1=14种情况。故题干所求概率=1-反面情况概率。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643939",
+    "region": "浙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-292",
+    "source": "exam4",
+    "origin": "2021年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "研究人员在A、B、C、D、E五块试验田中种植甲、乙、丙、丁、戊五种作物，每块试验田只种一种作物，每年都在所有的安排中随机挑选一种进行种植。问在连续的3年中，A试验田至少2年种植同一种作物的概率为：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-292-optA.webp",
+      "assets/exam4/exam4-292-optB.webp",
+      "assets/exam4/exam4-292-optC.webp",
+      "assets/exam4/exam4-292-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "C",
+    "answer_letters": "C",
+    "explanation": "方法一：给情况求概率，考虑公式：概率。总情况为连续的3年中五块试验田随机种植五种作物，有种情况。满足情况为A试验田至少2年种植同一种作物，情况数相对较多，正难则反，考虑反面情况：A试验田连续3年种植的作物各不相同，有种情况。则题目所求概率。\n方法二：正面情况较复杂，讨论反面情况，即A试验田连续3年种植的作物各不相同的概率。A试验田第一年可以种植任意一种作物，概率为1；第二年可以种植剩余四种作物中的任意一种作物，概率为；第三年可以种植剩余三种作物中的任意一种作物，概率为。则题目所求概率。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2776072",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-293",
+    "source": "exam4",
+    "origin": "2021年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "现派出两个工作组对甲、乙、丙、丁和戊五个县的乡村振兴工作成果进行验收，要求每个工作组至少验收2个县，且每个县由1个工作组验收。问如按要求随机分配任务，则甲、乙两个县的乡村振兴工作成果由同一个工作组验收的概率为：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-293-optA.webp",
+      "assets/exam4/exam4-293-optB.webp",
+      "assets/exam4/exam4-293-optC.webp",
+      "assets/exam4/exam4-293-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B",
+    "answer_letters": "B",
+    "explanation": "根据题意，每个工作组至少验收2个县，则令一个工作组验收2个县，一个工作组验收3个县。则总情况数为：先从2个工作组中选1个组验收2个县，再从5个县里选2个验收，共有种情况。\n满足甲、乙两个县由同一个工作组验收的情况分类讨论如下：\n①验收了2个县的工作组，恰好验收甲、乙两县。由于验收2个县的工作组有2种情况，故同时验收甲、乙两县的有2种情况。\n②验收了3个县的工作组，验收甲、乙两县。由于验收3个县的工作组有两种情况，还需从剩余3个县中选1个使得该工作组共验收3县，有种情况。\n则所求概率。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4658545",
+    "region": "四川",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-294",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "小王计划在7天假期自学甲、乙两门在线课程，每门课程需要连学2整天。如在所有可能的安排中随机选择1种，不用学习的3天均不相邻的概率为：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-294-optA.webp",
+      "assets/exam4/exam4-294-optB.webp",
+      "assets/exam4/exam4-294-optC.webp",
+      "assets/exam4/exam4-294-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "D",
+    "answer_letters": "D",
+    "explanation": "根据公式：概率，分析如下：\n甲、乙两门课程均需要占用相邻的2天，可用捆绑法，先将每门课程所占用的2天分别捆绑，再将这2个捆绑体和其它3天进行排序。因每“天”均相同，不用排序，而两门课程不同，需要排序，则总情况数种情况；\n根据题意，不用学习的3天均不相邻，可用插空法，优先安排学习两门课程的时间，因两门课程不同，对两门课程进行排序有种情况，再将剩余3天插入两门课程安排好之后形成的3个空隙，因每“天”均相同不用再排序，有种情况，故满足要求的情况数=2×1=2种情况。\n综上，所求概率。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283935",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-295",
+    "source": "exam4",
+    "origin": "2018年重庆市公务员录用考试《行测》题（下半年）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "若某单位从5位优秀毕业生甲、乙、丙、丁、戊中录用三人，这五人被录用的机会均等，则甲乙中至少一人被录用的概率为：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-295-optA.webp",
+      "assets/exam4/exam4-295-optB.webp",
+      "assets/exam4/exam4-295-optC.webp",
+      "assets/exam4/exam4-295-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "D",
+    "answer_letters": "D",
+    "explanation": "方法一：从5位优秀毕业生中录用3人，总情况数为种。\n满足的条件为“甲乙中至少一人被录用”，分类讨论：\n①甲被录用，乙未被录用，在丙丁戊中选2人录用，情况数为种；\n②乙被录用，甲未被录用，在丙丁戊中选2人录用，情况数为种；\n③甲乙都被录用，在丙丁戊中选1人录用，情况数为种。\n因此满足条件的情况数种。\n所以本题概率。\n方法二：从5位优秀毕业生中录用3人，总情况数为种。\n“甲乙中至少一人被录用”的反面情况为“甲乙中没有人被录用”，即丙丁戊三人被录用，情况只有1种，所以本题概率。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2402028",
+    "region": "重庆",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-296",
+    "source": "exam4",
+    "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "数量关系",
+    "kp": "KP-M23",
+    "kp_name": "概率与统计",
+    "stem": "某次圆桌会议共设8个座位，有4个部门参加，每个部门2人，排座位时，要求同一部门的两人相邻，若小李和小王代表不同部门参加会议，则他们座位相邻的概率是：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-296-optA.webp",
+      "assets/exam4/exam4-296-optB.webp",
+      "assets/exam4/exam4-296-optC.webp",
+      "assets/exam4/exam4-296-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "D",
+    "answer_letters": "D",
+    "explanation": "首先计算总的情况数，先捆绑：当同一部门两人相邻时，其内部顺序有种情况，共4个部门，则共有种情况；再排列：当4个部门的人员坐在圆桌时，根据圆桌排列公式可得，有种情况，则总的情况数为。\n然后计算满足条件的情况数，先捆绑：当小李和小王座位相邻时，则二人的内部顺序有种情况，与其同一部门的人自动坐在二人身边，无需考虑，4个人变成一个大组。另外两个部门的人各自捆绑，内部顺序均有种情况，则共种情况；再排列：此时相当于3组人员进行圆桌排列，有种情况，则总情况数为。\n因此所求概率。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2742003",
+    "region": "江苏",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-297",
     "source": "exam4",
     "origin": "2016年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "资源为国家所有，资源开发不应成为暴利行业，可以大幅提高修复基金、生态补偿基金额度，作为      ，让有能力、有资质、负责任的企业成为开发主体，使其成为未来矿产开发的方向。与此同时，建立矿山生态终身追责机制，严厉打击私挖滥采，让      者得不偿失，这样才能保障矿山资源的有序开发。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "门槛 杀鸡取卵",
@@ -6569,13 +9937,13 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-198",
+    "id": "exam4-298",
     "source": "exam4",
     "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "人工智能的发展使基于大数据的学习过程评价得以实现。智能化学习评价能够生成个性化的评价目标，保证评价过程的持续性、评价效果的精确性和评价内容的整体性。但智能学习评价存在评价主体较为单一、教师职能逐渐弱化、素质测评难以开展、学生隐私面临威胁、评价系统开发建设成本高昂等问题。因此                    ，开发具有正确价值导向的评价模型、建立学生隐私保护制度、加强顶层决策力度，是智能学习评价的有效实现途径。\n填入画横线部分最恰当的一项是：",
     "options": [
       "应让智能学习评价与人工评价形成互补",
@@ -6602,13 +9970,13 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-199",
+    "id": "exam4-299",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（内蒙古卷）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "科学已经成为当下社会的主流命题，无论从事什么工作都无法忽视它、绕过它。因此从某种程度来说，科学与艺术，或者说理性与感性的边界正在        。艺术展上艺术家们摆弄起了宇宙爆炸、量子世界，而不少科学家也乐于把科学仪器下观察到的景象捕捉下来，展示到人们面前，其精美程度丝毫不亚于艺术家的加工描摹。\n填入划横线部分最恰当的一项是：",
     "options": [
       "消遁",
@@ -6635,13 +10003,13 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-200",
+    "id": "exam4-300",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "发展新质生产力不能简单理解为        传统产业，它与发展传统产业并不矛盾。一方面，传统产业平稳发展在稳就业、稳增长等方面具有不可替代的作用；另一方面，传统产业不仅对战略性新兴产业和未来产业发展有          的支撑作用，而且可以转化为新兴产业，通过科技赋能，成为新质生产力的重要        。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "取代 持续性 依托",
@@ -6668,13 +10036,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-201",
+    "id": "exam4-301",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "作风建设无小事，廉洁自律的考验往往藏在“生活圈”“社交圈”的细微处。年轻干部必须以“            ”的清醒系紧“风纪扣”，在公私界限上            ，在校准坐标中涵养浩然之气。一些年轻干部的案例警示我们，许多违纪违法行为的        ，正是对“微特权”“小官僚”习以为常的麻木。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "常备不懈 一丝不苟 征兆",
@@ -6701,13 +10069,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-202",
+    "id": "exam4-302",
     "source": "exam4",
     "origin": "2016年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "改进作风涉及习俗、文化、制度、利益等方方面面，本身就是一场攻坚战。无论是克服            的形式主义、官僚主义，还是打破思维定势、疗治沉疴顽疾，都需要有坚韧不拔的毅力。只有这样，才能            ，积小胜为大胜，取得让广大干部群众满意的成效。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "固步自封 渐入佳境",
@@ -6734,13 +10102,13 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-203",
+    "id": "exam4-303",
     "source": "exam4",
     "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "在科技前沿创新中，传感器是“          ”。纵观科技发展史，历次世界科学中心的形成都          核心传感器技术突破以及以此为基础的重要科学仪器的诞生。有统计表明，在诺贝尔奖的获奖名单中，72%的物理学奖、81%的化学奖、95%的生理学或医学奖都是借助于尖端传感器与仪器完成的，且已有38项、60余人次由于发明了新原理的科学仪器而直接获奖。而科学仪器对事物进行检测表征，获得科学数据的关键就是高端传感器：比如X射线衍射仪、X射线断层扫描仪、超分辨率荧光显微镜、电子显微镜等仪器中的光电探测器，电子探测器、温度传感器，质谱仪、扫描隧道显微镜中的位移传感器等。而现代科学仪器中，高端传感器是          的，直接代表了分析、检测和表征的水平。\n依次填入画横部分最贴切的一项是：",
     "options": [
       "领航员 起源于 基础性",
@@ -6767,13 +10135,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-204",
+    "id": "exam4-304",
     "source": "exam4",
     "origin": "2022年天津市公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "从世界百年未有之大变局看，稳住农业基本盘、守好“三农”基础是应变局、开新局的“          ”。对我们这样一个拥有14亿人口的大国来说，“三农”向好，全局主动。当前，国际环境日趋复杂，不稳定性不确定性日益增加，新冠肺炎疫情影响广泛深远，经济全球化遭遇        ，世界进入动荡变革期。对此，我们要有清醒认识，做好打          的准备。\n依次填入划横线部分最恰当的一项是：",
     "options": [
       "总开关 障碍 车轮战",
@@ -6800,13 +10168,13 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-205",
+    "id": "exam4-305",
     "source": "exam4",
     "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "回顾我国改革开放40多年的历程，有很多            的成就，其中之一就是恩格尔系数稳步下降。这与我国经济从高速发展迈向高质量发展相        ，不仅侧面佐证了中国经济社会的发展进步，更是民众告别求温饱阶段、走向更加富裕生活的生动注解。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "可歌可泣 呼应",
@@ -6833,13 +10201,13 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-206",
+    "id": "exam4-306",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "借鉴各地耕保的好经验、好做法，可以少走弯路，但不可将借鉴当作        。比如，平原地区的耕地恢复方法不一定适合山区，粮食主产区与主销区可能            。有些经验做法依托的是当地经济基础和民风社情，外地可能“借”不来也“学”不好，盲目推广可能导致            、劳民伤财。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "套用 背道而驰 功亏一篑",
@@ -6866,13 +10234,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-207",
+    "id": "exam4-307",
     "source": "exam4",
     "origin": "2025年山西省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "在实现第二个百年奋斗目标的新征程上，我们既拥有了强大的思想伟力、显著的制度优势，积累了        的物质基础、建立了        的产业体系和超大规模的国内市场，又面临着诸多风险挑战，甚至可能遇到难以想象的惊涛骇浪般的        考验。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "雄厚 完备 严峻",
@@ -6899,13 +10267,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-208",
+    "id": "exam4-308",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "当下，人们的消费观念更趋        ，量贩零食店里的商品物美价廉，正        了这一消费趋势。和传统经销渠道不同，量贩零食企业往往通过带量采购等方式，尽可能降低商品价格，以价格优势        用户黏性。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "务实 显示 建构",
@@ -6932,13 +10300,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-209",
+    "id": "exam4-309",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "政府机关作为法律授权履行公共职责的部门，承担广告监管职责            ，但网络平台企业也应参与网络广告的治理。法律规定，互联网平台经营者在提供互联网信息服务过程中应当采取措施防范、制止违法广告，将网络平台视为违法广告的“          ”，要求其扮演“协同监管者”的角色。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "责无旁贷 清道夫",
@@ -6965,13 +10333,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-210",
+    "id": "exam4-310",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "过去一百年，党向人民、向历史交出了一份优异的答卷。现在，党团结带领中国人民又踏上了实现第二个百年奋斗目标新的赶考之路。让我们更加紧密地团结在以习近平同志为核心的党中央周围，全面贯彻习近平新时代中国特色社会主义思想，坚定理想信念，牢记初心使命，勠力同心、攻坚克难、勇毅前行，以                    的执着奋力实现既定目标，以                    的清醒不懈推进中华民族伟大复兴！\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "任尔东西南北风 长风破浪会有时",
@@ -6998,13 +10366,13 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-211",
+    "id": "exam4-311",
     "source": "exam4",
     "origin": "2019年辽宁省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "文学只不过是文学，并不等同于文化，也不约等于。但文学是其它各艺术门类的酵母，“文艺”二字        了此种关系。若将文艺从文化中        出来，文化便很容易成为            的学问，结果对于最广大的人民失去了感染力。用时下最流行的说法那就是“不接地气”了。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "解释 分离 阳春白雪",
@@ -7031,13 +10399,13 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-212",
+    "id": "exam4-312",
     "source": "exam4",
     "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "这些大国工程，建设速度之快、数量之巨、体量之大、形式之新，            ，折射出工程美学与各类学科的巧妙碰撞。更绿色、更科技、更智慧的工程奇迹，如同        在中华大地上的奇葩，熠熠闪光，深刻反映出工程设计与建造领域的环保监测、美学革新、品质跃升、智慧升级的有机融合，与背后的工程技术创新支撑            ，夯实了美丽中国建设的根基，成就大国风范的“颜值担当”。\n依次填入画横线部分最贴切的一项是：",
     "options": [
       "世所罕见 绽放 相辅相成",
@@ -7064,13 +10432,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-213",
+    "id": "exam4-313",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "再严明的纪律，不执行、不遵守、不维护，也是            。从一些违反党纪党规的言行看，有不认真学习造成的情况，更有            的情况。有的把政治规矩置于脑后，把党的纪律要求            ，毫无自我约束。纪律不是可松可紧的橡皮筋，不是可有可无的空摆设。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "事与愿违 敷衍了事 视而不见",
@@ -7097,13 +10465,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-214",
+    "id": "exam4-314",
     "source": "exam4",
     "origin": "2026年山西省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "这些“山环水绕”的地方虽然山不高，水的形态也无太大差别，但这里是自然优美的        。这里有花岗岩、石灰岩、红色砂岩三大造景岩石，每一种都造就了独具        的美，如花岗岩的雄浑，石灰岩的秀美，红色砂岩造就的赤壁丹霞······然而，这块“山环水绕”之地，永远在          中展现出无穷的多样性，如花岗岩造就的黄山式的景观在江西三清山上再现，红色砂岩造就的广东仁化碧水丹崖式的风景在福建泰宁重演。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "代表 生态 丰富性",
@@ -7130,13 +10498,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-215",
+    "id": "exam4-315",
     "source": "exam4",
     "origin": "2025年云南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "在发展流变中，汉语的表达效率不断提升。比如，“枯藤老树昏鸦，小桥流水人家，古道西风瘦马”，三个短句，省去了一切连接、修饰，全由名词并列而成。高度        的表达下，九种景物看似独立存在，实则互相        、有机相融，构建出一幅萧瑟秋景，游子离家、悲秋之情            。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "简练 叠加 呼之欲出",
@@ -7163,13 +10531,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-216",
+    "id": "exam4-316",
     "source": "exam4",
     "origin": "2024年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "虽然“鸟生”有长有短，但生而为鸟，不外乎要经历出生、成长、成熟、衰老、死亡的过程。生存、运动、觅食、交流、玩耍、求偶和育幼等行为贯穿于它们的生命历程。这些行为看似简单明白，背后却        着生命的玄机。鸟类的行为复杂而独特，呈现出极高的          ，哪怕是我们身边最为普通的麻雀、乌鸦和喜鹊，也可能做出让你意想不到的行为。鸟类的世界就是这样纷繁和迷人。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "暗含 科学性",
@@ -7196,13 +10564,13 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-217",
+    "id": "exam4-317",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "随着各种侦察手段的不断演进，可视侦察、红外侦察、雷达侦察等“            ”，现代坦克在战场上越来越难以藏身。对此，现代坦克当然不会“            ”。在讲求“发现即摧毁”的现代战场上，坦克必须实现对侦察手段的“免疫”，见招拆招，            ，让对手对自己庞大的身躯“视若无睹”。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "齐头并进 束手就擒 对症下药",
@@ -7229,13 +10597,13 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-218",
+    "id": "exam4-318",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "识才爱才敬才用才，是我们党的优秀传统。我们必须积极营造尊重人才、            的社会环境，公正平等、竞争择优的制度环境，待遇适当、保障        的生活环境，为人才            钻研业务创造良好条件。\n依次填入画横线处最恰当的一项是：",
     "options": [
       "唯才是举 合理 坚定不移",
@@ -7262,13 +10630,13 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-219",
+    "id": "exam4-319",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "借助改革的东风，各级应充分释放新体制效能，变过去            、情报难互通为联合侦察、多“情”能共享，变过去指挥上“各唱各的调”为联合决策、            ，变过去火力上“各打各的靶”为联合打击，将“硬指头”攥成“铁拳头”，打通联合作战全系统全流程指挥链路，使部队行动            、如虎添翼，真正形成强大整体威力。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "各行其是 众志成城 如鱼得水",
@@ -7295,13 +10663,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-220",
+    "id": "exam4-320",
     "source": "exam4",
     "origin": "2025年新疆公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "冠心病、心肌梗塞、脑梗塞、下肢坏死······糖尿病带来的并发症令人痛苦不堪，更麻烦的是，它还会        认知障碍，例如轻度认知损伤和阿尔茨海默病。有研究显示，近十几年来，在死亡的糖尿病患者中，患有认知障碍的        越来越大。因此，亟须找到引发糖尿病患者认知障碍的            。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "激发 比值 元凶巨恶",
@@ -7328,13 +10696,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-221",
+    "id": "exam4-321",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "强强联合也好，            也罢，品牌联名归根结底是要互相“借光”，力图突破品牌原有的消费圈层，获得更广泛的关注，触达更多样的人群，展现更丰富的品牌特性，满足消费者        的需求，最终达到“1+1>2”的效果。\n依次填入画横线处的词语，最恰当的一项是：",
     "options": [
       "抱团取暖 差异化",
@@ -7361,13 +10729,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-222",
+    "id": "exam4-322",
     "source": "exam4",
     "origin": "2026年山西省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "近年来，人们通过电场对磁矩实现精准或概率性质的        ，实现了对人脑中突触或神经元功能的模拟，并初步构建了基于自旋的物理神经网络。这一前沿探索不仅挑战了传统计算与信息处理模式的        ，还        智能科技领域的一场深刻变革。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "测定 范式 彰显出",
@@ -7394,13 +10762,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-223",
+    "id": "exam4-323",
     "source": "exam4",
     "origin": "2026年安徽省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "现有研究认为，虚拟孵化之所以能培育创业企业，是基于网络聚集了人力和资本资源，帮助创业企业实现了资源        。事实上，无论是传统孵化还是虚拟孵化，提供资源是孵化平台帮助创业企业克服新生        、获取竞争优势的重要方式。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "汇聚 颓势",
@@ -7427,13 +10795,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-224",
+    "id": "exam4-324",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "彗星曾是不祥的象征。它们突兀地“闯入”人类的夜空记忆，带着长尾与光辉，也裹挟着瘟疫与战火的        。可在现代科学的叙述里，彗星慢慢露出“时间胶囊”的真实面目：它们在太阳系寒冷的边陲缓慢生长，把45亿年前的物质配方小心        。每一次近日点的“炙烤”像一次        的拆封，让我们得以窥见远古的物质。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "恐惧 包裹 剧烈",
@@ -7460,13 +10828,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-225",
+    "id": "exam4-325",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "当前，全球生物多样性下降趋势尚未得到根本        ，植物保护形势仍然十分严峻。保护植物就是保护人类的未来。我们应加快建立以国家公园为主体的自然保护地体系，让重要自然生态系统得到最        的保护，          建设国家植物园体系，构建以国家植物园为主体的全国植物迁地保护网络。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "控制 严密 高规格",
@@ -7493,13 +10861,13 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-226",
+    "id": "exam4-326",
     "source": "exam4",
     "origin": "2026年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "这些“山环水绕”的地方虽然山不高，水的形态也无太大差别，但这里是自然优美的        。这里有花岗岩、石灰岩、红色砂岩三大造景岩石，每一种都造就了独具        的美，如花岗岩的雄浑、石灰岩的秀美、红色砂岩造就的赤壁丹霞······然而，这块“山环水绕”之地，永远在          中展现出无穷的多样性，如花岗岩造就的黄山式的景观在江西三清山上再现，红色砂岩造就的广东仁化碧水丹崖式的风景在福建泰宁重演。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "代表 生态 丰富性",
@@ -7526,13 +10894,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-227",
+    "id": "exam4-327",
     "source": "exam4",
     "origin": "2022年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "如果历史观错误，不仅达不到学习教育的目的，反倒会            、走入误区。现在，一些错误倾向要引起警惕：有的        党史上的失误和曲折，肆意抹黑歪曲党的历史、攻击党的领导；有的将党史事件同现实问题刻意勾连、恶意炒作；有的不信正史信野史，将党史庸俗化、娱乐化，热衷传播八卦轶闻，对非法境外出版物            ，等等。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "轻重倒置 渲染 青睐有加",
@@ -7559,13 +10927,13 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-228",
+    "id": "exam4-328",
     "source": "exam4",
     "origin": "2021年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "所谓“做对的事情”，就是要把握        ，清晰利弊，在做事之前要仔细考虑，分析判断，着眼于长远，理清            ，找出关键点。而“把事情做对”则将关注重点引向了        ，强调做事情方法要正确，二者缺一不可。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "原则 是非曲直 源头",
@@ -7592,13 +10960,13 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-229",
+    "id": "exam4-329",
     "source": "exam4",
     "origin": "2017年河南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "在利益驱动、赶稿压力下，网络写作往往                ，恣情快意，顾不得考虑艺术品质和价值导向，让                的所谓“文学”甚至文字垃圾充斥网络空间。",
     "options": [
       "运笔如飞 粗制滥造",
@@ -7625,13 +10993,13 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-230",
+    "id": "exam4-330",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "当前，中国汽车产业技术成果大量涌现，创新活力与迭代速度令全球同行瞩目。更重要的是，源自中国市场的优秀技术与产品的应用场景具有          ，不仅满足了中国本土消费者的多样化需求，也给全球用户带来更丰富、更经济、更绿色的出行选择，生动诠释了“中国智造”的世界意义。在超大规模市场中        、成长的中国汽车产业，有信心、有条件也有能力为实现高水平科技自立自强            ，为全球汽车产业的技术演进贡献更多中国智慧。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "通用性 锤炼 增光添彩",
@@ -7658,13 +11026,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-231",
+    "id": "exam4-331",
     "source": "exam4",
     "origin": "2023年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "引起的审美疲劳，是古装偶像剧被诟病的一大原因。一些剧集在人物设定、剧情发展以及环境场景等方面都很相似。古装剧要获得观众认可就得            ，从扎堆的玄幻剧和清宫剧中跳出来，以丰富的历史知识和深厚的文化内涵带给观众堪称惊喜的收获。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "大众化 独树一帜",
@@ -7691,13 +11059,13 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-232",
+    "id": "exam4-332",
     "source": "exam4",
     "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "西方传统上否认人与自然有着任何        的道德关系。在生态伦理中，这种理念既            又非全无所据，因为我们即人类，故本能地从人的立场来思考问题。但是，这种所谓人类中心主义如果恶性膨胀、            ，不仅会危害自然界的各种物种、破坏地球生态，人类自己最终也将自掘坟墓。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "固定 大行其道 有恃无恐",
@@ -7724,13 +11092,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-233",
+    "id": "exam4-333",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "在人文领域，人文学者担负的任务首先而且主要是“传承”人类文化，是理解、解释从而传播人文经典。评价一个人文学者学术水平的基本标准是，他熟悉多少经典著作，能在多大程度上        经典著作，本着当代人面临的问题开展与伟大经典的对话。至于创造性思想，那是一种            的事情，有些才能杰出者或许可以提出富有创造性的思想，甚至提出自己独特的理论体系，但那是人文学者“修炼”过程中            的事情，不应该是预先设立的目标。\n依次填入画横线处最恰当的一项是：",
     "options": [
       "阐释 可遇不可求 水到渠成",
@@ -7757,13 +11125,13 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-234",
+    "id": "exam4-334",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "守正是创新的前提，创新是守正的路径。守正不是            、循规蹈矩，而是守住本和源、根和魂；创新也不是凭空幻想、            ，而是在把握事物发展规律的基础上充分发挥主观能动性。只有守正，才能恪守正道、            ；只有创新，才能与时俱进、推陈出新。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "陈陈相因 纸上谈兵 正本清源",
@@ -7790,13 +11158,13 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-235",
+    "id": "exam4-335",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "我国长期重视生猪产业发展，农业农村部先后制定多项有          、针对性的政策，并依据生产规律及市场波动，立足中长期规划持续展开跨周期调控。只有用地、环评、金融等长效性政策相继落实，监测预警与形势研判得到加强，才能有效避免生产和价格出现            ，避免损害养猪场户基础生产能力，确保产业健康发展。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "全局性 一波三折",
@@ -7823,13 +11191,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-236",
+    "id": "exam4-336",
     "source": "exam4",
     "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "不少网红产品都有类似的营销        ：针对年轻人喜好开发设计产品，加强网络营销推广产品，特别是采用直播带货、在社交平台分享帖文等方式，吸引流量、刺激消费者购买。在这样的商业链条中，产品本身的品质和服务反而容易被        。因此，一些网红产品看似能在短时间内创造可观的销售业绩，却经不起时间的        。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "策略 蔑视 拷问",
@@ -7856,13 +11224,13 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-237",
+    "id": "exam4-337",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "课程思政的显性功能是提升课程的内涵和质量。不少教师认为课程思政是        于传统教学之外的附加行为，这种认识是错误的。对教学而言，课程思政不是            ，更不是特立独行，它首先是为提升教学质量服务的，是深层次的教学改革，因为只有高水平的教学活动才能吸引学生，进而影响学生。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "游离 喧宾夺主",
@@ -7889,13 +11257,13 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-238",
+    "id": "exam4-338",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "与地震、爆炸不同，任何一场森林大火，最初都是比较        的，速度只有百米或几百米每小时，一旦发展成大火，速度会增加几十倍甚至上百倍，森林大火或特大火灾，依靠人力是很难扑灭的，它的热辐射能力非常强，防火隔离带对它            。当火线强度超过1700千瓦/米时，就超出了人类目前的灭火技术水平，只能依靠降雨、可燃物燃尽、燃至湖海等方式熄灭。因此，对于森林大火而言，            是最有效的办法。\n依次填入画横线处最恰当的一项是：",
     "options": [
       "微弱 形同虚设 未雨绸缪",
@@ -7922,13 +11290,13 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-239",
+    "id": "exam4-339",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "近年来，太空领域            。美国、法国成立太空部队，中国、美国发射火星探测器。有人说，太空竞争已            。但与冷战期间的美苏太空竞赛相比，当前太空竞赛呈现多极化、战场化、产业化三大新特点。这将严重        现有太空秩序，国际社会亟需建章立制，予以规范。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "龙争虎斗 箭在弦上 动摇",
@@ -7955,13 +11323,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-240",
+    "id": "exam4-340",
     "source": "exam4",
     "origin": "2021年四川省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "在日常环境中，人们往往有着        的身份标签，一言一行都会影响周围人对自身的评价，所以，自然而然便保持着一种无形的        。但是，当这些社区中的“好居民”，工作中的“好职工”进入一个新的环境，其自身的身份特征        ，“反正也不认识我”人们如是想着，于是一些不文明现象随之产生。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "特有 自省 消失",
@@ -7988,13 +11356,13 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-241",
+    "id": "exam4-341",
     "source": "exam4",
     "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "将下列选项中的词语依次填入文段横线处，最恰当的一组是：\n新闻宣传平台要坚持“说人话、切热点”，说人话，就是            ，多说受众听得懂的白话，少说正确的废话，常说平实的真话。切热点，就是要直面社会关切，不回避问题、不            ，坚持理性解读、辩证分析、情理相融。",
     "options": [
       "开门见山、避重就轻",
@@ -8021,13 +11389,13 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-242",
+    "id": "exam4-342",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
     "subject": "言语理解",
     "kp": "KP-X02",
-    "kp_name": "选词填空",
+    "kp_name": "选词填空（含近义辨析）",
     "stem": "新质生产力既需要政府超前规划引导、科学政策支持，也需要市场机制调节、企业等微观主体不断创新，是政府“有形之手”和市场“无形之手”        培育和驱动形成的。因此，要深化经济体制、科技体制等改革，着力打通        新质生产力发展的堵点卡点，建立高标准市场体系，创新生产要素配置方式，让各类先进优质生产要素向发展新质生产力        流动。\n依次填入画横线部分最恰当的一项是：",
     "options": [
       "联合 羁绊 竞相",
@@ -8054,7 +11422,2944 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-243",
+    "id": "exam4-343",
+    "source": "exam4",
+    "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "图画书以图为主，文字很少，看似简单，实则            ，内涵很深，需要创作者有细腻的生活经验、丰厚的审美素养，并能洞悉儿童的认知特点。当前市场上图画书品质            ，一个重要原因就是有些创作者脱离生活，且缺乏必要的相关素养。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "自成一体 粗制滥造",
+      "别有洞天 滥竽充数",
+      "各有千秋 鱼龙混杂",
+      "包罗万象 参差不齐"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "极光是由于来自磁层和太阳风的带电高能粒子被行星磁场导引带进行星大气层，并与高层大气（热层）中的原子碰撞造成的发光现象。\n        极光会对地球上的无线电波、卫星信号、电力线路等产生不利的影响。通过对极光进行观测和研究，人们可以了解太阳活动和地球环境之间的相互作用和变化，从而提高对太阳风暴、地磁风暴、电离层扰动等现象的预报和防护能力。同时，通过对极光进行模拟和实验，人们可以探索等离子体发光和加速的机制和方法，从而为人类利用等离子体进行能源开发和材料加工等提供了新的思路和技术。\n\n        科学家还可以通过极光了解、总结外部空间变化规律，进而更加深入地研究极端空间天气事件，为设计设备仪器提供重要参考依据。比如说要设计一个使用寿命为100年的电力体系，就需要考虑如何应对百年难遇的大事件。如果将阈值设定得过高，就会增加成本。但若我们大致掌握了空间变化规律，就能以此设置设备的阈值，控制成本。",
+    "material_title": null,
+    "answer": "D 包罗万象 参差不齐",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“看似······实则······”可知，横线处所填成语应与“简单”语义相反，且与“内涵很深”构成近义并列，B项“别有洞天”指另有一个境界，常用来形容风景奇特或艺术创作引人入胜，能够体现出图画书有我们看不到的一面之意，D项“包罗万象”形容内容丰富，无所不有，与“简单”语义相反，均符合文意，保留。A项“自成一体”指在某种学术、艺术或技术上有独创的见解或独特的做法，形成自己的体系和风格，其相反应为“不独特”而非“不简单”，与文意无关，排除；C项“各有千秋”比喻在同一层次内各人有各人的长处，各人有各人的特色，一般搭配多个主体，与“图画书”这一单一主体搭配不当，排除。\n第二空，横线处所填成语搭配“当前市场上图画书品质”，且根据后文“一个重要原因就是有些创作者脱离生活，且缺乏必要的相关素养”可知，横线处所填成语应体现出当前市场上图画书品质有好有坏，D项“参差不齐”形容很不整齐或水平不一，置于此处可体现出当前市场上的图画书品质水平不一，符合文意，当选。B项“滥竽充数”比喻没有真才实学的人混在内行人之中，或以次充好，主语多搭配残次品，与“当前市场上图画书品质”这一有好有坏的大集合搭配不当，排除。\n故正确答案为D。\n【文段出处】光明日报《把最好的阅读融入最珍贵的童年——中国原创图画书发展现状调研》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5911260",
+    "region": "浙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-344",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "随着人工智能和机器人研发的迅猛发展，与此相关的伦理问题也引起多方关注。令人欣慰的是，一些科研单位            ，面对人工智能等新兴科技带来的挑战，         不同学科、不同领域的力量，积极探索如何解决诸如人工智能和机器人伦理问题。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "迎难而上 聚集",
+      "一马当先 汇聚",
+      "因势利导 融合",
+      "高瞻远瞩 整合"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "提示词工程师，一个与人工智能（AI）相关的新职业悄然兴起。其职责是与生成式人工智能进行高质量对话，用设计、管理与优化相关行业的提示词来进行大模型训练，配合技术提升整体产品表现。可以这么理解：人工智能已经开始进入无数具体的行业领域，如同刚入职的“新人”，需要一位行业资深前辈贴身“传帮带”，助其快速适应业务、成为“熟手”。\n        这些“传帮带”的师父们，就是AI训练应用场景下的提示词工程师。在国内招聘平台上，这个岗位仍处于动态定义的过程中，未必严谨地以“提示词工程师”的字样出现，可能名为AI训练师，或是AI产品运营，也可能叫作AI“文生图”绘画师，但岗位描述都指向人工智能生成内容训练。毫无疑问，从需求端已经能感受到这一职业的水涨船高。\n        初看这个新职业，总有些            ，因为它超出了专业对口的思维方式。说它是与AI技术相关吧，它要求从业者有其他垂直领域的专业性，尤其是法律、宗教、艺术这样的领域；说它是内容生产吧，它的从业者又必须高度理解AI逻辑，有产品经理思维打底。它非文非理、非农非工，既跨界又难以充分量化，要求的是一种人文与技术的综合性，以及一种高度开放的思维、技术伴随式学习能力。\n        有论者分析，这个职业可能是暂时的，因为它适配的是大语言模型进入具体应用场景的阶段。但其实，这个职业本身也正处于生成之中，谁又能定论没有新的发育可能呢？其所内含的职业精神本就指向人文精神与人工智能的动态调适。当AI快速进入人类生存的各个层面、各个细分领域，这种调适每个人都要经历，并指向了两个相辅相成的方面——既包含我们对AI的适应（使用、伴随学习、合作创造），也包括我们对AI的规训（日常训练、伦理制约）。未来，这就是一个人的社会化的基本内容，而“提示词工程师”则会成为每个现代人的一个侧面。\n        值得注意的是，对于我们怎么找工作、怎么看待工作，“提示词工程师”兴起还带来了另外一个重要的信号：未来，最容易被替代的工作是那些易于标准化的职业、易于模式化的流程，不容易被替代的则是那些具有“人”的综合性特征的职业。后者，可能是独特的艺术家、具有原创性的创作者、技术人文复合型人才，也可能是插花师、护士、电工这样具有人的“具身性”的职业。换句话说，在AI的吞噬中稍稍保持的竞争性，要么来自一个确实高度复杂的思维，要么来自一个可以面对面的肉身。\n        风吹云走，这样的职业分化已经近在眼前。此刻看似能“上岸”的职业、此刻被争抢的“饭碗”，是否有想象中那么稳定？可能还需选择者长思。",
+    "material_title": null,
+    "answer": "D 高瞻远瞩 整合",
+    "answer_letters": "D",
+    "explanation": "第一空，根据后文“面对人工智能等新兴科技带来的挑战······积极探索如何解决诸如人工智能和机器人伦理问题”可知，横线处应体现“一些科研单位”敢于直面问题，主动寻求解决方法之意，A项“迎难而上”意思是就算遇到困难也不退缩，迎着困难去克服它，符合文意，保留；D项“高瞻远瞩”形容目光远大，放于此处体现科研单位面对新兴科技的挑战及问题，思考谋划，积极应对的态度，符合文意，保留。B项“一马当先”形容领先，走在前列，也比喻工作走在群众前面，积极带头，文段并未强调积极带头，且无对比的语境，不符合文意，排除；C项“因势利导”指顺着事物发展的趋势很好地加以引导，侧重强调发挥引导作用，而文段则强调主动探索解决问题的方法，与文意无关，排除。\n第二空，横线处搭配“力量”，D项“整合”指通过调整、整顿、协调重新组合，填入横线处意为科研单位将不同学科领域的力量协调组合，实现彼此的资源共享和协同工作，形成有价值有效率的一个整体，使其共同发力，从而解决新兴科技带来的诸多问题，符合文意，当选。A项“聚集”指集合、凑在一起，填入文段表示单纯把不同力量集合起来，填入横线处表达让不同学科领域力量共同发力解决新兴科技问题的举措时，不如D项更加贴切，排除。\n故正确答案为D。\n【文段出处】长江日报《我们当然不能把机器人只视为“钳子”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "17900933",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-345",
+    "source": "exam4",
+    "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“无痕设计”的概念虽属当代，但其所        的中华民族崇尚自然的审美趣味及“天人合一”“无为而为”的哲学思想，却早已根植于中国传统民居建筑的营造思维之中。我国不同地域的自然条件和人文环境            ，人们            、就地取材，孕育出特色鲜明的人居环境文化，充满了智慧的环境共生观念。\n依次填入画横线部分最恰当的一项是（    ）。",
+    "options": [
+      "蕴涵 云泥之别 因地制宜",
+      "蕴含 千差万别 依山就势",
+      "蕴藏 霄壤之别 顺势而为",
+      "蕴籍 截然不同 将计就计"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 蕴含 千差万别 依山就势",
+    "answer_letters": "B",
+    "explanation": "本文从第二空入手，搭配“自然条件和人文环境”，由“我国不同地域”“孕育出特色鲜明的人居环境文化”可知，横线处所填成语应描述我国自然条件和人文环境的差异，B项“千差万别”形容差别大，符合语境，保留。A项“云泥之别”形容极大的差别，C项“霄壤之别”形容事物差异极大，均侧重表达双方处于截然相反或差距悬殊的状态，存有高低优劣对比的倾向，但文段仅论述自然条件和人文环境的不同，并未涉及高低优劣以及存有差距的判断，且这两项在用法上常与“有”“存在”“显出”等动词搭配，构成“存在云泥之别”“有霄壤之别”等固定结构，置于此处用法不当，排除；D项“截然不同”形容两种事物没有一点共同之处，用于形容“我国不同地域的自然条件和人文环境”程度过重，排除。\n第一空，代入验证，B项“蕴含”指包含，常用于抽象事物如思想、情感，与“审美趣味及哲学思想”搭配恰当，保留。\n第三空，代入验证，由横线后顿号可知，横线处与“就地取材”构成近义并列，“就地取材”指在所处环境中选取所需材料，引申为依托现有条件发挥潜力的行为方式，B项“依山就势”指因势利导，因地制宜，合理地运用客观条件，与“就地取材”都体现了充分利用当地现有条件的意思，二者语义相近，构成并列，符合文意，当选。\n故正确答案为B。\n【文段出处】光明日报《无痕设计，让生活回归自然》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18649849",
+    "region": "选调",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-346",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "数字技术开启了图像和视频时代，极大拓展了各类人群参与文化创作和消费的规模。消费者以较低费用甚至免费登录一个平台，文化服务就会            ，能够听到或试听世界各地的音乐，看到或试看全球的电影，            地欣赏博物馆中珍贵的藏品。手机和平板电脑的便携性和移动性，更加        现代社会快节奏、时间碎片化、空间移动频繁的特点，更利于创作和欣赏文化产品。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "触手可及 酣畅淋漓 符合",
+      "应有尽有 足不出户 契合",
+      "扑面而来 无拘无束 贴合",
+      "信手拈来 赏心悦目 切合"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "我们习惯了出门要先看看天气预报。其实在太空中也是如此——空间环境预报对保证航天员的工作、保障载人空间站的安全非常重要。\n        中科院空间环境预报中心承担着空间环境预报的任务，不仅要为发射任务提供空间环境保障服务，还将开启          的空间环境保障模式，不间断地为我国载人空间站的在轨安全运行保驾护航。\n        影响载人空间站发射和运行安全的轨道空间环境主要是大气环境、高能辐射环境和流星体环境等。这些环境的变化主要受太阳活动和地磁活动的制约。太阳活动是近地空间环境的扰动源，大的太阳爆发活动直接影响近地空间环境，如产生太阳质子事件引起高能辐射环境的变化。地磁暴期间，高层大气密度会迅速上升，导致低轨道上航天器的阻力增加，从而改变航天器的正常运行轨道，增大航天器定轨和轨道预测的误差。\n        载人空间站各个舱段的发射期（2021-2022年）处于第25太阳活动周的开始和上升阶段，太阳爆发活动的强度和频次相对低一些。但是这并不意味着空间环境就可以平静无虞了。太阳上的冕洞经常连续几个太阳自转周（27天）引起地磁扰动，偶发的日冕物质抛射也会时不时引起地磁暴。\n        最重要的是，载人空间站的运行期为10余年，将横跨第25太阳活动周，甚至延长至第26太阳活动周。长期的在轨运行，工程任务将越来越复杂，也将面临更加复杂多变的空间环境要素威胁。\n        首先，空间站是一个大型航天器，更容易遭受空间粒子辐射、原子氧腐蚀、碎片撞击等效应影响。它在轨时间很长，这就使得空间环境影响的累计效应非常突出。其次，空间站要正常运行，必备一个高压供电系统，太空中的等离子体环境会导致弧光放电、电流泄露等效应突出。再次，空间站将一直运行在低轨道区域，大气环境和碎片环境恶劣，轨道衰变、机械碰撞效应更为显著。对于航天员而言，需要常驻在空间站，并开展出舱、交会对接等航天活动，遭受空间辐射的概率大大增加。空间站长期运行任务中，将包括核心舱、货运飞船、载人飞船、实验舱1、实验舱2、光学舱等频繁的发射和回收，航天任务重。要保障这些飞行任务的空间安全，需要的空间环境安全窗口更多。\n        预报中心早在天和核心舱发射前一年就进入保障状态，对空间站任务期的整体空间环境态势及其对任务的可能影响进行了全面的分析，为后续预报任务的制定和实行奠定了基础。\n        自2020年6月以来，预报中心对现有的空间环境预报保障系统进行了全面的升级和改造，重点增加了针对空间站轨道预报的支持产品和针对航天员辐射安全的预警评估产品，并于2021年1月完成了整个系统的建设和改造任务。\n        从核心舱发射前三个月开始，预报中心持续不断地向工程有关部门提供空间环境预报报告，对发射窗口的空间环境状况进行精密的分析和预测，并分析空间环境可能对核心舱的影响，给出了精确的短期预报结论：太阳不会发生强爆发活动，地磁不会发生强扰动，预计发射窗口的空间环境是安全的。从4月29日核心舱入轨开始，预报中心进入空间站在轨飞行空间环境保障任务状态。空间环境预报员24小时值班，时刻监视空间环境的变化，及时报告空间环境态势，评估空间环境变化对载人空间站可能带来的威胁，协助空间站系统和航天员及时规避未知的空间环境危害，保障载人空间站的安全稳定运行。",
+    "material_title": null,
+    "answer": "B 应有尽有 足不出户 契合",
+    "answer_letters": "B",
+    "explanation": "第一空，搭配“文化服务”，且根据后文“能够听到······音乐，看到······电影······博物馆中珍贵的藏品”可知，横线处表达平台内容很丰富，全面，获取方便，A项“触手可及”指近在手边，一伸手就可以接触到，形容获取方便，B项“应有尽有”指应该有的都有，形容很全面，均符合文意，保留。C项“扑面而来”表示事物从正对着自己的方向急促地赶来，多形容感觉、味道或者某种状态，可搭配“气息”“香味”等，与“文化服务”搭配不当，排除；D项“信手拈来”指随手拿来，多形容写文章时词汇或材料丰富，不费思索，就能写出来，与文意不符，排除。\n第二空，根据文意可知，横线处意在突出数字技术的作用，且根据“平台”“便携性”“博物馆中珍贵的藏品”可知，横线处体现出有了数字技术，我们通过手机等产品，在平台上可以很轻松容易地欣赏到博物馆中的藏品，B项“足不出户”指脚不跨出大门一步，形容不与外界接触，置于此处可体现数字技术的作用，与文意相符，保留。A项“酣畅淋漓”形容非常畅快，多指文艺作品中刻画人物形象或抒发感情很充分，与文意不符，排除。\n第三空，代入验证，B项“契合”指投合，符合，置于此处表达手机和平板电脑的便携性和移动性与现代社会的快节奏等特点相符，符合文意，当选。\n故正确答案为B。\n【文段出处】《数字时代的技术与文化》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651552",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-347",
+    "source": "exam4",
+    "origin": "2026年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "对于不符合著作权法、专利法、商标法等专门法保护条件的创新成果，反不正当竞争法为其提供了        保护。面对数字时代            的新型不正当竞争行为，反不正当竞争法通过一般条款的灵活解释和适用，能够及时规制尚未被其他专门法        的知识产权侵权行为，防止创新成果被不正当使用。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "补充 层出不穷 覆盖",
+      "特殊 屡见不鲜 界定",
+      "升级 五花八门 收录",
+      "额外 应运而生 明确"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 补充 层出不穷 覆盖",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“反不正当竞争法通过······能够及时规制尚未被其他专门法······的知识产权侵权行为，防止创新成果被不正当使用”可知，反不正当竞争法可以对专门法保护不到的创新成果进行保护，故横线处应体现出反不正当竞争法能弥补其他专门法的不足之意。A项“补充”指原来不足或有损失时，增加一部分，D项“额外”指超出规定数量或范围，强调规定份额之外的，均符合文意，保留。B项“特殊”指不同于同类的事物或不同的情况，强调特殊性，与文意不符，排除；C项“升级”指从较低的等级或班级升到较高的等级或班级，强调等级升高，与文意不符，排除。\n第二空，根据“面对数字时代······的新型不正当竞争行为”可知，横线处应体现数字时代不断出现各种不正当竞争行为之意。A项“层出不穷”指接连不断地出现，没有穷尽，符合文意，保留。D项“应运而生”指顺应某种时机、条件、需要等而产生，常用于积极语境中，与“不正当竞争行为”这一消极话题搭配不当，排除。\n第三空，代入验证，根据“反不正当竞争法通过一般条款的灵活解释和适用，能够及时规制尚未被其他专门法······的知识产权侵权行为”可知，这些行为是专门法没涵盖、未涉及到的。A项“覆盖”指遮盖，符合文意，当选。\n故正确答案为A。\n【文段出处】《加强知识产权保护 繁荣发展数字文化产业》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19526322",
+    "region": "国考",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-348",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "菟丝草只能攀附寄生在其他植物上。它们的生长永远成不了规模，也不能长久，一般是第一年生机勃勃，第二、第三年就会枯萎而死。原因何在？主要是它们将寄生植物体上的营养成分吸走了太多，导致被寄生的植物生命力和抵抗力迅速下降，进而抵御不了虫害和自然灾害的攻击，最后枯死。                    ？所寄生的植物死了，菟丝草也就活不长了，枯死也就在所难免。\n填入画横线处最恰当的一项是：",
+    "options": [
+      "皮之不存，毛将焉附",
+      "覆巢之下，安有完卵",
+      "茂树之下，岂有丰草",
+      "城门失火，殃及池鱼"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "提示词工程师，一个与人工智能（AI）相关的新职业悄然兴起。其职责是与生成式人工智能进行高质量对话，用设计、管理与优化相关行业的提示词来进行大模型训练，配合技术提升整体产品表现。可以这么理解：人工智能已经开始进入无数具体的行业领域，如同刚入职的“新人”，需要一位行业资深前辈贴身“传帮带”，助其快速适应业务、成为“熟手”。\n        这些“传帮带”的师父们，就是AI训练应用场景下的提示词工程师。在国内招聘平台上，这个岗位仍处于动态定义的过程中，未必严谨地以“提示词工程师”的字样出现，可能名为AI训练师，或是AI产品运营，也可能叫作AI“文生图”绘画师，但岗位描述都指向人工智能生成内容训练。毫无疑问，从需求端已经能感受到这一职业的水涨船高。\n        初看这个新职业，总有些            ，因为它超出了专业对口的思维方式。说它是与AI技术相关吧，它要求从业者有其他垂直领域的专业性，尤其是法律、宗教、艺术这样的领域；说它是内容生产吧，它的从业者又必须高度理解AI逻辑，有产品经理思维打底。它非文非理、非农非工，既跨界又难以充分量化，要求的是一种人文与技术的综合性，以及一种高度开放的思维、技术伴随式学习能力。\n        有论者分析，这个职业可能是暂时的，因为它适配的是大语言模型进入具体应用场景的阶段。但其实，这个职业本身也正处于生成之中，谁又能定论没有新的发育可能呢？其所内含的职业精神本就指向人文精神与人工智能的动态调适。当AI快速进入人类生存的各个层面、各个细分领域，这种调适每个人都要经历，并指向了两个相辅相成的方面——既包含我们对AI的适应（使用、伴随学习、合作创造），也包括我们对AI的规训（日常训练、伦理制约）。未来，这就是一个人的社会化的基本内容，而“提示词工程师”则会成为每个现代人的一个侧面。\n        值得注意的是，对于我们怎么找工作、怎么看待工作，“提示词工程师”兴起还带来了另外一个重要的信号：未来，最容易被替代的工作是那些易于标准化的职业、易于模式化的流程，不容易被替代的则是那些具有“人”的综合性特征的职业。后者，可能是独特的艺术家、具有原创性的创作者、技术人文复合型人才，也可能是插花师、护士、电工这样具有人的“具身性”的职业。换句话说，在AI的吞噬中稍稍保持的竞争性，要么来自一个确实高度复杂的思维，要么来自一个可以面对面的肉身。\n        风吹云走，这样的职业分化已经近在眼前。此刻看似能“上岸”的职业、此刻被争抢的“饭碗”，是否有想象中那么稳定？可能还需选择者长思。",
+    "material_title": null,
+    "answer": "A 皮之不存，毛将焉附",
+    "answer_letters": "A",
+    "explanation": "本题为语句填空题，横线位于文段中间，需结合上下文语境进行分析。横线前引出“菟丝草”的话题，并提出菟丝草第二、第三年就会枯萎而死的情况，接着解释原因，即菟丝草的寄生会导致寄生植物体枯死。横线后指出所寄生的植物死了，菟丝草也会枯死。结合上下文，均在围绕“菟丝草”与所寄生的植物之间存活的联系进行阐述，故横线处也应说明“寄生植物体枯死”与“菟丝草枯死”这两件事之间的联系。A项“皮之不存，毛将焉附”意思是皮都没有了，毛还长在哪儿？比喻事物失去了借以生存的基础，就不能存在，符合文意，当选。\nB项，“覆巢之下，安有完卵”意思是整体遭殃，部分也不能保全，“菟丝草”和“寄生植物体”不是“整体”与“部分”的关系，与文意不符，排除；\nC项，“茂树之下，岂有丰草”意思是茂密的树林下面没有旺盛的青草，比喻在强大的势力下，弱者会受到压制和侵害，该句中“茂树”为生长茂密的树林，与文段中“寄生植物体枯死”前后矛盾，与文意不符，排除；\nD项，“城门失火，殃及池鱼”意思是城门着了火，大家都用护城河的水救火，水用尽了，鱼也就干死了，这里“城门”和“池鱼”是不相关的两个个体，“池鱼”无辜受到牵连，但是文段中“菟丝草”和“寄生植物体”是寄生关系，“菟丝草”并不无辜，故与文意不符，排除。\n故正确答案为A。\n【文段出处】今晚报《寄生》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13628177",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-349",
+    "source": "exam4",
+    "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "近期人民币汇率波动广受关注。报告称，当前人民币汇率没有        基本面，外汇市场        总体有序。无论从外部因素看，还是内部因素看，人民币汇率都不会单边走贬，而是会保持双向波动。下一阶段，人民银行和外汇局将综合施策、稳定预期，用好各项        储备工具，对市场顺周期、单边行为进行纠偏，坚决        汇率超调风险。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "脱离 运作 调节 防止",
+      "偏离 运行 调节 防止",
+      "偏离 运行 调控 防范",
+      "脱离 运作 调控 防范"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "“市场主体”是指市场上从事交易活动的组织和个人。在商品交换中，市场主体间是否具有平等地位，是市场经济的表征之一。明清时期的市场主体既包括商人、农民、手工业者、城市平民，也包括政府、王公贵族。他们在市场上的地位是否平等呢？商品是天生的平等派。总的来说，商品交换是以价值量为基础而进行的等价交换。不等价的商品交换是不可能持续进行的，因为它违背了市场主体的逐利性和商品经济的一般规律。明清时期商品经济的发达充分证明了明清市场主体间的平等地位是较为普遍地存在的。如果明清时期没有市场主体间平等地位的存在，是不可能有那么多的人去经商、去参与商品交易活动，而最后汇聚成为商品经济的大潮的。明清市场主体间的平等性除了由商品交换的特性所规定外，还因货币经济的发展催生而成。明代经历了一个白银货币化的过程，有学者对这一过程及影响进行了深入的研究，认为货币化即市场化，“以成化、弘治为界，白银经历了一个自下而上的市场崛起，到得到官方认可与自上而下合流，主要以赋役折银方式，大规模推向全国的历程”。至嘉靖时，“朝野率皆用银”，形成了以白银为本位的货币体系。清朝继承、沿用这一货币体系而不改。这一货币体系对明清经济社会的影响是很大的，白银货币化推动了赋役货币化，田亩征银，匠班银摊入地亩之中取消匠籍。赋役货币化使农民、手工业者对国家、地主的人身依附关系为货币关系所取代，从而带动了整个社会关系发生变化。货币在社会生活中的地位和作用不断提高、人们的主体性地位逐步得到确立，个人成为利益抉择的主体，体现了或部分体现了个人追求自身利益的平等性。当然，市场主体间的不平等是存在的，但这主要体现在政府、王公贵族等强势群体和普通商人、民众之间。平等性仍占据着主流的地位。竞争性在明清时期的市场主体间也是存在的。这方面例子甚多。张毅庵，“以酤酒为业”，居处傍河。成化末年发生水灾，大水淹没房屋，“酿酒尽败”，“因罢酤酒业，购机一张，织诸色纻币，备极精工。每一下机，人争鬻之”。利润可观。计算利率当在20%以上。",
+    "material_title": null,
+    "answer": "C 偏离 运行 调控 防范",
+    "answer_letters": "C",
+    "explanation": "第一空，根据“当前人民币汇率没有······基本面”“人民币汇率都不会单边走贬，而是会保持双向波动”与“单边行为进行纠偏”可知，横线处应体现出当前人民币汇率虽有波动，但没有离开基本面之意，B、C两项“偏离”指因出现偏差而离开确定的轨道、方向等，A、D两项“脱离”指离开、断绝，根据“保持双向波动”可知，人民币的汇率是在一定范围内围绕基本面波动的，而不是完全离开、断绝，B、C两项均保留，A、D两项程度过重，均排除。\n第二空，形容外汇市场的运转状态，B、C两项“运行”指周而复始地运转，符合文意，均保留。\n第三空，根据“人民银行和外汇局将综合施策、稳定预期，用好各项······储备工具，对市场顺周期、单边行为进行纠偏”可知，横线处应体现出人民银行和外汇局将采取多种措施来综合施策之意，C项“调控”指调节控制，多用于宏观上的综合控制与调节，符合文意，保留。B项“调节”指从数量上或程度上调整，使适应要求，多用于具体的、局部方面的调整，不如C项符合人民银行和外汇局等采取的宏观措施，排除。\n第四空，代入验证。根据“对市场顺周期、单边行为进行纠偏”可知，横线处应体现出要预防汇率超调风险之意，C项“防范”指防备、戒备，符合文意，当选。\n故正确答案为C。\n【文段出处】青瞳视角《我国经济长期向好的基本面没有改变》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11226532",
+    "region": "上海",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-350",
+    "source": "exam4",
+    "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "城镇化发展不宜            。城镇化率低且人口规模大的地区，应着重提升水平、挖掘潜力；城镇化率较高且人口持续集聚的地区，不妨促进大中小城市和小城镇        发展。在此过程中，要坚持系统观念，统筹城乡、双向发力。如此，才能在城乡一体、良性互动中，让城镇化成为一个顺势而为、            的发展过程。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "一步到位 共同 自然而然",
+      "一哄而上 均衡 顺理成章",
+      "千篇一律 融合 大势所趋",
+      "整齐划一 协调 水到渠成"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "悬泉置遗址位于敦煌与瓜州交界处的祁连山支脉三危山北麓戈壁边缘，在今瓜敦公路甜水井南侧1.5千米处。悬泉置是汉帝国设立在丝绸之路上的国家驿置机关，创立于汉武帝时期，担负传递信息、接待官员、迎送使者的重大任务，是截至目前丝绸之路长安-天山廊道路网上唯一现存也是最古老的官方邮驿机构。\n        1987年全国第二次文物普查时，悬泉置遗址被发现。从1990年秋到1992年冬，经国家文物局批复后对遗址进行了清理发掘。历时三年的文物考古发掘，初步探明整个遗址包括主体建筑、灰区、马厩及其附属建筑，总面积22500平方米，出土各类文物残留碎片70000余件，仅汉简就出土了35000枚，其中写有字迹的有23000余枚，已被简牍学家辨识出来的有19000枚。虽然整个悬泉置遗址面积有22500平方米，但考古发掘面积只有4675平方米，真正出土文物的区域主要集中在院落和院落西墙后边的灰堆区。悬泉汉简的时间跨度长达百余年（从汉昭帝到王莽时期，公元前86年至公元23年），文字信息量非常浩大，绝大部分都是日常记录，是普通人和普通人的故事，很多内容是史书上所没有的。\n        出土书信《元致子方书》是一名叫“元”的下级军吏写给朋友“子方”的信，是目前所知两汉地下出土物中保存最完整、字数最多的私人信件；出土册书《元康五年悬泉置过长罗侯费用簿》记录了汉宣帝元康五年长罗侯常惠出使乌孙时，悬泉置招待长罗侯部属384人的事项及费用；出土国宝级文物《四时月令》是迄今为止保存下来最古老的月令，其中50条条例，分属四季12个月，对如何伐木、狩猎、捕鱼以及建筑和水渠修建都做了详尽的规定，《四时月令》也被誉为中国目前保留下来最古老的一部“生态环境保护法”。\n        汉朝在河西设置边塞并派遣戍卒，对防御匈奴侵扰寇掠发挥了重要作用，保障了河西走廊生活、生产的安宁，维护了丝绸之路的畅通。从汉简中我们也了解到当时戍边戍卒们日常的琐事和生活的艰辛。除巡边外，砍柴也是他们每天必须做的。年关辞旧迎新，戍卒们要清扫和粉刷墙壁；迎接外来宾客，他们要身着华服；大风天烽烟无法点燃时，他们需要快马加鞭甚至跑步去传送消息；没有战事时，戍卒们也需要扬帆报平安。汉简中虽然有医方的记载，但也留下了戍卒年幼的儿子得了急病，在送医过程中不幸离世的悲伤故事。\n        除汉简外，悬泉置遗址出土了400多片纸张，其中10片写有字迹。这些都清晰证实了早在西汉，我国民间就已经有人在造纸，并将纸张用于文字书写和文化传播。汉简中大量关于悬泉置接待各国使者的记载表明，公元前60年于阗国王曾亲自率领1074人的使团途经悬泉置，这是已知该驿站接待过的规模最大的一批客人，也表明悬泉置作为联接大汉与西域诸国的交通枢纽所发挥的重要作用。\n        作为丝绸之路上重要的驿站，悬泉置遗址中出土的大量丝绸、纸张、铁器等文物，见证了中西经贸交流的兴盛，勾勒出一幅波澜壮阔的多民族生活画卷。遗址出土的大量简牍文书，真实记载了2000年前丝绸之路的运营状况，证实丝绸之路长安-天山廊道路网真实存在。简牍生动记载了当时人们活动的情况。千年之后，我们仍然能从简牍所记小人物的小故事中，感受到扑面而来的生活气息。这些简牍文书具有不可复制性和唯一性，更凸显了其弥足珍贵的价值。",
+    "material_title": null,
+    "answer": "D 整齐划一 协调 水到渠成",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“城镇化率低且人口规模大的地区，应着重提升水平、挖掘潜力；城镇化率较高且人口持续集聚的地区······发展”可知，文段强调针对不同地区应采取不同的城镇化发展策略，故城镇化发展不宜相同，横线处所填成语需体现相同之意。C项“千篇一律”指事物只有一种形式，毫无变化，也比喻按一种格式机械地办事，D项“整齐划一”强调规格一致、步调统一，均符合文意，保留。A项“一步到位”指一次就达到预定的目标，与文意不符，排除；B项“一哄而上”形容盲目跟风行动，多用于新生事物、稀缺事物的语境，而城镇化并非新生或稀缺事物，排除。\n第二空，根据“统筹城乡、双向发力”可知，大中小城市和小城镇应当互相配合，协同发展。D项“协调”指和谐一致，配合得当，与文意相符，且“协调发展”搭配恰当，为政府公文常用表述，保留。C项“融合”指几种不同的事物合成一体，文段并未提及大中小城市和小城镇要交融到一起，排除。\n第三空，代入验证，根据“坚持系统观念，统筹城乡、双向发力”以及“城乡一体、良性互动”可知，城镇化这一目标在正确观念的指引下、正确做法的推进下将会实现，D项“水到渠成”比喻条件成熟则事情自然成功，符合文意，且与“顺势而为”形成逻辑衔接，当选。\n故正确答案为D。\n【文段出处】人民日报《新型城镇化 因“人”更精彩》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19526381",
+    "region": "国考",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-351",
+    "source": "exam4",
+    "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "不必对预制菜            ，以讹传讹，但是，上班族点外卖点到预制菜，和未成年学生长期吃食堂的预制菜，其健康影响不能            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "杯弓蛇影 同日而语",
+      "夸大其词 置若罔闻",
+      "将信将疑 混为一谈",
+      "谈虎色变 视而不见"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "极光是由于来自磁层和太阳风的带电高能粒子被行星磁场导引带进行星大气层，并与高层大气（热层）中的原子碰撞造成的发光现象。\n        极光会对地球上的无线电波、卫星信号、电力线路等产生不利的影响。通过对极光进行观测和研究，人们可以了解太阳活动和地球环境之间的相互作用和变化，从而提高对太阳风暴、地磁风暴、电离层扰动等现象的预报和防护能力。同时，通过对极光进行模拟和实验，人们可以探索等离子体发光和加速的机制和方法，从而为人类利用等离子体进行能源开发和材料加工等提供了新的思路和技术。\n\n        科学家还可以通过极光了解、总结外部空间变化规律，进而更加深入地研究极端空间天气事件，为设计设备仪器提供重要参考依据。比如说要设计一个使用寿命为100年的电力体系，就需要考虑如何应对百年难遇的大事件。如果将阈值设定得过高，就会增加成本。但若我们大致掌握了空间变化规律，就能以此设置设备的阈值，控制成本。",
+    "material_title": null,
+    "answer": "A 杯弓蛇影 同日而语",
+    "answer_letters": "A",
+    "explanation": "第一空，横线处成语与“以讹传讹”构成并列结构，“以讹传讹”指把本来就不正确的话又错误地传出去，越传越错，故横线处成语应表达人们对于预制菜存有误解，持有消极、反感的态度，A项“杯弓蛇影”比喻因疑神疑鬼而引起恐惧，B项“夸大其词”指把事情说得超过原有的程度，D项“谈虎色变”比喻一提及某事就非常害怕，均符合文意，保留。C项“将信将疑”指有点相信，又有点怀疑，文段并未涉及信任的话题，与文意无关，排除。\n第二空，由“但是”可知，文段前后构成转折关系，语义相反。根据前文表述的对待预制菜这一现象无需过度担心可知，后文应论述其需注意的问题，又根据“上班族点外卖点到预制菜，和未成年学生长期吃食堂的预制菜”可知，上班族点到预制菜是个偶发事件，未成年长期吃食堂预制菜是长期持续过程，两种不同情况下的健康影响程度是不同的，故横线处成语应体现预制菜在不同情况下对健康的影响是不一样的，不能同等看待。A项“同日而语”指把两件事或两个人同等看待、相提并论，通常用于否定表述中，与前文“不能”连用，符合文意，当选。B项“置若罔闻”指放在一边，好像没有听见似的，指不去过问或不予关心，D项“视而不见”指不注意，不重视，睁着眼却没看见，均与文意不符，排除。\n故正确答案为A。\n【文段出处】澎湃社论《预制菜进校园不是一件小事》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5911192",
+    "region": "浙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-352",
+    "source": "exam4",
+    "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "第七届中国国际进口博览会共有129个国家和地区的3496家展商参加，国别（地区）数和企业数都超过了上届，创历史新高。数量的变化是中国政府扩大高水平对外开放，促进互利共赢的最佳        。最新经济数据，是世界各国和外资企业、机构对中国经济发展前景抱着乐观态度的有力        。数据背后，是我们有能力推动经济持续回升向好、市场不断扩容提质的体现。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "注解 支撑",
+      "答案 支柱",
+      "证明 支持",
+      "解说 证据"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①近年来，生成式人工智能在文本、图像、音乐等领域大放异彩。然而，随着生成式人工智能变得越来越强大，人们越来越难以鉴别AI生成的内容。\n②在文本、图像和音乐中，AI生成的文本是最难以检测的。因为现有的图像和音乐生成技术尚未像文本生成技术一样发达，AI生成的图像和音乐往往有某些非自然的视觉或听觉特征。也就是说，AI生成的内容可能在整体上效果较好，但具体到细节就显得不够自然。此外，在图像和音乐中，还可以人工添加人类难以发现的水印，在后期检测中通过水印筛选出AI生成的作品。\n③然而在文本中却难以直接添加人类不可见的水印，这是因为文本与图像和音乐不同，每一个文字都是完全可见的。同时，可用于训练AI的文本数据也远多于图像和音乐。在庞大的、基于人类写作的语料库的训练之下，AI已经非常擅长模拟人类的表达方式和语言习惯，甚至能够调整文本的风格和语气，这使得AI生成的文本难以直接检测。\n④尽管AI生成的文本与人类创作的文本难以分辨，甚至在语言形式上堪比人类的创作，但AI生成的内容极有可能带有事实性的错误。它在海量数据中进行学习与整合，但并不能像人类一样对信息进行精准的甄别与判断，从而不能保证所生成内容的可靠性。当这些无法准确辨别来源的内容流入社会信息网络时，就可能迅速扩散，从而导致虚假信息的肆意传播，也会带来学术作弊、版权争议等种种问题。\n⑤比如，在某市的“取消机动车依尾号限行”假新闻事件中，造假者用AI技术生成的“假新闻”行文严谨、语气措辞得当，也基本符合官方通报的格式。AI“一本正经”地胡说八道，导致了错误信息大规模传播。国外某科技新闻网站在三个月之内上线了70多篇用AI技术生成的新闻报道，却被发现其中存在大量基础性错误，包括计算错误、金融概念误解等，不得不暂时叫停AI项目重新审核。",
+    "material_title": null,
+    "answer": "A 注解 支撑",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“第七届中国国际进口博览会······创历史新高”以及“数量的变化是中国政府扩大高水平对外开放，促进互利共赢的最佳······”可知，文段强调展商数量增加可体现中国政府扩大高水平对外开放、促进互利共赢政策的成效，故横线处所填词语需具有体现、说明之意。A项“注解”意为用文字来解释字句，或解释字句的文字，C项“证明”意为用可靠的材料来表明或断定人或事物的真实性，均符合文意，保留。B项“答案”指对有关问题所作的解答，文段未提及问题，排除。D项“解说”指讲解说明，置于此处搭配不当，排除。\n第二空，横线处搭配“有力”，且根据“最新经济数据，是世界各国和外资企业、机构对中国经济发展前景抱着乐观态度的有力······”可知，文段强调经济数据对于乐观态度的产生起到了促进作用，故横线处所填词语需体现促进之意。A项“支撑”指顶住物体使不倒塌，符合文意，且“有力支撑”为政府公文常见说法，该表达更加规范，当选。C项“支持”意为给以鼓励或赞助，横线处所填词语词性为名词，当支持作为名词进行使用时，应表述为给予支持、提供支持、得到支持，文段“经济数据是有力支持”表述不够恰当，且“有力支持”不如“有力支撑”更加符合公文用语习惯，排除。\n故正确答案为A。\n【文段出处】光明网《进博7年，中国市场常青》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13504552",
+    "region": "内蒙古",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-353",
+    "source": "exam4",
+    "origin": "2021年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“回输”是细胞治疗需要        的主要手段之一。将细胞注射回人体，犹如将一艘艘小船放回航道，而人体内是一个密织交错的“航道网”，如果没有有效的、执行力强的“导航”设备，只能“            ”。无法到达指定位置的细胞治疗，功效将被大大        ，甚至不起作用。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "仰仗 随波逐流 稀释",
+      "凭借 离弦走板 侵蚀",
+      "依靠 返本还原 缩小",
+      "依仗 随俗浮沉 减弱"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 仰仗 随波逐流 稀释",
+    "answer_letters": "A",
+    "explanation": "第一空，横线处搭配“手段”，A项“仰仗”指依靠、依赖、凭仗，B项“凭借”指依靠，C项“依靠”意为指望，D“依仗”指倚仗、依赖，均搭配得当，保留。\n第二空，根据横线处的引号以及横线前的“航道网”“导航”等形象表达可知，横线处应表达出在没有导航设备的情况下只能没有方向地漂浮之意。A项“随波逐流”指随着波浪起伏，跟着流水漂荡。比喻没有坚定的立场，缺乏判断是非的能力，只能随着别人走，符合文意，且可以与横线前形象表达对应，保留。B项“离弦走板”原义指箭离开弓弦，唱戏不合板眼，用来比喻言行偏离公认的准则，C项“返本还原”指返回根本，恢复原样，后多指返回原来的状况，两项均不合符文意，且无法与横线前形象表达对应，排除；D项“随俗浮沉”与A项“随波逐流”对比，“随俗”指跟随世俗大众，不如“随波”与文段“航道”对应恰当，且“浮沉”指下沉上浮，而文段强调没有“导航”，即没有方向，与文意不符，排除。\n第三空，代入验证。横线搭配“功效”且根据横线后“甚至不起作用”可知，横线处应程度较轻，即体现出起到作用不明显之意，A项“稀释”意为在原有的溶液中再加入溶剂使其浓度变小，可以体现出功效作用减弱之意，且能与前文的形象表达对应，当选。\n故正确答案为A。\n【文段出处】科技日报《放个微型机器人 让细胞“指哪打哪”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3522410",
+    "region": "吉林",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-354",
+    "source": "exam4",
+    "origin": "2026年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中生代寄生蠕虫的化石数量并不稀少，但由于其地质年代相较于寒武纪、奥陶纪等更年轻，常被认为难以        深层次的生物演化奥秘。其次，这些蠕虫往往体型微小，化石保存状况不佳。再者，它们形态单调、特征        ，使得分类鉴定难度极高。因此，中生代寄生蠕虫的相关研究仍然            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "阐释 相似 凤毛麟角",
+      "蕴含 泛化 停滞不前",
+      "探寻 统一 无从下手",
+      "揭示 模糊 屈指可数"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 揭示 模糊 屈指可数",
+    "answer_letters": "D",
+    "explanation": "第一空，根据横线前“由于其地质年代相较于寒武纪、奥陶纪等更年轻”可知，横线处所填词语应表达由于中生代寄生蠕虫的地质年代较年轻，难以通过其化石探明深层次的生物演化奥秘之意。A项“阐释”指通过说明、陈述对事物进行深入解释，C项“探寻”指探求，寻找，D项“揭示”指使人看见原来不容易看出的事物，均符合文意，保留。B项“蕴含”指包含，文段此处意在强调难以通过化石了解奥秘，而非化石本身难以“包含”奥秘，与文意不符，排除。\n第二空，根据横线后“使得分类鉴定难度极高”可知，横线处所填词语应表达特征不清晰之意。A项“相似”指相像，特征相像也可能导致鉴定难，C项“统一”指整体的，一致的，无差别的，D项“模糊”指不分明，不清楚，均符合文意，保留。\n第三空，根据前文“地质年代······更年轻”“化石保存状况不佳”“分类鉴定难”的多重原因可知，横线处所填成语应表达中生代寄生蠕虫的相关研究数量很少之意。D项“屈指可数”指数量少，符合文意，当选。A项“凤毛麟角”比喻珍贵稀有的人才或事物，文段并未体现研究很珍贵之意，且与“相关研究”搭配不当，排除；C项“无从下手”指事物头绪繁复导致无法找到处理途径，置于此处程度太重，排除。\n故正确答案为D。\n【文段出处】科学大院-《采到一块神秘的化石，7年后才知道是什么》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19526307",
+    "region": "国考",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-355",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "民生服务的创新不应忽略老年人的感受，很多对年轻人而言            的操作却给老年人带来不小烦恼，甚至成为难以逾越的数字鸿沟。因此，大力推进数字技术适老化改造势在必行。这需要全社会成员            站在老年人的角度，感受他们可能遭遇的困境，让适老化理念贯彻民生服务始终。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "司空见惯 设身处地",
+      "烂熟于心 推己及人",
+      "手到擒来 将心比心",
+      "习以为常 感同身受"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 司空见惯 设身处地",
+    "answer_letters": "A",
+    "explanation": "第一空，搭配“操作”，且根据“却给老年人带来不小烦恼，甚至成为难以逾越的数字鸿沟”可知，横线处所填成语应体现民生服务的创新对年轻人来说是比较常规的操作。A项“司空见惯”指某事常常见到，不足为奇，D项“习以为常”指习惯了，就觉得成常规了，均符合文意，保留。B项“烂熟于心”形容对某件事情或者事物的发展情况在心里记得很清楚，文段强调的是操作层面的难易程度，而非记忆的牢固程度，与文意不符，排除；C项“手到擒来”指不费力就把要捕捉的对象捉到，比喻极容易地拿到，“捉到”“拿到”这层语义与横线后的“操作”搭配不当，排除。\n第二空，根据“站在老年人的角度，感受他们可能遭遇的困境，让适老化理念贯彻民生服务始终”可知，推进数字技术适老化改造，需要全社会成员先站在老年人的角度思考问题，之后才能感受到他们的困境。对比A、D两项，A项“设身处地”指把自己放在别人所处的地位上考虑，替别人着想，符合文意，当选。D项“感同身受”指虽未亲身经历，但感受就同亲身经历过一样，在和“站在老年人的角度”的对应上不如A项恰当，且“感同身受”通常用作谓语或宾语，例如“百姓的难处我们感同身受”“《活着》里主人公悲惨的境遇不少读者都感同身受”，置于横线处用法不当，排除。\n故正确答案为A。\n【文段出处】《数字时代要注重适老化》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893828",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-356",
+    "source": "exam4",
+    "origin": "2026年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "实现不贰过，应当从破除三种心态做起。其一是            的“鸵鸟心态”。当错误被发现时，一些党员干部不是正视问题、剖析问题、改正问题，而是像鸵鸟一样把头埋起来，以为“看不见”就“不存在”。其二是            的“看客心态”。有人把反面教材当作是别人的事，认为与自己无关；有人对警示教育的态度是听过了就通过了、看完了就完事了。其三是            的“过关心态”。一些党员干部明面上“照单全收”，表态“问题不整改不放过”，却只局限于就错论错、就错改错，没有举一反三，疏于分析问题滋生的土壤，不从制度上去堵塞漏洞，看似“过关”却未“通关”。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "避重就轻 作壁上观 安于现状",
+      "掩耳盗铃 敷衍了事 自暴自弃",
+      "讳疾忌医 事不关己 得过且过",
+      "自欺欺人 隔岸观火 听天由命"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "古代两河流域的界碑是一种石碑，一般上半部刻着宗教题材的浮雕，如各种神灵的形象和武器等，下半部以楔形文字刻写着各类文献。界碑主要存在于公元前16世纪至公元前12世纪的加喜特巴比伦时期，但界碑的起源可追溯至早王朝时期，一直存在于加喜特王朝之后的伊新第二王朝和新巴比伦王朝时期。①\n        目前，全世界收藏的界碑及残片约有160余块，其中保存较好的约有100块。两河流域80%以上界碑的制作材料为石灰岩，除此之外还有闪长岩和花岗岩。从造型上看，界碑的形制主要是长方体的石碑造型，圆柱形、圆锥形、椭圆形（蛋形）、方柱形、金字塔形、方尖碑形等也较为常见。从规模大小上来看，界碑最高不超过1米，最小的只有10厘米左右。②\n        两河流域的神灵和象征主要有三种类型：一是各种天体符号。太阳、月亮和星星等天体对人们的生活和生产具有至关重要的作用，因此在两河流域，人们对这些天体进行崇拜。二是各种动植物形象。人们崇拜的动物主要有蛇龙、狮子、龟、蝎子、蛇、狗等，人们崇拜的植物主要是谷穗。三是人的形象。在一些情况下，神也会以人的形象出现。这些拟人化了的神灵主要是一些地位较高并且与人类具有密切关系的神灵，比如在创世史诗中创造了世界万物和人类的马尔杜克神，经常以一位智慧老人的形象出现。③\n        铭文是界碑上最重要和最宝贵的部分，大多数界碑都刻有记载土地交易行为的铭文。根据铭文内容中的参与者，我们可以把铭文划分为两大类。一类铭文有国王（或王室成员）参与，内容多为土地的授予、土地所有权的重新认定、祭司圣职俸禄的授予以及赋役的豁免等。这类活动可定义为公共活动，记载这些活动的铭文称之为“公共事务铭文”。刻写“公共事务铭文”的界碑多放置在田间地头或者神庙的公共场所。另一类铭文没有国王参与，可以定义为私人活动。在这类“私人事务铭文”中，交易双方多为普通自由民。刻写“私人事务铭文”的界碑通常体积较小，为扁平的泥板状石碑。这些界碑一般由个人保管，并不放置在公共场所。“私人事务铭文”主要记载土地房屋等不动产买卖活动、私人土地授予活动、神庙俸禄的授予活动以及私人交易活动纠纷。④\n        两河流域从早王朝时期就出现了在石头上刻写土地交易的行为。这种石碑被命名为“古代界碑”。加喜特人应该是在“古代界碑”的影响之下形成了自己更加复杂的界碑。长期以来，学界认为加喜特巴比伦王朝是两河流域历史上的“黑暗时代”，一是因为该王朝的实力相对较弱，缺乏耀眼功绩；二是因为加喜特王朝遗留下来的史料相对较少，对该王朝的认识依旧如“雾里看花”。",
+    "material_title": null,
+    "answer": "C 讳疾忌医 事不关己 得过且过",
+    "answer_letters": "C",
+    "explanation": "第一空，搭配“鸵鸟心态”，根据“像鸵鸟一样把头埋起来，以为‘看不见’就‘不存在’”可知，横线处应体现面对错误回避掩饰，不愿正视、改正问题的自我麻痹的心理。B项“掩耳盗铃”比喻欺骗不了别人，只能欺骗自己，C项“讳疾忌医”比喻掩饰缺点和错误，不愿接受批评、不愿改正，D项“自欺欺人”指不但欺骗自己，也欺骗他人，均符合文意，保留。A项“避重就轻”指回避主要问题，只谈无关紧要的方面，与文意不符，排除。\n第二空，搭配“看客心态”，根据“反面教材当作是别人的事，认为与自己无关”可知，横线处应体现将问题置身事外、与己无关的态度。C项“事不关己”指认为事情与自身无关，不予关心，D项“隔岸观火”侧重置身事外、观望事态发展，均符合文意，保留。B项“敷衍了事”指办事责任心不强，将就应付，与文意不符，排除。\n第三空，搭配“过关心态”，根据“只局限于就错论错、就错改错，没有举一反三，疏于分析问题滋生的土壤，不从制度上去堵塞漏洞”可知，横线处应体现对待事情很敷衍，对待问题剖析的片面、不深入，C项“得过且过”指只要能够过得去，就这样过下去，做事马马虎虎，敷衍了事，符合文意，当选。D项“听天由命”指完全顺从天命与命运安排，与文意不符，排除。\n故正确答案为C。\n【文段出处】人民日报《不贰过，须破“三种心态”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833723",
+    "region": "辽宁",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-357",
+    "source": "exam4",
+    "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "大数据、人工智能和区块链技术使篡改、隐瞒、垄断、删除、抵赖等恶习，都变得            。在同样的数字信息条件下，谁更能反应敏捷、决策果断、出手迅捷、执行坚决，谁就能赢得竞争，这减少了过去那种信息不对等的情况和凭信息优势而        获利的现象。这就要求决策者能够对数字信息较        地掌控和利用，尊重事物的客观和发展的规律，减少和防止主观武断和权力任性。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "难以为继 侥幸 全面",
+      "一目了然 持续 辩证",
+      "无足轻重 轻易 系统",
+      "无处遁形 过度 尽力"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 难以为继 侥幸 全面",
+    "answer_letters": "A",
+    "explanation": "第一空，搭配“恶习”，根据“大数据、人工智能和区块链技术使篡改、隐瞒、垄断、删除、抵赖等恶习，都变得······”可知，横线处所填成语表示这些恶习受技术影响而减弱之意。A项“难以为继”指难于继续下去，D项“无处遁形”指没有地方可以隐藏形迹、身影，二者均符合文意，保留。B项“一目了然”主要强调对事物的清晰认知，让人一眼就能看明白，与“恶习”搭配不当，排除；C项“无足轻重”指无关紧要，文中强调的是这些技术对恶习的抑制作用，而非技术使恶习变得无关紧要，与文意不符，排除。\n第二空，根据“减少了过去那种信息不对等的情况和凭信息优势而······获利的现象”可知，横线处所填词语表达过去凭借信息优势获利的特点。A项“侥幸”指由于偶然的原因而获得成功或免去灾害，D项“过度”指超过适当的限度，两项均符合文意，保留。\n第三空，根据“尊重事物的客观和发展的规律，减少和防止主观武断和权力任性”可知，横线处所填词语应体现决策者对数字信息的掌控比较到位、充分。A项“全面”意味着涵盖所有方面，符合文意，当选。D项“尽力”指尽自己最大的努力，强调的是努力程度，无法体现出对数字信息的掌控比较到位、充分，与文意不符，排除。\n故正确答案为A。\n【文段出处】中国智库网《邵春堡：抗疫中的数字化治理对未来的积极影响》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643795",
+    "region": "四川",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-358",
+    "source": "exam4",
+    "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "员工就关乎切身利益的事项发表批评意见，其实是希望获得企业善待。一定程度上说，这也可能是诸多劳动者共同的        ，进而关乎企业管理效能、制度完善和人心向背。所以，对企业来说，明智的做法是以此为切入点，            地深思自身存在的问题，有针对性地解决。这不仅是在回应个体的诉求，也是企业管理和发展的一次自我        。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "心声 举一反三 校准",
+      "希望 闻过则喜 更新",
+      "愿望 虚怀若谷 升华",
+      "追求 博采众长 验证"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 心声 举一反三 校准",
+    "answer_letters": "A",
+    "explanation": "本题可从第二空入手，根据“对企业来说，明智的做法是以此为切入点，            地深思自身存在的问题，有针对性地解决”可知，企业应从员工的意见入手，更为深入地反思自身存在的问题，A项“举一反三”意为从一件事类推而知道许多事情，其中“一”对应前文“切入点”，“三”对应后文“深思自身存在的问题”，与文意相符，保留。B项“闻过则喜”意为听到别人指出自己的缺点、错误就感到高兴，形容虚心，C项“虚怀若谷”意为胸怀像山谷那样深且宽广，形容十分谦虚，二者均强调虚心接受建议之意，并未体现通过一件事为切入点，深入反思自身存在的其他问题之意，排除；D项“博采众长”意为广泛地采纳各家的长处，强调广泛学习，文段并无此意，与文意无关，排除。\n第一空，代入验证，根据“进而关乎企业管理效能、制度完善和人心向背”可知，横线处应体现此事是员工内心想要的之意。A项“心声”意为发自内心的声音，与文意相符，保留。\n第三空，代入验证，根据文意可知，横线处应体现企业通过反思纠正自身存在的问题使企业管理和发展回归正常之意。A项“校准”意为校对机器仪器等，使准确，置于横线处能体现企业通过纠正本身存在的问题使企业管理发展回归正常之意，当选。\n故正确答案为A。\n【文段出处】《学会包容批评意见是企业管理的一门学问》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643789",
+    "region": "四川",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-359",
+    "source": "exam4",
+    "origin": "2025年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "人工智能浪潮来袭，新一轮科技革命和产业变革正在深刻改变着人们的生产生活        ，也带来发展新机遇。新能源汽车产业潜力巨大，近年来中国汽车产业“换道超车”步伐提速。如新能源汽车产业发展        人工智能技术，将给交通出行        无限可能。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "态度 引入 带来",
+      "观念 融合 给予",
+      "形态 采用 创造",
+      "方式 叠加 注入"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①近年来，利用碎片时间“听读”成为流行趋势，伴随这条小众的内容赛道走向大众化，                    。“耳朵经济”包括播客、听书、有声读物等，具有便捷化、阅读碎片化、互动性强等特点。数据显示，我国现有相关企业4万余家，三成以上公众有听书习惯，35.4%的用户选择付费订阅，预计2028年在线音频市场收入将增长至510亿元。\n②“耳朵经济”发展，不仅丰富了阅读方式和阅读体验，推动构建全民阅读新生态，也激活了消费新“声”机，为经济带来新机遇和新活力。推动有声市场的高质量发展，需从内容创新、技术创新、模式创新三个维度持续发力。\n③当前，音频平台用户对内容的需求越来越多元化和个性化，这就要求内容创作者和市场主体积极关注市场动态、做好市场调研，有针对性地发掘新的创作领域，丰富创作题材的“内容池”。分析研判用户阅读消费场景与用途类别，了解其需求偏好，根据各自市场定位开发差异化、垂直性的优质内容，布局和深耕个性化细分领域，加快树立具有辨识度的市场品牌。音频以听觉为传导途径，其播出效果还取决于播讲者对文本的诠释能力、声音感染力及背景音效的信息密度。如何提升作品内容品质，将文字符号升华为带有亲密感和人情味的对话，为用户带来独特的情感体验将是市场主体面临的考验。要在激烈的市场竞争中胜出，搭建一支集编剧、配音、导演、后期制作等多方面人才于一体的强有力的团队就显得必要而重要。\n④“耳朵经济”的崛起得益于科技的创新发展，数智技术在音频生产过程中必将发挥越来越重要的作用。随着大数据、云计算等技术运用于内容生产、流量预测、分发推荐等环节，音频平台可以获取用户的点击流量、付费习惯、评论内容、分享频次等数据，并根据算法机制建立用户画像，精准预测其行为习惯和偏好，为个性化内容生产提供支撑，从而提升用户黏性。人工智能、语音合成技术等将使生成的语音更加自然、流畅，传递更丰富的情感温度，系统性提高用户的收听体验。同时，无线耳机、智能音箱、智能汽车等各类智能硬件的日益普及提供了多终端、沉浸式、全场景覆盖的接收渠道，在满足用户不同需求的同时，也为“耳朵经济”的提质增效开辟了新的空间。\n⑤“耳朵经济”以听觉为主要内容形态，可以很好地解放双手、双眼。因此，音频可以渗透到不同场景中，和其他应用共享碎片化时间，这为构建“音频+”的多元业务生态提供了可能。如“音频+直播”模式可实现实时互动，用户可通过音频参与直播，获得即时反馈；“音频+游戏”模式可通过声音引导创造出全新的游戏体验；“音频+出版社”模式可通过有声书和播客等形式拓宽传统出版传播渠道，使阅读变得更加便捷和生动。如此来看，以模式创新不断延伸产业链条，将为推动“耳朵经济”健康发展拓展更多有效路径。",
+    "material_title": null,
+    "answer": "D 方式 叠加 注入",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“人工智能浪潮来袭，新一轮科技革命和产业变革正在深刻改变着人们的生产生活······”及“将给交通出行······无限可能”可知，横线处所填词语应体现科技革命和产业变革正改变着人们的生产生活模式。C项“形态”指事物的形式与状态，D项“方式”指说话做事所采取的方法和形式，均符合文意，保留。A项“态度”指人的举止神情或对于事情的看法和采取的行动，B项“观念”指客观事物在人脑里留下的概括的形象，均侧重强调想法层面，文段论述的是科技革命和产业变革正改变着人们的生产生活模式，并非想法层面，排除。\n第二空，根据“人工智能浪潮来袭”及“新能源汽车产业潜力巨大”可知，人工智能技术在不断升级，新能源汽车产业也在快速壮大，故横线处所填词语应体现两个主体共同发展、发挥作用。D项“叠加”指重叠增加，可体现双方都在迅猛发展，共同助力交通出行，符合文意，保留。C项“采用”指认为合适而使用，仅能体现新能源汽车产业使用了人工智能技术，无法体现人工智能技术与新能源汽车产业共同发挥作用，排除。\n第三空，代入验证。D项“注入”指泵入、灌入或流入，置于此处可以体现新能源汽车产业和人工智能技术两者结合给交通出行带来积极作用，符合文意，当选。\n故正确答案为D。\n【文段出处】光明网《看，未来交通这个样》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12100973",
+    "region": "江苏",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-360",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "刺沙蓬也叫风滚草，一株可以携带约20万粒种子。在随风滚动时，        的翻滚会帮助它抖落出种子，散落在地面上，时机成熟就会长成新的刺沙蓬，如此            。并且，它们对水分的需求量较少，对盐度有较好的耐受性，在海滩、草原和戈壁沙漠中都能        生长。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "连续 环环相扣 广泛",
+      "突然 周而复始 野蛮",
+      "剧烈 循环往复 肆意",
+      "急促 绵绵不绝 疯狂"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 剧烈 循环往复 肆意",
+    "answer_letters": "C",
+    "explanation": "第一空，搭配“翻滚”，且根据“在随风滚动时”可知，横线处应体现风滚草随风翻滚时的状态，A项“连续”指一次连一次，C项“剧烈”指猛烈，二者均可体现风滚草随风翻滚时的状态，符合文意，保留。B项“突然”指在短促的时间里发生，出乎意外，D项“急促”指快而短促，文段并未体现风滚草随风翻滚是短时间内突然发生的，均与文意不符，排除。\n第二空，根据“在随风滚动时······的翻滚会帮助它抖落出种子，散落在地面上，时机成熟就会长成新的刺沙蓬”可知，刺沙蓬随风散落种子，种子成长为新的刺沙蓬，而后新的刺沙蓬会继续随风散落种子，横线处应体现循环的语义，C项“循环往复”形容事物周而复始，来回往复，符合文意，保留。A项“环环相扣”指一环扣一环，比喻若干事物之间密切相关，也形容运作步骤安排得紧凑而有序，未能体现刺沙蓬周而复始的循环状态，与文意不符，排除。\n第三空，代入验证。根据“它们对水分的需求量较少，对盐度有较好的耐受性”可知，由于刺沙蓬对环境条件要求较低，所以刺沙蓬在各种环境中都可以很好地生长，C项“肆意”指不顾一切由着自己的性子，当修饰植物时则强调植物生命力旺盛，生长茂盛，符合文意，当选。\n故正确答案为C。\n【文段出处】万物杂志《民众噩梦、让美国进入紧急状态的风滚草，怎么就被我们当成了美食？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283900",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-361",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "新一轮科技和产业革命风起云涌，席卷全球。各大科技强国的中心城市            ，力图摘取全球“科创策源地”这一        ，这是一个能够激起世界级城市管理者内心澎湃的宏伟目标。作为策源地，不仅意味着科学上的领先，还意味着最先进的高科技产业和最具创新能力的企业家的集聚，能够在城市中水乳交融，            ，向外源源不断地释放出能量。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "争先恐后 盛誉 交相辉映",
+      "各显神通 美称 互通有无",
+      "各尽所能 桂冠 相得益彰",
+      "尽心尽力 殊荣 取长补短"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人类的信息需求有80%与地理空间位置有关，而在全球普遍面临日益严重的资源环境问题的形势下，遥感宏观、动态、精确等特点，在国民经济、社会发展和国防安全中起着越来越重要的作用。地球观测组织（GEO）确定的遥感9大应用领域，        了灾害、卫生、能源、气候、水、天气、生态系统、农业、生物多样性等，更是涉及了人类生活的方方面面。\n        人们对事物的认知，总是先看到表面，然后涉及实质，尤其是对自然科学研究而言，观察-总结-归纳-演绎推理-实证是通用的研究逻辑。研究者更注重用数学建立起自然世界的研究对象之间的映射关系，以便用数学方法解释自然规律并进一步预测规律。因此相较于定性的描述，定量的刻画和应用更是自然科学的关键所在。自然科学的分析、对规律现象的确定性描述，这都离不开“数据”或者“量化”这一研究基础。\n        20世纪70年代以来，卫星遥感主要采取垂直观测方式，以获得地表二维信息，对获取的数据则基于地面目标漫反射的假定，作一些简单校正后利用地面目标的光谱特性作地表分类或经验判读。早期遥感的应用，更多的是基于定性描述，也就是通过可视的地物颜色、纹理、形状、大小等要素来对地物的各种属性进行推断并进行运用。但是，随着需求的发展，定性遥感越来越难以满足科研和应用的需求。\n        例如，卫星遥感通过云图可以很直观地显示各种气团的运动趋势，但中、长期天气预报的准确性仍不令人满意。其主要原因之一就是在大气动力学模型中，需要知道影响地面和大气温度的大气下垫面反照率和影响气流运动的粗糙度这些量化的信息，而定性的分析显然不能满足这个需求。\n        很自然地，人们开始着眼于通过遥感的方式来获取地物更多量化信息的研究，并期望定量遥感能承载更多的应用需求。\n        对应于定性遥感而言，定量遥感是从地物反射或发射的电磁辐射里，来推演得到地物某些特征定量化描述的手段。通俗地说，就是在遥感获取的各项电磁辐射信号的基础上，通过数字的或者物理的模型，将遥感信息与观测地表目标联系起来，定量地反演或推算目标的各种自然属性信息。\n        我们以全球气候变化研究为例。在全球气候变化研究中，定量的遥感数据产品起着至关重要的作用。它们不仅能够作为输入参数集来驱动数值过程模型运行、评价和验证其模拟结果，还可以通过适时地输入更新结合数据同化的方法确定过程模型的某些状态变量或者参数，以提高不同时空尺度的碳、水、氮通量等模拟精度并进行预测。在行业部门的各种业务应用中，各种评估对量化指标的旺盛需求，也对遥感的定量化提出了更高要求。",
+    "material_title": null,
+    "answer": "C 各尽所能 桂冠 相得益彰",
+    "answer_letters": "C",
+    "explanation": "本题可从第三空入手，横线处成语与“水乳交融”并列，且根据“意味着最先进的高科技产业和最具创新能力的企业家的集聚”及“向外源源不断地释放出能量”可知，横线处成语体现最先进的高科技产业和最具创新能力的企业家集聚，带来好的结果之意。C项“相得益彰”指相互帮助，相互补充，更能显出各自的好处，符合文意，保留。A项“交相辉映”指（各种光亮、色彩等）相互映照，无法修饰“高科技产业”和“企业家”，排除；B项“互通有无”指拿出自己多余的东西给对方，与之进行交换，以得到自己所缺少的东西，与文意不符，排除；D项“取长补短”指吸取别人的长处，来弥补自己的不足之处，文段只论述产业和企业家优秀的一面，并未指出其短处，与文意不符，排除。\n第一空，代入验证。根据文意可知，横线处成语体现各大科技强国的中心城市努力摘取全球“科创策源地”的称号。C项“各尽所能”指各人把自身的能力毫无保留地施展或贡献出来，指每个人都尽了自己全力，可体现各大科技强国的中心城市努力摘取之意，保留。\n第二空，代入验证。根据“这是一个能够激起世界级城市管理者内心澎湃的宏伟目标”可知，横线处词语体现全球“科创策源地”是一项荣誉。C项“桂冠”指某种光荣称号，符合文意，当选。\n故正确答案为C。\n【文段出处】《赵付春：求解全球科创策源地》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5692011",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-362",
+    "source": "exam4",
+    "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "对流层厚度不超过20千米，相比整个日地空间乃至宇宙空间的尺度，可谓            。而对流层外也会发生各种天气现象。人们很早就发现太阳并非            ，而是源源不断地往外喷发物质和能量，时而平缓、时而猛烈。黑子、耀斑、日冕物质抛射等太阳活动            ，所引发的太阳风暴不断搅动着日地、太阳系空间和行星周围的环境，空间天气变化深刻影响人类的地面和太空活动。\n依次填入画横线处的词语，最恰当的一项是：",
+    "options": [
+      "九牛一毛 纹丝不动 不绝如缕",
+      "绝无仅有 亘古不变 转瞬即逝",
+      "难能可贵 浑然一体 丰富多彩",
+      "薄如蝉翼 一成不变 此起彼伏"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 薄如蝉翼 一成不变 此起彼伏",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“可谓”可知，“对流层厚度不超过20千米，相比整个日地空间乃至宇宙空间的尺度”是对横线处词语的解释，故横线处词语应体现对流层厚度相比整个日地空间乃至宇宙空间的尺度来说很薄、微不足道之意，A项“九牛一毛”形容极大数量中的微不足道的数量，D项“薄如蝉翼”形容一样东西或事物很单薄、很脆弱，不堪一击，均符合文意，保留。B项“绝无仅有”指只有一个，再没有别的，形容非常少有，文段并未体现这种厚度少有，与文意不符，排除；C项“难能可贵”指做到了难做之事，十分可贵，与文意无关，排除。\n第二空，“并非······而是”构成反义并列，根据“源源不断地往外喷发物质和能量，时而平缓、时而猛烈”可知，横线处词语应体现太阳一直存在活动，而非不发生变化之意，D项“一成不变”指一经形成，不再改变，符合文意，保留。A项“纹丝不动”指一点儿也不动，形容动作没有丝毫改变，侧重强调动作不改变，与文意不符，排除。\n第三空，代入验证，根据“所引发的太阳风暴不断搅动着日地、太阳系空间和行星周围的环境”可知，横线处词语应体现太阳活动一直存在之意，D项“此起彼伏”指这里起来，那里落下，形容接连不断，符合文意，当选。\n故正确答案为D。\n【文段出处】人民日报《子午工程——“太空天气预报”的作用（开卷知新）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5495051",
+    "region": "湖北",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-363",
+    "source": "exam4",
+    "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "如今，网络数字技术愈发成熟，平台架构、开发和运营技术趋于          ，数字平台的内容差异构成了平台之间互相竞争的优势。音乐、视频和电子书直接        了网络服务商提供服务的目标消费市场和目标消费者。其中，核心内容的版权资源更为        ，为各大数字内容平台服务商争相收购。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "模式化 反映 珍贵",
+      "同质化 决定 关键",
+      "标准化 限制 稀缺",
+      "工具化 对应 抢手"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 同质化 决定 关键",
+    "answer_letters": "B",
+    "explanation": "第一空，由后文“数字平台的内容差异构成了平台之间互相竞争的优势”可知，横线处应体现在“平台架构、开发和运营技术”方面比较相似之意，A项“模式化”指可以为众人所套用的方式，B项“同质化”指具有相似性，C项“标准化”指为适应科学发展和合理组织生产的需要，在产品质量、品种规格、零件部件通用等方面规定统一的技术标准，均能体现出比较相似之意，保留。D项“工具化”指将某物当作为了达到目的所使用的事物，与文意不符，排除。\n第二空，搭配“目标消费市场和目标消费者”，横线处应体现出“音乐、视频和电子书”对其的相关作用，B项“决定”指做出主张，让某事物成为另一事物的先决条件，起主导作用，符合文意，保留。A项“反映”比喻把客观事物的实质表现出来，文段中并没有“表现实质”之意，排除；C项“限制”指规定范围，不许超过，如限制文章的字数，由文意可知，“音乐、视频和电子书”并非对“目标消费市场和目标消费者”划定范围，不许其超出规定的范围，与文意不符，排除。\n第三空，代入验证。由后文“争相收购”可知，横线处应体现出版权资源的重要性，B项“关键”比喻事物最关紧要的部分，对事情起决定作用的因素，符合文意，当选。\n故正确答案为B。\n【文段出处】《王伟：数字内容平台版权集中的法律规制研究 | 实务研究》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5408639",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-364",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“                    。”人民代表大会制度之所以具有强大生命力和显著优越性，关键在于深深植根于人民之中。一切国家机关和国家工作人员必须牢固树立人民公仆意识，把人民放在心中最高位置，保持同人民的密切联系，倾听人民意见和建议，接受人民监督，努力为人民服务。要丰富人大代表联系人民群众的内容和形式，拓宽联系渠道，积极回应社会关切，更好接地气、察民情、聚民智、惠民生。各级人大常委会要加强代表工作能力建设，支持和保障代表更好依法履职，使发挥各级人大代表作用成为人民当家作主的重要体现。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "人视水见形，视民知治不",
+      "为政之要，以顺民心为本",
+      "善为政者，弊则补之，决则塞之",
+      "苟利于民，不必法古；苟周于事，不必循俗"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人们观瞻南京长江大桥，莫不为其雄伟赞叹不已。然而很少有人知道，宋代曾在南京长江大桥的西南，即今安徽当涂县境采石矶一带，建造过一座跨江大浮桥，这也是世界桥梁史上的创举。\n        采石自古以来是长江的重要渡口。北宋初，江南人樊若冰举进士不中第，钓鱼采石江上，以小舟装载丝绳，测得长江宽度，之后诣阙上书，创议修建浮桥，以攻江南。当时南唐军力居南方割据政权第一，水师颇强，国都金陵城池深固，易守难攻。宋太祖估计战事可能旷日持久，为保障兵力增援和后勤供给，采纳此议，修建浮桥。\n        长江自西南方向流经采石矶，采石矶江面稍窄而水急。1采石矶上游江面宽阔而水缓，近似喇叭形，因上游泥沙沉积，形成现在的江心洲，已伸展至采石矶的下游。但在宋时，江心洲或尚未出现，或尚未伸展到采石一带。2宋人陈造《采石渡》诗说：“大江碍崇山，突起作湍悍。采石天下险，揭厉谁敢玩。”3据现代水文资料，在枯水期和涨水期，采石一带江水流速为0.96～2.03米/秒，江面宽度为5250～5900米，其中包括江心洲2000米。因历代泥沙淤积，江面逐渐变窄，估计宋代采石矶一带江面，当比现代更宽。在如此宽阔、风浪险恶的江面上修建大浮桥，即使从现代技术条件看来，也并不简单，在一千余年前的古代，更是不可思议的奇迹。4这种奇迹毕竟出现了。开宝七年（974年）冬天，宋人利用枯水期，在采石矶建成浮桥。《续资治通鉴长编》中说，宋人按照樊若冰的计策，造好几千艘大舰和黄黑龙船，用大舰装载“巨竹絙”，用黄黑龙船在采石矶跨江建成浮桥。南唐君臣听说宋人试图造桥，认为载籍以来，无有此事，宋人儿戏，必造不成。他们对跨江建浮桥缺乏足够估计，铸成大错。\n        宋军建成浮桥后，沿江东下。南唐出兵，企图焚烧浮梁，并未得手。开宝八年（975年）宋军攻破金陵，南唐后主李煜被迫辞别“凤阁龙楼”，充当降王。采石跨江大浮桥对这次军事胜利，无疑起了很大作用。在一年多的时间里，浮桥经历了各种气象与水文条件的考验，安然无恙，                    。古代浮桥的构造，或在江河两岸以铁柱、石柱之类系几根牵缆，牵缆上缚工铺板，连接成桥，或以各船下锚碇为主，两岸系牵缆为辅。宋人造桥时记载的“巨竹絙”，应即浮桥的缆绳。然而在江阔水深的条件下，以粗竹绳系缆，强度毕竟有限，估计各船必须在江底下碇石，方能保证浮桥的牢固。宋时浮桥往往“治铁为琐，辫竹为缆”，使之稳固，采石浮桥应该不会只用竹缆而无铁锁之类的设备。\n        依据现在采石的江面宽度，我们不妨估计宋代浮桥的长度约6000米上下。依1宋丈约为3.1米计，约合1935宋丈，须用船773～967艘。宋人记载中的“黄黑龙船数千艘”，当是构筑浮桥用的。\n        这里不妨以南京长江大桥作比较。南京长江大桥江面正桥长1577米，连同两端引桥，铁路桥总长6772米，公路桥总长4589米。采石浮桥估计在6000米上下，其下所用黄黑龙船，少则七百，多则近千艘，十分壮观。在世界古代史上，建造如此长跨度的大浮桥，无疑是绝无仅有的。这是世界科技史上的一件大事，充分显示了中华民族的智慧和创造才能。",
+    "material_title": null,
+    "answer": "B 为政之要，以顺民心为本",
+    "answer_letters": "B",
+    "explanation": "横线出现在文段开头，需结合后文内容进行分析。后文首先通过“关键在于”强调人民对于人民代表大会制度的重要性，随后通过多个对策表述，强调国家机关和国家工作人员应该把人民放在首位，听取人民意见，服务好人民，让人民当家作主。故后文通过阐述人民在人民代表大会制度中的重要地位，强调国家执政要以人民为主。B项“为政之要，以顺民心为本”指为政者要以顺应民心为根本，体现出顺应民心，把人民放在首位的意思，符合文意，与后文衔接恰当，当选。\nA项，“人视水见形，视民知治不”意为人从水中可以看到自己的形象，在民众中可以看出国家治理的状况。侧重表达民生是评判执政水平的依据，而文段强调的是国家执政需要把民众作为根本，以人民为主，选项偏离文意，排除；\nC项，“善为政者，弊则补之，决则塞之”意为善于治理国家的人会在发现问题的时候及时补救、及时解决，绝不会听之任之，任由它酿成大祸，与文段强调的国家执政要以人民为主无关，排除；\nD项，“苟利于民，不必法古；苟周于事，不必循俗”意为只要对人民有好处，就不必一定要效法古人的制度；只要有助于事情的成功，就不必沿袭旧有的规矩。侧重强调改革创新，与后文话题无关，衔接不当，排除。\n故正确答案为B。\n【文段出处】求是网《习近平：在中央人大工作会议上的讲话（全文）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893745",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-365",
+    "source": "exam4",
+    "origin": "2026年黑龙江公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "由我国自主研发的全球首台30兆瓦级纯氢燃气轮机“木星一号”机组实现纯氢发电并保持稳定运行，这标志着全球首个30兆瓦级“电-氢-电”实证示范项目从        迈向现实。该项目        “风电、光伏、电解水制氢系统”构建了“绿电制绿氢，绿氢再发电”的“电-氢-电”能源转化模式，有效解决了新能源富余电力        的难题，为构建以新能源为主体的新型能源体系提供了可落地、可推广的一体化解决方案。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "蓝图 融合 消纳",
+      "构想 整合 消耗",
+      "草案 集成 消化",
+      "愿景 结合 吸纳"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 蓝图 融合 消纳",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“从······迈向现实······”，且结合前文“全球首个30兆瓦级‘电-氢-电’实证示范项目”可知，横线处所填词语应与“现实”语义相反，体现规划、设想之意，A项“蓝图”借指建设计划，B项“构想”指构思，形成的想法，D项“愿景”指希望看到的情景，均符合文意，保留。C项“草案”指拟成而未经有关机关通过、公布的，或虽经公布而尚在试行的法令、规章、条例等，与文意不符，排除。\n第二空，根据“构建了‘绿电制绿氢，绿氢再发电’的‘电-氢-电’能源转化模式”可知，横线处所填词语应体现多种技术、系统有机结合之意，A项“融合”指几种不同的事物融为一体，B项“整合”指通过整顿、协调重新组合，D项“结合”指人或事物间发生密切关系，均符合文意，保留。\n第三空，搭配“富余电力”，根据文意可知，横线处所填词语应体现将富余电力使用之意，A项“消纳”在新能源领域特指解决富余电力的并网和利用问题，语义符合，且“电力消纳”为常见搭配，当选。B项“消耗”指物质或精神因使用或受损而逐渐减少，D项“吸纳”指吸收、接纳，均只体现出“消纳”一词中的部分内容，表意不及A项全面，排除。\n故正确答案为A。\n【文段出处】澎拜新闻《“绿电制绿氢，绿氢再发电”，全球首台30兆瓦级纯氢燃气轮机在中国投运》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833689",
+    "region": "黑龙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-366",
+    "source": "exam4",
+    "origin": "2020年天津市公务员考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "民族精神是衡量一个国家综合国力强弱的重要因素，是衡量一个民族有无凝聚力、向心力、战斗力的重要指标。一个国家重视民族精神的培养，就能凝心聚力、            ，各项事业就会             ；忽视民族精神的培养，只会             、消极颓废，各项事业都难以搞好。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "奋发图强 一日千里 一盘散沙",
+      "精神振奋 兴旺发达 人心涣散",
+      "聚精会神 繁荣昌盛 离心离德",
+      "精神抖擞 蒸蒸日上 分崩离析"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 精神振奋 兴旺发达 人心涣散",
+    "answer_letters": "B",
+    "explanation": "第一空，横线处与“凝心聚力”构成并列结构，形容重视民族精神的培养所带来的好处， A项“奋发图强”指振作精神,努力工作,以谋求强盛；B项“精神振奋”指振作精神，奋发努力；D项“精神抖擞”形容精神振奋，饱满。三项均符合文意，保留。C项“聚精会神”形容专心致志，注意力高度集中的样子，常用于搭配具体的某事，如聚精会神地听课，与文段中“国家”“民族精神”搭配不当，排除。\n第二空，根据“民族精神是······重要因素·······重要指标”可知，国家重视培养民族精神后，各项事业就会发展得很好，A项“一日千里”比喻进展极快；B项“兴旺发达”指事物或事业充分发展、欣欣向荣的景象；D项“蒸蒸日上”比喻事情蓬勃发展，日日都有进步，均符合文意，保留。\n第三空，横线处与“消极颓废”构成近义并列，B项“人心涣散”形容人心不齐，与“消极颓废”语意相近，且可以作为不注重民族精神培养的结果，当选。A项“一盘散沙”比喻涣散不团结或力量分散没有组织起来，相较于“人心涣散”缺少“人心”这一重要主语，导致前后衔接不够准确，排除；D项“分崩离析”形容国家或集团四分五裂，这一后果程度过重，且与后文“消极颓废”的并列不够准确，排除。\n故正确答案为B。\n【文段出处】《光明日报--厚植家国情怀 培育精神家园》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2578051",
+    "region": "天津",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-367",
+    "source": "exam4",
+    "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "眼睛是十分        的人体器官，对它“动刀”需要万分谨慎，因为任何一个环节的        都可能造成严重后果。互联网时代，千万不能通过网上的            ，就选择一家医院去做近视手术。\n依次填入画横线部分最恰当的一项是:",
+    "options": [
+      "复杂 松懈 流言蜚语",
+      "关键 差池 一面之词",
+      "精密 疏漏 只言片语",
+      "独特 失误 不经之谈"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 精密 疏漏 只言片语",
+    "answer_letters": "C",
+    "explanation": "第一空，描述眼睛作为人体器官的特点，根据后文“对它‘动刀’需要万分谨慎” “任何一个环节······都可能造成严重后果”可知，横线处所填词语应突出眼睛结构精细、重要的特性， A项“复杂”指事物的种类、头绪等多而杂，B项“关键”指事物最紧要的部分，C项“精密”指精确细密，均符合文意，保留。D项“独特”指特有的，特别的，独一无二、与众不同的，文段并未将眼睛与其他器官对比，且与后文无法对应，排除。\n第二空，与“环节”搭配，且根据“造成严重后果”可知，横线处应体现手术过程中任何一个环节出现的小问题都可能造成严重后果。B项“差池”指差错、意外的事，C项“疏漏”指疏忽遗漏，强调因疏忽而造成的错漏缺失，均符合文意，且与“环节”搭配恰当，保留。A项“松懈”指放松懈怠，多指态度、纪律松散，与“环节”搭配不当，排除。\n第三空，形容“网上的”信息，根据“千万不能通过网上的······，就选择一家医院去做近视手术”可知，横线处应体现网络信息的特性。C项“只言片语”指个别的词句或片段的话，契合互联网时代信息碎片化的特征，符合语境，当选。B项“一面之词”指争执中一方的话，通常用于纠纷场景，与语境不符，排除。\n故正确答案为C。\n【文段出处】读者——《第一批做近视手术的人，现在后悔了吗？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16069908",
+    "region": "云南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-368",
+    "source": "exam4",
+    "origin": "2025年云南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "欣赏现场古典音乐表演时，往往有以下            的规矩：手机调成静音，安静就座，保持肃静，            地聆听，等一首作品表演完毕才鼓掌······然而，这些看似        的欣赏古典音乐表演的方式只是现代社会的独有现象，在这些音乐作品诞生的那个年代，欣赏方式并非如此。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "一丝不苟 心无旁骛 规范",
+      "郑重其事 正襟危坐 科学",
+      "众所周知 目不转睛 标准",
+      "约定俗成 全神贯注 正确"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 约定俗成 全神贯注 正确",
+    "answer_letters": "D",
+    "explanation": "第一空，横线处搭配“规矩”，且根据后文“手机调成静音，安静就座，保持肃静”“······欣赏古典音乐表演的方式只是现代社会的独有现象”可知，这些行为并非明文规定，而是现代社会逐渐形成的普遍认可的共同习惯。C项“众所周知”侧重于大家都知道，D项“约定俗成”指事物的名称或社会习惯往往是由人民群众经过长期社会实践而确定或形成的。二者均可和“规矩”搭配，且符合文意，保留。A项“一丝不苟”指做事认真细致，B项“郑重其事”指态度严肃认真，二者均与“规矩”搭配不当，排除。\n第二空，横线处与“聆听”搭配，形容聆听的状态。D项“全神贯注”形容注意力高度集中，可以形容专注于音乐聆听的状态，保留。C项“目不转睛”指眼球一动不动地盯着看，形容注意力高度集中，“聆听”主要是用耳朵而非眼睛，搭配不当，排除。\n第三空，代入验证。根据“这些看似······只是现代社会的独有现象，在这些音乐作品诞生的那个年代，欣赏方式并非如此”可知，在现代社会的认知中，“手机调成静音，安静就座，保持肃静”这些欣赏方式是符合当下的特有的礼仪规范的，被当下人们普遍认可的。D项“正确”指符合事实、道理或某种公认的标准，符合文意，当选。\n故正确答案为D。\n【文段出处】中国社会科学网《古典音乐表演聆听规范的历史演变》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12882020",
+    "region": "云南",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-369",
+    "source": "exam4",
+    "origin": "2022年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "老字号，既是一种特色商贸品牌，也是民族传统文化的瑰宝。近年来，许多老字号通过        创新，积极扩大品牌影响力，不少“网红”老字号还“翻红”海外市场，收获了一批“海粉”。但老字号产品拓展海外市场之路并非            ，针对企业遇到的市场问题，政府部门应积极为企业纾困解难，助力老字号走出国门。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "持续 一帆风顺",
+      "巧妙 无往不利",
+      "推进 天从人愿",
+      "全力 左右逢源"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 持续 一帆风顺",
+    "answer_letters": "A",
+    "explanation": "本题可从第二空入手。“但”表转折，根据“积极扩大品牌影响力，不少‘网红’老字号还‘翻红’海外市场，收获了一批‘海粉’”和“针对企业遇到的市场问题，政府部门应积极为企业纾困解难，助力老字号走出国门”可知，横线所在句子表达老字号产品拓展海外市场之路遇到困难、发展不顺利的含义。A项“一帆风顺”比喻非常顺利，没有任何阻碍，B项“无往不利”指所到之处，没有不顺利的，与“并非”连用，均符合文意，保留。C项“天从人愿”指上天顺从人的意愿，事物的发展正合自己的心愿，文段重点强调老字号产品拓展海外市场的过程并不顺利，而非是否顺从个人的意愿，与文意不符，排除；D项“左右逢源”指做事得心应手，怎样进行都很顺利，也形容办事圆滑，置于此处与“老字号产品”搭配不当，排除。\n第一空，根据“积极扩大品牌影响力，不少‘网红’老字号还‘翻红’海外市场，收获了一批‘海粉’”可知，老字号通过不断创新的方式扩大影响力，开拓海外市场。A项“持续”指延续、继续、连续不断，符合文意，当选。B项“巧妙”指灵巧高明，超出一般（多指方法或技术），文段重点强调老字号不断创新，并未体现出老字号在创新过程中运用了灵巧高明的方法，与文意不符，排除。\n故正确答案为A。\n【文段出处】经济日报《让更多“老字号”驻足海外市场》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5102191",
+    "region": "内蒙古",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-370",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "培育强大的创新实力，中小企业要有“十年磨一剑”的        和志气。要克服融资难、原料贵、订单少等重重困难，持续投入，迎难而上，才能在            中迈上发展新台阶。当前，一家家优质中小企业在自主创新的道路上            ，勇毅前行，成长为能打硬仗的科技尖兵、稳链强链的有生力量。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "定力 厚积薄发 自强不息",
+      "决心 卧薪尝胆 稳扎稳打",
+      "耐性 筚路蓝缕 兢兢业业",
+      "智慧 山重水复 步步为营"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 定力 厚积薄发 自强不息",
+    "answer_letters": "A",
+    "explanation": "第一空，通过“和”可知，横线处所填词语应与“志气”语义相近，又根据横线前“十年磨一剑”可知，横线处应体现出中小企业的坚定意志，A项“定力”借指处变和把握自己的意志力，B项“决心”指坚定不移的意志，C项“耐性”指能忍耐、不急躁的性格，均符合文意，保留。D项“智慧”指辨析判断、发明创造的能力，与文意不符，排除。\n第二空，根据横线前“要克服······重重困难，持续投入，迎难而上”可知，横线处所填成语应体现出中小企业只有持续克服困难才能成功迈上发展新台阶之意，A项“厚积薄发”形容积累丰富的学问而不轻易表现出来，也形容准备充分才能办好事情，B项“卧薪尝胆”比喻刻苦自励，发愤图强，均符合文意，保留。C项“筚路蓝缕”多形容创业的艰辛，文段与创业无关，与文意不符，排除。\n第三空，与“勇毅前行”语义相近，又根据前后文“持续投入，迎难而上”“成长为能打硬仗的科技尖兵”可知，横线处所填成语应体现出中小企业在自主创新的道路上不畏困难，积极拼搏之意，A项“自强不息”指努力上进，永不懈怠，符合文意，当选。B项“稳扎稳打”比喻有步骤、有把握地做事，无法体现不畏艰难困苦和积极拼搏之意，与文意不符，排除。\n故正确答案为A。\n【文段出处】人民网《让更多“小巨人”撑起“大创新”（人民时评）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445841",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-371",
+    "source": "exam4",
+    "origin": "2019年青海省公务员录用考试《行测》题省市州级（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "传统文化是中华民族的灵魂，几千年来，春节庙会、清明祭祖、端午赛龙舟、重阳登高等传统民俗活动        ，展现了乡土文化旺盛顽强的生命力。乡村旅游大发展，传统村落成为人们        的旅游胜地，民俗体验、乡村写生等成为消费热点。景德镇陶瓷、淄博琉璃、潍坊风筝等乡土工艺品以及泰山皮影、日照农民画等乡土民间艺术纷纷走出国门，中国乡村文化正        地走向世界，挺立于世界文化之林。实践证明，中国乡土文化历经劫难而不亡，        而新生，我们完全有理由树立对乡土文化的自信，这是文化自信的核心构成，决定着文化自信的深度和广度。\n依次填入划横线部分最恰当的一项是（    ）。",
+    "options": [
+      "方兴未艾 趋之若鹜 从容不迫 沧海桑田",
+      "如火如荼 纷至沓来 踌躇满志 饱经风雨",
+      "轰轰烈烈 接踵而至 胸有成竹 饱经沧桑",
+      "方兴未艾 心驰神往 信心百倍 饱经沧桑"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 如火如荼 纷至沓来 踌躇满志 饱经风雨",
+    "answer_letters": "B",
+    "explanation": "第一空，所填词语搭配“传统民俗活动”，根据“几千年来”、“展现了乡土文化旺盛顽强的生命力”可知，所填词语表示传统民俗活动依然发展良好，B项“如火如荼”原比喻军容之盛，现用来形容旺盛、热烈或激烈；C项“轰轰烈烈”形容事业的兴旺，也形容声势浩大，气魄宏伟，两项符合语境。A、D项“方兴未艾”是指事物正在发展，尚未达到止境或还没有停止，多形容新生事物正在蓬勃发展，“传统民俗活动”存在了几千年，并非新生事物，与文意不符。排除A、D两项。\n第二空，根据“乡村旅游大发展”、“消费热点”可知，传统村落成为非常热门的旅游地点。B项“纷至沓来”形容纷纷到来，连续不断地到来；C项“接踵而至”指人们前脚跟着后脚，接连不断地来，均符合文意。\n第三空，根据“我们完全有理由树立对乡土文化的自信”可知，中国乡村文化应是很有自信地走向世界，B项“踌躇满志”形容对自己取得的成就非常得意，C项“胸有成竹”比喻熟练有把握，均符合文意。\n第四空，横线前后句式一致，表示并列，所填词语对应“历经劫难”。B项“饱经风雨”指经历过许多艰难困苦，符合文意。C项“饱经沧桑”指经历过多次的世事变化，生活经历极为丰富，这里并非经历“世事变化”，而是经历“苦难”，排除。\n故正确答案为B。\n【文段出处】中学语文测试题",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2394031",
+    "region": "青海",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-372",
+    "source": "exam4",
+    "origin": "2024年江苏名校优生选调素质测试（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "2023年3月，沈忠芳入选《感动中国》2022年度人物，以弘扬沈忠芳为中国国防事业做出的重要贡献。《感动中国》给沈忠芳的颁奖辞:“从无到有，从近到远，从长缨在手，到红旗如画。这一代人从没有在乎过自己的          ，这一代人一辈子都在磨砺国家的剑与盾。今天，后辈们终于能听到你们的        ，隐秘而伟大，平静而神圣。”多么震撼人心！\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "得与失 传奇",
+      "功与过 传说",
+      "名与利 事迹",
+      "成与败 故事"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 得与失 传奇",
+    "answer_letters": "A",
+    "explanation": "第一空，根据前文“从无到有，从近到远，从长缨在手，到红旗如画”及后文“一代人一辈子都在磨砺国家的剑与盾”可知，沈忠芳及其同代人为中国国防事业做出了巨大贡献，他们的一生都在为国家的安全和强大而努力奋斗，A项“得与失”意思是得到与失去，C项“名与利”指名声与利益，均能体现出他们不在乎个人利益，以国家大局为重，均符合文意，保留。B项“功与过”指功劳与过失，通常用于全面评价一个人的表现，包括其成就和过失，D项“成与败”指成功与失败，通常用于评价事情的结果，文段侧重强调他们无私的奉献精神，而非不在乎自己的过失和失败，均与文意不符，排除。\n第二空，根据“后辈们终于能听到你们的······隐秘而伟大，平静而神圣”可知，沈忠芳为国家做出的贡献虽然平静，却又无比神圣，令人震撼，A项“传奇”通常指情节离奇或人物行为超越寻常的故事，置于此处可体现出沈忠芳为国防事业做出的贡献，能突出其经历的非凡性，给人以震撼，符合文意，当选。C项“事迹”意思是过去做过的较重要的事情，侧重对一个人所做事情的客观陈述，表述较为平淡，不如A项“传奇”更能生动地传达出沈忠芳贡献的伟大神圣，程度较轻，排除。\n故正确答案为A。\n【文段出处】腾讯网《感动中国丨沈忠芳：坚持真理 坚守理想 对党忠诚 不负民族》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19591488",
+    "region": "选调",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-373",
+    "source": "exam4",
+    "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "科技合作是构建更加开放、包容、普惠、平衡、共赢的经济全球化的            。全球化和开放型经济是过去几十年人类进步的两个关键因素。当世界正朝着以知识为基础的经济跃进，对中国采取科技        打压正在损害知识的产生和创新，与增进人类科技进步与共同福祉            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "成功之道 封锁 适得其反",
+      "必然之果 束缚 殊途同归",
+      "应有之义 遏制 背道而驰",
+      "必由之路 围猎 南辕北辙"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "极光是由于来自磁层和太阳风的带电高能粒子被行星磁场导引带进行星大气层，并与高层大气（热层）中的原子碰撞造成的发光现象。\n        极光会对地球上的无线电波、卫星信号、电力线路等产生不利的影响。通过对极光进行观测和研究，人们可以了解太阳活动和地球环境之间的相互作用和变化，从而提高对太阳风暴、地磁风暴、电离层扰动等现象的预报和防护能力。同时，通过对极光进行模拟和实验，人们可以探索等离子体发光和加速的机制和方法，从而为人类利用等离子体进行能源开发和材料加工等提供了新的思路和技术。\n\n        科学家还可以通过极光了解、总结外部空间变化规律，进而更加深入地研究极端空间天气事件，为设计设备仪器提供重要参考依据。比如说要设计一个使用寿命为100年的电力体系，就需要考虑如何应对百年难遇的大事件。如果将阈值设定得过高，就会增加成本。但若我们大致掌握了空间变化规律，就能以此设置设备的阈值，控制成本。",
+    "material_title": null,
+    "answer": "C 应有之义 遏制 背道而驰",
+    "answer_letters": "C",
+    "explanation": "第一空，根据文意可知，横线处所填成语应体现科技合作是构建更加开放、包容、普惠、平衡、共赢的经济全球化的重要举措，C项“应有之义” 指应该有的道德、行为或义理，D项“必由之路”指事物发展必须遵循的规律或必须经历的过程，均符合文意，保留。A项“成功之道”是指成功之后总结的经验，文段并未体现该事情已经成功之意，与文意不符，排除；B项“必然之果”指注定的结果，根据文段可知，“构建······经济全球化”是要实现的目标和结果，而非“科技合作”，排除。\n第二空，根据“打压”可知，横线处所填词语应体现对中国科技采取不正当的压制行为，C项“遏制”指阻止、控制，D项“围猎”指四面合围而猎，均符合文意，保留。\n第三空，根据文意可知，增进人类科技进步与共同福祉是我们要实现的目标和正确的前进方向，而对中国科技采取打压的做法，损害了知识的产生和创新，故横线处所填成语要体现出做法偏离了正确的方向，C项“背道而驰”指朝着相反的方向走，比喻方向、目标完全相反，一般指背离了正确的道路，符合文段语境，当选。D项“南辕北辙”比喻行动和目的相反，文段并未提及对中国科技打压的目的，且该成语通常用于单个主语，不符合文段语境，排除。\n故正确答案为C。\n【文段出处】《遏制打压只会催生中国科技创新动力》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5911312",
+    "region": "浙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-374",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "当下发展迅速的社会生活带来了多种多样的语言新现象。词语是时代变迁的监测器。新事物            ，新现象日新月异，词库便随之不断            。从融媒体到神经网络、区块链、多重体验、数据信托，各类新词新语            。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "应接不暇 推陈出新 不可胜数",
+      "屡见不鲜 弃旧图新 俯拾即是",
+      "接踵而至 去芜存菁 恒河沙数",
+      "层出不穷 吐故纳新 不胜枚举"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人类的信息需求有80%与地理空间位置有关，而在全球普遍面临日益严重的资源环境问题的形势下，遥感宏观、动态、精确等特点，在国民经济、社会发展和国防安全中起着越来越重要的作用。地球观测组织（GEO）确定的遥感9大应用领域，        了灾害、卫生、能源、气候、水、天气、生态系统、农业、生物多样性等，更是涉及了人类生活的方方面面。\n        人们对事物的认知，总是先看到表面，然后涉及实质，尤其是对自然科学研究而言，观察-总结-归纳-演绎推理-实证是通用的研究逻辑。研究者更注重用数学建立起自然世界的研究对象之间的映射关系，以便用数学方法解释自然规律并进一步预测规律。因此相较于定性的描述，定量的刻画和应用更是自然科学的关键所在。自然科学的分析、对规律现象的确定性描述，这都离不开“数据”或者“量化”这一研究基础。\n        20世纪70年代以来，卫星遥感主要采取垂直观测方式，以获得地表二维信息，对获取的数据则基于地面目标漫反射的假定，作一些简单校正后利用地面目标的光谱特性作地表分类或经验判读。早期遥感的应用，更多的是基于定性描述，也就是通过可视的地物颜色、纹理、形状、大小等要素来对地物的各种属性进行推断并进行运用。但是，随着需求的发展，定性遥感越来越难以满足科研和应用的需求。\n        例如，卫星遥感通过云图可以很直观地显示各种气团的运动趋势，但中、长期天气预报的准确性仍不令人满意。其主要原因之一就是在大气动力学模型中，需要知道影响地面和大气温度的大气下垫面反照率和影响气流运动的粗糙度这些量化的信息，而定性的分析显然不能满足这个需求。\n        很自然地，人们开始着眼于通过遥感的方式来获取地物更多量化信息的研究，并期望定量遥感能承载更多的应用需求。\n        对应于定性遥感而言，定量遥感是从地物反射或发射的电磁辐射里，来推演得到地物某些特征定量化描述的手段。通俗地说，就是在遥感获取的各项电磁辐射信号的基础上，通过数字的或者物理的模型，将遥感信息与观测地表目标联系起来，定量地反演或推算目标的各种自然属性信息。\n        我们以全球气候变化研究为例。在全球气候变化研究中，定量的遥感数据产品起着至关重要的作用。它们不仅能够作为输入参数集来驱动数值过程模型运行、评价和验证其模拟结果，还可以通过适时地输入更新结合数据同化的方法确定过程模型的某些状态变量或者参数，以提高不同时空尺度的碳、水、氮通量等模拟精度并进行预测。在行业部门的各种业务应用中，各种评估对量化指标的旺盛需求，也对遥感的定量化提出了更高要求。",
+    "material_title": null,
+    "answer": "D 层出不穷 吐故纳新 不胜枚举",
+    "answer_letters": "D",
+    "explanation": "第一空，“新事物······新现象······”为并列关系，根据“日新月异”可知，横线处体现新事物不断出现，B项“屡见不鲜”指常常见到，并不新奇，C项“接踵而至”指接连不断地来，D项“层出不穷”形容事物连续出现，没有穷尽，均符合文意，保留。A项“应接不暇”原形容景物繁多，目不暇接，后多形容来人太多或事务繁杂，接待应付不过来，通常与“令人”连用，放在文段中用法不当，排除。\n第二空，根据“新现象日新月异”可知，横线处与“日新月异”意思相近，体现词库也在不断更新，D项“吐故纳新”比喻扬弃旧的，吸收新的，用以形容词库的更新形象更准确，保留。B项“弃旧图新”指抛弃旧的，谋求新的，指由坏的转向好的或离开错误的道路走向正确的道路，该成语有非常明确的对错、好坏之分，而文中的词库并无明确的对错、好坏之分，而是要与时俱进、不断更新，置于此处不够准确，排除；C项“去芜存菁”指除去杂质，保留精华，文段只体现出词库在更新，并没有体现出去除杂质、保留精华，排除。\n第三空，代入验证，D项“不胜枚举”形容同一类的人或事物很多，根据前文“从······到······”“各类”可以看出，横线处体现新词新语很多，符合语境，当选。\n故正确答案为D。\n【文段出处】《数字社会对语言治理提出新要求》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5747289",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-375",
+    "source": "exam4",
+    "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "行走于边疆苦寒之地，出没于灾害瘟疫之乡，        于无情战火之中，这是军人的职业特点。这一职业最需要奉献精神， 也需要通过全社会的        来完成职业荣誉感的培植和塑造。职业无贵贱之分，但军人这一职业却是其他所有社会分工的        职业。军人为社会发展提供的是国家安全产品，没有和平，百业难兴。\n依次填入画横线部分最恰当的一项是（    ）。",
+    "options": [
+      "现身 努力 新型",
+      "决战 协作 必需",
+      "决胜 尊崇 托底",
+      "战斗 关注 核心"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 决胜 尊崇 托底",
+    "answer_letters": "C",
+    "explanation": "第一空，根据“行走于边疆苦寒之地，出没于灾害瘟疫之乡······于无情战火之中，这是军人的职业特点”可知，横线所填词语需体现军人在艰苦环境中的活动和奉献，体现军人在战火中的积极角色。B项“决战”指敌对双方使用主力进行决定胜负的战役或战斗，C项“决胜”指决定最后的胜负，D项“战斗”指斗争、作战，三项均可体现出军人的核心职业特点，符合文意，保留。A项“现身”指出现、露面，语义过轻，无法体现军人在战火中的主动行动，排除。\n第二空，根据前后文可知，横线所填词语需体现出社会对军人职业的态度和行动，即职业荣誉感的培植和塑造需要社会的积极认可和尊重。C项“尊崇”意为尊敬推崇，D项“关注”指关心重视，均可体现全社会对军人的正面态度，保留。B项“协作”指互相配合完成任务，侧重强调“合作”，与文意不符，排除。\n第三空，由“军人为社会发展提供的是国家安全产品，没有和平，百业难兴”可知，军人职业是其他社会分工的基础和保障。C项“托底”比喻做后盾，在某些方面给予保证，符合文意，当选。D项“核心”指主要部分，侧重强调“中心地位”，但军人职业并非是社会分工的主要内容，而是保障其他分工的前提，与文意不符，排除。\n故正确答案为C。\n【文段出处】人民网《今天，我们如何提升军事职业吸引力》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18649907",
+    "region": "选调",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-376",
+    "source": "exam4",
+    "origin": "2023年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "文献连接着无机和有机世界，揭示着各时代的人事关系，珍藏着鲜为人知的记忆与智慧，是民族成长和发展的全面反映，是我们不容忽视的一类独特产品或重要印记。然而颇为遗憾的是，如今大量文献或躺在收藏机构的角落里            ，或封存于书库            。近年来，“展览”作为收藏机构信息利用和创新服务的一大亮点，以视觉化、生动性和体验感等特点吸引了众多观众。但目前不少展览只是陈列文献，并未在深入解读文献所载信息后进行视觉转化，忽视了受众的识读困难、文献的真正价值及媒介的功能发挥，导致展览与观众“对话”受阻，展览收效甚微，文献作为“物证”的利用效果            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "无人问津 不见天日 不尽人意",
+      "不见天日 无人问津 称心如意",
+      "暗无天日 束之高阁 差强人意",
+      "置之不理 暗无天日 不遂人愿"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 无人问津 不见天日 不尽人意",
+    "answer_letters": "A",
+    "explanation": "第一空，搭配“文献”，由横线前“然而”可知，所填成语与“不容忽视”语义相反，体现文献不被重视之意。A项“无人问津”比喻没有人来探问、尝试或购买，B项“不见天日”和C项“暗无天日”字面上均包含看不到一点光明之意，三者皆可体现出文献被忽视之意，保留。D项“置之不理”指放在一边儿不理不睬，正确用法为“某人对某物置之不理”或“某物被置之不理”，置于此处搭配不当，排除。\n第二空，“或······或······”提示并列，所填成语与第一空语义相近，应体现文献不被重视之意，A项“不见天日”指看不到一点光明，B项“无人问津”比喻没有人来探问、尝试或购买，C项“束之高阁”比喻放着不用、丢在一旁不管，也比喻把某事或某种主张、意见、建议等搁置起来，不予理睬和办理，三项均符合文意，保留。\n第三空，根据“忽视了受众的识读困难”“受阻”“收效甚微”可知，文献作为“物证”的利用效果不理想，横线处应体现出消极的感情色彩。A项“不尽人意”指不完全使人满意，感情色彩偏消极，符合文意，当选。B项“称心如意”指适合心意，愿望能得到满足，C项“差强人意”形容大体上还能使人满意，均与文段感情色彩不符，排除。\n故正确答案为A。\n【文段出处】《周婧景：让文献“活”起来：文献收藏机构展览的开发利用》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510350",
+    "region": "山东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-377",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "年轻干部要提高抓落实能力。干事业不能做样子，必须脚踏实地，抓工作落实要以上率下、            。特别是主要领导干部，既要带领大家一起定好盘子、理清路子、开对方子，又要做到重要任务亲自部署、关键环节亲自把关、落实情况亲自督查，不能高高在上、            ，不能只挂帅不出征。干事业就要有钉钉子精神，抓铁有痕、踏石留印，            向前走，过了一山再登一峰，跨过一沟再越一壑，不断通过化解难题开创工作新局面。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "一马当先 刚愎自用 披荆斩棘",
+      "真抓实干 凌空蹈虚 稳扎稳打",
+      "掷地有声 好高骛远 久久为功",
+      "责无旁贷 坐而论道 兢兢业业"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人们观瞻南京长江大桥，莫不为其雄伟赞叹不已。然而很少有人知道，宋代曾在南京长江大桥的西南，即今安徽当涂县境采石矶一带，建造过一座跨江大浮桥，这也是世界桥梁史上的创举。\n        采石自古以来是长江的重要渡口。北宋初，江南人樊若冰举进士不中第，钓鱼采石江上，以小舟装载丝绳，测得长江宽度，之后诣阙上书，创议修建浮桥，以攻江南。当时南唐军力居南方割据政权第一，水师颇强，国都金陵城池深固，易守难攻。宋太祖估计战事可能旷日持久，为保障兵力增援和后勤供给，采纳此议，修建浮桥。\n        长江自西南方向流经采石矶，采石矶江面稍窄而水急。1采石矶上游江面宽阔而水缓，近似喇叭形，因上游泥沙沉积，形成现在的江心洲，已伸展至采石矶的下游。但在宋时，江心洲或尚未出现，或尚未伸展到采石一带。2宋人陈造《采石渡》诗说：“大江碍崇山，突起作湍悍。采石天下险，揭厉谁敢玩。”3据现代水文资料，在枯水期和涨水期，采石一带江水流速为0.96～2.03米/秒，江面宽度为5250～5900米，其中包括江心洲2000米。因历代泥沙淤积，江面逐渐变窄，估计宋代采石矶一带江面，当比现代更宽。在如此宽阔、风浪险恶的江面上修建大浮桥，即使从现代技术条件看来，也并不简单，在一千余年前的古代，更是不可思议的奇迹。4这种奇迹毕竟出现了。开宝七年（974年）冬天，宋人利用枯水期，在采石矶建成浮桥。《续资治通鉴长编》中说，宋人按照樊若冰的计策，造好几千艘大舰和黄黑龙船，用大舰装载“巨竹絙”，用黄黑龙船在采石矶跨江建成浮桥。南唐君臣听说宋人试图造桥，认为载籍以来，无有此事，宋人儿戏，必造不成。他们对跨江建浮桥缺乏足够估计，铸成大错。\n        宋军建成浮桥后，沿江东下。南唐出兵，企图焚烧浮梁，并未得手。开宝八年（975年）宋军攻破金陵，南唐后主李煜被迫辞别“凤阁龙楼”，充当降王。采石跨江大浮桥对这次军事胜利，无疑起了很大作用。在一年多的时间里，浮桥经历了各种气象与水文条件的考验，安然无恙，                    。古代浮桥的构造，或在江河两岸以铁柱、石柱之类系几根牵缆，牵缆上缚工铺板，连接成桥，或以各船下锚碇为主，两岸系牵缆为辅。宋人造桥时记载的“巨竹絙”，应即浮桥的缆绳。然而在江阔水深的条件下，以粗竹绳系缆，强度毕竟有限，估计各船必须在江底下碇石，方能保证浮桥的牢固。宋时浮桥往往“治铁为琐，辫竹为缆”，使之稳固，采石浮桥应该不会只用竹缆而无铁锁之类的设备。\n        依据现在采石的江面宽度，我们不妨估计宋代浮桥的长度约6000米上下。依1宋丈约为3.1米计，约合1935宋丈，须用船773～967艘。宋人记载中的“黄黑龙船数千艘”，当是构筑浮桥用的。\n        这里不妨以南京长江大桥作比较。南京长江大桥江面正桥长1577米，连同两端引桥，铁路桥总长6772米，公路桥总长4589米。采石浮桥估计在6000米上下，其下所用黄黑龙船，少则七百，多则近千艘，十分壮观。在世界古代史上，建造如此长跨度的大浮桥，无疑是绝无仅有的。这是世界科技史上的一件大事，充分显示了中华民族的智慧和创造才能。",
+    "material_title": null,
+    "answer": "B 真抓实干 凌空蹈虚 稳扎稳打",
+    "answer_letters": "B",
+    "explanation": "第一空，根据“、”可知，横线处与“以上率下”构成并列关系，且根据后文“特别是主要领导干部，既要带领大家一起定好盘子、理清路子、开对方子”对应“以上率下”，则横线处所填成语需对应“要做到重要任务亲自部署、关键环节亲自把关、落实情况亲自督查，不能高高在上······不能只挂帅不出征”，体现领导干部干工作时应求真务实之意。B项“真抓实干”指重在实干，首先要有务实的作风，侧重强调落实到实处，符合文意，保留。A项“一马当先”指工作走在群众前面，积极带头，C项“掷地有声”形容文辞巧妙华美、音韵铿锵有致，也形容才华很高或话语坚定有力、意义深远，D项“责无旁贷”指自己应尽的责任，不能推卸给别人，均无法体现“落实”之意，与文意不符，排除。\n第二空，代入验证，根据“、”可知，横线处与“高高在上”构成并列关系，且根据前文“重要任务亲自部署、关键环节亲自把关、落实情况亲自督查”可知，横线处应体现在工作中脱离实际之意，B项“凌空蹈虚”指无史实根据的虚构，符合文意，保留。\n第三空，代入验证，B项“稳扎稳打”比喻有把握、有步骤地工作，填入横线处可与横线前后文对应，符合文意，当选。\n故正确答案为B。\n【文段出处】新华网《习近平：年轻干部要提高解决实际问题能力 想干事能干事干成事》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893797",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-378",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "竞争与创新总是            。平台反垄断最终要在抑制垄断与鼓励创新之间达到平衡。一方面，要加快健全市场准入制度、公平竞争审查机制，预防和        滥用行政权力限制竞争，充分        市场竞争机制的强大动能；另一方面，要引导和激励平台企业把更多精力用在创新上。唯有如此，平台经济方能为全社会注入持久的创新活力。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "如影随形 约束 调控",
+      "互为表里 杜绝 挖掘",
+      "相辅相成 打击 激发",
+      "息息相关 制止 释放"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 息息相关 制止 释放",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“平台反垄断最终要在抑制垄断与鼓励创新之间达到平衡”可知，竞争与创新二者关系是密切的，横线处所填成语应体现两者之间的关系非常密切，A项“如影随形”比喻两个事物关系密切或两个人关系密切不能分离，D项“息息相关”指彼此呼吸都相互关联，形容关系非常密切，均符合文意，保留。B项“互为表里”指甲为乙的外表，乙为甲的内里，比喻互相依存，互相接受，文段并非强调二者是互相依存的关系，与文意不符，排除；C项“相辅相成”指两件事物互相配合，互相补充，缺一不可，文段侧重强调的是竞争与创新之间有密切的关系，而非强调二者互相配合，互相补充，与文意不符，排除。\n第二空，根据“要加快健全市场准入制度、公平竞争审查机制”可知，横线处所填词语应体现要营造公平竞争的环境，使滥用行政权力限制竞争这类行为不再发生，D项“制止”指强迫使停止，不允许继续，符合文意，保留。A项“约束”指限制管束使不越出范围，置于此处程度过轻，文段强调的是“使之不再发生”，排除。\n第三空，代入验证，横线处所填词语搭配“动能”，根据文意可知，需体现发挥市场竞争机制的强大动能的含义，D项“释放”符合文意，且与“动能”为常见搭配，当选。\n故正确答案为D。\n【文段出处】广州日报《平台反垄断要用好“两手”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445730",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-379",
+    "source": "exam4",
+    "origin": "2018年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "鲁迅活着的时候，一般的操觚之徒是不敢与之对垒的。梁实秋算是一般之上的，故而有幸与之走上几个回合，结果弄得                ，到1964年写《关于鲁迅》时还有些忐忑不安。直至梁去世，他对先他去世的鲁迅的评价，始终保持在当日论战时的态度，并无                的言辞。从这一点来说，梁不失为一位君子。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "不欢而散 落井下石",
+      "如坐针毡 剑拔弩张",
+      "心有余悸 变本加厉",
+      "落荒而逃 大而无当"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 心有余悸 变本加厉",
+    "answer_letters": "C",
+    "explanation": "第一空，横线处表示梁实秋与鲁迅对垒的结果，根据后文“到1964年······还有些忐忑不安”可知，横线处应该表达梁实秋在对垒中失败了。B项“如坐针毡”形容心神不定，坐立不安，描述的是一种心理状态，可与后文“忐忑不安”对应；C项“心有余悸”指危险的事情虽然过去了，回想起来还感到害怕，因为失败而心有余悸符合逻辑，两项均符合文意，保留。根据后文“始终保持在当日论战时的态度”可知，说明梁实秋是有态度，不卑不亢的，D项“落荒而逃”形容吃了败仗慌张逃跑，“而逃”语义过重，不太恰当(也可从第二空排除) ；A项“不欢而散”指的是很不愉快地分手，并无失败之意，且文段亦没有体现梁实秋与鲁迅的对垒是不愉快的，排除。\n第二空，根据“始终保持在当日论战时的态度”“从这一点来说，梁不失为一位君子”可知，横线处应该表示梁的言辞除了当时的评价，再没有其他过分的、不当的评价了。C项“变本加厉”指情况变得比本来更加严重，符合文意，当选。B项“剑拔弩张”形容书法笔力遒劲，也比喻对方摆开了阵势，形势紧张，一触即发，与文段“评价鲁迅先生”的语义不符；D项“大而无当”表示大得不切合实际、不合用，与文意无关，排除。\n故正确答案为C。\n【文段出处】《从梁实秋、苏雪林攻讦鲁迅的一条“罪证”谈起》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2144500",
+    "region": "浙江",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-380",
+    "source": "exam4",
+    "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "我们身处万物联网的时代，“当你看着手机时，手机也在看着你”已经不是耸人听闻的        言论。各种平台通过各种传感器收集着人的信息，针对声音、人脸、指纹、虹膜、视网膜、体形乃至键盘敲击、签字等的生物测定装置遍布在生活环境中，在带来安全和便利的同时，也带来了风险和         。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "荒诞 危害",
+      "夸张 挑战",
+      "激进 担忧",
+      "消极 威胁"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 激进 担忧",
+    "answer_letters": "C",
+    "explanation": "第一空，搭配“言论”，根据“我们身处万物联网的时代”可知，“当你看着手机时，手机也在看着你”的情况在当前已经发生，并不是故意夸大或者捏造的、超过当前实际的比较冒进的情况，A项“荒诞”指虚妄而不可信，荒唐离奇，B项“夸张”指夸大，C项“激进”指偏激、急进，能够体现出超过当前实际，比较冒进之意，均符合文意，保留。D项“消极”指否定的、反面的、阻碍事物发展的，如填入此处表达“当你看着手机时，手机也在看着你”的情况是积极的，与后文所描述的现状及结尾处带来风险的语义对应不当，排除。\n第二空，横线处所填词语与“风险”构成同义并列。“风险”指可能发生的危险，故横线处所填词语应表达遍布生活环境中的生物测定装置可能存在潜在危险。A项“危害”指使受到破坏，损害，文段强调可能发生的危险，而非已经造成损害，故“危害”语义程度过重，排除。B项“挑战”指需要应付、处理的局面或者难题，C项“担忧”指担心、忧虑，二者置于文段语义均可，但是C项“担忧”侧重强调人们面对未实际发生的情况的担心，而B项“挑战”则侧重面对更加确定的、已经存在的问题，填入横线处不及C项准确，排除。\n故正确答案为C。\n【文段出处】中国理论法学研究信息网《数据法治与未来交通——自动驾驶汽车数据治理刍议》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5101830",
+    "region": "云南",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-381",
+    "source": "exam4",
+    "origin": "2021年宁夏公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "原创是作品的生命力之源，抄袭无异于            。影视行业想要成为常青树，优质的原创作品是根基。如果任由抄袭之风盛行，        抄袭作者活跃在屏幕上，将        从业者的生存环境，消耗整个行业的未来前景。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "自相残杀 放纵 剥蚀",
+      "自掘坟墓 纵容 腐蚀",
+      "自投罗网 放任 消蚀",
+      "自欺欺人 容许 磨蚀"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 自掘坟墓 纵容 腐蚀",
+    "answer_letters": "B",
+    "explanation": "第一空，根据横线前的“无异于”可知，横线处所填词语是对前文的解释说明。由“原创是作品的生命力之源”可知，抄袭则会让作品失去生命。B项“自掘坟墓”是指自己的所作所为就像在替自己挖掘坟墓一样，比喻自寻死路，符合文意，保留。C项“自投罗网”指自己投到罗网里去，比喻自己送死，也可以体现让作品失去生命，保留。A项“自相残杀”指自己人互相杀害，文段未提及互相杀害，排除。D项“自欺欺人”指欺骗自己，也欺骗别人，文段未提及欺骗自己和欺骗别人，与文意无关，排除。\n第二空，根据横线前的“任由抄袭之风盛行”可知，横线处表示对抄袭作者不加约束，任由其发展，B项“纵容”指对错误行为不加制止、任其发展，C项“放任”指听其自然，不加约束或干涉，两项均符合文意，保留。\n第三空，搭配“生存环境”，根据横线后的“消耗整个行业的未来前景”可知，对抄袭不加约束会产生不好的结果，从业者的生存环境会遭到破坏，B项“腐蚀”比喻坏的思想或环境，使人逐渐变质堕落，与“生存环境”搭配恰当且符合文意，当选。C项“消蚀”意为消耗、消损，多指由于风或者其他气候因素所致的侵蚀而使地面降低，和题干中的“生存环境”搭配不当，排除。\n故正确答案为B。\n【文段出处】人民资讯《影视圈的抄袭之风，怎么破？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3522577",
+    "region": "宁夏",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-382",
+    "source": "exam4",
+    "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "针对“违章指挥、违规作业、违反劳动纪律”多发频发问题，市应急管理部门从5月起在全市范围内部署开展“三违”专项整治工作，重点整治“违章指挥”15项内容、“违规作业”13项内容、“违反劳动纪律”11项内容，从源头严防各类生产安全事故发生。宁可未雨绸缪，不做            ，这是筑牢“安全之基”，全力提升应急管理水平的一个缩影。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "临渴掘井",
+      "临阵磨枪",
+      "亡羊补牢",
+      "涸辙之鲋"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "古代两河流域的界碑是一种石碑，一般上半部刻着宗教题材的浮雕，如各种神灵的形象和武器等，下半部以楔形文字刻写着各类文献。界碑主要存在于公元前16世纪至公元前12世纪的加喜特巴比伦时期，但界碑的起源可追溯至早王朝时期，一直存在于加喜特王朝之后的伊新第二王朝和新巴比伦王朝时期。①\n        目前，全世界收藏的界碑及残片约有160余块，其中保存较好的约有100块。两河流域80%以上界碑的制作材料为石灰岩，除此之外还有闪长岩和花岗岩。从造型上看，界碑的形制主要是长方体的石碑造型，圆柱形、圆锥形、椭圆形（蛋形）、方柱形、金字塔形、方尖碑形等也较为常见。从规模大小上来看，界碑最高不超过1米，最小的只有10厘米左右。②\n        两河流域的神灵和象征主要有三种类型：一是各种天体符号。太阳、月亮和星星等天体对人们的生活和生产具有至关重要的作用，因此在两河流域，人们对这些天体进行崇拜。二是各种动植物形象。人们崇拜的动物主要有蛇龙、狮子、龟、蝎子、蛇、狗等，人们崇拜的植物主要是谷穗。三是人的形象。在一些情况下，神也会以人的形象出现。这些拟人化了的神灵主要是一些地位较高并且与人类具有密切关系的神灵，比如在创世史诗中创造了世界万物和人类的马尔杜克神，经常以一位智慧老人的形象出现。③\n        铭文是界碑上最重要和最宝贵的部分，大多数界碑都刻有记载土地交易行为的铭文。根据铭文内容中的参与者，我们可以把铭文划分为两大类。一类铭文有国王（或王室成员）参与，内容多为土地的授予、土地所有权的重新认定、祭司圣职俸禄的授予以及赋役的豁免等。这类活动可定义为公共活动，记载这些活动的铭文称之为“公共事务铭文”。刻写“公共事务铭文”的界碑多放置在田间地头或者神庙的公共场所。另一类铭文没有国王参与，可以定义为私人活动。在这类“私人事务铭文”中，交易双方多为普通自由民。刻写“私人事务铭文”的界碑通常体积较小，为扁平的泥板状石碑。这些界碑一般由个人保管，并不放置在公共场所。“私人事务铭文”主要记载土地房屋等不动产买卖活动、私人土地授予活动、神庙俸禄的授予活动以及私人交易活动纠纷。④\n        两河流域从早王朝时期就出现了在石头上刻写土地交易的行为。这种石碑被命名为“古代界碑”。加喜特人应该是在“古代界碑”的影响之下形成了自己更加复杂的界碑。长期以来，学界认为加喜特巴比伦王朝是两河流域历史上的“黑暗时代”，一是因为该王朝的实力相对较弱，缺乏耀眼功绩；二是因为加喜特王朝遗留下来的史料相对较少，对该王朝的认识依旧如“雾里看花”。",
+    "material_title": null,
+    "answer": "A 临渴掘井",
+    "answer_letters": "A",
+    "explanation": "根据“市应急管理部门”“这是筑牢‘安全之基’，全力提升应急管理水平的一个缩影”可知，文段围绕“应急管理”展开论述，且根据“宁可未雨绸缪，不做”可知，文段表达应急管理应该做在前面，提前从源头上预防生产安全事故的发生，而不是事故发生之时再做应急处理，故横线处所填成语应该体现事故突然发生时再做处理之意，A项“临渴掘井”比喻事先没有准备，事到临头才想办法，与“未雨绸缪”意思相对，且与文段主题词“应急管理”相契合，当选。\nB项“临阵磨枪”指到了上阵打仗的时候才去磨枪，比喻事到临头才匆忙准备，比较A项“临渴掘井”常用于突发且无准备的语境，“临阵磨枪”更多适用于有既定日程安排的活动，侧重于短期内进行准备，比如各类考试、比赛等，与文段“应急管理”的语境不符，排除；\nC项“亡羊补牢”比喻出了问题以后想办法补救，可以防止继续受损失，侧重事后补救，虽然能与“未雨绸缪”构成语义相反，但是与文段“应急管理”的语境不符，应急管理是事故发生之时就要做应急处理，而非事后再去补救，排除；\nD项“涸辙之鲋”比喻在困境中急待援救的人，与文意无关，排除。\n故正确答案为A。\n【文段出处】青海日报《守红线保底线 筑牢安全生产“生命线”——2024年青海省“安全生产月”活动综述》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833732",
+    "region": "内蒙古",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-383",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "植物科学画和摄影是完全不同的门类。我们有时候称赞照片，说它美得像幅画，但其实绘画和摄影在艺术上            。哪怕再好的画师，也无法像摄影那样全面        那一瞬间的景象；而有时候，摄影又无法像植物科学画那样表达出一棵绿绒蒿盛开时那种对生命和繁衍的渴望。摄影当然可以呈现某一物种的全貌，但是乍一看，特征不会那么明显，植物科学画则可以着重呈现物种特征，更加            。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "相辅相成 捕获 纤毫毕现",
+      "各擅胜场 凝固 栩栩如生",
+      "大相径庭 定格 有的放矢",
+      "各有千秋 还原 一目了然"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人类的信息需求有80%与地理空间位置有关，而在全球普遍面临日益严重的资源环境问题的形势下，遥感宏观、动态、精确等特点，在国民经济、社会发展和国防安全中起着越来越重要的作用。地球观测组织（GEO）确定的遥感9大应用领域，        了灾害、卫生、能源、气候、水、天气、生态系统、农业、生物多样性等，更是涉及了人类生活的方方面面。\n        人们对事物的认知，总是先看到表面，然后涉及实质，尤其是对自然科学研究而言，观察-总结-归纳-演绎推理-实证是通用的研究逻辑。研究者更注重用数学建立起自然世界的研究对象之间的映射关系，以便用数学方法解释自然规律并进一步预测规律。因此相较于定性的描述，定量的刻画和应用更是自然科学的关键所在。自然科学的分析、对规律现象的确定性描述，这都离不开“数据”或者“量化”这一研究基础。\n        20世纪70年代以来，卫星遥感主要采取垂直观测方式，以获得地表二维信息，对获取的数据则基于地面目标漫反射的假定，作一些简单校正后利用地面目标的光谱特性作地表分类或经验判读。早期遥感的应用，更多的是基于定性描述，也就是通过可视的地物颜色、纹理、形状、大小等要素来对地物的各种属性进行推断并进行运用。但是，随着需求的发展，定性遥感越来越难以满足科研和应用的需求。\n        例如，卫星遥感通过云图可以很直观地显示各种气团的运动趋势，但中、长期天气预报的准确性仍不令人满意。其主要原因之一就是在大气动力学模型中，需要知道影响地面和大气温度的大气下垫面反照率和影响气流运动的粗糙度这些量化的信息，而定性的分析显然不能满足这个需求。\n        很自然地，人们开始着眼于通过遥感的方式来获取地物更多量化信息的研究，并期望定量遥感能承载更多的应用需求。\n        对应于定性遥感而言，定量遥感是从地物反射或发射的电磁辐射里，来推演得到地物某些特征定量化描述的手段。通俗地说，就是在遥感获取的各项电磁辐射信号的基础上，通过数字的或者物理的模型，将遥感信息与观测地表目标联系起来，定量地反演或推算目标的各种自然属性信息。\n        我们以全球气候变化研究为例。在全球气候变化研究中，定量的遥感数据产品起着至关重要的作用。它们不仅能够作为输入参数集来驱动数值过程模型运行、评价和验证其模拟结果，还可以通过适时地输入更新结合数据同化的方法确定过程模型的某些状态变量或者参数，以提高不同时空尺度的碳、水、氮通量等模拟精度并进行预测。在行业部门的各种业务应用中，各种评估对量化指标的旺盛需求，也对遥感的定量化提出了更高要求。",
+    "material_title": null,
+    "answer": "D 各有千秋 还原 一目了然",
+    "answer_letters": "D",
+    "explanation": "第一空，“但”表示转折，横线处应与“我们有时候称赞照片，说它美得像幅画”语义相反，且根据“植物科学画和摄影是完全不同的门类”可知，横线处应体现出绘画和摄影在艺术上是不一样的、各自有各自擅长之处的意思，B项“各擅胜场”指各自擅长一行绝技，C项“大相径庭”指彼此相差很远或矛盾很大，D项“各有千秋”指各有各的存在的价值，各有所长，均符合文意，保留。A项“相辅相成”指两件事物互相配合，互相辅助，缺一不可，与文意无关，排除。\n第二空，搭配“景象”，且对应“摄影”，故横线处应体现出“摄影”的特点，C项“定格”指确定在某种状态、格式、标准上，D项“还原”指事物恢复原状，均能体现出“摄影”的特点，且与“景象”搭配恰当，保留。B项“凝固”指由液体变成固体、固定不变，与文意无关，排除。\n第三空，根据“摄影当然可以呈现某一物种的全貌，但是乍一看，特征不会那么明显”与“植物科学画则可以着重呈现物种特征”可知，横线处应体现出植物科学画能将物种特征明显的显示出来之意，D项“一目了然”指一眼就能看清楚，符合文意，当选。C项“有的放矢”比喻说话做事有针对性，文段强调的是明显，而非有针对性，与文意不符，排除。\n故正确答案为D。\n【文段出处】《植物科学画是种什么画？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5747294",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-384",
+    "source": "exam4",
+    "origin": "2023年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "趣说古诗词，不是简单地用一些当代词汇对译古代生活场景，而是识得古人真趣，也就是认识体会他们活泼的创造力。不需要过于严肃地评点古人或褒奖古人，更不要希望用一个模式一个套路把古代好诗词“            ”，我们不应当以无趣的赏析套路把古典诗词掐死闷死，也不可能把古典诗人的“        ”都识破，留下活路，后人会有更新锐的解读。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "一锤定音 秘诀",
+      "一网打尽 机关",
+      "一概而论 计谋",
+      "一扫而光 窍门"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①“京味儿”，            即北京独特的文化韵味。而一提起“京味儿”具体的构成元素，许多人想到的可能仍是皇城根下胡同里传来的阵阵吆喝、四合院承载的人情冷暖、大栅栏的老字号、琉璃厂的纸墨香，还有老北京“有里儿有面儿”的讲究······这些岁月深处的印记风貌，时至今日仍然            。\n\n②浓郁厚重的“京味儿”，也成了北京题材影视剧创作的富矿。近年来，《什刹海》《情满四合院》《芝麻胡同》等一系列“京剧”，在胡同生活上着墨甚多，从不同侧面讲述了普通百姓的悲欢离合，展现老北京人在时代变迁中的生活热忱。从社会价值上讲，这些充满“怀旧情怀”的作品，记载着老北京的烟火气与人情味，抚慰着许多人的文化乡愁，也成为外界了解北京、爱上北京的一张名片。\n③描写老北京的文艺作品，成为我们的“拿手好戏”，这当然是好事。但也要看到，随着光阴荏苒、时代进步，北京这座历史文化古都，已成长为国际化大都市。地理空间的扩展、经济形态的更迭、生活面貌的变迁、功能定位的演进，全面更新着城市的外在和肌理，也丰富着“京味儿”的内涵和外延。不仅胡同生活发生了巨变，在胡同之外，还有无数广阔的生活场景——“大厂”大厦的格子间内，怀揣梦想的新北京人奔走忙碌；中关村的咖啡厅里，创意满满的“金点子”拔节生长。来自天南海北的人们生活于斯、奋斗于斯，这片热土之上，有太多故事值得诉说；万家灯火里，有无尽悲欢有待描摹。\n④文艺是一个时代的镜子。今天的北京，是兼容并蓄的北京，“新北京人”的生活状态，普通家庭的柴米油盐，以及城市转型的重大事件、所思所获，都是可供讲述的题材。近些年的市场上，倒也出现了不少声称描写“新时代北京”的都市题材剧，但城市在其中充其量只是“背景板”，地域特色不鲜明、北京文化不突出、时代生活不典型、现实关照不强烈，着实不够“北京”，也缺乏味道。城市文化是历史和现实的缩影，是一种身份识别标志，也彰显着价值理念、精神追求。如何从城市万象、民生百态中提炼精华、把准内核，超越“胡同生活”的思维定式，拒绝脱离现实的悬浮编剧，摒弃不痛不痒的表面刻画，挖掘最值得书写的“新京味儿”，形成有特色、有温度、有人情味的作品，仍是需要深思之处。",
+    "material_title": null,
+    "answer": "B 一网打尽 机关",
+    "answer_letters": "B",
+    "explanation": "第一空，横线处所在句子重在强调，我们不可能用一个模式一个套路就可以把如此之多的古代好诗词都辨识出来、都找得到、都可以去进行一个客观合理的评价。后面的语句从两个方面对这一观点进行了具体的解释，即我们不应当以无趣的赏析套路把古典诗词掐死闷死，这可能是对古典诗词价值的扼杀，同时我们也不可能了解所有诗人的想法，模式和套路并不能应对人们灵活的想法。B项“一网打尽”比喻一下子全部捉住或彻底肃清，用于此处可以体现“把古代好诗词都找到”的意思，且横线处的双引号可以改变成语的感情色彩，符合文意，保留。A项“一锤定音”比喻一句话或关键性的一个动作就作出最后决定，与文意无关，排除；C项“一概而论”意思是用同一标准来评论或看待，指处理事情、问题不作具体分析，笼统地同样看待，常见用法为“对······一概而论”，而非“把······一概而论”，置于此处用法不当，排除；D项“一扫而光”意思是一下子扫得干干净净，比喻什么东西都不留，完全清除干净，文中并非强调把古代好诗词全部清除干净，与文意相悖，排除。\n第二空，代入验证，横线处搭配“识破”。B项“机关”指周密而巧妙的计谋，置于此处搭配恰当，当选。\n故正确答案为B。\n【文段出处】光明日报《一群有趣的中国文人群像》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509656",
+    "region": "吉林",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-385",
+    "source": "exam4",
+    "origin": "2020年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "解决气候变化不是一个零和博弈，而是需要多种方案            。我们的确需要保护和更有效地管理森林，但对森林碳汇能力也不能            ，需要更加严谨的考证计算。归根到底，科学有效地制定并执行减排政策，才是解决气候变化问题的真正灵药。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "博采众长 夸大其辞",
+      "集思广益 过度依赖",
+      "统筹兼顾 无所作为",
+      "齐头并进 盲目乐观"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "我们多数人对“膳食纤维”的感性印象，恐怕就是那些粗糙的、嚼不烂的“植物纤维”，所以很容易就会想到芹菜和韭菜这类含“筋”丰富的蔬菜，其实，这两种蔬菜膳食纤维含量和许多食物比起来丝毫不出众。它们“渣渣”的口感，主要是植物木质部和韧皮部形成的宏观维管束结构，不完全等同于“膳食纤维”。\n        食物膳食纤维的含量，并不与“粗糙”程度成正比，反而许多“软滑细润”的食物同样含有大量的膳食纤维。笼统说，膳食纤维是不能被我们消化酶消化的植物细胞壁残余物，包括纤维素、半纤维素、抗性淀粉、菊粉和各类多糖如葡甘露聚糖和果胶等等。膳食纤维分为“不溶性膳食纤维”和“可溶性膳食纤维”两大类，它们在身体里发挥着不同生理作用。\n        “不溶性膳食纤维”不溶于水，但它们能像钢筋骨架一样撑起食物，从而增加了“饱腹感”并能刺激肠道蠕动，减少排泄物在肠道里的停留时间，就是俗称的“润肠通便\"；它们通常不能被肠道微生物消化利用，但可以吸附肠道里的有害物质。\n        “可溶性膳食纤维”能溶于水，吸水后多呈凝胶状，让食物变得黏稠软滑，使食团体积膨胀，延长胃的排空时间，减缓糖分的吸收：它们能被结肠中的微生物降解生成短链脂肪酸等有益的物质，也能阻止肠粘膜粘连和潜在致病菌迁移，减轻肠道炎症。\n        大多数植物性食物，都同时含有这两类膳食纤维。食物口感粗糙的部分，主要包含不溶性膳食纤维，而可溶性纤维完全没有粗粝的口感，膳食纤维含量            ，所以一种食物粗纤维较多，并不代表它的膳食纤维的总量就高。那么，哪些食物的膳食纤维含量比较高呢？膳食纤维在谷物、豆类、菌藻和果蔬中广泛存在，而动物性食物则几乎不含膳食纤维。实际上，豆类和谷物才是膳食纤维的含量冠军，它们可溶性和不可溶性膳食纤维的含量都很高，是普通果蔬的几倍甚至十多倍。需要强调的是，这里的“谷物”特指“全谷物”：即脱壳后没有经过精制的粮食种子，譬如小麦粒、大麦粒、糙米、燕麦、荞麦、玉米、薏米、小米等，不包括精白米和精白面，事实上，精米、精面做成的食物，膳食纤维含量很低。\n        我国居民膳食指南建议，成人每日膳食纤维的摄入量为25～30克(正比于摄入热量)，我们日常的烹饪方式比如粗研磨、切碎、加热，对膳食纤维的含量和状态影响不大。但如果你不吃谷物或豆类，仅仅靠吃蔬果、坚果和肉类，膳食纤维能达到每日推荐量的可能性几乎没有。\n        那些长期选择“低碳水加只吃肉类和果蔬”的饮食方式，从膳食纤维摄入角度看并不健康，这类人的肠道菌群会发生改变，体内产生的三甲胺和氧化三甲胺显著高于普通人，这类物质也是心血管疾病的风险因子。\n        但值得注意的是，既然有推荐量，也就是说膳食纤维摄入并非越多越好，有相关动物性实验显示某类型的膳食纤维摄入过量，会影响肠道菌群，从而对身体产生非常负面的影响。所以尽量从均衡膳食中摄入膳食纤维，不推荐额外的可溶性膳食纤维补充剂。\n        正常人群还是应该遵照居民膳食指南来吃，自己“设计”的饮食方式绝不会优于指南的。",
+    "material_title": null,
+    "answer": "D 齐头并进 盲目乐观",
+    "answer_letters": "D",
+    "explanation": "第一空，由文段“不是一个零和博弈，而是需要多种方案······”可知，横线所填词语应与“零和博弈”构成反义并列，且需搭配“多种方案”。“零和博弈”指博弈各方的收益和损失相加总和永远为“零”，强调博弈双方不存在合作的可能，故横线所填词语应体现多种方案合作之意。A项“博采众长”指广泛地采纳各家的长处，B项“集思广益”指集中群众的智慧，广泛吸收有益的意见，仅体现对他人意见的吸纳，无法体现合作之意，且均与“多种方案”搭配不当，排除。C项“统筹兼顾”指从全局出发通盘筹划，照顾到各方面及其相互间的关系，D项“齐头并进”形容几件事情或几项工作同时进行，均符合文意，保留。\n第二空，由文段“对森林碳汇能力也不能······需要更加严谨的考证计算”“科学有效地制定并执行减排政策，才是······真正灵药”可知，横线所填词语应体现对待森林碳汇能力的态度，即应依靠科学政策解决问题，对森林碳汇能力的态度不要太过放松。D项“盲目乐观”指忽视实际一味乐观，符合文意，当选。C项“无所作为”指不去努力做出成绩或没有做出什么成绩，与“森林碳汇能力”搭配不当，且与后文的衔接也不及D项更为恰当，排除。\n故正确答案为D。\n【文段出处】《森林是应对气候变化问题的万灵药吗？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2452523",
+    "region": "江苏",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-386",
+    "source": "exam4",
+    "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "科研人员是科技创新的核心力量，也是科普创作和科学传播的重要生力军。然而，由某科普研究所开展的一项调查显示，相比之下，我国的科普人力资源严重失衡，尤其是作为科普源头的科普创作人力资源更是            。推动科研人员参与科普事业，成为            。国家也在倡导科研人员参与科普，从科研人员的角度来说，这也是            的事情。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "难以为继 燃眉之急 义不容辞",
+      "凤毛麟角 重中之重 理所当然",
+      "后继无人 人心所向 舍我其谁",
+      "捉襟见肘 当务之急 责无旁贷"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "索引以及一切检索工具，本质上都是揭示人类知识内在关联的认知方式，而且完全符合人类的认识习惯。我们通过研究索引的                    ，可以获得极大的启示。索引揭示的知识规则，是构建新媒体时代人类知识体系的基础，也是实现知识发现新方案的基础。索引具有三种功能：学术进阶的工具、知识发现的手段和学术评价的标准。传统的检索工具，其实是人类认知思维的外在表现。\n        索引有两种形态，分别代表了人类的两种认知形式，即知识扩展和模式识别。知识扩展又分为两种形式，其一是单向度的知识扩展模型，就是在同一个文献内部提出某些关键词制成索引，当读者在一个段落中发现其中一个关键词，可以经由索引扩展到本书其他段落、篇章中的同一词，这是个闭合循环的知识扩展模型；其二是开放性的知识扩展，就是读者在书中发现一个关键词，通过综合索引跳转至多种文献中与之相关的关键词，从而不断向外扩展。在这个模型之上，如果把多个知识关联序列进行叠加，我们便掌握了一种新的认知形式，就是模式识别。不是说通过一个已知的关键词去找它在文献中出现的位置，而是根据某些边际条件探索某个关键词集，即获取位于一个相关知识序列中的知识集合。比如说，我们综合利用唐代的士族世系表、科举年表、职官年表，可以探索士族出身的文士通过科举途径入仕和此后的升迁途径中较之寒门子弟有何优势，甚至可以结合士族郡望表进一步细致分析不同地域士族的升降与科举之间的关系。模式识别是学术研究更高级的思维过程。\n        知识扩展和模式识别都依赖于知识系统的有序性和关联性，由此形成的知识图谱，是有关联的、有序的知识集合。这个知识集合中，所有知识点都在一个相互关联的网络体系中，不是单个的珠子，而是固定在一串项链上，我们可以知道它的定位，知道它跟其他知识之间的关联。\n        知识图谱正是用以实现模式识别思维功能的方案，它由多个知识本体库和多个知识模型组成，把这些知识模型进行叠加以实现模式识别功能。知识图谱的综合架构有点像生物分子模型，任何一个知识点都能够在它的分子链上找到，而每个分子链跟其他的分子链之间还有一种关联，那么我们可以通过它的颜色、大小、方向来定位它到底是哪个具体的知识。我们看单独的知识点，它是海量知识中一个不确定的点，但当我们把不同来源的知识进行拼合的时候，其实它就变成了一个某种七巧板拼成的固定形状，每一个单块都是不可移动的，是互相关联从而互相限定的。那么，以往所有的问题、错误，包括误解，其实都可以在这个体系中再认识。\n        这种知识管理方案能够让我们把传统媒体中的经验、知识和智慧，平滑地移入新媒体中，实现基于规则的方案和基于统计的方案的结合，也就是基于计算机技术的和基于专业领域知识的知识管理方案的完美结合，进而辅助人类更广阔、深入地认识主观世界和客观世界。",
+    "material_title": null,
+    "answer": "D 捉襟见肘 当务之急 责无旁贷",
+    "answer_letters": "D",
+    "explanation": "第一空，由横线前的“更”可知，横线处成语与前文“严重失衡”构成递进关系，表达含义程度更重，体现出科普创作人力资源极为紧张之意。B项“凤毛麟角”比喻珍贵而稀少的人或物，D项“捉襟见肘”比喻顾此失彼，穷于应付，两项均可体现出当前科普创作人力资源的紧张，符合文意，保留；A项“难以为继”指难于继续下去，常指事物的发展状况，比如“经济拮据导致治疗难以为继”，与“科普创作人力资源”搭配不当，排除；C项“后继无人”意思是没有后人来继承前人的事业，文段仅表示人力资源极为紧张，但不代表没有，程度过重，排除。\n第二空，根据文意可知，在当前科普人力资源严重失衡、不够用的情况下，推动科研人员参与科普事业是非常紧迫的事情。对比选项，D项“当务之急”意思是当前急切应办的要事，符合文意，保留；B项“重中之重”是指重要部分中的重要内容，文段仅表达“推动科研人员参与科普事业”的重要性，并无“重中”的表述，排除。\n第三空，代入验证，对于科研人员而言，参与科普应属于本职工作内且有能力做到的事情。D项“责无旁贷”意思是自己的责任不能推卸给别人，多用于指自己应当做的不可推卸的事，符合文意，当选。\n故正确答案为D。\n【文段出处】《科研人员参与科普：意识在提升，激励是关键》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2742029",
+    "region": "江苏",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-387",
+    "source": "exam4",
+    "origin": "2019年420联考《行测》题（云南卷）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "年轻干部要想行得端、走得正，就必须涵养道德操守，明礼诚信，特别是要敢于讲真话、讲实话，切忌开“空头支票”，            说好话、            说套话、            说大话、规避责任说假话。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "曲意逢迎 心口不一 不切实际",
+      "委曲求全 虚与委蛇 好高骛远",
+      "阿谀奉承 独善其身 好大喜功",
+      "投其所好 明哲保身 沽名钓誉"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 投其所好 明哲保身 沽名钓誉",
+    "answer_letters": "D",
+    "explanation": "根据相同句式表并列可知，三个横线所在的分句与尾句“规避责任说假话”构成对应关系，“规避责任说假话”表示为了规避责任而说假话，“说假话”是方式、方法、手段，“规避责任”是目的，故三个横线处分别表示“说好话”的目的、“说套话”的目的、“说大话”的目的。\n第一空，表示“说好话”的目的，A项“曲意逢迎”指想方设法奉承讨好别人，可表示为了讨好别人而说好话， D项“投其所好”指迎合别人的喜好，可表示为了迎合别人而说好话，符合文意，保留。C项“阿谀奉承”指用言语恭维、讨好别人，其本身已包含说好话的含义，语义重复，排除；B项“委曲求全”也指为了顾全大局而让步，不是“说好话”的目的，排除。\n第二空，修饰“说套话”，“套话”即应酬的客套话，D项“明哲保身”表示明智的人善于保全自己，现指因怕连累自己而回避原则斗争的处世态度，“说套话”可能为了保全自己，即“不得罪人”，符合文意，当选。A项“心口不一”指心里想的和嘴上说的不一样，“说套话”的目的不是“心口不一”，不符合文意，排除。\n验证第三空，D项“沽名钓誉”指用某种不正当的手段捞取名誉，“说大话”即夸张的话语，可能为了捞取名誉，符合文意，当选。\n故正确答案为D。\n【文段出处】《最老实的年轻干部最聪明》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2377232",
+    "region": "云南",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-388",
+    "source": "exam4",
+    "origin": "2026年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“                    。”生逢其时、重任在肩，新时代中国青年要矢志创新创造，有敢为人先的锐气、有上下求索的执著，努力在改革开放中闯新路、创新业，在科技创新中挑大梁、当主角，让青春在创新创造中闪光；要勇于砥砺奋斗，做走在时代前列的奋进者、开拓者、奉献者，让青春在实现民族复兴的赛道上奋勇争先；要坚持知行合一，注重在实践中学真知、悟真谛，在经风雨、见世面中长才干、壮筋骨，练就担当作为的硬脊梁、铁肩膀、真本事，让青春在党和人民最需要的地方绽放绚丽之花。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "人生万事须自为，跬步江山即寥廓",
+      "雄关漫道真如铁，而今迈步从头越",
+      "长风破浪会有时，直挂云帆济沧海",
+      "千磨万击还坚劲，任尔东西南北风"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "古代两河流域的界碑是一种石碑，一般上半部刻着宗教题材的浮雕，如各种神灵的形象和武器等，下半部以楔形文字刻写着各类文献。界碑主要存在于公元前16世纪至公元前12世纪的加喜特巴比伦时期，但界碑的起源可追溯至早王朝时期，一直存在于加喜特王朝之后的伊新第二王朝和新巴比伦王朝时期。①\n        目前，全世界收藏的界碑及残片约有160余块，其中保存较好的约有100块。两河流域80%以上界碑的制作材料为石灰岩，除此之外还有闪长岩和花岗岩。从造型上看，界碑的形制主要是长方体的石碑造型，圆柱形、圆锥形、椭圆形（蛋形）、方柱形、金字塔形、方尖碑形等也较为常见。从规模大小上来看，界碑最高不超过1米，最小的只有10厘米左右。②\n        两河流域的神灵和象征主要有三种类型：一是各种天体符号。太阳、月亮和星星等天体对人们的生活和生产具有至关重要的作用，因此在两河流域，人们对这些天体进行崇拜。二是各种动植物形象。人们崇拜的动物主要有蛇龙、狮子、龟、蝎子、蛇、狗等，人们崇拜的植物主要是谷穗。三是人的形象。在一些情况下，神也会以人的形象出现。这些拟人化了的神灵主要是一些地位较高并且与人类具有密切关系的神灵，比如在创世史诗中创造了世界万物和人类的马尔杜克神，经常以一位智慧老人的形象出现。③\n        铭文是界碑上最重要和最宝贵的部分，大多数界碑都刻有记载土地交易行为的铭文。根据铭文内容中的参与者，我们可以把铭文划分为两大类。一类铭文有国王（或王室成员）参与，内容多为土地的授予、土地所有权的重新认定、祭司圣职俸禄的授予以及赋役的豁免等。这类活动可定义为公共活动，记载这些活动的铭文称之为“公共事务铭文”。刻写“公共事务铭文”的界碑多放置在田间地头或者神庙的公共场所。另一类铭文没有国王参与，可以定义为私人活动。在这类“私人事务铭文”中，交易双方多为普通自由民。刻写“私人事务铭文”的界碑通常体积较小，为扁平的泥板状石碑。这些界碑一般由个人保管，并不放置在公共场所。“私人事务铭文”主要记载土地房屋等不动产买卖活动、私人土地授予活动、神庙俸禄的授予活动以及私人交易活动纠纷。④\n        两河流域从早王朝时期就出现了在石头上刻写土地交易的行为。这种石碑被命名为“古代界碑”。加喜特人应该是在“古代界碑”的影响之下形成了自己更加复杂的界碑。长期以来，学界认为加喜特巴比伦王朝是两河流域历史上的“黑暗时代”，一是因为该王朝的实力相对较弱，缺乏耀眼功绩；二是因为加喜特王朝遗留下来的史料相对较少，对该王朝的认识依旧如“雾里看花”。",
+    "material_title": null,
+    "answer": "A 人生万事须自为，跬步江山即寥廓",
+    "answer_letters": "A",
+    "explanation": "横线位于文段开头，需结合后文内容进行分析。后文从“创新创造”、“砥砺奋斗”、“知行合一”三方面并列论述青年应如何担当作为。横线处应体现新时代中国青年要积极行动、逐步奋斗、实干成长的核心要求，A项“人生万事须自为，跬步江山即寥廓”意思是人生的许多事情都要靠自己去做，只要迈步向前，日积月累，就可以进入一个无比广阔的世界，与后文三方面要求高度契合，当选。\nB项，“雄关漫道真如铁，而今迈步从头越”意思是不要说娄山关坚硬如铁难以逾越，而今让我们重振旗鼓向前，突出的是克服困难后重新出发的豪情，后文未体现“已经克服困难”的语境，衔接不当，排除；\nC项，“长风破浪会有时，直挂云帆济沧海”意思是尽管前路障碍重重，但仍将有一天会乘长风破万里浪，挂上云帆，横渡沧海，到达理想的彼岸，侧重的是对未来必定成功的信念，与后文具体的行动要求衔接不够紧密，排除；\nD项，“千磨万击还坚劲，任尔东西南北风”意思是经历成千上万次的折磨和打击，它依然那么坚强，不管是酷暑的东南风，还是严冬的西北风，它都能经受得住，还会依然坚韧挺拔，强调面对挫折时的坚韧，与后文主动创新、知行合一的导向不符，排除。\n故正确答案为A。\n【文段出处】人民日报《为推进中国式现代化贡献青春力量》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833714",
+    "region": "辽宁",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-389",
+    "source": "exam4",
+    "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "智能技术可以        沉浸式学习情境，将传统学习空间中学生受想象力局限而无法直接感受到的内容以三维立体形式呈现出来。学生能够设身处地思考问题，而不是处于            的状态，其潜在的求知欲被激发出来，学生可以        感知知识的生产过程，理解知识的附加价值。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "创设 置身事外 真实",
+      "改善 雾里看花 完整",
+      "重建 无所适从 深入",
+      "模拟 无动于衷 逐步"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 创设 置身事外 真实",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“将传统学习空间中学生受想象力局限而无法直接感受到的内容以三维立体形式呈现出来”可知，“沉浸式学习情境”是传统学习中所不具备的，是一种新的学习情境，横线处所填词语应体现产生新型的学习情境之意。A项“创设”指开始建立、创造条件，使原来不具备条件的也能实现，D项“模拟”指对真实事物或者过程的虚拟，均符合文意，保留。B项“改善”指使原有情况变好一些，侧重于变好，未能体现智能技术产生一种区别于传统学习的新情境，排除；C项“重建”指重新建设或建立，重新组建，“沉浸式学习情境”是一种新的学习情境，并非重新建设或建立的，与文意不符，排除。\n第二空，根据“能够······而不是······”可知，横线处所填成语与“设身处地”构成反义并列，应体现不能融入情境之意。A项“置身事外”指不参与所发生的事情，似乎所有事物与自身毫不相干，符合文意，保留。D项“无动于衷”指对应该关心、注意的事情毫不关心，置之不理，侧重于心理上的不关心，未体现不能融入情境之意，与文意不符，排除。\n第三空，代入验证。A项“真实”指与事实相符，与“能够设身处地思考问题”对应，符合文意，当选。\n故正确答案为A。\n【文段出处】《人工智能背景下学习空间构建的问题与对策》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5408645",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-390",
+    "source": "exam4",
+    "origin": "2017年天津滨海新区公务员考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "子曰：“邦有道，         ；邦无道，         。”许多单位为了树立自己的文明形象，频频设立“委屈奖”。似乎“委屈奖”已经成为处理各种人际矛盾的不二良方。\n下列选项中，最适合填入横线的是：",
+    "options": [
+      "如坐春风 如坠寒冬",
+      "千锤百炼 七零八落",
+      "花团锦簇 民不聊生",
+      "危言危行 危行言逊"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 危言危行 危行言逊",
+    "answer_letters": "D",
+    "explanation": "根据下文“许多单位为了树立自己的文明形象，频频设立‘委屈奖’。似乎‘委屈奖’成为处理各种人际矛盾的不二良方”可知，作者对“以‘委屈奖’树立单位形象、处理人际矛盾”的这种做法持批判态度。故文段主要想表达任何情况下都不应为了自己的形象做出违反操守或不恰当的行为，即“正言正行”。D项“危言危行”强调说正直的话，做正直的事，“危行言逊”强调行为正直，但说话要随和谨慎，置于文段，译为“国家有道，要正言正行；国家无道，还要正直”，即任何情况下都要做到正直，符合文意，当选。\nA项“如坐春风”比喻同品德高尚且有学识的人相处并受到熏陶，文段强调的是任何情况下都要行为得当，而非“受高尚的人熏陶”，排除；B项“千锤百炼”指经历多次艰苦斗争的锻炼和考验，与“邦有道”的意思不符，排除；C项“花团锦簇”形容五彩缤纷、十分鲜艳多彩的景象，“民不聊生”指老百姓无以为生，活不下去，置于文段虽可与“邦有道、邦无道”形成对应，但与后文语义无关，不能体现出“正直”之意，排除。\n故正确答案为D。\n注：“邦有道，危言危行；邦无道，危行言逊”出自《论语》，译为“国家有道，要正言正行；国家无道，还要正直，但说话要随和谨慎”。\n【文段出处】《为何不把“委屈奖”颁发给老百姓》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2139560",
+    "region": "天津",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-391",
+    "source": "exam4",
+    "origin": "2023年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "2022年上半年，一些行业面临着芯片短缺、原材料价格上涨带来的压力。而新能源汽车行业却            ，其中最亮眼的，莫过于中国新能源汽车“第一股”——比亚迪。比亚迪的股价在过去两年翻了近4倍，6月10日，市值首次破万亿。2022年前三季度，比亚迪累计交付118.01万辆新能源汽车，超过特斯拉的90.86万辆，是全球新能源汽车            的销量冠军。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "鹤立鸡群 名副其实",
+      "独树一帜 名无虚传",
+      "一枝独秀 当之无愧",
+      "无与伦比 无可厚非"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 一枝独秀 当之无愧",
+    "answer_letters": "C",
+    "explanation": "第一空，根据“却”可知，横线处所填成语应与前文“一些行业面临压力”构成转折关系，又根据“其中最亮眼的，莫过于······比亚迪。比亚迪的股价在过去两年翻了近4倍，6月10日，市值首次破万亿”可知，横线处所填成语应体现新能源汽车行业发展势头很好之意。A项“鹤立鸡群”比喻一个人的才能或仪表在一群人里头显得很突出，C项“一枝独秀”形容在同类事物中最为突出，最为优秀，D项“无与伦比”意为没有能比得上的，均能体现新能源行业发展势头很好之意，保留。B项“独树一帜”意为单独树立起一面旗帜，指自成一家，仅强调与众不同，无法体现发展势头很好之意，排除。\n第二空，根据“超过特斯拉的90.86万辆”可知，横线处应体现比亚迪实际上确实是销量冠军之意。C项“当之无愧”意为完全当得起，没有惭愧和不足的地方，与文意相符，当选。A项“名副其实”意为名称或名声与实际相符合，文中仅体现比亚迪具有冠军之“实”，并未体现比亚迪已有冠军之“名”，置于横线处与文意不符，排除；D项“无可厚非”意为不可过分指摘，表示虽有缺点，但是可以理解或原谅，文中未体现理解或原谅之意，与文意不符，排除。\n故正确答案为C。\n【文段出处】网易数读《最卷A级轿车市场，中国品牌里程碑式夺冠》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510349",
+    "region": "山东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-392",
+    "source": "exam4",
+    "origin": "2024年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "历史上的关羽之所以经历由人到神的        跃升，从根本上讲，是因为他的道德品行和人格气质满足了不同时代价值信仰重构的精神需求，即在关公身上蕴含着中华优秀文化            的核心价值。那么这种核心价值是什么？主张刚、毅、直、俭者有之，认为孝、悌、忠、信者有之，可谓众说多歧，            。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "改变 一脉相承 鞭辟入里",
+      "擢拔 一以贯之 莫衷一是",
+      "提携 一如既往 各执一词",
+      "擢用 自始至终 众口难调"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 擢拔 一以贯之 莫衷一是",
+    "answer_letters": "B",
+    "explanation": "第一空，根据“由人到神的        跃升”可知，横线处应体现关羽地位极大提升之意。A项“改变”指事物发生显著的差别，B项“擢拔”指①拔取，②犹耸出，耸拔，③提拔，D项“擢用”指提升任用，均符合文意，保留。C项“提携”指照顾，扶持，多指在事业上扶植后辈或后进，与前文“由人到神”对应不当，排除。\n第二空，搭配“中华优秀文化”，且根据前文“即”可知，所填成语应与“满足了不同时代价值”对应。A项“一脉相承”指从同一血统、派别世代相承流传下来，B项“一以贯之”指用一种思想理论贯穿于始终，均与“中华优秀文化”搭配恰当，且与前文对应恰当，保留。D项“自始至终”指从开始到结束，若置于文段中应表述为“关公身上自始至终蕴含着中华优秀文化的核心价值”，置于此处语法错误，排除。\n第三空，根据“众说多歧，            ”可知，横线处所填成语应与“众说多歧”形成近义并列，应体现出大家的说法有分歧之意。B项“莫衷一是”指意见分歧，难有一致的定论，符合文意，当选。A项“鞭辟入里”形容言论或文章说理透彻、深刻，无法体现出大家的说法有分歧之意，与文意不符，排除。\n故正确答案为B。\n【文段出处】光明网-光明日报《历史上的关公文化及其现代性转型》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16593048",
+    "region": "天津",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-393",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "通过拓展农业多种功能、挖掘乡村多元价值，重点发展农产品加工、乡村休闲旅游、农村电商等乡村产业，推进农村一、二、三产业        发展。科学布局生产、加工、销售、消费等环节，形成县城、乡镇、中心村分工合理的产业空间结构，打造城乡        的优势特色产业集群。\n依次填入画横线处最恰当的一项是：",
+    "options": [
+      "融合 联动",
+      "错位 联结",
+      "协同 联合",
+      "集聚 联手"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人类的信息需求有80%与地理空间位置有关，而在全球普遍面临日益严重的资源环境问题的形势下，遥感宏观、动态、精确等特点，在国民经济、社会发展和国防安全中起着越来越重要的作用。地球观测组织（GEO）确定的遥感9大应用领域，        了灾害、卫生、能源、气候、水、天气、生态系统、农业、生物多样性等，更是涉及了人类生活的方方面面。\n        人们对事物的认知，总是先看到表面，然后涉及实质，尤其是对自然科学研究而言，观察-总结-归纳-演绎推理-实证是通用的研究逻辑。研究者更注重用数学建立起自然世界的研究对象之间的映射关系，以便用数学方法解释自然规律并进一步预测规律。因此相较于定性的描述，定量的刻画和应用更是自然科学的关键所在。自然科学的分析、对规律现象的确定性描述，这都离不开“数据”或者“量化”这一研究基础。\n        20世纪70年代以来，卫星遥感主要采取垂直观测方式，以获得地表二维信息，对获取的数据则基于地面目标漫反射的假定，作一些简单校正后利用地面目标的光谱特性作地表分类或经验判读。早期遥感的应用，更多的是基于定性描述，也就是通过可视的地物颜色、纹理、形状、大小等要素来对地物的各种属性进行推断并进行运用。但是，随着需求的发展，定性遥感越来越难以满足科研和应用的需求。\n        例如，卫星遥感通过云图可以很直观地显示各种气团的运动趋势，但中、长期天气预报的准确性仍不令人满意。其主要原因之一就是在大气动力学模型中，需要知道影响地面和大气温度的大气下垫面反照率和影响气流运动的粗糙度这些量化的信息，而定性的分析显然不能满足这个需求。\n        很自然地，人们开始着眼于通过遥感的方式来获取地物更多量化信息的研究，并期望定量遥感能承载更多的应用需求。\n        对应于定性遥感而言，定量遥感是从地物反射或发射的电磁辐射里，来推演得到地物某些特征定量化描述的手段。通俗地说，就是在遥感获取的各项电磁辐射信号的基础上，通过数字的或者物理的模型，将遥感信息与观测地表目标联系起来，定量地反演或推算目标的各种自然属性信息。\n        我们以全球气候变化研究为例。在全球气候变化研究中，定量的遥感数据产品起着至关重要的作用。它们不仅能够作为输入参数集来驱动数值过程模型运行、评价和验证其模拟结果，还可以通过适时地输入更新结合数据同化的方法确定过程模型的某些状态变量或者参数，以提高不同时空尺度的碳、水、氮通量等模拟精度并进行预测。在行业部门的各种业务应用中，各种评估对量化指标的旺盛需求，也对遥感的定量化提出了更高要求。",
+    "material_title": null,
+    "answer": "A 融合 联动",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“通过拓展农业多种功能、挖掘乡村多元价值，重点发展农产品加工、乡村休闲旅游、农村电商等乡村产业”可知，横线处所填词语应体现推进农村一、二、三产业相互促进、共同发展之意。A项“融合”指几种不同的事物合成一体，置于此处可体现一、二、三产业相互促进、共同发展之意，C项“协同”指各方互相配合或甲方协助乙方做某件事，均符合文意，保留。B项“错位”指离开原来的或应有的位置，失去正常的或应有的状态，置于此处意为“三产”各自发挥自身独特优势之意，与“相互促进、共同发展”相悖，排除；D项“集聚”指集合、聚合，侧重聚集到某地，文段意在体现相互促进、共同发展之意，而非仅是聚集到一起，与文意不符，排除。\n第二空，搭配“城乡”，且根据“科学布局生产、加工、销售、消费等环节，形成县城、乡镇、中心村分工合理的产业空间结构”可知，横线处所填词语应体现从县城到乡镇再到中心村的各个环节相互关联之意。A项“联动”指若干个相关联的事物，一个运动或变化时，其他的也跟着运动或变化，符合文意，当选。C项“联合”指结合，文段仅体现城乡间各个环节相互关联，而非结合在一起的意思，与文意不符，排除。\n故正确答案为A。\n【文段出处】经济日报《统筹协同推进产业振兴》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5692045",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-394",
+    "source": "exam4",
+    "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "说起某地的地理情况，它既可以指这一地区的山川水文、地形走势、气候等自然要素，也可能涉及行政区划、人口分布、风俗习惯等看似和地理关系不大，却又            地决定了一个地方发展模式的人文要素。正是因为这门学科的外延如此        ，地理的学习才成了一项复杂的系统性工作。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "不言而喻 宽广",
+      "不容置疑 抽象",
+      "潜移默化 模糊",
+      "实实在在 丰富"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 实实在在 丰富",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“却”可知，横线处与前文构成转折关系，转折前指出诸多要素“看似和地理关系不大”，横线处则应体现这些要素对地方发展模式的决定作用是明确的，这些要素和地方发展模式是有较大关联的。D项“实实在在”形容真实存在、不夸张的事物，能体现人文要素对发展模式的决定作用是真切存在的，符合文意，保留。A项“不言而喻”指不用说就可以明白，也形容道理很浅显，通常放在句子最后使用，如“······的重要性不言而喻”“······的分量不言而喻”，置于此处用法不当，排除；B项“不容置疑”指不允许有什么怀疑，侧重于权威性、不可质疑，文段未体现对人文要素作用的质疑，而是强调其“切实影响”，排除；C项“潜移默化”指人的思想或性格不知不觉受到感染、影响而发生了变化，文段并无不知不觉受到影响之意，与文意不符，排除。\n第二空，代入验证。根据前文“既可以指这一地区的山川水文、地形走势、气候等自然要素，也可能涉及行政区划、人口分布、风俗习惯等·····人文要素”可知，横线处表达地理这门学科的外延包含内容很多。D项“丰富”指种类多或数量大，符合文意，当选。\n故正确答案为D。\n【文段出处】公众号地球知识局《地图上的全景中国地理，性价比很高，仅3.1折！》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070018",
+    "region": "云南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-395",
+    "source": "exam4",
+    "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "人才振兴是乡村全面振兴的        ，加强乡村人才队伍建设是推进乡村全面振兴的题中应有之义。要聚焦“引、留、育”关键环节，在“引贤、留才、育苗”上        发力，凝聚人才扎根美丽乡村，高效培育融入乡村全面振兴，激活动能赋能乡村全面振兴，让现代化人才在乡村全面振兴的        中建功立业。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "标杆 集中 温床",
+      "源头 精准 蓝图",
+      "核心 切实 画卷",
+      "基础 持续 沃土"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 基础 持续 沃土",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“加强乡村人才队伍建设是推进乡村全面振兴的题中应有之义”可知，横线处应体现人才振兴的重要性。B项“源头”指水流的发源地，引申为事物的本源，C项“核心”本义为中心或主要部分，可指事物关系的枢纽部分，D项“基础”原指建筑物底部与地基接触的承重构件，承担传递上部荷载至地基的作用，后引申为事物发展的根本或起点，均能够体现出人才振兴的基础性作用，保留。A项“标杆”指学习的榜样，文段并无此意，排除。\n第二空，搭配“发力”，B项“精准”指非常准确、精确，C项“切实”指符合事实，D项“持续”指延续、继续、无间隔、连续不断，均与“发力”搭配得当，且符合语境，保留。\n第三空，根据文意，横线处意在指出通过“引、留、育”一系列措施，让乡村环境更利于人才建功立业。D项“沃土”指肥沃的土壤，在文中把“乡村”比喻成“沃土”，指乡村能够成为人才发展的土壤，且与“育”构成形象对应，当选。B项“蓝图”借指建设计划，C项“画卷”比喻壮丽的自然或人文场景，侧重场景壮丽动人，相比“沃土”均无法体现出乡村环境有利于人才建功立业的特点，也无法与“育”构成形象对应，排除。\n故正确答案为D。\n【文段出处】人民论坛网《“引、留、育”筑牢乡村全面振兴人才基础》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643786",
+    "region": "四川",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-396",
+    "source": "exam4",
+    "origin": "2024年新疆生产建设兵团面向社会招录公务员考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "电信网络诈骗受害者超过六成都是“90后”和“00后”的年轻人，这与        的大众认知相悖。为什么有些年轻人总爱接受“            ”的结论，因而常常在推理和决策过程中犯错甚至被骗？这可能是一些思维特质造成的。这些思维特质使得人们跳进自己的思维陷阱，更容易犯下看似        的思维错误。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "常规 一反常态 愚蠢",
+      "普遍 一览无余 普通",
+      "一般 一见钟情 简单",
+      "传统 一厢情愿 常见"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 一般 一见钟情 简单",
+    "answer_letters": "C",
+    "explanation": "本题可从第二空入手，横线处出现双引号，起到形象表达的作用，根据“这些思维特质使得人们跳进自己的思维陷阱”可知，人们由于思维惯性，会直接对结论深信不疑，横线处所填词语要体现一听见结论就相信之意。C项“一见钟情”指男女间一见面就产生了爱情，D项“一厢情愿”指只是单方面的愿望，没有考虑对方是否同意，或客观条件是否具备，置于此处均可体现一听见就相信、认定之意，且满足形象表达，保留。A项“一反常态”意思是完全改变了平时的态度，与“跳进自己的思维陷阱”矛盾，排除；B项“一览无余”形容视野开阔或事物简单明了，一下就能全都看到，与文意无关，排除。\n第三空，搭配“思维错误”，根据“这些思维特质使得人们跳进自己的思维陷阱”“更容易犯下看似······”可知，年轻人能够上当受骗，并非诈骗方式多么高明，C项“简单”指结构单纯，头绪少，容易理解、使用或处理，与“思维错误”搭配恰当，与文意相符，保留。D项“常见”指经常见到，无法体现诈骗不高明之意，与文意不符，排除。\n第一空，代入验证，搭配“大众认知”，C项“一般”指普通、通常，与“大众认知”搭配恰当，当选。\n故正确答案为C。\n【文段出处】环球科学《“一眼假”的网络诈骗，为什么总能骗到年轻人？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10204496",
+    "region": "新疆",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-397",
+    "source": "exam4",
+    "origin": "2023年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“江作青罗带，山如碧玉篸，愿做桂林人，不愿做神仙。”韩愈诗句中的桂林            ，如今我终于得以启程，背起行囊去桂林。到了桂林，迫不及待乘船游漓江。哇，果然            ！\n填入横线处的词语最恰当的一组是：",
+    "options": [
+      "山清水秀 美不胜收",
+      "引人入胜 不虚此行",
+      "风景如画 名副其实",
+      "令人神往 名不虚传"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 令人神往 名不虚传",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“江作青罗带，山如碧玉篸，愿做桂林人，不愿做神仙”以及“如今我终于得以启程，背起行囊去桂林”可知，横线处应体现韩愈诗句中的桂林十分吸引人之意。B项“引人入胜”指引人进入佳境，现多用来指风景或文艺作品特别吸引人，D项“令人神往”指使人很向往，均符合文意，保留。A项“山清水秀”形容山水风景优美，C项“风景如画”比喻风景像画卷一样优美，富有意境，文段意在体现桂林很吸引人，而非仅仅体现风景好之意，均与文意不符，排除。\n第二空，根据横线前“果然”以及“如今我终于得以启程······迫不及待乘船游漓江”可知，横线意在表达作者亲眼验证桂林确实如韩愈诗句所描写的一样美丽。D项“名不虚传”指确实很好，不是空有虚名，符合文意，当选。B项“不虚此行”指没有白来这一趟，表示某次行动收获很大，文段重在强调作者亲眼证实桂林如韩愈诗句所描写的一样美丽，而非收获很大，与文意不符，排除。\n故正确答案为D。\n注：“江作青罗带，山如碧玉篸，愿做桂林人，不愿做神仙”译为：那里的江河蜿蜒曲折，清澈见底，犹若青罗之带；那里的山峰拔地而起，峻峭玲珑，有如碧玉之簪。比起做神仙，我更愿做桂林人。体现桂林山水十分吸引人之意。\n【文段出处】《背起行囊去桂林》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509834",
+    "region": "辽宁",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-398",
+    "source": "exam4",
+    "origin": "2021年广西区考公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "面对民族存亡的空前危机，中国人民的爱国热情像火山一样迸发出来，全体中华儿女            、共御外侮，为民族而战，为祖国而战，为尊严而战，汇聚起气势磅礴的力量。在这一壮阔进程中，中国人民向世界展示了天下兴亡、匹夫有责的爱国情怀，视死如归、            的民族气节，不畏强暴、血战到底的英雄气概，百折不挠、            的必胜信念，铸就了伟大的抗战精神。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "团结一心 见义勇为 勇往直前",
+      "众志成城 宁死不屈 坚忍不拔",
+      "风雨同舟 英勇无畏 能屈能伸",
+      "同舟共济 宁折不弯 意志坚定"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 众志成城 宁死不屈 坚忍不拔",
+    "answer_letters": "B",
+    "explanation": "第一空，横线处与“共御外侮”构成近义并列，要体现团结一心，共同抵御外敌之意。A项“团结一心”指为了达成共同的目标而紧密地团结在一起，B项“众志成城”指万众一心，像坚固的城堡一样不可摧毁。比喻大家团结一致就能克服困难，C项“风雨同舟”比喻在艰难困苦的条件下互相帮助，齐心协力战胜困难，D项“同舟共济”指大家坐一条船过河。比喻在艰险的处境中团结互助，共同战胜困难，均符合文意，保留。\n第二空，横线处与“视死如归”构成近义并列，要体现不怕牺牲之意，B项“宁死不屈”指宁愿死也不屈服，C项“英勇无畏”指十分勇敢、无所畏惧，D项“宁折不弯”指宁可死也绝不屈服妥协，均能体现不怕牺牲，保留。A项“见义勇为”指看到合乎正义的事就勇敢地去做，不能体现不怕牺牲之意，排除。\n第三空，横线处与“百折不挠”构成近义并列，要体现无论受到多少挫折都不退缩、意志坚强之意，B项“坚忍不拔”指在艰苦的环境中坚定不移，不可动摇，当选。C项“能屈能伸”指人能适应各种境遇，在失意时能忍耐，在得志时能施展抱负，语意不符，排除；D项“意志坚定”本意就已经包含信念坚定之意，不能再用来形容信念，语意重复，排除。\n故正确答案为B。\n【文段出处】《深刻把握抗战精神的丰富内涵》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3522575",
+    "region": "广西",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-399",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "改进文风就要多写“短实新”的好文章。“实”就是讲符合实际的话不讲脱离实际的话，讲管用的话不讲空话，讲反映自己思考的话不讲            的话，讲有感而发的话不讲            的话，讲通俗明白的话不讲故作高深的话，            ，用朴实的语言阐述深刻的理论。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "故弄玄虚 装腔作势 由表及里",
+      "照本宣科 无病呻吟 深入浅出",
+      "人云亦云 言不由衷 举一反三",
+      "陈词滥调 冠冕堂皇 言简意赅"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "在19世纪的欧洲，                     。精致的赛璐珞发梳一受热就可能突然起火，优雅的河狸礼帽要用剧毒汞盐来加工，而迷恋明亮鲜艳的翠绿色则可能引来名为砷中毒的死神。\n        含砷绿颜料的历史从一种名为“舍勒绿”的物质开始。1775年，瑞典化学家卡尔·威廉·舍勒首先在实验室里得到了它。在加热的碳酸钠溶液里缓缓加入三氧化二砷，然后加进硫酸铜，再把产物过滤干燥，就得到了这种颜色有点像抹茶的绿色粉末，它的化学成分是铜的亚砷酸氢盐。25年后，一种更鲜艳的翠绿色颜料诞生了。它常被叫做“巴黎绿”，或者“翡翠绿”，背后的化学成分是乙酸亚砷酸铜。这两种绿颜料都有很强的毒性。按照当时的话说，“只要几格令就可以置人于死地”（一格令大约相当于65毫克）。\n        在梵高、透纳等著名画家的作品中都有这种绿颜料的身影，同时，它在人们的生活中也普及到了令人吃惊的程度。这是名副其实的“维多利亚流行色”，它们被用于制作印花壁纸、人造花、包装纸和衣服，甚至还出现在食品和儿童玩具当中。\n        公平地讲，在那个年代有问题的远不只是绿色颜料，不过鲜艳的巴黎绿和它制成的华美壁纸确实颇具代表性。在19世纪的欧洲和美国，鲜艳华丽的壁纸图案十分盛行。很多壁纸都描绘着花卉图案或者大幅的自然风景，要想表现它们的美，就需要大面积使用鲜艳的绿色颜料。砷绿颜料不易褪色、成本低廉，于是它自然受到了壁纸生产商的青睐。这些壁纸表面会“上胶”，但它却往往不能起到充分的固定作用。时间一长，壁纸上的绿色便渐渐褪去，同时房间里的各种东西都会覆盖上一层绿色的“灰尘”。除此之外，在潮湿环境和霉菌的作用下，壁纸中的砷颜料还会发生化学变化，产生带着大蒜味的三甲基胂气体，它同样有可能危害健康。\n        除了壁纸，这些绿颜料在当时的应用非常普遍，即使不追求华美的装饰，人们也可能会在意想不到的地方中招。例如，一位波士顿的医生受到手指疼痛的困扰，最终发现原因是他玩的纸牌使用了有毒砷颜料来上色。而在一个位于马萨诸塞州的儿童福利院，孩子们持续不断地出现呼吸困难，甚至还有两名婴儿死亡，结果问题出在护士们制服上——其中也发现了含砷颜料。\n        砷绿礼服刺激皮肤，含砷壁纸令人头疼、恶心，但真正承担最大风险的并不是消费者，而是生产它们的人。在开采、加工砷矿，以及用绿颜料装饰产品的过程中，工人们接触到的毒物剂量都远超过了消费者。即使面对恶劣的工作环境，他们也可能别无选择。\n        其实在这些颜料问世之初，就已经有人提出了担忧。1815年，德国化学家利奥波德·格梅林就在报纸上指出，把砷颜料用于壁纸是危险的。从1850年开始，报纸、杂志和医学期刊上都刊登出了大量中毒案例，这些危险才真正开始得到关注。欧洲各国逐渐开始立法禁止含砷颜料在生活用品中的使用，但唯独在英国，禁令迟迟没有出台——这与砷矿开采和壁纸制造业的利益牵连有关。\n        为复制大自然的美，人们选择了舍勒绿与巴黎绿，但这些颜料带来的后果却完全走向了“清新自然”的反面。现在再来欣赏那些维多利亚风格的壁纸图案，也会感到它们美得相当讽刺吧。",
+    "material_title": null,
+    "answer": "B 照本宣科 无病呻吟 深入浅出",
+    "answer_letters": "B",
+    "explanation": "第一空，根据“讲······的话不讲······的话”可知，横线处所填成语应与“反映自己思考”构成反义并列关系，体现缺乏自己思考之意。B项“照本宣科”意为死板地照现成文章或稿子宣读，指不能灵活运用；C项“人云亦云”意为人家说什么自己也跟着说什么，形容没有主见。两项均符合文意，保留。A项“故弄玄虚”形容故意玩弄使人迷惑的花招，与文意不符，排除。D项“陈词滥调”意为陈旧而不切合实际的话，与后文的“话”语义重复，排除。\n第二空，根据“讲······的话不讲······的话”可知，横线处所填成语应与“有感而发”构成反义并列关系，体现不是真正所感之意。B项“无病呻吟”比喻没有值得忧虑的事情却长吁短叹，也比喻文艺作品缺乏真情实感，矫揉造作；C项“言不由衷”意为说的话不是从内心发出来的，指心口不一致。两项均符合文意，保留。\n第三空，根据后文“用朴实的语言阐述深刻的理论”可知，横线处所填成语应体现用通俗的话讲明白深刻的道理之意。B项“深入浅出”指文章或言论的内容很深刻，措辞却浅显易懂，符合文意，当选。C项“举一反三”意为从一件事情类推而知道其他许多事情，与文意无关，排除。\n故正确答案为B。\n【文段出处】光明日报《大力倡导优良文风》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283901",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-400",
+    "source": "exam4",
+    "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "森林是一把天然的“          ”。成片森林冠层的树叶和枝干通过反射和吸收大部分太阳辐射，减少到达地面的热量，使得林内气温明显低于林外。森林也是一台天然的“          ”。高温促使植物根部加速吸收土壤水分，通过导管运输至叶片，水分从叶片的气孔以水蒸气的形式散失到大气中。与无植被区域相比，植被覆盖区域可以增加相对湿度2.9%~8.3%。\n依次填入画横线部分最恰当的一项是（    ）。",
+    "options": [
+      "遮阳伞 加湿器",
+      "晴雨伞 除湿机",
+      "保护伞 净化器",
+      "降落伞 烘干机"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 遮阳伞 加湿器",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“成片森林冠层的树叶和枝干通过反射和吸收大部分太阳辐射，减少到达地面的热量，使得林内气温明显低于林外”可知，横线处所填词语需体现森林可以反射和吸收太阳辐射，减少到达地面的热量。A项“遮阳伞”指用于遮防太阳光直接照射的伞，B项“晴雨伞”指遮阳和挡雨两用的伞，C项“保护伞”比喻可以起保护作用的、有威慑性的力量或有权势的人，均符合文意，保留。D项“降落伞”指使人或物从空中安全降落到地面的一种航空工具，与文意无关，排除。\n第二空，根据“高温促使植物根部加速吸收土壤水分······与无植被区域相比，植被覆盖区域可以增加相对湿度2.9%~8.3%”可知，横线处所填词语需体现森林可以增加区域湿度。A项“加湿器”指空调设备的一种，用于增加空气中水蒸气的含量，符合文意，当选。B项“除湿机”是空调设备的一种，由风扇将潮湿空气抽入机内，通过热交换器变成干燥空气排出机外，如此循环使室内湿度降低，与文意相悖，排除；C项“净化器”指用于清除某种物质中的杂质、污染物、有害成分或不需要的物质，从而提高其纯度、安全性或质量的设备或装置，与文意无关，排除。\n故正确答案为A。\n【文段出处】人民日报《森林是如何调节气候的？（把自然讲给你听）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18649855",
+    "region": "选调",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-401",
+    "source": "exam4",
+    "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "敢于正视问题的反面是回避矛盾、            ，个别表现在：发言提纲套用、借用、翻用，发言内容偏离主题、不及重点，            、似曾相识，剖析问题避重就轻、            ，相互批评官话、套话······凡此种种，致使民主生活会的批评和自我批评有形式而无实质内容和效果，必须防止和纠正。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "敷衍了事 老生常谈 隔靴搔痒",
+      "虚与委蛇 长篇大论 大而化之",
+      "畏首畏尾 陈词滥调 浮光掠影",
+      "闪烁其词 不痛不痒 张冠李戴"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "悬泉置遗址位于敦煌与瓜州交界处的祁连山支脉三危山北麓戈壁边缘，在今瓜敦公路甜水井南侧1.5千米处。悬泉置是汉帝国设立在丝绸之路上的国家驿置机关，创立于汉武帝时期，担负传递信息、接待官员、迎送使者的重大任务，是截至目前丝绸之路长安-天山廊道路网上唯一现存也是最古老的官方邮驿机构。\n        1987年全国第二次文物普查时，悬泉置遗址被发现。从1990年秋到1992年冬，经国家文物局批复后对遗址进行了清理发掘。历时三年的文物考古发掘，初步探明整个遗址包括主体建筑、灰区、马厩及其附属建筑，总面积22500平方米，出土各类文物残留碎片70000余件，仅汉简就出土了35000枚，其中写有字迹的有23000余枚，已被简牍学家辨识出来的有19000枚。虽然整个悬泉置遗址面积有22500平方米，但考古发掘面积只有4675平方米，真正出土文物的区域主要集中在院落和院落西墙后边的灰堆区。悬泉汉简的时间跨度长达百余年（从汉昭帝到王莽时期，公元前86年至公元23年），文字信息量非常浩大，绝大部分都是日常记录，是普通人和普通人的故事，很多内容是史书上所没有的。\n        出土书信《元致子方书》是一名叫“元”的下级军吏写给朋友“子方”的信，是目前所知两汉地下出土物中保存最完整、字数最多的私人信件；出土册书《元康五年悬泉置过长罗侯费用簿》记录了汉宣帝元康五年长罗侯常惠出使乌孙时，悬泉置招待长罗侯部属384人的事项及费用；出土国宝级文物《四时月令》是迄今为止保存下来最古老的月令，其中50条条例，分属四季12个月，对如何伐木、狩猎、捕鱼以及建筑和水渠修建都做了详尽的规定，《四时月令》也被誉为中国目前保留下来最古老的一部“生态环境保护法”。\n        汉朝在河西设置边塞并派遣戍卒，对防御匈奴侵扰寇掠发挥了重要作用，保障了河西走廊生活、生产的安宁，维护了丝绸之路的畅通。从汉简中我们也了解到当时戍边戍卒们日常的琐事和生活的艰辛。除巡边外，砍柴也是他们每天必须做的。年关辞旧迎新，戍卒们要清扫和粉刷墙壁；迎接外来宾客，他们要身着华服；大风天烽烟无法点燃时，他们需要快马加鞭甚至跑步去传送消息；没有战事时，戍卒们也需要扬帆报平安。汉简中虽然有医方的记载，但也留下了戍卒年幼的儿子得了急病，在送医过程中不幸离世的悲伤故事。\n        除汉简外，悬泉置遗址出土了400多片纸张，其中10片写有字迹。这些都清晰证实了早在西汉，我国民间就已经有人在造纸，并将纸张用于文字书写和文化传播。汉简中大量关于悬泉置接待各国使者的记载表明，公元前60年于阗国王曾亲自率领1074人的使团途经悬泉置，这是已知该驿站接待过的规模最大的一批客人，也表明悬泉置作为联接大汉与西域诸国的交通枢纽所发挥的重要作用。\n        作为丝绸之路上重要的驿站，悬泉置遗址中出土的大量丝绸、纸张、铁器等文物，见证了中西经贸交流的兴盛，勾勒出一幅波澜壮阔的多民族生活画卷。遗址出土的大量简牍文书，真实记载了2000年前丝绸之路的运营状况，证实丝绸之路长安-天山廊道路网真实存在。简牍生动记载了当时人们活动的情况。千年之后，我们仍然能从简牍所记小人物的小故事中，感受到扑面而来的生活气息。这些简牍文书具有不可复制性和唯一性，更凸显了其弥足珍贵的价值。",
+    "material_title": null,
+    "answer": "A 敷衍了事 老生常谈 隔靴搔痒",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“、”以及“个别表现在：发言提纲套用、借用、翻用，发言内容偏离主题、不及重点······相互批评官话、套话”可知，横线处与“回避矛盾”形成并列关系，表达不负责、不直面问题之意。A项“敷衍了事”指办事马马虎虎，只求应付过去就算完事，D项“闪烁其词”指言语遮遮掩掩，吞吞吐吐，侧重于说话不明确，可体现回避矛盾不直说之意，均符合文意，保留。B项“虚与委蛇”指对人虚情假意，敷衍应酬，虽有敷衍之意，但侧重于对人的态度，而非做事的态度，与文意不符，排除；C项“畏首畏尾”形容胆子小，疑虑重重，侧重于胆小，与文意无关，排除。\n第二空，根据“、”可知，横线处与“似曾相识”形成并列关系，体现发言内容没有新意之意。A项“老生常谈”比喻人们听惯了的没有新鲜意思的话，符合文意，保留。D项“不痛不痒”比喻言行没有切中要害，不解决实际问题，与文意不符，排除。\n第三空，代入验证。根据“、”可知，横线处与“避重就轻”形成并列关系，体现剖析问题找不到关键之意。A项“隔靴搔痒”比喻说话、作文等不中肯，没有抓住问题的关键，符合文意，当选。\n故正确答案为A。\n【文段出处】中国纪检监察报《方圆谈｜“用好批评和自我批评的武器”⑤敢于正视 主动改正》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19526293",
+    "region": "国考",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-402",
+    "source": "exam4",
+    "origin": "2025年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "说到纤维，人们马上会        一维形态、柔韧性很好的纤细物态。然而时至今日，纤维还是那个纤维，但其        已大大改变。由于纳米材料、高分子、半导体电子器件、软件工程、纤维改性等诸多学科和技术的        ，纤维在变得更纤细、更耐磨、更抗拉的同时，正在被        电学、光学性能和信息收发、储存功能。目前，国内外实验室都已获得能接收传输电信号或是能发光、发热、储能的纤维。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "想象 本质 介入 付与",
+      "想象 性能 介于 赋予",
+      "联想 外延 介于 强化",
+      "联想 内涵 介入 赋予"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "我们的颅骨包裹着的果冻状物体，重约1400克，湿润黏稠，脆弱易毁，却隐藏着不可穿透的无限宇宙。人们向来着迷于触碰这片不可触及的宇宙：在《X战警》中，拥有读心能力的X教授是最强大的变种人之一；在《三体》中，拥有碾压性科技的外星智慧生命“三体人”唯独不能看穿人类的思想，由此诞生的“面壁计划”让个体的大脑成为人类的最后一道防线。部分人类个体（“面壁者”）仅在自己的大脑中完成战略计划的制定和执行，不以任何形式与外界交流，通过将行为与思想分离，使敌人无法判断其真实意图。\n        如今，读心术已不再是独属于至高者的领域。随着当代神经科学，尤其是电脑图（EEG）、脑磁图（MEG）以及神经影像学技术的发展，读心术似乎已在地平线上显现，易朽的凡人也能触手可及。人类的每个心理状态都对应着特定的大脑活动模式，通过EEG或功能性磁共振成像（FMRI）等手段测量大脑活动，随后用计算机进行模式识别，就能“解码”出与这一特定大脑活动模式相关联的心理状态，并有可能从大脑活动中直接读取人们的想法——这也就是“读脑术”（brain-reading）或“解码心理状态”（decoding of mental states ）。如今，借助相关技术我们已能解码出非常具体的视觉图像、记忆内容，乃至决策与意图。\n        不过，在伦理层面，人们对读心术有着数不清的担忧。譬如在《少数派报告》与《心理测量者》描绘的反乌托邦世界中，基于解码大脑活动而设计出的先知系统能够提前侦测有犯罪意图的潜在犯，并在其尚未实施犯罪行为之前就进行逮捕乃至处决，但这带来了灾难性的后果——读心术不仅有可能侵犯人们的隐私与自由，甚至有可能带来一个恐怖的新世界。\n        读心术蕴含的力量使人心驰神往，也令人心生畏惧。它带来了前所未有的机遇，也伴随着前所未见的风险。在这一背景下，神经伦理学应运而生。一方面，神经科学领域的进展给传统的哲学与伦理学领域注入了新的活力，饱受争论却停滞不前的问题也被革新。比如，在人类是否拥有自由意志的问题上，以往的哲学家只能纸上谈兵，但本杰明·里贝特（Benjamin Libet）却通过实验发现，能够根据人们做出行动的几秒之前的大脑活动预测出未来的行为，这代表着人们或许并无自由意志。另一方面，神经科学这一学科本身以及与之相关的神经技术又派生出崭新的伦理学问题，一些隐蔽却持续存在的问题也被淬亮。比如，以读脑术为基础的谎言检测若被证实有效，这项技术是否应被大规模使用？",
+    "material_title": null,
+    "answer": "D 联想 内涵 介入 赋予",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“说到纤维，人们马上会······一维形态、柔韧性很好的纤细物态”可知，横线处所填词语需体现人们提到纤维时脑海中会浮现纤维的特性之意，C、D两项“联想”指由于某人或某种事物而想起其他相关的人或事物或由某一概念而引起其他相关的概念，符合文意，均保留。A、B两项“想象”指人在头脑里对已储存的表象进行加工改造形成新形象的心理过程，“一维形态、柔韧性很好的纤细物态”是纤维本身的特性，人们提到纤维会想到这些特性，而非创造新形象，不符合文意，均排除。\n再看第三空，根据文意可知，纳米材料等学科与技术的参与使得纤维特性发生改变的同时功能也变得更多，横线处所填词语应表达参与、干预的意思，D项“介入”指插进其中进行干预，符合文意，保留。C项“介于”指处在两者当中，不符合文意，排除。\n第二空，代入验证，D项“内涵”指一个概念所反映的事物的本质属性的总和，可与前文构成语义上的转折，体现出纤维虽形态未变，但其内在属性功能已发生很大的改变之意，符合文意，保留。\n第四空，代入验证，D项“赋予”指给予，交给，寄托（重大任务、使命等），符合纤维被给予新功能的语境，当选。\n故正确答案为D。\n【文段出处】文汇报《大纤维：编织未来智能世界》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16707087",
+    "region": "上海",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-403",
+    "source": "exam4",
+    "origin": "2023年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中华文化是一座浩瀚的思想库，里面有很多珍宝，但也不乏糟粕，不是所有的内容都可以复活于当代、贡献于世界。时代的变迁决定了我们不可能            保留传统文化的一切方面。中华文明有的内容可以超越时空，有的内容则已尘封；有的可以古为今用，有的则应            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "循规蹈矩 去粗取精",
+      "如法炮制 弃若敝屣",
+      "固步自封 漠然置之",
+      "原封不动 束之高阁"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 原封不动 束之高阁",
+    "answer_letters": "D",
+    "explanation": "第一空，根据“中华文化······但也不乏糟粕，不是所有的内容都可以复活于当代、贡献于世界”“有的可以古为今用，有的则应······”可知，横线处强调传统文化中有珍宝，也有糟粕，不能完全按照原样去保留传统文化的一切方面。D项“原封不动”比喻保持原来的样子，一点不加变动，符合文意，保留。A项“循规蹈矩”原指遵守规矩，现多指拘泥于旧的准则，不敢稍做变通，侧重强调遵守规则、准则，B项“如法炮制”指依照成法炮制药剂，泛指照现成的方法办事，文段并无按照规则准则或现成方法保留传统文化的意思，与文段语境无关，排除；C项“固步自封”比喻安于现状，不求进步，与否定词连用则侧重强调要创新、要进步，而文段强调的是传统文化中好的方面要古为今用，糟粕的方面要舍弃，而非强调要创新、要进步，不符合文意，排除。\n第二空，代入验证。“有的内容可以超越时空，有的内容则已尘封；有的可以古为今用，有的则应······”构成一一对应，“古为今用”对应“超越时空”，故横线处对应“已尘封”，强调对于传统文化中的糟粕，要尘封起来。D项“束之高阁”指扔在一边，不去用它或管它，符合文意，当选。\n故正确答案为D。\n【文段出处】光明日报《以更有活力的文明成就贡献世界》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5430264",
+    "region": "浙江",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-404",
+    "source": "exam4",
+    "origin": "2022年青海省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "我们用世界银行的最新数据，补充安格斯·麦迪森的历史数据，可以清晰地显示中国经济发展在数千年中的            。在公元1000至1600年之间，中国的人均收入大体上处于世界平均水平；经济规模（GDP总量）长时间保持世界首位，1820年时竟占到世界经济总量的1/3。不过，也正是在那个时刻，中国在世界经济“大分流”中落到了        的国家行列，无论是经济总量占世界的比重，还是与世界平均水平相比的相对人均收入都一路下跌，逐渐把中国推入            的境地。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "潮起潮落 滞后 一穷二白",
+      "兴衰荣辱 停息 水深火热",
+      "兴衰更替 停滞 积贫积弱",
+      "大起大落 滞缓 万丈深渊"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 兴衰更替 停滞 积贫积弱",
+    "answer_letters": "C",
+    "explanation": "第一空，搭配“经济发展”，且由后文可知，中国经济发展在“公元1000至1600年之间”和“1820年”均处于世界前列，后期则逐渐下跌落后，故横线处所填成语意在表达中国经济发展情况起伏较大。C项“兴衰更替”指繁荣和衰落交相更替，D项“大起大落”指大幅度地起落，形容变化大，均符合文意，保留。A项“潮起潮落”比喻事情的起伏变化，多引申为人生命运起伏不定，与“经济发展”搭配不当，排除；B项“兴衰荣辱”指人事发展变化中会遇到兴盛、衰败、荣耀、耻辱等情况，文段并无“耻辱”之意，与文意不符，排除。\n第二空，由“无论是经济总量占世界的比重，还是与世界平均水平相比的相对人均收入都一路下跌”可知，横线所填词语意在表达中国发展受阻，经济增长缓慢。C项“停滞”指因为受到阻碍，不能顺利地运动或发展，D项“滞缓”指进展停滞，增长缓慢，均符合文意，保留。\n第三空，根据文意可知，由于中国后期经济发展不佳，所以长期处于贫穷落后的状态。C项“积贫积弱”指（国家、民族）长期贫穷、衰弱，符合文意，当选。D项“万丈深渊”形容极深的水潭，比喻十分不利的处境，置于此处程度过重，排除。\n故正确答案为C。\n【文段出处】《蔡昉：改革开放是中国经济由衰至盛的转折点》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4817996",
+    "region": "青海",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-405",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "循环肿瘤细胞是早期癌症诊断的重要临床标志物，但其数量仅占正常血细胞量的十亿分之一。想要找到它，可谓            。新近研制出的多功能仿生柔性膜，拥有“火眼金睛”，可         “生擒”循环肿瘤细胞，还有媲美人体环境的仿生机制，能将细胞            地带回，实现对癌症的分子分型诊断。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "大海捞针 准确 毫发无损",
+      "雾里看花 直接 严丝合缝",
+      "异想天开 迅速 轻而易举",
+      "无从下手 巧妙 完好无缺"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "在19世纪的欧洲，                     。精致的赛璐珞发梳一受热就可能突然起火，优雅的河狸礼帽要用剧毒汞盐来加工，而迷恋明亮鲜艳的翠绿色则可能引来名为砷中毒的死神。\n        含砷绿颜料的历史从一种名为“舍勒绿”的物质开始。1775年，瑞典化学家卡尔·威廉·舍勒首先在实验室里得到了它。在加热的碳酸钠溶液里缓缓加入三氧化二砷，然后加进硫酸铜，再把产物过滤干燥，就得到了这种颜色有点像抹茶的绿色粉末，它的化学成分是铜的亚砷酸氢盐。25年后，一种更鲜艳的翠绿色颜料诞生了。它常被叫做“巴黎绿”，或者“翡翠绿”，背后的化学成分是乙酸亚砷酸铜。这两种绿颜料都有很强的毒性。按照当时的话说，“只要几格令就可以置人于死地”（一格令大约相当于65毫克）。\n        在梵高、透纳等著名画家的作品中都有这种绿颜料的身影，同时，它在人们的生活中也普及到了令人吃惊的程度。这是名副其实的“维多利亚流行色”，它们被用于制作印花壁纸、人造花、包装纸和衣服，甚至还出现在食品和儿童玩具当中。\n        公平地讲，在那个年代有问题的远不只是绿色颜料，不过鲜艳的巴黎绿和它制成的华美壁纸确实颇具代表性。在19世纪的欧洲和美国，鲜艳华丽的壁纸图案十分盛行。很多壁纸都描绘着花卉图案或者大幅的自然风景，要想表现它们的美，就需要大面积使用鲜艳的绿色颜料。砷绿颜料不易褪色、成本低廉，于是它自然受到了壁纸生产商的青睐。这些壁纸表面会“上胶”，但它却往往不能起到充分的固定作用。时间一长，壁纸上的绿色便渐渐褪去，同时房间里的各种东西都会覆盖上一层绿色的“灰尘”。除此之外，在潮湿环境和霉菌的作用下，壁纸中的砷颜料还会发生化学变化，产生带着大蒜味的三甲基胂气体，它同样有可能危害健康。\n        除了壁纸，这些绿颜料在当时的应用非常普遍，即使不追求华美的装饰，人们也可能会在意想不到的地方中招。例如，一位波士顿的医生受到手指疼痛的困扰，最终发现原因是他玩的纸牌使用了有毒砷颜料来上色。而在一个位于马萨诸塞州的儿童福利院，孩子们持续不断地出现呼吸困难，甚至还有两名婴儿死亡，结果问题出在护士们制服上——其中也发现了含砷颜料。\n        砷绿礼服刺激皮肤，含砷壁纸令人头疼、恶心，但真正承担最大风险的并不是消费者，而是生产它们的人。在开采、加工砷矿，以及用绿颜料装饰产品的过程中，工人们接触到的毒物剂量都远超过了消费者。即使面对恶劣的工作环境，他们也可能别无选择。\n        其实在这些颜料问世之初，就已经有人提出了担忧。1815年，德国化学家利奥波德·格梅林就在报纸上指出，把砷颜料用于壁纸是危险的。从1850年开始，报纸、杂志和医学期刊上都刊登出了大量中毒案例，这些危险才真正开始得到关注。欧洲各国逐渐开始立法禁止含砷颜料在生活用品中的使用，但唯独在英国，禁令迟迟没有出台——这与砷矿开采和壁纸制造业的利益牵连有关。\n        为复制大自然的美，人们选择了舍勒绿与巴黎绿，但这些颜料带来的后果却完全走向了“清新自然”的反面。现在再来欣赏那些维多利亚风格的壁纸图案，也会感到它们美得相当讽刺吧。",
+    "material_title": null,
+    "answer": "A 大海捞针 准确 毫发无损",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“可谓”可知，前文是对横线处的解释说明。根据前文“其数量仅占正常血细胞量的十亿分之一”可知，横线处应体现想要找到循环肿瘤细胞很难之意。A项“大海捞针”指在大海里捞一根针，比喻极难找到，置于此处可形象地体现出在海量血细胞里寻觅数量极其稀少的循环肿瘤细胞的艰难程度，符合文意，保留。B项“雾里看花”形容对事物的本质或真相看不清楚，侧重看不清楚，C项“异想天开”形容想法离奇，不切实际，侧重想法离奇，D项“无从下手”指事物头绪纷繁或防范极其严密，没有办法着手处理，侧重做某事缺乏切入点，而文段强调寻找难度大，三项均与文意不符，排除。\n第二空，代入验证。A项“准确”指行动的结果完全符合实际或预期，置于此处能体现出多功能仿生柔性膜解决了难以在海量血细胞中寻找到循环肿瘤细胞的问题，且与“拥有‘火眼金睛’”对应得当，保留。\n第三空，代入验证。根据前文“‘生擒’循环肿瘤细胞，还有媲美人体环境的仿生机制”“实现对癌症的分子分型诊断”可知，横线处应体现出细胞被找到时状态完好。A项“毫发无损”指连毫毛、头发这样细微的部位都没有损伤，与文意相符，当选。\n故正确答案为A。\n【文段出处】科技日报《仅靠一张膜就能实现癌症分子分型诊断》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283849",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-406",
+    "source": "exam4",
+    "origin": "2021年陕西省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "2021年是中国共产党建党100周年，地方各级党组织通过加强理论学习、组织专题宣讲、开展实践活动、召开专题组织生活会等方式，组织党员        党的光辉历程，缅怀党的            ，        党的红色印记，更加坚定初心、砥砺奋进。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "重温 丰功伟绩 感受",
+      "回顾 历史功绩 重温",
+      "回溯 惊天伟业 铭记",
+      "瞻仰 宏图大业 体悟"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 重温 丰功伟绩 感受",
+    "answer_letters": "A",
+    "explanation": "第一空，横线处搭配“历程”，且与后文“缅怀”构成并列关系，应体现出“遥念、追思”的含义，A项“重温”意为回想，B项“回顾”意为回想、回忆，C项“回溯”意为回顾、回忆，均有“遥念、追思”的含义，且均可搭配“历程”，符合文意，保留。D项“瞻仰”意为怀着崇高的敬意、严肃而恭敬地看着某人或某物，无法体现“遥念、追思”之意，且与“历程”搭配不当，排除。\n第二空，横线处搭配“缅怀”，且与前文“光辉历程”构成并列关系，体现出积极的感情色彩，A项“丰功伟绩”比喻伟大的功绩，C项“惊天伟业”指声势浩大的、卓著的功绩，均可与“缅怀”搭配，且能体现出积极的感情色彩，符合文意，保留。B项“历史功绩”指历史中所取得的功劳与业绩，而功劳与业绩有大有小，与“光辉历程”相比，程度太轻，排除。\n第三空，横线处搭配“红色印记”，且与“缅怀”构成并列关系，应体现出怀念之感，A项“感受”意为体会、感想，填入文段可以体现出对于红色印记的一种内在的情感，符合文意，当选。C项“铭记”意为牢牢地记住，侧重记住，文段并非强调记住红色印记，与文意不符，且与“红色印记”搭配不当，排除。\n故正确答案为A。\n【文段出处】《建党100周年发扬红色精神心得五篇——第五篇》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3524806",
+    "region": "陕西",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-407",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "党的规模大了，一些人容易出现搞小山头、小圈子、小团伙现象，容易出现            、自行其是问题，破坏党的团结统一，影响党的凝聚力战斗力。随着改革开放逐步深入，社会利益多元化、思想多样化也深刻影响到党员干部的观念和行为。我们必须在重大问题、严峻形势面前始终心往一处想、劲往一处使，做到凝心聚力、            ，确保全党紧密团结在党中央周围，步调一致向前进。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "分崩离析 群策群力",
+      "南辕北辙 和衷共济",
+      "尾大不掉 众志成城",
+      "阳奉阴违 同仇敌忾"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 尾大不掉 众志成城",
+    "answer_letters": "C",
+    "explanation": "第一空，顿号引导并列关系，横线处应与“自行其是”语义接近，且前文指出“党的规模大了，一些人容易出现搞小山头、小圈子、小团伙现象”，后文论述“破坏党的团结统一，影响党的凝聚力战斗力”，故横线处所填成语应体现由于党的规模扩大而出现不团结的现象。C项“尾大不掉”比喻机构下强上弱，或组织庞大、涣散，指挥不灵，D项“阳奉阴违”指表面上遵从，暗地里违背，二者均会破坏团结，影响党的凝聚力战斗力，保留。A项“分崩离析”形容国家或集团等分裂瓦解，文段只是论述党内出现不团结现象，并非瓦解，语义程度过重，排除。B项“南辕北辙”指想往南而车子却向北行，比喻行动和目的正好相反，文段未提及“行动”“目的”，排除。\n第二空，根据横线前的“、”可知，横线处所填成语应与“凝心聚力”语义相近。“凝心聚力”指将大家的想法、思路和力量凝聚在一起，共同为某一件事情而努力和奋斗，强调团结。C项“众志成城”比喻大家团结一致，就能克服困难，得到成功，与文意相符，当选。D项“同仇敌忾”指全体一致痛恨敌人，文段强调全体党员团结起来去解决问题，而非痛恨敌人，排除。\n故正确答案为C。\n【文段出处】中国纪检监察报《加强政治监督 促进全党始终统一思想统一意志统一行动》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283873",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-408",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "对于新业态新模式冲击本地的传统产业，是包容审慎，还是            ？对于非本地人才就业创业、非本地企业项目立项推广，能否            ，甚至千方百计降门槛、清路障以留人留项目？纵观先进制造业集群所在地，无一不是当地政府部门怀着“开放之心”，营造出良好的创新生态。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "如芒在背 一视同仁",
+      "退避三舍 不偏不倚",
+      "拒之门外 开诚布公",
+      "推三阻四 海纳百川"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 如芒在背 一视同仁",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“是······还是”可知，横线处与“包容审慎”构成反义并列，体现出与“包容”相对的态度，即不接受新业态、新模式。A项“如芒在背”意为像芒刺扎在背上一样，形容坐立不安，C项“拒之门外”意为把人挡在门外，形容拒绝协商或共事，D项“推三阻四”意为以各种借口推托，三者均符合文意，保留。B项“退避三舍”泛指对人让步，不与相争，与文意不符，排除。\n第二空，依据“甚至千方百计降门槛、清路障以留人留项目”可知，横线处所填内容与后文相似，但是程度比后文轻，且横线处修饰“当地部门”与“非本地人才、非本地企业项目”关系。A项“一视同仁”意为同样看待，不分亲疏厚薄，能够表达当地部门对待本地创业的人和项目与非本地创业的人和项目同等看待、公平公正的态度，“同等看待”到“对非本地人才、非本地企业项目有政策倾斜”，能够形成很好的语义加重，当选。C项“开诚布公”意为诚意待人，坦白无私，强调真诚、坦诚、坦白，和后文的“政策倾斜”无法构成递进关系，排除。D项“海纳百川”比喻接纳和包容的东西非常广泛，而且数量很大，用于此处程度过重，且与后文的递进关系不及A项准确，排除。\n故正确答案为A。\n【文段出处】《开放是创新的最佳滋养（观象台）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445767",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-409",
+    "source": "exam4",
+    "origin": "2019年420联考《行测》题（黑龙江公检法卷）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "由于史料异常丰富、古今中西相互杂糅等因素，导致中国近代史愈研究愈错综纷纭，不知如何贯通。如果        于从某一角度进行宏观叙述，又会自觉或不自觉地遗漏掉许多本不应忽视的人物、学说与史事，一旦时移世易，便容易被有心之士以“恢复历史真相”为借口，将另一些或许本不能成为“主线”的因素聚焦放大，以史书为政论，            ，灌入自己心目中的济世良方。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "纠结 偷梁换柱",
+      "拘泥 移花接木",
+      "立足 避重就轻",
+      "着眼 暗度陈仓"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 着眼 暗度陈仓",
+    "answer_letters": "D",
+    "explanation": "第一空，由后文“又会自觉或不自觉地遗漏掉许多本不应忽视的人物、学说与史事”可知，横线处应表达从某一角度进行宏观叙述之意，B项“拘泥”、C项“立足”、D项“着眼”均能体现出从某一角度叙述之意，保留；A项“纠结”意为使陷入困惑或混乱状态，若填入此处，表示“从某一角度进行宏观论述”的不确定性，文中并无此意，排除。\n第二空，结合前后文可知，有心之士借着“恢复历史真相”这一表面借口，聚焦放大非“主线”因素，以史书为政论，灌入自己心中的想法，即有人用明显的表象迷惑对方，偷偷实现真实的想法。D项“暗度陈仓”指将真实的意图隐藏在表面的行动背后，用明显的行动迷惑对方，使敌人产生错觉，并忽略自己的真实意图，从而出奇制胜。文中“聚焦放大”“以史书为政论”是明显的表面行动，“自己心目中的济世良方”是真实的意图，故该项符合文意，当选。B项“移花接木”比喻暗中用手段更换人或事物来欺骗别人，文中无“更换”之意，排除；C项“避重就轻”指回避重的责任，只拣轻的来承担， 也指回避要点，只谈无关紧要的事情，涉及“轻”与“重”的对比，而横线前后文侧重的是“表象”与“真实意图”的对比，排除。\n故正确答案为D。\n【文段出处】《勿忘近代中国的时代主题》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2377357",
+    "region": "黑龙江",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-410",
+    "source": "exam4",
+    "origin": "2016年国家公务员录用考试《行测》题（副省级）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中国教育，向来不缺批评声，这其中不乏      ，也难免过激之言。问题当然要直面，难题一定要破解。需要      的是，当批评蜂拥而至，不要无视那些被掩盖的优点和进步。唯有如此，才能在改革的道路上不彷徨、不摇摆，找到真正适合自己的发展道路。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "真知灼见 警惕",
+      "远见卓识 担心",
+      "深谋远虑 注意",
+      "肺腑之言 反思"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 真知灼见 警惕",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“不乏……也难免……”可知，前后内容形成反义并列，故横线处所填成语与“过激之言”语义相反，强调对中国教育正确的“批评和看法”。A项“真知灼见”指正确而透彻的见解，符合文意，保留。B项“远见卓识”中的“远见”意为远大的眼光，C项“深谋远虑”中的“远虑”意为考虑得很长远，二者均强调目光或考虑长远，其反义词为“鼠目寸光”“目光短浅”，无法与“过激之言”构成反义并列，排除。D项“肺腑之言”指出于内心的真诚的话，强调真诚，与“虚情假意”语义相反，不符合语境，排除。\n第二空，代入验证，填入“警惕”可与后文“不要无视······”形成对应，符合文意。\n故正确答案为A。\n【文段出处】人民日报：《中科大37年培养出了2910名少年大学生》\n【友情提示】\n本题考查重点词句的对应，这就要求考生准确把握成语的含义，只有这样才能准确对应文段语境，锁定正确答案。语境分析是逻辑填空一大考点，考生在做题时切忌盲目相信语感，一定要整体把握文段语境，寻找解题突破口，无论是微观的关联词提示，还是宏观的重点词句对应，都可以帮助考生选出正确答案。\n【拓展】\n真知灼见：指正确而深刻的认识和高明的见解。\n远见卓识：有远大的眼光和卓越的见解。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1746668",
+    "region": "国考",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-411",
+    "source": "exam4",
+    "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“不忘初心、牢记使命”中国共产党历史展览上的“飞夺泸定桥”单元，通过将雕塑、绘画、装置、历史实物等相结合的形式，        飞夺泸定桥战役的历史场景。参观者抬头望去，数根铁索        展厅，红军战士在摇摇欲坠的铁索桥上艰难前进，大渡河湍急的水声通过立体环绕音响设备在展厅中        。\n依次填入画横线处的词语，最恰当的一项是：",
+    "options": [
+      "还原 贯穿 回荡",
+      "再现 横穿 播放",
+      "还原 横挂 回响",
+      "重现 贯穿 萦绕"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 还原 贯穿 回荡",
+    "answer_letters": "A",
+    "explanation": "本题可从第三空入手，根据“大渡河湍急的水声”“立体环绕音响设备”可知，横线处词语应体现立体环绕音响设备可以把大渡河湍急的水声真实地展现出来，B项“播放”意思是通过广播或电视放送音响或影像，仅能体现出“放送”的动作，无法体现湍急的水声在展厅中环绕的状态，排除；D项“萦绕”意思是盘旋往复，往复缠绕，侧重微弱的声音在耳边缠绕，与文段语境不符，排除。对比A、C两项，A项“回荡”指连续的回声而引起的震响，多用于场面比较宏大的语境，比如“天空常有钟声远近回荡”“历史的呼啸在矿洞中回荡”，与“飞夺泸定桥战役”宏大的历史场景对应恰当，保留。C项“回响”指回声，反响，声音回旋激荡，相较于A项，“回响”多用于平常化、普通化的语境，比如“回响在回忆深处”“回响在我们的耳际”，与“飞夺泸定桥战役”的宏大历史场景对应不如A项恰当，排除。\n第一空，代入验证，A项“还原”指事物恢复到原来的状况或形状，可体现出历史展览通过多种形式展现了当时飞夺泸定桥战役的历史场景，符合文意，保留。\n第二空，代入验证，A项“贯穿”指通达、穿过，可体现出数根铁索悬挂在展厅中的状态，符合文意，当选。\n故正确答案为A。\n【文段出处】《具身设计，让展览更有温度》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5495006",
+    "region": "湖北",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-412",
+    "source": "exam4",
+    "origin": "2022年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "AI语音技术正在        ，但现阶段，“检索式回答”是大多虚拟助手的主要人机交互方式之一，对话内容局限于模型自建库和互联网数据。用户的单个问题体量大且无法穷尽，依据互联网数据回答用户提问命中率低，这种整个行业普遍存在的情况因为大模型的加入得到了        。AI助手在听、看和感受等方面都因它获得了长足进步，变得越发“博学”，功能不多、语音识别不准、语音唤醒困难等种种不智能的表现正在一一        。\n依次填入划横线处的词语，最恰当的一项是：",
+    "options": [
+      "升级 解决 优化",
+      "改善 发展 解决",
+      "改变 关注 进化",
+      "发展 改善 消除"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 发展 改善 消除",
+    "answer_letters": "D",
+    "explanation": "第一空，横线后“但”字转折，前后表意相反，后文指出技术存在局限性，故横线处应体现技术向好发展的意思，A项“升级”指升到比原来高的等级或班级，B项“改善”指使原来的状况变得好些，D项“发展”指事物由小到大、由简单到复杂、由低级到高级的变化，均符合文意，保留。C项“改变”指事物变得和原来不一样，不一定是变好了，与文意不符，排除。\n第二空，横线前指出AI技术对话内容较局限、回答用户问题命中率低等问题，横线后表明AI助手因为大模型的加入获得了长足进步，横线处应体现问题好转之意，A项“解决”指处理使有结果，D项“改善”指使原来的状况变得好些，均符合文意，保留。B项“发展”指事物由小到大、由简单到复杂、由低级到高级的变化，文段想表达普遍存在的问题有改善，并不是问题得到发展，排除。\n第三空，横线前表达AI助手变得“博学”，所以横线处应表达以前的一系列问题就不复存在了的意思，D项“消除”指除去，使不存在，符合文意，当选。 A项“优化”指采取一定的措施变得更优秀，侧重比以前更好，而文段侧重强调解决之前的问题，故“优化”与“不智能的表现”搭配不当，排除。\n故正确答案为D。\n【文段出处】《低成本、高智商，博学的AI助手上岗》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4807713",
+    "region": "湖北",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-413",
+    "source": "exam4",
+    "origin": "2016年重庆市公务员录用考试《行测》题（下半年）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "我们不可_________，不可完全以自己的心理取代人物的心理。每个人都有自己的生存逻辑，其中包括日常生活的逻辑，还有文化心理的逻辑。逻辑是很强大的，差不多像是铁律。人们之所以这样做，而不是那样做，受到的是逻辑的_________和制约。薛宝钗和林黛玉的逻辑_________，如果让林黛玉与贾宝玉谈仕途经济，那就可笑了。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "自以为是 支配 大相径庭",
+      "自命不凡 局限 背道而驰",
+      "执迷不悟 控制 截然不同",
+      "一意孤行 操纵 天差地别"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 自以为是 支配 大相径庭",
+    "answer_letters": "A",
+    "explanation": "第一空，根据后文解释可知，不可完全以自己的心理取代人物的心理，即不能太过自我，需填入表示此意的成语。A项“自以为是”总以为自己是对的，认为自己的观点、做法都正确，不接受别人的观点，B项“自命不凡”指自以为很了不起，不平凡，均符合文意，保留。C项“执迷不悟”一般形容坚持错误而不自觉，文中并无“自己的心理就一定是错误的”意思，用于此处程度过重，排除。D项“一意孤行”指不接受别人的劝告，顽固地按照自己的主观想法去做，文段未体现“别人的劝告”，故与文段语意不符，排除。\n第二空，与“制约”构成并列，“制约”即限制约束，A项“支配”指对人或事物起引导和控制的作用、B项“局限”指限制在某个范围内，均符合要求，保留。\n第三空，形容薛宝钗和林黛玉的逻辑，A项“大相径庭”意为彼此相差很远，很不一致，填入文段体现两者逻辑不同，与后文对应，符合文意，当选；B项“背道而驰”比喻行动跟既定的方向完全相反，一般不与“逻辑”搭配，并由后文内容可知，横线处需体现两者逻辑相反，“背道而驰”侧重于完全背离，程度过重且一般多指背离正确的道路，文段没有强调对错关系，与文意不符，排除。\n故正确答案为A。\n【文段出处】《贴近人物的心灵（创作谈）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2015496",
+    "region": "重庆",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-414",
+    "source": "exam4",
+    "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "新研究表明，人类活动对鸟类          的影响比之前认为的要大得多，森林砍伐、过度捕猎和入侵物种的引入，迅速摧毁了鸟类种群。世界上许多岛屿原本是            的鸟类天堂，但人类的介入与过度开发导致鸟类栖息地丧失。自然界在失去众多鸟类的同时，还失去了相关生态作用，包括种子传播和授粉等关键功能，这对生态系统产生了          影响。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "安全性 莺声燕语 报复性",
+      "复杂性 与世隔绝 隐蔽性",
+      "多样性 人迹罕至 连锁性",
+      "多元性 超然物外 灾难性"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①近年来，生成式人工智能在文本、图像、音乐等领域大放异彩。然而，随着生成式人工智能变得越来越强大，人们越来越难以鉴别AI生成的内容。\n②在文本、图像和音乐中，AI生成的文本是最难以检测的。因为现有的图像和音乐生成技术尚未像文本生成技术一样发达，AI生成的图像和音乐往往有某些非自然的视觉或听觉特征。也就是说，AI生成的内容可能在整体上效果较好，但具体到细节就显得不够自然。此外，在图像和音乐中，还可以人工添加人类难以发现的水印，在后期检测中通过水印筛选出AI生成的作品。\n③然而在文本中却难以直接添加人类不可见的水印，这是因为文本与图像和音乐不同，每一个文字都是完全可见的。同时，可用于训练AI的文本数据也远多于图像和音乐。在庞大的、基于人类写作的语料库的训练之下，AI已经非常擅长模拟人类的表达方式和语言习惯，甚至能够调整文本的风格和语气，这使得AI生成的文本难以直接检测。\n④尽管AI生成的文本与人类创作的文本难以分辨，甚至在语言形式上堪比人类的创作，但AI生成的内容极有可能带有事实性的错误。它在海量数据中进行学习与整合，但并不能像人类一样对信息进行精准的甄别与判断，从而不能保证所生成内容的可靠性。当这些无法准确辨别来源的内容流入社会信息网络时，就可能迅速扩散，从而导致虚假信息的肆意传播，也会带来学术作弊、版权争议等种种问题。\n⑤比如，在某市的“取消机动车依尾号限行”假新闻事件中，造假者用AI技术生成的“假新闻”行文严谨、语气措辞得当，也基本符合官方通报的格式。AI“一本正经”地胡说八道，导致了错误信息大规模传播。国外某科技新闻网站在三个月之内上线了70多篇用AI技术生成的新闻报道，却被发现其中存在大量基础性错误，包括计算错误、金融概念误解等，不得不暂时叫停AI项目重新审核。",
+    "material_title": null,
+    "answer": "C 多样性 人迹罕至 连锁性",
+    "answer_letters": "C",
+    "explanation": "本题可从第二空入手，搭配“鸟类天堂”，且根据横线后“但”可知，横线处与“人类的介入与过度开发”语义相反，体现出之前的岛屿无人踏足之意，B项“与世隔绝”指处在与社会或外界隔绝的环境中，C项“人迹罕至”指偏僻荒凉的地方很少有人来过，均可与“鸟类天堂”搭配，且符合文意，保留。A项“莺声燕语”形容春天鸟儿喧闹活跃的景象，无法与“但”之后的内容构成反义对应，排除；D项“超然物外”指超出世俗生活之外，通常形容人的态度，与“鸟类天堂”搭配不当，排除。\n第三空，根据横线前“自然界在失去众多鸟类的同时，还失去了相关生态作用，包括种子传播和授粉等关键功能”可知，横线处应体现人类活动对生态系统产生一系列影响之意，C项“连锁性”指一环扣一环，符合文意，保留。B项“隐蔽性”指事物或行为在外部特征上被严密掩藏，使其不易被察觉，与文意不符，排除。\n第一空，代入验证，根据“森林砍伐、过度捕猎和入侵物种的引入，迅速摧毁了鸟类种群”可知，横线处应体现出影响了鸟类种群的数量，C项“多样性”指事物具有多种形式的性质，置于此处可以体现影响了鸟类种群的数量，符合文意，当选。\n故正确答案为C。\n【文段出处】《研究表明人类活动导致大规模鸟类灭绝》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13504617",
+    "region": "内蒙古",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-415",
+    "source": "exam4",
+    "origin": "2022年四川省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "根植于中华大地的传统文化，是我们的先人在生产实践中        出来的文化精华，它反映了中国人的思维方式和道德观念。然而，由于时代和环境差异，这些传统文化往往被            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "提炼 熟视无睹",
+      "孕育 司空见惯",
+      "浓缩 漠然置之",
+      "总结 束之高阁"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 总结 束之高阁",
+    "answer_letters": "D",
+    "explanation": "第一空，搭配“精华”，根据文意可知，横线处所填词语应形容先人通过生产实践发展出传统文化的过程。A项“提炼”指用化学方法或物理方法使化合物或混合物纯净，或从中提取所要的东西，C项“浓缩”泛指减少事物不需要的部分，使需要部分的含量相对增加，D项“总结”指对某一阶段的工作、学习或思想中的经验或情况进行分析研究，做出带有规律性的结论，均符合文意，且与“精华”搭配得当，保留。B项“孕育”比喻在既存的事物中酝酿着新事物，与“精华”搭配不当，排除。\n第二空，“由于”表原因，前后文应形成因果逻辑，故横线处所填成语应体现出传统文化由于“时代和环境差异”往往难以融入现实生活之意。D项“束之高阁”比喻放着不用、丢在一旁不管，也比喻把某事或某种主张、意见、建议等搁置起来，不予理睬和办理，符合文意，当选。A项“熟视无睹”意为看惯了却像没看见一样，形容对事物漫不经心或不重视，文段并未体现出“看惯了”，与文意不符，排除；C项“漠然置之”指很冷淡地把它搁在一边，对人或事态度冷淡，放在一边不理，侧重态度冷淡，而文段侧重传统文化被搁置起来，并未指出人们对传统文化态度冷淡，排除。\n故正确答案为D。\n【文段出处】《让传统文化融入现代生活》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4817742",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-416",
+    "source": "exam4",
+    "origin": "2022年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中国空间站名为“天宫”，是一个长期在近地轨道运行的空间实验室。这个极具中国        的名字，不仅蕴含了希望航天员在太空工作生活得更为        的愿望，更        着中国人遨游太空的浪漫情怀和不懈探索的精神。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "韵味 舒适 寄寓",
+      "意蕴 舒服 涵盖",
+      "特色 惬意 象征",
+      "智慧 适意 承载"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 韵味 舒适 寄寓",
+    "answer_letters": "A",
+    "explanation": "第一空，根据文意可知，横线处所填词语意在表达“天宫”这一名字极具中国传统文化特点。A项“韵味”指情趣、趣味，B项“意蕴”指内在的意义、含义，C项“特色”指事物所表现的独特的色彩、风格，均符合文意，保留。D项“智慧”指聪明才智，文中并非表达这个命名体现了聪明才智，与文意不符，排除。\n第二空，根据“蕴含了希望航天员在太空工作生活得更为······的愿望”可知，横线处所填词语意在表达希望航天员生活得较为满意。A项“舒适”指舒服安适，B项“舒服”指身心感到轻松愉快，C项“惬意”形容心情感到愉快畅快，愉悦、舒畅，均符合文意，保留。\n第三空，搭配“情怀”和“精神”，且由文意可知，“天宫”这一名字体现着“浪漫情怀和不懈探索的精神”。A项“寄寓”指寄托，即把理想、希望、感情放在（某人身上或某种事物上），符合文意，当选。B项“涵盖”指包容，覆盖，无法准确表达出“天宫”这一名字与“情怀”“精神”之间的关系，与文意不符，排除；C项“象征”指用具体事物表现某些抽象意义，如“玫瑰花象征着爱情”，不能将“名字”这一抽象概念作为主语进行搭配，排除。\n故正确答案为A。\n【文段出处】安化县人民政府网《天宫空间站——太空闪耀中国智慧》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5102181",
+    "region": "吉林",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-417",
+    "source": "exam4",
+    "origin": "2018年福建省选调生考试《行政职业能力测验》",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "随着中职教育免学费政策的深入推进，免学费政策在全国范围内已基本        ，其效果初步显现。但是在调研中发现，“一刀切”的中职免费政策也带来了一些问题，政府拨付的免学费补助主要用于保障学校的日常运转，包括水电气、维修、劳务、差旅等，很难再有经费用于学校专业建设和改善办学条件，很多发展中职内涵、提升软实力的政策措施变成“            ”。\n填入划横线最恰当的一项：",
+    "options": [
+      "涵盖 一纸空文",
+      "涉及 名存实亡",
+      "覆盖 无米之炊",
+      "包涵 形同虚设"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 覆盖 无米之炊",
+    "answer_letters": "C",
+    "explanation": "本题可从第二空入手。根据“很难再有经费用于学校专业建设和改善办学条件”可知，横线处表示政策措施缺乏经费支撑，无法实现，且根据双引号可知，所填词语具有形象表达的含义。C项“无米之炊”比喻缺少必要条件无法办成的事，“无米”对应文段“缺少资金”，“炊”对应文段“中职内涵、提升软实力的政策措施”，生动形象地体现了政策措施缺乏经费支撑，无法实现之意，保留。A项“一纸空文”指写在纸上无法兑现的东西，侧重于表示不能实现的规定，文段并非仅强调政策措施无法实现，而是强调其因缺少资金无法落实，与文意不符且无法体现出形象表达，排除；B项“名存实亡”指名义上还有，实际上已经不存在，文段并未强调政策措施已不存在，只是强调政策措施难以落实，与文意不符且无法体现出形象表达，排除；D项“形同虚设”指形式上虽有，但却起不了作用，侧重强调存在却无法发挥作用，而文段侧重强调其无法落实，与文意不符且无法体现出形象表达，排除。\n第一空，代入验证，C项“覆盖”本义指遮盖，比喻有所涉及，有所影响，对应“随着中职教育免学费政策的深入推进”，可体现政策在全国范围内普及之意，当选。\n故正确答案为C。\n【文段出处】《中职免学费“一刀切”结果事与愿违》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4714264",
+    "region": "福建",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-418",
+    "source": "exam4",
+    "origin": "2019年青海省公务员录用考试《行测》题省市州级（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "那种抽象地用对技术先进性的讨论取代对实际贸易情况的讨论的分析，意味着将具体的生产过程简化成技术体系中的上游和下游的关系，抽象地谈论哪一方具有创新优势，不提及具体的产业能力和制造体系，得出的结论因此形成了巨大的        。那种简单地将所谓          等同于对美方无条件、无底线、无边界让步的认识，则是典型的        的表现。\n依次填入划横线部分最恰当的一项是（    ）。",
+    "options": [
+      "反差 实力深浅 妥协退让",
+      "落差 引而不发 投降主义",
+      "扭曲 韬光养晦 虚无主义",
+      "漏洞 涵养蓄积 绥靖主义"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 扭曲 韬光养晦 虚无主义",
+    "answer_letters": "C",
+    "explanation": "从第二空入手，根据前后文可知，第二空应体现出与“对美方无条件、无底线、无边界让步的认识”不是等同的，而是相反关系，故横线处应填入积极感情色彩的词语。A项“实力深浅”为中性词，包含“深浅”两个方面，排除；B项“引而不发”比喻做好准备暂时不行动，等待时机；C项“韬光养晦”指隐藏才能不使外露；D项“涵养蓄积”指积蓄储存能量，三项均符合文意，保留。\n第三空，根据“是典型的······的表现”可知，前文是对横线处的解释说明，对应“对美方无条件、无底线、无边界让步的认识”，C项“虚无主义”表意正确，指对于客观世界或生命的认识是没有任何目的、条件和意义的，文段无条件、无底线、无边界地认识美方，即为“虚无主义”的表现，C项正确，当选。B项“投降主义”指违背民族或阶级利益，向敌人投降、屈服的思想或行为，文段并未体现投降之意，排除；D项“绥靖主义”指对侵略者姑息、退让，牺牲别国利益以求暂时的和平与苟安的妥协政策，与文段意思不符，排除。\n验证第一空，根据前文“抽象地讨论取代实际情况的分析”、“抽象简化技术体系”等，得出的结论形成“扭曲”符合文意。\n故正确答案为C。\n【文段出处】《赢得中美贸易摩擦需要纠正三种错误认知》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2394018",
+    "region": "青海",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-419",
+    "source": "exam4",
+    "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中国人对地域文化的执着，或许从对“籍贯”的强调中            。每个人一出生，就要标记出“籍贯”，从此它成为伴随人一生的身份信息。籍贯，不仅是简单的地理坐标，更是家族历史、文化基因的        。陌生人初次见面，“你是哪里人”的询问，本质上是对地域文化背后情感联结与身份认同的        。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "见微知著 传承 探讨",
+      "可见一斑 承载 探寻",
+      "略知一二 延续 追究",
+      "以偏概全 印记 追寻"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 可见一斑 承载 探寻",
+    "answer_letters": "B",
+    "explanation": "第一空，根据“中国人对地域文化的执着，或许从对‘籍贯’的强调中······”可知，横线处应表达通过“籍贯”这一具体表现，能了解到中国人对地域文化的执着之意。B项“可见一斑”比喻见到事物的一小部分就能推知整体，C项“略知一二”指稍微知道一些，均符合文意，保留。A项“见微知著”指见到事物的一点苗头就能知晓其发展趋势或问题的实质，文段并非强调知晓发展趋势或问题的实质，与文意不符，排除；D项“以偏概全”指用片面的观点看待整体问题，感情色彩偏消极，与文段感情色彩不符，排除。\n第二空，形容籍贯对家族历史、文化基因的作用。B项“承载”指托着物体，承受它的重量，C项“延续”指照原来的样子持续下去，均可形容籍贯对家族历史、文化基因的作用，保留。\n第三空，搭配“情感联结与身份认同”，且根据“陌生人初次见面，‘你是哪里人’的询问”可知，横线处应表达对情感联结与身份认同的探求之意。B项“探寻”指探求、寻找，与“情感联结与身份认同”搭配恰当，且符合文意，当选。C项“追究”指追问根由，追查原因、责任等，与“情感联结与身份认同”搭配不当，排除。\n故正确答案为B。\n【文段出处】光明网《“苏超”文化梗：超越胜负的地域文化叙事》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16069778",
+    "region": "云南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-420",
+    "source": "exam4",
+    "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“南有上海滩，北有天津卫”的说法，记录了天津的        。但天津人的早点，却非常          。比如，茶汤、面茶、油茶面，三种传统天津小吃，名字里都带一个“茶”字，主材都是简单的面和水，但因配料和烹制方法不同，最终形成了三种口味            的小吃。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "盛名 生活化 各有千秋",
+      "辉煌 平民化 迥然不同",
+      "荣光 多元化 和而不同",
+      "地位 本地化 别具一格"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 辉煌 平民化 迥然不同",
+    "answer_letters": "B",
+    "explanation": "第一、二空，根据转折关联词“但”可知，文段第一空与第二空所填词语应语义相反。B项“辉煌”指杰出的，灿烂的，“平民化”指贴近实际、贴近生活、贴近群众，故“辉煌”与“平民化”可构成反义关系，保留。A项“盛名”指很大的声望，“生活化”指让事物贴近日常生活，“盛名”的反义词应为不知名，“生活化”的反义词应体现脱离日常，如“理想化”“抽象化”等，与是否有名气无关，故“盛名”与“生活化”无法构成反义关系，排除；C项“荣光”指荣誉，光彩，“多元化”指由单一向多样发展，“多元化”反义为“单一”，无法与“荣光”构成反义关系，排除；D项“地位”指人或团体在社会关系中所处的位置，“本地化”指为了让一个产品、服务或内容在特定的目标市场（地区或文化）被顺利接受、理解和使用，而对其进行全方位适应性改造的过程，“本地化”反义可以是“外地”，无法与“地位”构成反义关系，排除。\n第三空，代入验证，根据“因配料和烹制方法不同”可知，横线处应与前文构成因果关系，体现出不同之意。B项“迥然不同”指差別很大，完全不同，符合文意，当选。\n故正确答案为B。\n【文段出处】光明日报《天津早餐好 处处“西北角”——市井烟火气中的天津美食文化》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643688",
+    "region": "天津",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-421",
+    "source": "exam4",
+    "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“不谋万世者，不足谋一时；不谋全局者，不足谋一域。”这是存在于中国人性格中的大局观。围棋也与大局观            。下围棋一定要        全局，围棋博弈是一系列战役战斗相连、组合而成的一场全局性博弈。全局利益高于一切，棋理也说“急所重于大场”。\n依次填入画横线部分最恰当的一项是:",
+    "options": [
+      "息息相关 照应",
+      "一脉相承 反映",
+      "互为表里 掌控",
+      "水乳交融 谋划"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 息息相关 照应",
+    "answer_letters": "A",
+    "explanation": "第一空，根据“围棋博弈是一系列战役战斗相连、组合而成的一场全局性博弈”可知，横线处应体现围棋与大局观关系紧密，A项“息息相关”指呼吸相关联，形容关系密切，符合文意，保留。B项“一脉相承”指从同一个血统或派别传下来，侧重继承关系，但围棋是一种博弈活动，大局观是一种思维理念，二者并非继承关系，与文意不符，排除；C项“互为表里”指甲为乙的外表，乙为甲的内里，比喻互相依存，互相接受，围棋和大局观并不是一个表一个里的互相依存关系，与文意不符，排除；D项“水乳交融”指像水和乳汁融合在一起，形容关系非常融洽或结合十分紧密，“交融”有融合成整体，合二为一的意思，但围棋与大局观是两个不同的主体，不能相互交融，与文意不符，且置于此处程度过重，排除。\n第二空，代入验证，根据“围棋博弈是一系列战役战斗相连、组合而成的一场全局性博弈。全局利益高于一切”可知，横线处应体现下围棋时要兼顾全局、考虑全局。A项“照应”指配合，呼应，“照应全局”即在下棋过程中，每一步落子都要考虑与全局的配合，兼顾各局部之间的关联，符合围棋“全局性博弈”的特点，当选。\n故正确答案为A。\n【文段出处】中国日报-中文网《从围棋看中国人的思维与决策》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18643785",
+    "region": "四川",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-422",
+    "source": "exam4",
+    "origin": "2026年河南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "“比上有余，比下不足”这八个字大致概括了宋史史料的数量特征。由于“比上有余”，治宋史者无“巧妇无米”、“            ”之感；因为“比下不足”，治宋史者无“老虎吃天，无处下手”之叹。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "黔驴技穷",
+      "山穷水尽",
+      "顾此失彼",
+      "青黄不接"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 山穷水尽",
+    "answer_letters": "B",
+    "explanation": "分析文意可知，文段以“比上有余，比下不足”形容宋史史料的数量特征，这意味着与比它更好、更多的朝代比，宋史史料是够多、够用的；而与比它更差、更少的朝代比，宋史史料又没多到泛滥，也就是说既不会太少，没材料可用，也不会太多，多到看不完、无从下手。横线处位于“由于‘比上有余’”引导的分句中且通过顿号与“巧妇无米”构成近义并列，用以描述因史料严重缺乏而导致的困境。B项“山穷水尽”指山和水都到了尽头，前面再没有路可走了，比喻陷入绝境，置于此处可形容因史料不足而产生的极端困窘感，符合文意，当选。\nA项“黔驴技穷”比喻有限的一点本领已经用完，再没有别的办法了，侧重于“本领、技能用尽”，而非“材料、条件缺乏”，与文意不符，排除；\nC项“顾此失彼”指顾了这个，丢了那个，形容忙乱或慌张的情景，无法全面照顾，侧重于处理多项事务时的忙乱和失衡，与“史料匮乏的困境”的语义无关，排除；\nD项“青黄不接”指庄稼还没有成熟，陈粮已经吃完，比喻人力或物力等暂时缺乏，接续不上，侧重新旧资源衔接不上的暂时困境，而非文段“巧妇无米”所强调的史料根本性的缺乏，不合文意，排除。\n故正确答案为B。\n【文段出处】史学月刊《书中自有问题在》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070152",
+    "region": "河南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-423",
+    "source": "exam4",
+    "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "我们在网上经常看见一些误导性消息，这些信息可能            ，但其背后的操纵策略往往            。因此，对心理学家而言，它们都            ，研究表明，让观众了解误导信息的操纵策略，就能帮助人们提升分辨误导信息的能力。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "五花八门 如出一辙 不过尔尔",
+      "千奇百怪 千篇一律 有迹可循",
+      "故弄玄虚 机关算尽 不足为奇",
+      "煞有介事 平平无奇 别有用心"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 千奇百怪 千篇一律 有迹可循",
+    "answer_letters": "B",
+    "explanation": "第一空，搭配“信息”，A项“五花八门”比喻事物繁多，变化莫测，B项“千奇百怪”形容事物奇异而多样，置于此处均可强调误导性信息花样多，保留；C项“故弄玄虚”指故意玩弄花招，使人迷惑，无法捉摸，符合“误导性信息”的特点，保留。D项“煞有介事”形容装模作样，故作正经，让人相信真有其事，搭配对象一般是人，与“信息”搭配不当，排除。\n第二空，“但”引导转折，故第一空与第二空语义相反。A项“如出一辙”比喻两件事情非常相似，B项“千篇一律”指事物只有一种形式，呆板无新意，分别可与第一空“五花八门”“千奇百怪”构成语义上的相反，均保留。C项“机关算尽”比喻用尽心思，无法与第一空的“故弄玄虚”构成转折关系，排除。\n第三空，根据后文“让观众了解误导信息的操纵策略，就能帮助人们提升分辨误导信息的能力”可知，横线处意在指出心理学家能够看清“操纵策略”，并依靠“操纵策略”分辨误导信息。B项“有迹可循”指有痕迹可以追寻，能够体现出心理学家掌握了“操纵策略”，当选。A项“不过尔尔”意思是不过这样罢了，有轻视的意思，无法体现出心理学家掌握了“操纵策略”，排除。\n故正确答案为B。\n【文段出处】《“预先辟谣”比辟谣更有效》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12536471",
+    "region": "四川",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-424",
+    "source": "exam4",
+    "origin": "2022年青海省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "今年汛前黄河调水调沙特别突出抓住水沙关系        的“牛鼻子”，按照安全可控、            的原则，结合中游水库腾库迎汛要求，以黄河中下游现状水沙调控工程为主体，以中下游水库群河道水沙联合调控技术为        ，在确保防洪安全的前提下，科学调度中游水库，实现水库排沙减淤、维持下游中水河槽过流能力、保障抗旱用水安全和持续改善下游生态等目标，发挥水资源综合效益。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "调节 统筹兼顾 支撑",
+      "调剂 不偏不倚 支持",
+      "调整 面面俱到 支柱",
+      "协调 应有尽有 支援"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 调节 统筹兼顾 支撑",
+    "answer_letters": "A",
+    "explanation": "第一空，横线处词语搭配“水沙关系”，结合后文“水沙调控工程”“水沙联合调控技术”可知，强调要对水沙进行调控。A项“调节”指从数量上或程度上调整，使适合要求，B项“调剂”指把多和少、忙和闲等加以适当的调整，C项“调整”指改变原有的情况，使适应客观环境和要求，D项“协调”指使配合得适当，均能体现调控的意思，保留。\n第二空，根据后文“以黄河中下游现状水沙调控工程为主体······科学调度中游水库······维持下游中水河槽过流能力······”可知，横线处成语强调黄河调水调沙要兼顾中游和下游。A项“统筹兼顾”指统一筹划，全面照顾，C项“面面俱到”指各方面都照顾到，没有遗漏，均符合语境，保留。B项“不偏不倚”指不偏袒任何一方，与“以黄河中下游现状水沙调控工程为主体”的语境相悖，排除；D项“应有尽有”指应该有的都有，形容十分齐备，与文意无关，排除。\n第三空，搭配“技术”，A项“支撑”指抵抗住压力使东西不倒塌，“以······技术为支撑”为常见搭配，当选。C项“支柱”指起支撑作用的柱子，与“技术”搭配不当，排除。\n故正确答案为A。\n【文段出处】《三门峡水利枢纽开闸泄洪 为小浪底调水调沙提供后续动力》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4817955",
+    "region": "青海",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-425",
+    "source": "exam4",
+    "origin": "2024年山西省县级纪委监委公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "党的二十届三中全会提出，要毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济发展，保证各种所有制经济依法平等使用生产要素、公平参与市场竞争、同等受到法律保护，促进各种所有制经济            、共同发展。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "合作共赢",
+      "互惠互利",
+      "优势互补",
+      "相得益彰"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 优势互补",
+    "answer_letters": "C",
+    "explanation": "根据文意可知，党的二十届三中全会提出的政策目标是要让公有制经济和非公有制经济在平等和公平的竞争环境下都能够获得保护和发展，因此横线所填成语应表达各种所有制经济在发展中能够发挥各自的优势和特点，相互促进、相互补充，以实现共同发展。\nA项“合作共赢”指交易双方或共事双方或多方在完成一项交易活动或共担一项任务的过程中互惠互利、相得益彰，能够实现双方或多方的共同收益，侧重合作，B项“互惠互利”指互相给予好处，使双方都能得到利益，侧重互相给予好处，均与文意无关，排除。\nC项“优势互补”指双方都有有自己的优势，各自取长补短，实现共赢，D项“相得益彰”指互相配合和补充更能显出长处、发挥作用，均含有互相补充、相互促进的意思，可以体现各种所有制经济间的互补性，但通过对比可以发现，C项“优势互补”强调的是各种所有制经济之间借助对方优势来弥补自身不足，填入文段可以与“共同发展”构成前后的顺承关系，当选。D项“相得益彰”更加强调是配合之后带来的整体效果，按照逻辑关系，应该放在“共同发展”的后面，排除。\n故正确答案为C。\n【文段出处】中华人民共和国中央人民政府网《中国共产党第二十届中央委员会第三次全体会议公报》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19034541",
+    "region": "山西",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-426",
+    "source": "exam4",
+    "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "语言本身自有其净化之道。“言之无文，行之不远”。君不见“奥利给”“闹太套”早已            ，awsl、yyds也只是昙花一现，而“断舍离”等因其形式凝练或含义丰满，            后无疑将进入现代汉语的词汇宝库。面对        ，网络流行语自身也在沉默中积蓄力量，总有一些优秀成员会发出震耳欲聋的声音。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "烟消云散 风吹雨打 批评",
+      "销声匿迹 大浪淘沙 苛责",
+      "冰消瓦解 优胜劣汰 怀疑",
+      "烟消云散 千锤百炼 否定"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 销声匿迹 大浪淘沙 苛责",
+    "answer_letters": "B",
+    "explanation": "本题可从第二空入手。第二空，根据“语言本身自有其净化之道”与“awsl、yyds也只是昙花一现，而‘断舍离’等因其形式凝练或含义丰满”可知，横线处应体现出语言的“净化”功能，即好的留下，不好的淘汰，B项“大浪淘沙”指激烈的斗争或竞争对人或事物进行考验和筛选，C项“优胜劣汰”指在竞争中强者胜出，弱者被淘汰，均符合文意，保留。A项“风吹雨打”指遭受外界迫害或人生考验，D项“千锤百炼”指多次的斗争和考验，均与文意无关，排除。\n第三空，根据“网络流行语自身也在沉默中积蓄力量，总有一些优秀成员会发出震耳欲聋的声音”可知，横线处应体现出虽有人认为网络流行语不好，但也会有优秀的网络流行语发出好的、震耳欲聋的声音之意，B项“苛责”指过分地责备，符合文意，保留。C项“怀疑”指疑惑、不很相信，文段说的是人们对于网络流行语的态度是认为其不好，而不是有疑惑，排除。\n第一空，代入验证。根据“awsl、yyds也只是昙花一现”可知，横线处应体现出“‘奥利给’‘闹太套’”已经消失了之意，B项“销声匿迹”指隐藏起来或不公开出现，符合文意，当选。\n故正确答案为B。\n【文段出处】文汇报《“震耳欲聋”如何修辞了“沉默”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19591501",
+    "region": "选调",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-427",
+    "source": "exam4",
+    "origin": "2024年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "传统制造业是现代化产业体系的         。要看到，我国传统产业体量大，在制造业中占比超过80%，传统产业转型升级直接关乎现代化产业体系建设全局，对当前突出做好稳增长稳就业稳物价工作、推动经济运行持续好转            。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "基底 不可或缺",
+      "根源 至关重要",
+      "支柱 缺一不可",
+      "核心 功不可没"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 基底 不可或缺",
+    "answer_letters": "A",
+    "explanation": "第一空，根据后文“我国传统产业体量大，在制造业中占比超过80%，传统产业转型升级直接关乎现代化产业体系建设全局”可知，横线处应体现传统制造业对现代化产业体系非常重要之意，A项“基底”指基础的最下部分或沉积物之下的岩石，置于此处可体现基础之意，C项“支柱”比喻中坚力量，D项“核心”指中心、主要部分，均符合文意，保留。B项“根源”指使事物产生的根本原因，与文意不符，排除。\n第二空，根据前文“传统产业转型升级直接关乎现代化产业体系建设全局”可知，横线处应体现传统产业转型升级对于“突出做好稳增长稳就业稳物价工作、推动经济运行持续好转”起到非常重要的作用之意，A项“不可或缺”表示非常重要，不能有一点点的缺失，符合文意，当选。C项“缺一不可”指少一样也不行，使用时前面应搭配多个主语，横线前只有“传统产业转型升级”一个主语，用法不当，排除；D项“功不可没”指功劳极大，不可抹灭，一般表示对某人或某物已取得成果的肯定，而根据文段“对当前突出做好······”可知，文段表示正在做，传统产业转型并未“完成”，与文意不符，排除。\n故正确答案为A。\n【文段出处】人民网《坚持推动传统产业转型升级（评论员观察）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5908630",
+    "region": "山东",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-428",
+    "source": "exam4",
+    "origin": "2023年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中华人民共和国成立之初，曾有人指出“以中国的实力，二十年也造不出自己的原子弹”，但后来的事实是，①罗布泊迅速升起第一朵蘑菇云，“两弹一星”相继问世。随后几十年，②中国相继实现了“神舟”问天、“蛟龙”深潜、“嫦娥”落月、“祝融”升空，中国战略科技力量从追赶迈向并跑、再到领跑。\n划线部分讲述中国科技发展用的修辞手法有：",
+    "options": [
+      "①比喻 ②比喻",
+      "①借代 ②排比+借代",
+      "①比喻 ②借代",
+      "①夸张 ②排比+引用"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①“京味儿”，            即北京独特的文化韵味。而一提起“京味儿”具体的构成元素，许多人想到的可能仍是皇城根下胡同里传来的阵阵吆喝、四合院承载的人情冷暖、大栅栏的老字号、琉璃厂的纸墨香，还有老北京“有里儿有面儿”的讲究······这些岁月深处的印记风貌，时至今日仍然            。\n\n②浓郁厚重的“京味儿”，也成了北京题材影视剧创作的富矿。近年来，《什刹海》《情满四合院》《芝麻胡同》等一系列“京剧”，在胡同生活上着墨甚多，从不同侧面讲述了普通百姓的悲欢离合，展现老北京人在时代变迁中的生活热忱。从社会价值上讲，这些充满“怀旧情怀”的作品，记载着老北京的烟火气与人情味，抚慰着许多人的文化乡愁，也成为外界了解北京、爱上北京的一张名片。\n③描写老北京的文艺作品，成为我们的“拿手好戏”，这当然是好事。但也要看到，随着光阴荏苒、时代进步，北京这座历史文化古都，已成长为国际化大都市。地理空间的扩展、经济形态的更迭、生活面貌的变迁、功能定位的演进，全面更新着城市的外在和肌理，也丰富着“京味儿”的内涵和外延。不仅胡同生活发生了巨变，在胡同之外，还有无数广阔的生活场景——“大厂”大厦的格子间内，怀揣梦想的新北京人奔走忙碌；中关村的咖啡厅里，创意满满的“金点子”拔节生长。来自天南海北的人们生活于斯、奋斗于斯，这片热土之上，有太多故事值得诉说；万家灯火里，有无尽悲欢有待描摹。\n④文艺是一个时代的镜子。今天的北京，是兼容并蓄的北京，“新北京人”的生活状态，普通家庭的柴米油盐，以及城市转型的重大事件、所思所获，都是可供讲述的题材。近些年的市场上，倒也出现了不少声称描写“新时代北京”的都市题材剧，但城市在其中充其量只是“背景板”，地域特色不鲜明、北京文化不突出、时代生活不典型、现实关照不强烈，着实不够“北京”，也缺乏味道。城市文化是历史和现实的缩影，是一种身份识别标志，也彰显着价值理念、精神追求。如何从城市万象、民生百态中提炼精华、把准内核，超越“胡同生活”的思维定式，拒绝脱离现实的悬浮编剧，摒弃不痛不痒的表面刻画，挖掘最值得书写的“新京味儿”，形成有特色、有温度、有人情味的作品，仍是需要深思之处。",
+    "material_title": null,
+    "answer": "B ①借代 ②排比+借代",
+    "answer_letters": "B",
+    "explanation": "第①处划线部分，根据“曾有人指出‘以中国的实力，二十年也造不出自己的原子弹’，但后来的事实是”可知，转折后要表达我国也拥有了原子弹之意，第①处划线部分未直接使用“原子弹”，而是用原子弹爆炸后的现象“蘑菇云”来代替“原子弹”，符合借代的特征，对应B项，保留。A、C两项“比喻”指用跟甲事物有相似之点的乙事物来描写或说明甲事物，“原子弹”与“蘑菇云”虽有关联，但并不具有相似之处，均排除。D项“夸张”是指为了达到某种表达效果的需要，对事物的形象、特征、作用、程度等方面着意夸大或缩小的修辞方式，第①处划线部分未体现“夸大或缩小”，排除。\n第②处划线部分，“‘神舟’问天’、‘蛟龙’深潜、‘嫦娥’落月、‘祝融’升空”句式相同，符合排比“把结构相同、相似、意思密切相关、语气一致的词语或句子成串地排列”的特征；且用“神舟”借代载人航天器，用“蛟龙”借代载人潜水器，用“嫦娥”借代月球探测器、用“祝融”借代火星车，也涉及到借代的修辞，B项当选。\n故正确答案为B。\n【文段出处】《奋斗百年路 启航新征程·中国共产党人的精神谱系丨敢于战胜艰难险阻，勇于攀登科技高峰——“两弹一星”精神述评》\n新华社北京8月25日",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509677",
+    "region": "吉林",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-429",
+    "source": "exam4",
+    "origin": "2023年天津市公务员考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "中国元素与现代奥运的激情碰撞、科技赋能下的            、独具东方美学色彩的审美意象······2022年北京冬奥会、冬残奥会虽然已落下帷幕，但“两个奥运”中形象鲜活的中国元素与创意无限的艺术        将永远镌刻在奥林匹克的历史中。\n依次填入划横线部分最恰当的一项是：",
+    "options": [
+      "别出心裁 反响",
+      "匠心独运 呈现",
+      "推陈出新 构思",
+      "标新立异 表达"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 匠心独运 呈现",
+    "answer_letters": "B",
+    "explanation": "第一空，根据顿号可知，横线所填成语与“独具······审美意象”构成并列，体现出中国奥运会不同于其他奥运会之意，A项“别出心裁”指独出巧思，不同流俗，B项“匠心独运”形容独特精巧的艺术构思，D项“标新立异”原指为表明自己新颖的义理，提出与众不同的见解，后来也指故意提出新奇的见解，表示自己与众不同，均符合文意，保留。C项“推陈出新”指去掉旧事物的糟粕，取其精华，并使它向新的方向发展（多指继承文化遗产），文段并未体现“去掉旧事物的糟粕”之意，排除。\n第二空，横线处搭配“艺术”，B项“呈现”指显现，展示出，侧重能明显看见，D项“表达”指把思想感情表示出来，均与“艺术”搭配恰当，根据前文“独具东方美学色彩的审美意象······已落下帷幕”可知，文段强调艺术元素在奥运会中被人们看到，故“呈现”更加符合文意，B项当选，D项排除。且文段围绕“艺术、审美”的话题展开，B项“匠心独运”形容独特精巧的艺术构思，比D项“标新立异”更加契合文段艺术语境。A项“反响”指事物所引起的意见、态度或行动，一般搭配“引起”“强烈”等，与“艺术”搭配不当，排除。\n故正确答案为B。\n【文段出处】《款款奥运情 浓浓中国味》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509955",
+    "region": "天津",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-430",
+    "source": "exam4",
+    "origin": "2017年深圳市公务员录用考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "每年一度被称为中国“经济奥斯卡”的中国经济年度人物评选活动，被认为是中国经济的      。每年颁奖晚会都      ，平时难得聚首的各大商贾名流      ，      成为中国商界最风光的大聚会。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "晴雨表 星罗棋布 粉墨登场 俨然",
+      "指南针 星光熠熠 粉墨登场 已然",
+      "指南针 星罗棋布 竞相登场 已然",
+      "晴雨表 星光熠熠 竞相登场 俨然"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 晴雨表 星光熠熠 竞相登场 俨然",
+    "answer_letters": "D",
+    "explanation": "本题可从第二空入手。横线处所填词语需修饰“颁奖晚会”，根据后文“平时难得聚首的各大商贾名流······成为中国商界最风光的大聚会”可知晚会应是非常隆重、光彩夺目的。B、D两项“星光熠熠”指星星的光辉闪闪发亮，常比喻杰出的人物或辉煌的场景，符合晚会隆重、光彩的语境，均保留。A、C两项“星罗棋布”形容数量多，分布广，像星星和棋子一样散布，多用于形容具体事物分布的状态，不能修饰晚会的场面或氛围，均排除。\n第三空，根据“成为中国商界最风光的大聚会”可知，横线处应体现“各大商贾名流”出现在晚会上之意。D项“竞相登场”指争相上台或出现，能体现商贾名流们纷纷出席的盛况，符合语境，保留。B项“粉墨登场”原指演员化妆上台演戏，现多比喻坏人经过一番打扮，登上政治舞台，含贬义，而文段是对晚会的客观描述，并无贬义色彩，排除。\n第一空，代入验证，根据文意可知，横线处意在表达中国经济年度人物评选活动能反映中国经济的状况。D项“晴雨表”比喻能敏锐地反映某种变化的事物，符合文意，保留。\n第四空，代入验证，D项“俨然”形容很像、仿佛，填入后表示晚会“仿佛成为中国商界最风光的大聚会”，符合语境，当选。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2145022",
+    "region": "深圳市考",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-431",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X02",
+    "kp_name": "选词填空（含近义辨析）",
+    "stem": "载人航天是系统最复杂、科技最        、创新最活跃的工程之一，它        力学、天文学、地球科学、航天医学、空间科学等众多科学领域，涉及系统工程、自动控制、计算机、航天动力、通信、遥感、新能源、新材料等诸多工程技术，是            的国家科技成果的“集大成者”。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "广泛 融合 众望所归",
+      "密集 涵盖 当之无愧",
+      "尖端 集中 独占鳌头",
+      "先进 兼顾 不折不扣"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 密集 涵盖 当之无愧",
+    "answer_letters": "B",
+    "explanation": "第一空，搭配“科技”，且根据文意可知，横线处意在表达载人航天系统具有极高的科技含量。B项“密集”指数量很多地聚集在一处，C项“尖端”指发展水平最高，D项“先进”指位于前列，可为表率，均符合文意，且“科技密集”“科技尖端”“科技先进”均为常见搭配，保留。A项“广泛”指涉及的方面广、范围大，常见搭配有“覆盖范围广泛”“应用广泛”等，与“科技”搭配不当，排除。\n第二空，搭配“众多科学领域”，且根据“涉及······诸多工程技术”和“国家科技成果的‘集大成者’”可知，横线处意在表达载人航天系统所包含的科学领域非常多样。B项“涵盖”指包括、包容，符合文意且搭配恰当，保留。C项“集中”指把分散的人、事物、力量等聚集起来，常见搭配有“集中力量”“集中精力”等，与“众多科学领域”搭配不当，排除；D项“兼顾”指同时照顾几个方面，与文意不符，排除。\n第三空，代入验证，根据文意可知，横线处意在表达载人航天系统是名副其实的国家科技成果的“集大成者”。B项“当之无愧”指完全够条件承当某种荣誉，不用惭愧，符合文意，当选。\n故正确答案为B。\n【文段出处】解放军报《回望中国载人航天工程30年：梦圆“天宫”在今朝》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5894960",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-432",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -8087,7 +14392,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-244",
+    "id": "exam4-433",
     "source": "exam4",
     "origin": "2023年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
     "type": "single",
@@ -8120,7 +14425,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-245",
+    "id": "exam4-434",
     "source": "exam4",
     "origin": "2026年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8153,7 +14458,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-246",
+    "id": "exam4-435",
     "source": "exam4",
     "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
     "type": "single",
@@ -8186,7 +14491,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-247",
+    "id": "exam4-436",
     "source": "exam4",
     "origin": "2017年422联考《行测》题（山东卷）",
     "type": "single",
@@ -8219,7 +14524,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-248",
+    "id": "exam4-437",
     "source": "exam4",
     "origin": "2026年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8252,7 +14557,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-249",
+    "id": "exam4-438",
     "source": "exam4",
     "origin": "2024年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -8285,7 +14590,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-250",
+    "id": "exam4-439",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -8318,7 +14623,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-251",
+    "id": "exam4-440",
     "source": "exam4",
     "origin": "2025年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8351,7 +14656,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-252",
+    "id": "exam4-441",
     "source": "exam4",
     "origin": "2020年北京市定向选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -8384,7 +14689,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-253",
+    "id": "exam4-442",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -8417,7 +14722,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-254",
+    "id": "exam4-443",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -8450,7 +14755,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-255",
+    "id": "exam4-444",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -8483,7 +14788,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-256",
+    "id": "exam4-445",
     "source": "exam4",
     "origin": "2018年广西公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8516,7 +14821,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-257",
+    "id": "exam4-446",
     "source": "exam4",
     "origin": "2023年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8549,7 +14854,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-258",
+    "id": "exam4-447",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -8582,7 +14887,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-259",
+    "id": "exam4-448",
     "source": "exam4",
     "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
     "type": "single",
@@ -8615,7 +14920,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-260",
+    "id": "exam4-449",
     "source": "exam4",
     "origin": "2023年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8648,7 +14953,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-261",
+    "id": "exam4-450",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（四川卷）（网友回忆版）",
     "type": "single",
@@ -8681,7 +14986,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-262",
+    "id": "exam4-451",
     "source": "exam4",
     "origin": "2025年湖北省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8714,7 +15019,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-263",
+    "id": "exam4-452",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -8747,7 +15052,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-264",
+    "id": "exam4-453",
     "source": "exam4",
     "origin": "2016年深圳市公务员录用考试《行测》题",
     "type": "single",
@@ -8780,7 +15085,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-265",
+    "id": "exam4-454",
     "source": "exam4",
     "origin": "2024年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8813,7 +15118,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-266",
+    "id": "exam4-455",
     "source": "exam4",
     "origin": "2018深圳市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8846,7 +15151,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-267",
+    "id": "exam4-456",
     "source": "exam4",
     "origin": "2022年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -8879,7 +15184,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-268",
+    "id": "exam4-457",
     "source": "exam4",
     "origin": "2020年北京市定向选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -8912,7 +15217,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-269",
+    "id": "exam4-458",
     "source": "exam4",
     "origin": "2024年广西区考公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -8945,7 +15250,370 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-270",
+    "id": "exam4-459",
+    "source": "exam4",
+    "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "科技创新是具备了现代科学知识的智慧头脑思想碰撞的产物，只有在思想观念的交流和相互激荡中才能激发出创新的活力。因此，科技创新中心往往因世界交流枢纽地位的变化而变化，唯有保持开放才能有创新的可能空间。                    。要建立创新型国家，不仅要坚持自主创新是第一动力，而且必须坚持全方位对外开放，推进更高水平的开放，不断提高“引进来”的吸引力和“走出去”的竞争力。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "只有坚持自主创新，才能从世界产业变革中的参与者变为主导者",
+      "要持续放宽外资市场准入，引导外资更好融入我国国民经济循环",
+      "对外开放有利于统筹优质资源，发挥稳定产业链、供应链的作用",
+      "由此，我们也就能够更加深切地理解改革开放的必要性和重要性"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 由此，我们也就能够更加深切地理解改革开放的必要性和重要性",
+    "answer_letters": "D",
+    "explanation": "横线位于文段中间，需要结合前后文内容进行分析。文段开篇介绍了科技创新的含义，并指出科技创新通过思想观念的交流激发出创新的活力，随后通过“因此”对上文进行总结，论述科技创新的中心会因世界交流枢纽地位的变化而变化，并由此强调保持“开放”对于“科技创新”的必要性。横线后通过递进关联词“而且”强调坚持全方位对外开放，推进更高水平的开放的重要性。故横线前后均围绕“科技创新”要保持“开放”进行论述，横线处也应体现“开放”的重要性，对应D项。\nA项，偏离核心话题“开放”，与前后文衔接不当，且文段并未提及要从“参与者”变为“主导者”，无中生有，排除；\nB项“外资市场准入，引导外资”、C项“统筹优质资源，发挥稳定产业链······作用”文段均未提及，无中生有，排除。\n故正确答案为D。\n【文段出处】中国社会科学网《知识形态演进的历史逻辑》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5408612",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-460",
+    "source": "exam4",
+    "origin": "2025年广东省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "党员干部的政绩观与事业发展的成效紧密相关，党员干部树立什么样的政绩观，就会产生什么样的发展观。如果一开始政绩观没有摆正，从政的“第一粒扣子”没有系好，做决策、抓发展、促改革就会错位偏离，甚至会            。\n填入画横线处最正确的一项是:",
+    "options": [
+      "失之毫厘，谬以千里",
+      "缘木求鱼，水中捞月",
+      "得不偿失，因小失大",
+      "胜地不常，盛筵难再"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 失之毫厘，谬以千里",
+    "answer_letters": "A",
+    "explanation": "根据“甚至”可知，横线处所填短语比前文“错位偏离”程度加重，应体现出政绩观没有摆正，做决策、抓发展、促改革就会产生很大错误之意，A项“失之毫厘，谬以千里”指开始稍微有一点差错，结果会造成很大的错误，符合文意，且可与“一开始政绩观没有摆正，从政的‘第一粒扣子’没有系好”对应，当选。\nB项“水中捞月”比喻去做根本做不到的事情，只能徒劳无功，文段未提及“根本做不到”之意，排除；C项“得不偿失”指所得的利益抵偿不了所受的损失，文段未将“得”和“失”进行对比；“因小失大”指因贪图小利而造成大的损失，文段未提及“小”与“大”，排除；D项“胜地不常，盛筵难再”指风景名胜无法永恒存在，盛大的宴会也难以重复出现，比喻美好的人、事或时光容易消逝，与文意不符，排除。\n故正确答案为A。\n【文段出处】求是网《牢固树立和践行造福人民的政绩观》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12881903",
+    "region": "广东",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-461",
+    "source": "exam4",
+    "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "改革开放40多年来，尽管我国农业劳动力绝对数量不断下降，但农产品产量逐年增加，土地适度规模经营不断推进，制度创新成果显著。我国实现土地适度规模经营主要的方式有两种：一是土地经营权流转形成的土地适度规模经营，由农户拥有的承包权派生出租、转包、入股等方式，让第三方分享其经营权；二是土地经营权不流转，农户将田间作业环节托转给新的服务主体，形成服务的适度规模经营。这两种方式都形成了新条件下土地农户承包经营权的共享，为小农与现代农业有机衔接找到了切实可行的路径。\n这段文字意在说明：",
+    "options": [
+      "土地经营权的制度创新促进了农业发展",
+      "土地经营权的流转要把握好尺度和范围",
+      "经营权共享是土地适度规模经营的核心特征",
+      "农业专业化发展离不开土地权属的制度创新"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①老鼠生性胆小机警，我们常用“胆小如鼠”来形容一个人懦弱怕事。老鼠怕猫更被认为是天经地义的事情。这对冤家也常被搬上屏幕，例如《猫和老鼠》和《黑猫警长》。\n②那么，老鼠有没有不怕猫的时候呢？\n③答案是肯定的。比如当老鼠感染一种名叫刚地弓形虫的寄生虫的时候。1908年，细菌学家查尔斯·尼科尔在突尼斯的刚地疏趾鼠体内发现了这种只有几个微米大小的细胞内寄生原虫。随着研究深入，人们发现，弓形虫只在家猫和虎、狮等猫科动物体内进行有性生殖，其无性繁殖则可以发生在几乎所有温血动物（比如老鼠）的有核细胞中。\n④值得一提的是，弓形虫的感染通常比较温和。在免疫力正常的动物体内，弓形虫以一种叫做组织包囊的形式存在于动物大脑或肌肉中，呈慢性感染。只有当动物免疫力低下时，弓形虫感染才会引起严重的临床后果，比如脑炎、视网膜脉络膜炎等。\n⑤慢性感染并不表示弓形虫对动物没有影响，何况它感染的部位是大脑。早在2014年，分子与细胞生物学教授迈克·艾森团队就发现，慢性感染弓形虫的小鼠对猫尿液的畏惧程度降低了。研究人员将小鼠体内的弓形虫完全清除后，这种变化并没有发生反转。通俗地讲，老鼠胆子变大了，不再害怕猫留下的痕迹和气味，而且“一时感染，终生受用”。\n⑥2020年1月，日内瓦大学医学院多米尼克·索达提——法威尔教授团队发表论文称，慢性感染弓形虫的小鼠，不只是针对猫的胆子变大，面对其他捕食者时胆子也会变大。\n⑦“我们发现感染弓形虫的小鼠的恐惧感丧失不仅仅是针对猫的，”科研人员表示，“这些小鼠思维活跃，四处游走探索。”在该研究中，研究人员建立了弓形虫慢性感染的小鼠模型，惊奇地发现，在慢性感染状态下，小鼠的焦虑水平降低了，更喜欢探索未知的东西。\n⑧难道小鼠的胆子真的变大了？研究人员检测了小鼠对不同动物尿液的恐惧程度，发现弓形虫慢性感染的小鼠对猫尿液的恐惧程度明显降低，也不惧怕狐狸和豚鼠的尿液。就算附近放置的是处于麻醉状态的活的大鼠，小鼠依然来去自如。这和未感染组小鼠的小心翼翼形成鲜明对比。\n⑨研究人员进而发现，弓形虫感染的小鼠，其行为变化程度与其脑组织中的包囊数量呈一定的相关性，弓形虫感染量越大，小鼠的探索性行为就越明显。通过转录组学分析，研究人员发现弓形虫慢性感染的小鼠，脑组织中炎性因子的转录水平发生了明显变化，并且与脑组织中包囊的数量和行为的变化程度具有相关性。科研人员推测，弓形虫慢性感染会引起动物脑组织持续性的炎症反应，炎性因子的释放会影响神经细胞的功能，最终导致动物的“勇敢”行为。\n⑩安徽医科大学一位病原生物学教授说，弓形虫感染引起动物行为的变化可以拉近猎物和捕食者之间的空间距离，有利于虫体的扩散传播；老鼠不怕猫则更有助于弓形虫在猫体内的有性生殖，促进弓形虫的进化以及对环境的适应。动物实验研究有助于揭示人体“慢性无症状感染”相关神经精神障碍性疾病的发病机制。",
+    "material_title": null,
+    "answer": "C 经营权共享是土地适度规模经营的核心特征",
+    "answer_letters": "C",
+    "explanation": "文段开篇说明虽然我国农业劳动力数量减少，但是农业方面不断进步，土地适度规模经营不断推进。接着具体介绍我国实现土地适度规模经营的两种方式。尾句通过指代词“这”指代前文得出结论，强调土地农户承包经营权的共享实现了土地适度规模经营，从而有利于实现小农与现代农业有机衔接。故文段强调了经营权共享对于土地适度规模经营很重要，且把握住文段主题词“土地适度规模经营”、“经营权的共享”，对应C项。\nA项，缺少主题词“土地适度规模经营”、“经营权的共享”，且“制度创新”表述不明确，“农业发展”表述范围扩大，排除；\nB项，“土地经营权的流转”非文段重点，且表述片面，排除；\nD项，缺少主题词“土地适度规模经营”、“经营权的共享”，且“制度创新”表述不明确，排除。\n故正确答案为C。\n【文段出处】《人民日报人民要论：抓好农村重点改革任务》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4637533",
+    "region": "国考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-462",
+    "source": "exam4",
+    "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "新闻标题固然重要，绞尽脑汁装点门面也            。但是做标题还是要遵循基本的规律和语言习惯，无论是纸媒还是新媒体，把明显的病句作为标题都是极不妥当的，更不应该            将它变为风气。\n依次填入画横线部分最恰当的一项是：",
+    "options": [
+      "无可非议 推波助澜",
+      "天经地义 为虎作伥",
+      "事出有因 添油加醋",
+      "理所当然 危言耸听"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 无可非议 推波助澜",
+    "answer_letters": "A",
+    "explanation": "本题可从第二空入手，文段指出存在“把明显的病句作为标题”的问题，横线后“将它变为风气”指助推其发展，扩大其影响，A项“推波助澜”比喻从旁鼓动、助长事物（多指坏的事物）的声势和发展，扩大影响，符合文意，保留。B项“为虎作伥”比喻给坏人当帮凶，文段所述并非“坏人”，不符合文意，排除；C项“添油加醋”比喻叙述事情或转述别人的话时，为了夸大，或为了引起别人的注意而添上原来没有的内容，文段所述并非“叙述事情或转述别人的话”，不符合语境，排除；D项“危言耸听”指故意说些夸大的吓人的话，使人惊疑震动，不符合文意，排除。\n第一空，代入验证，前文指出新闻标题很重要，阐述了“装点门面”具有合理性，A项“无可非议”意思是没有什么可以指责的，表示言行合乎情理，符合文意，当选。\n故正确答案为A。\n【文段出处】《“活该”体标题真的好吗》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4925409",
+    "region": "选调",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-463",
+    "source": "exam4",
+    "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "新兴青年群体的职业认知是反映其社会心态的重要窗口。从职业感知来看，调查结果表明，新兴青年群体对自身职业发展的满意度有待提升。一部分新兴青年认为当前职业状态在所属区域中处于中等偏下水平，还有一些新兴青年感觉职业发展进程落后于同龄群体。这种职业认知倾向表明，青年群体在横向比较中容易产生职业发展的相对剥夺感。值得注意的是，数据显示青年群体的职业认知与其公平感体验存在显著关联，职业发展的主观评价或成为影响其社会公平认知的关键变量。\n下列关于“职业认知与公平感体验”关系的说法，正确的是（    ）。",
+    "options": [
+      "二者无明显关联，是相互独立的两个变量",
+      "职业认知的主观评价可能对社会公平认知产生影响",
+      "公平感体验决定职业认知，前者是后者的关键变量",
+      "只有职业发展满意度高的青年，才会有公平感体验"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①不同的海洋环境塑造了不同的生态系统，清代人们已经意识到近海（包括近岸滩涂和浅海）和深海的渔业资源差异，并发展出不同渔业生产方式，进而围绕捕捞等海洋资源利权的划分，形成了一系列民间组织和惯例。譬如，生产方式区分投射到渔业社区组织上，出现浅海和深海渔民的身份分类。社区身份概念被用来指称海上供其作业的渔场，海洋渔业经营与地方宗族、社庙等密切结合，充分显示出民间秩序对渔业生产的支撑。\n②随着滨海沙田、海坪围垦扩大，近岸水陆演化速度加快，无机环境如海底地貌和洋流发生改变，有机环境海洋生物分布与季节性鱼群洄游路线亦随之改变，渔场发生扩展或转移，海洋捕捞界限迅速向外海推进。近岸沙田、滩涂分布着大量鱼塘、鸭埠、禾虫埠、蚝塘，捕捞和养殖业快速发展，浅海则多定置渔业和礁石附生品采捞作业等。相应于水平或垂直的不同作业空间、不同作业季节和方式，捕捞权利呈现分层和多样化态势。这些多元的海洋资源权益的形成过程亦十分复杂，有的可能依据身份制度，有的可能是祖业优先权，甚至有些是靠直接的暴力手段维系。以乾隆年间伴随珠江三角洲水环境变化而频发的蚶埕、蚝塘等滩涂边界纠纷为例，民间会发展出“打山口”（即以争议处的某个端点为中心，向陆地选取两个90度垂直的目标，以此划定范围）等多种方式来界定权属范围和公用区域。而对于外海渔场的分配，则采取先占先得、轮流抑或抓阄等办法来处理。\n③深海（外海）作业多采取敲罟、拖风等大规模协同捕捞方式。大规模深海捕捞都需要采取雇工经营（如一个敲罟单位所需渔工约200人），打造购置大型船只、网具的花费高达数百两。大量投资的内在需求和可观的盈利导致更多资本进入渔业经营，合股等复杂的筹资经营方式普遍出现。\n④由于生产技术专业化和资本投入的增加，清代海洋渔业迅速发展。在此背景下，船只与人员流动性加大。越界采捕成为常态，深海捕捞和近岸养殖的雇工经营带来频繁的季节性人口流动，外海岛屿成了渔民季节性活动乃至长期居住之所。",
+    "material_title": null,
+    "answer": "B 职业认知的主观评价可能对社会公平认知产生影响",
+    "answer_letters": "B",
+    "explanation": "A项，根据“数据显示青年群体的职业认知与其公平感体验存在显著关联”可知，文段明确指出二者存在关联，选项中“二者无明显关联”的表述与原文相悖，排除；\nB项，根据“数据显示青年群体的职业认知与其公平感体验存在显著关联，职业发展的主观评价或成为影响其社会公平认知的关键变量”可知，表述正确，当选；\nC项，根据“职业发展的主观评价或成为影响其社会公平认知的关键变量”可知，选项中“公平感体验决定职业认知”的表述因果倒置，排除；\nD项，根据“职业发展的主观评价或成为影响其社会公平认知的关键变量”可知，文段仅说明职业发展的主观评价可能成为影响青年群体社会公平认知的关键变量，选项中“只有······才······”的表述过于绝对，排除。\n故正确答案为B。\n【文段出处】人民论坛网《当前我国新兴青年群体的社会心态及特点》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19452380",
+    "region": "上海",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-464",
+    "source": "exam4",
+    "origin": "2024年江苏名校优生选调素质测试（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "经典的中国史学研究一向重视地理对于治史的辅助作用。邓广铭曾倡导以年代、目录、职官、地理为治史四钥匙。陈寅恪无论分析政治利益集团，还是考察典章制度、讨论社会文化思潮，都很自觉地引入地域这一先天性限制因素，地域、空间已成为他史学研究中行之有效的思维工具。钱穆也是如此，曾出版《史记地名考》《古史地理论丛》等讨论历史地理问题的专著。\n文字探讨的是什么观点（    ）。",
+    "options": [
+      "治史需要四钥匙",
+      "地域是治史的先天性限制因素",
+      "我国史学研究重视地理因素",
+      "我国的治史注重地理研究"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 我国史学研究重视地理因素",
+    "answer_letters": "C",
+    "explanation": "文段开篇指出经典的中国史学研究重视地理对治史的辅助作用，接着通过列举邓广铭曾倡导以地理为治史四钥匙之一、陈寅恪在史学研究中自觉地引入地域因素、钱穆出版讨论历史地理问题的专著等例子，共同论证首句观点。故文段为总分结构，重在强调我国史学研究重视地理因素对治史的作用，对应C项。\nA项，“四钥匙”对应文中邓广铭的观点，属于解释说明部分内容，非重点，且缺少文段核心话题“地理”，排除；\nB项，“地域是治史的先天性限制因素”对应文中陈寅恪研究中的情况，属于解释说明部分内容，非重点，且无法体现我国史学研究对地理因素的重视，排除；\nD项，“注重地理研究”与文段表达的核心意思不一致，文段强调的是地理因素在史学研究中的重要性，而非强调注重地理研究。\n故正确答案为C。\n【文段出处】光明日报《历史地理：数字人文的硬抓手》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19591495",
+    "region": "选调",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-465",
+    "source": "exam4",
+    "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "释放消费，不仅涉及居民收入等需求端，也涉及消费供给等供给端。“国际化”意味着面向全球消费者，需拥有运营全球人流、物流、资金流的集散能力。要达到“国际”标准，需要显著提升资源要素配置效率，推动产品和服务规则、规范、标准、管理的国际化。为此，                    。这是推动国际消费中心城市建设的基础性制度安排。在这方面的突破，将为全国提供重要的先行先试经验与探索。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "必须实现居民消费水平和消费结构的不断提升和优化",
+      "应在壮大新型消费模式的同时强化新消费模式的监管",
+      "要立足社会消费品零售总额上的先行优势和协同效应",
+      "要在市场化改革和高水平开放上有更加实质性的进展"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 要在市场化改革和高水平开放上有更加实质性的进展",
+    "answer_letters": "D",
+    "explanation": "本文为语句填空题，横线在中间，需对前后文进行分析。文段首句引出释放消费的话题，接下来从“国际化”的角度指出释放消费要提升资源要素配置效率，推动产品和服务规则、规范等的国际化。横线后通过“这”指代横线处内容，指出其是推动国际消费中心城市建设的基础性制度安排，故横线处既要体现需要不断提升以实现和国际接轨，同时也需要体现是一项基础性制度安排，D项“市场化改革”可以对应“基础性制度安排”，“高水平开放”可对应需要不断提升以实现和国际接轨，符合文意，当选。\nA项，“消费水平和消费结构”并未体现制度性内容，且无法体现“国际化”，排除；\nB项，侧重强调“消费模式”，表述片面，且无法体现“国际化”，排除；\nC项，“消费品零售总额”无中生有，排除。\n故正确答案为D。\n【文段出处】《建设国际消费中心城市是篇大文章》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4925476",
+    "region": "选调",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-466",
+    "source": "exam4",
+    "origin": "2023年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "把下面几个句子组成语意连贯的一段文字，排序正确的一项是(    )。\n（1）北宋时隐居龙山的孔旼，据称有田数百亩。\n（2）山林是一个隐秘的宝库，为隐士们供给了衣食住等诸方面的所需，以维持他们最基本的生活。\n（3）但是大多隐士并没有这么幸运，特别是山林隐士，往往是清贫的，为了“讨生活”，他们还是需要从事一两种职业，以谋生计。\n（4）还有一些隐士得到了官府的赏赐或官员赞助，也饶有资财。\n（5）这些隐士，大抵可以过着超然世外的生活。\n（6）陈抟就屡次被皇帝接见，受到赏赐，他隐居的华山云台观也为官府修建。\n（7）但有时候，这并不足够。鲁迅先生在《且介亭杂文·隐士》里曾说:“凡是有名的隐士，他总是已经有了‘优哉游哉，聊以卒岁’的幸福的。”",
+    "options": [
+      "1-4-6-5-7-2-3",
+      "1-6-5-4-3-2-7",
+      "2-7-1-4-6-5-3",
+      "2-3-1-4-6-7-5"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 2-7-1-4-6-5-3",
+    "answer_letters": "C",
+    "explanation": "对比选项，确定首句，首句分别为（1）句和（2）句，（1）句介绍孔旼有百亩田，（2）句介绍山林能为隐士们供给所需，维持他们最基本的生活，根据逻辑顺序，应先引出山林为隐士们供给所需的观点，再具体举例某个人来支持观点，故（2）句应在（1）句之前，排除A、B两项。\n继续观察，发现（7）句出现转折词“但”，对比C、D两项，（7）句前分别是（2）句和（6）句，（7）句介绍不满足于这些，有名隐士还有更多的幸福要追求，（2）句介绍山林能为隐士们供给所需，维持他们最基本的生活，可与（7）句构成转折，故（2）（7）两句可以构成捆绑，C项当选。（6）句介绍陈抟受皇帝赏赐，与（7）句话题不一致，无法构成转折，（6）（7）两句无法构成捆绑，排除D项。\n故正确答案为C。\n【文段出处】《住在云山深处：隐士的衣食住行及其他》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5521229",
+    "region": "深圳市考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-467",
+    "source": "exam4",
+    "origin": "2021年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "早期人们对质量的认识并不清晰，质量管理专家给出的质量定义也不统一，比较有代表性的定义是“质量是产品符合规定要求的程度”，这是从生产角度来定义的质量，即强调产品要达到规定要求或标准。20世纪60年代美国质量管理专家提出，质量是产品的适应性，强调产品要适合用户的使用需要，任何产品如果不能满足顾客需要，不管它多么符合产品标准，也不是好的质量，这是人们首次从用户的角度认识和定义质量。                        ，这是质量观的一次重大转变。\n填入画横线部分最恰当的一项是：",
+    "options": [
+      "从满足生产需求转变到供给需求",
+      "从对产品的保量要求转变到保质要求",
+      "从强调产品转变到强调服务",
+      "从关注生产方转变到关注需求方"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 从关注生产方转变到关注需求方",
+    "answer_letters": "D",
+    "explanation": "横线位于文段结尾，是对前文的总结。前文首先指出早期人们对质量认识不清晰，专家是从生产角度定义质量，强调产品要达到规定要求或标准。接着指出20世纪60年代美国专家提出产品要适合用户的需求，即从用户角度认识和定义质量。由此可知，横线前主要强调人们对质量的定义从生产方的角度转向用户需求的角度，即“从关注生产方转变到关注需求方”，对应D项。\nA项，偷换概念，“供给需求”是产品的供给方的需求，而文段说的是“从用户的角度认识和定义质量”，是关注用户的需求，排除；\nB项，“保量要求”无中生有，排除；\nC项，文段说的是“适合用户的使用需要”“从用户的角度认识和定义质量”，即关注需求方，选项中的“服务”只是用户需求中的一个方面，范围缩小，排除。\n故正确答案为D。\n【文段出处】《质量观是质量管理创新的原动力》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2741715",
+    "region": "山东",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-468",
+    "source": "exam4",
+    "origin": "2016年山东省选调应届优秀高校毕业生到基层工作考试《行测》试卷（精选）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "王维：人闲桂花落，夜静春山空：《鸟鸣涧》\n下列与该语式结构相同的是（    ）。",
+    "options": [
+      "孟浩然：春眠不觉晓，处处闻啼鸟：《春晓》",
+      "李白：待到重阳日，还来就菊花：《过故人庄》",
+      "王维：白发三千丈，缘愁似个长：《秋浦歌》",
+      "白居易：空山不见人，但闻人语响：《鹿柴》"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 孟浩然：春眠不觉晓，处处闻啼鸟：《春晓》",
+    "answer_letters": "A",
+    "explanation": "第一步：判断题干词语间逻辑关系。\n王维是《鸟鸣涧》的作者，“人闲桂花落，夜静春山空”是《鸟鸣涧》中的诗句，三者为作者、诗句与作品的对应关系。\n第二步：判断选项词语间逻辑关系。\nA项：孟浩然是《春晓》的作者，“春眠不觉晓，处处闻啼鸟”是《春晓》中的诗句，三者为作者、诗句与作品的对应关系，与题干逻辑关系一致，当选；\nB项：《过故人庄》的作者是孟浩然，不是李白，“待到重阳日，还来就菊花”是《过故人庄》中的诗句，与题干逻辑关系不一致，排除；\nC项：《秋浦歌》的作者是李白，不是王维，“白发三千丈，缘愁似个长”是《秋浦歌》中的诗句，与题干逻辑关系不一致，排除；\nD项：《鹿柴》的作者是王维，不是白居易，“空山不见人，但闻人语响”是《鹿柴》中的诗句，与题干逻辑关系不一致，排除。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2262696",
+    "region": "选调",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-469",
+    "source": "exam4",
+    "origin": "2019深圳市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X03",
+    "kp_name": "病句与语法",
+    "stem": "把下面几个句子组成语意连贯的一段文字，排序正确的一项是：\n（1）最早的哲学家出于好奇心，对眼前的一些现象，如日月星辰等，感到诧异，然后一点点地推进，提出关于万物本源的哲学问题。\n（2）因为每一个人在本性上都想求知。\n（3）这就决定了哲学是最自由的学问。\n（4）哲学的思辨最初表现为“诧异”，诧异就是好奇心。\n（5）而出于本性的求知是为知而知、为智慧而求智慧的思辨活动，不服从任何物质利益和外在目的。",
+    "options": [
+      "1-2-5-3-4",
+      "4-1-2-5-3",
+      "4-1-3-2-5",
+      "2-5-3-4-1"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 2-5-3-4-1",
+    "answer_letters": "D",
+    "explanation": "观察选项，对比首句，（1）句提到哲学家出于好奇心，提出关于万物本源的哲学问题，（4）句提到哲学的思辨变成好奇心，对比（1）和（4）两句话，按照逻辑顺序，应该是先变为好奇心，才能出于好奇心去提出问题，应该（4）在（1）前面，首先排除A项。（4）（2）两句无法判断首句。\n继续观察文段（3）句出现指代词“这”，指代的是（5）句中哲学不服从任何物质利益和外在目的，故（5）（3）捆绑，排除C项。\n对比B、D两项，需要确定（2）、（5）、（3）和（4）、（1）的顺序，（2）、（5）、（3）讲的是“哲学”，而（4）、（1）提到的是哲学家提出关于哲学的问题，按照逻辑顺序应该是（2）、（5）、（3）在（4）、（1）前面，排除B项。\n故正确答案为D。\n【文段出处】《十个哲学思想，让思想更有深度》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2385174",
+    "region": "深圳市考",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-470",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -8978,7 +15646,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-271",
+    "id": "exam4-471",
     "source": "exam4",
     "origin": "2020年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -9011,7 +15679,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-272",
+    "id": "exam4-472",
     "source": "exam4",
     "origin": "2016年北京市公务员录用考试《行测》题",
     "type": "single",
@@ -9044,7 +15712,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-273",
+    "id": "exam4-473",
     "source": "exam4",
     "origin": "2021年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -9077,7 +15745,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-274",
+    "id": "exam4-474",
     "source": "exam4",
     "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9110,7 +15778,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-275",
+    "id": "exam4-475",
     "source": "exam4",
     "origin": "2024年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9143,7 +15811,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-276",
+    "id": "exam4-476",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -9176,7 +15844,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-277",
+    "id": "exam4-477",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -9209,7 +15877,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-278",
+    "id": "exam4-478",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -9242,7 +15910,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-279",
+    "id": "exam4-479",
     "source": "exam4",
     "origin": "2020年北京市公务员录用考试《行测》题（区级及以上卷）（网友回忆版）",
     "type": "single",
@@ -9275,7 +15943,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-280",
+    "id": "exam4-480",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -9308,7 +15976,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-281",
+    "id": "exam4-481",
     "source": "exam4",
     "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9341,7 +16009,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-282",
+    "id": "exam4-482",
     "source": "exam4",
     "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9374,7 +16042,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-283",
+    "id": "exam4-483",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -9407,7 +16075,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-284",
+    "id": "exam4-484",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
@@ -9440,7 +16108,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-285",
+    "id": "exam4-485",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -9473,7 +16141,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-286",
+    "id": "exam4-486",
     "source": "exam4",
     "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -9506,7 +16174,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-287",
+    "id": "exam4-487",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -9539,7 +16207,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-288",
+    "id": "exam4-488",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -9572,7 +16240,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-289",
+    "id": "exam4-489",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9605,7 +16273,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-290",
+    "id": "exam4-490",
     "source": "exam4",
     "origin": "2025年山西省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9638,7 +16306,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-291",
+    "id": "exam4-491",
     "source": "exam4",
     "origin": "2021年新疆公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -9671,7 +16339,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-292",
+    "id": "exam4-492",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -9704,7 +16372,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-293",
+    "id": "exam4-493",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -9737,7 +16405,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-294",
+    "id": "exam4-494",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（云南卷）（网友回忆版）",
     "type": "single",
@@ -9770,7 +16438,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-295",
+    "id": "exam4-495",
     "source": "exam4",
     "origin": "2017年422联考《行测》题（吉林卷甲级）",
     "type": "single",
@@ -9803,7 +16471,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-296",
+    "id": "exam4-496",
     "source": "exam4",
     "origin": "2025年安徽省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9836,7 +16504,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-297",
+    "id": "exam4-497",
     "source": "exam4",
     "origin": "2021年四川省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9869,7 +16537,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-298",
+    "id": "exam4-498",
     "source": "exam4",
     "origin": "安徽省2019年面向全国重点高校定向招录选调生《行测》题（网友回忆版）",
     "type": "single",
@@ -9902,7 +16570,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-299",
+    "id": "exam4-499",
     "source": "exam4",
     "origin": "2023年天津市公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -9935,7 +16603,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-300",
+    "id": "exam4-500",
     "source": "exam4",
     "origin": "2022年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -9968,7 +16636,502 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-301",
+    "id": "exam4-501",
+    "source": "exam4",
+    "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "作为新型生产要素，数据已成为数字化、网络化、智能化的基础性资源，并快速融入生产、分配、流通、消费和社会服务管理等各环节。通过数据，可以更好地理解自然和社会的运行规律，推动生产力发展，优化生产关系，促进国家和社会治理。但数据并非自在之物，而是人类协作与互动的结果。数据不仅承载着个人、市场主体与国家的大量信息，关系到公民个体人格权益、市场主体财产权益以及国家安全和社会公共利益，还呈现出不同于传统知识产权的全新特点。如何既鼓励数据的充分流通利用，又通过制度设计进行科学合理的权益配置和风险防控，就成为信息时代制度创新的重大课题。\n关于数据，接下来最不可能谈的是：",
+    "options": [
+      "与传统生产要素的区别",
+      "流通中涉及的权益主体",
+      "流通中风险产生的原因",
+      "对相关制度创新的要求"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 与传统生产要素的区别",
+    "answer_letters": "A",
+    "explanation": "本题为接语选择题，需通读全文，重点把握文段最后论述的核心话题。文段开篇引出数据的话题，阐述数据在人类生活和国家治理等方面的重要性，随后通过“但”进行转折，指出数据是人类协作与互动的结果，承载着大量信息，关系到主体权益、国家安全和社会利益以及具有的全新特点。最后通过“重大课题”强调信息时代制度创新时既需要关注数据流通，还需要通过制度设计进行合理的权益配置和风险防控，故接下来应围绕信息时代制度创新的相关内容展开详细分析。B项“流通中涉及的权益主体”与尾句“权益配置”相关、C项“流通中风险产生的原因”与尾句“风险防控”相关、D项“ 对相关制度创新的要求”与尾句“信息时代制度创新”相关，均是后文可能论述的内容，排除。\nA项“与传统生产要素的区别”对应前文“呈现出不同于传统知识产权的全新特点”，属于对数据重要性分析的内容，与文段最后的核心话题不符，接下来不可能论述，当选。\n本题为选非题，故正确答案为A。\n【文段出处】光明论坛《激活数据潜能 建设数字中国》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12536460",
+    "region": "四川",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-502",
+    "source": "exam4",
+    "origin": "2023年新疆公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①然而，苦口婆心的劝告收效甚微\n②健康专家一再提示，睡前刷手机会使大脑持续兴奋、打破睡眠氛围\n③调查显示，84.8%的受访青年都有睡前刷手机的习惯\n④“睡前刷手机”依然是大部分年轻人难以改变的生活习惯\n⑤容易带来入睡难、入睡延迟等睡眠问题，造成更广泛的健康损害\n⑥即便感到困意，84.1%的受访青年还是会继续刷手机\n将以上6个句子重新排列，语序正确的是：",
+    "options": [
+      "③⑥②⑤①④",
+      "②⑤①④⑥③",
+      "④③⑥②⑤①",
+      "①⑥④③②⑤"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A ③⑥②⑤①④",
+    "answer_letters": "A",
+    "explanation": "首先对比选项，判断首句。②句介绍专家一再提示睡前刷手机的弊端，③句通过数据表示大多数的受访青年都有睡前刷手机的习惯，均起到话题引入的作用，可作首句，保留A、B两项。①句“然而”为转折关系标志词，属于关联词的后半部分，不适合作首句，排除D项。④句介绍“睡前刷手机”依然是大部分年轻人难以改变的生活习惯，由“依然”可知，“睡前刷手机”这一现象没有发生改变，对比①句，发现④句为①句劝说没有效果的具体表现，故根据逻辑顺序，④句应在①句之后，不适合作首句，排除C项。\n继续观察选项，对比A、B两项，②⑤①④四句顺序固定，需判断③句和⑥句的先后顺序，③句通过数据表示大多数的受访青年都有睡前刷手机的习惯，⑥句介绍即便感到困意，84.1%的受访青年还是会继续刷手机，出现关联词后半部分“还”，且根据日常逻辑，应该先介绍目前刷手机人的数量，然后再说在具体情况下的数据，故⑥句应在③句之后，排除B项。\n故正确答案为A。\n【文段出处】《只有睡眠才能让我们和手机分开吗》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510105",
+    "region": "新疆",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-503",
+    "source": "exam4",
+    "origin": "2020年北京市公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "根据文章，作者最可能赞同的是",
+    "options": [
+      "算法在本质上仅仅是一种工具",
+      "算法公开是算法规制的有效手段",
+      "有效规制算法的关键是监管其运行过程",
+      "难以对“人的算法”产生的行为进行规制"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①我们正在进入一个“算法”的时代。我们究竟应该买什么东西、看什么新闻、去哪里上学……在作出这些决策时，我们通常会遵循算法的指引。算法让我们完成过去难以完成的任务，还能为我们提供个性化的服务。\n②在这样的背景下，如何对算法进行有效规制，让算法的好处得到充分发挥呢？有专家认为，必须让算法实现透明化；另一些专家认为，应该让算法可以被共享。这些观点在操作中面临的困难很大。以算法的透明性为例，尽管很多人都呼吁将算法公开，以便其被监督，但这很不现实。一方面，对于企业来说，算法是核心资产。强行要求将这些算法公开，是对企业知识产权的一种侵犯。另一方面，由于很多算法十分复杂，就算被公开、被共享了，要想对它们进行有效的监管，会面临很高的成本。由此，需要探索一条更为有效的路径。\n③虽然，现在很难有一套完整的、明晰的算法规制思路。不过，有两条原则可以被参考，分别是：“将人的事情留给人，将算法的事情留给算法”，以及“用规制人的思路来规制算法”。\n④先看第一条原则。在很多情况下，算法本身只是一种工具，要负责任的应该是人。例如，一些电商平台利用算法对用户进行分级，然后根据分级状况决定商品的销售价格。这就是价格歧视，要对此负责的是人，而非算法。\n⑤再看第二条原则。很多人认为算法是一个黑箱，不知道里面的运行机制，因此难以被规制。这听上去有道理，但却存在纰漏。教科书上算法的定义是，为解决特定问题而规定的一系列操作。据此，人为了解决问题而进行的思考也是一种算法。虽然机器的算法很复杂，但至少我们还知道它所应用的编程语言和编程原则；而对于人脑中的算法，尽管我们已经研究多年，但却始终不了解其使用的“编程语言”，尽管如此，但这并不妨碍我们对人的行为进行规制，那么，我们为什么不能用类似的思路来思考对算法的规制呢？\n⑥按照这一思路，举例来说，如果要指挥电工安装灯泡，一种思路是，在一边观察电工，一有问题就纠正。但这个思路成本很高，还会损害电工的积极性。另外一种思路是，告诉电工“你若安好，便是晴天；你若安不好，就要赔钱”。电工同意后，他一定会仔细地把灯泡安好。\n⑦其中的道理在于，我们通过调整电工的支付状况，让他自身的利益和我们达成了一致。在经济学上，这被称为“激励相容条件”。对于算法规制而言，规制者只要设法调整算法的输入目标，保证它和我们想要的目标一致，就可以引导它达到我们想要的结果。",
+    "material_title": null,
+    "answer": "A 算法在本质上仅仅是一种工具",
+    "answer_letters": "A",
+    "explanation": "本题为细节判断题。\nA项，根据第④段“在很多情况下，算法本身只是一种工具，要负责任的应该是人”以及结合第⑤段算法的定义可知，表述正确，当选；\nB项，根据第②段“尽管很多人都呼吁将算法公开，以便其被监督，但这很不现实。……强行要求将这些算法公开，是对企业知识产权的一种侵犯。……就算被公开、被共享了，要想对它们进行有效的监管，会面临很高的成本”可知，算法公开不是有效手段，故表述错误，排除；\nC项，“有效规制算法的关键是监管其运行过程”在文章中未有体现，且根据篇章第②段“由于很多算法十分复杂，就算被公开、被共享了，要想对它们进行有效的监管，会面临很高的成本”可知，要求监管算法的运行过程很不现实，故表述错误，排除；\nD项，根据第⑤段“而对于人脑中的算法，尽管我们已经研究多年，但却始终不了解其使用的‘编程语言’，尽管如此，但这并不妨碍我们对人的行为进行规制”可知，“难以规制”表述错误，排除。\n故正确答案为A。\n【文段出处】《用规制人的思路规制算法》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2453247",
+    "region": "北京",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-504",
+    "source": "exam4",
+    "origin": "2018年421联考《行测》题（云南卷）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①中国传统文人几乎都毫无例外地面临着仕与隐的人生抉择\n②他之所以被人一次次提起而感慨不已，缘由也是他照亮了文人的心路历程\n③屈原代表了文人共有的一种文化心理和悲剧人格\n④而赋诗作文毕竟等而下之，于是就出现了一大批文化官僚\n⑤屈原是个优秀诗人\n⑥学而优则仕，通常是文人追求的目标，希望宦途可以实现自己的政治抱负\n将以上句子重新排列，语序正确的是：",
+    "options": [
+      "③②①⑤④⑥",
+      "③②①⑤⑥④",
+      "⑤③②①⑥④",
+      "⑤②③①④⑥"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B ③②①⑤⑥④",
+    "answer_letters": "B",
+    "explanation": "分析选项，判断首句，③句描述“屈原代表了文人共有的一种心理和人格”，⑤句介绍“屈原是个优秀诗人”，两句均可做为首句使用。观察尾句，④句介绍“赋诗作文等而下之”，且出现“于是”引导一个结果，对上文做总结。⑥句中通过“通常”一词引出学而优则仕是文人的目标，希望实现自己的抱负，而一般“通常”后还要论述一些相关事情，所以④句和⑥句对比，④句更适合做尾句，排除A、D项。\n对比B、C项，⑤③相连或③②相连，⑤句提到“屈原是个优秀诗人”，③句论述“屈原代表了文人的心理和人格”。若⑤③相连，都是以“屈原”开始讲述，造成了主语重复，内容不够简洁，存在语法错误，而通常情况下，前文出现“屈原”，后文的句子一般用“他”进行指代，保证句子的简洁性，所以排除C项。\n验证全文，文段开头论述屈原代表了文人共有的一种心理和人格，并照亮了他们的心路历程，之后解释了心路历程就是面临仕与隐的人生抉择，并具体介绍了仕的选择。\n故正确答案为B。\n【文段出处】《如水的放逐》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2187593",
+    "region": "云南",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-505",
+    "source": "exam4",
+    "origin": "2021年四川省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①与传统媒体“你给什么我看什么”的信息获取方式不同，网络媒体为用户提供了更大的自由度，让他们可以选择自己想看的内容\n②然而，很多学者担忧过度个性化的推荐会引起“回声室效应”\n③由于网络信息的过载和多样，很多社交媒体也都采用了各种各样的算法来为用户推送更加个性化的新闻，让新闻更加符合每个人的口味\n④现代人已经习惯通过社交网站来获取各类新闻信息\n⑤这些个性化算法使得只有和人们的意识形态一致的信息才会被呈现，人们的视野越来越窄，可以接触到多元化信息的机会也越来越少\n⑥根据算法的推荐，人们逐渐接收到的都是和自己意见相似的新闻与朋友分享的信息，持不同观点的人也逐渐形成愈发封闭的小圈子\n将以上6个句子重新排列，语序正确的是：",
+    "options": [
+      "④②⑥⑤①③",
+      "⑥①②④③⑤",
+      "⑥⑤①②④③",
+      "④①③②⑥⑤"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D ④①③②⑥⑤",
+    "answer_letters": "D",
+    "explanation": "首先对比选项，判断首句，首句为④、⑥两句，④句介绍了现代人获取信息的习惯方式，⑥句介绍了根据算法的推荐，人们接收的信息的情况，以及持不同观点的人也逐渐形成愈发封闭的小圈子，没有明显的首句特征，不好判断。进一步观察发现，②句以“然而”开头，强调过度个性化推荐带来的反作用，③句介绍了为了使新闻更符合每个人的口味，很多社交媒体会进行个性化推送，与②句可以构成转折关系，故③②两句构成关联词捆绑。①句介绍了传统媒体与网络媒体的区别，④句介绍了现代人获取信息的习惯方式，均无法与②句构成转折关系，故排除A、B、C三项。\n代入验证D项，④句介绍了现代人获取信息的习惯方式，引出话题，①句介绍了传统媒体与网络媒体的区别，接着③、②两句围绕“个性化推荐”展开论述，最后通过⑥、⑤两句强调个性化算法使人们的视野变窄，接触多元化信息的机会变少的消极影响，逻辑通顺，表述合理，当选。\n故正确答案为D。\n【文段出处】《限制你眼界的不是算法，而是你自己》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3523551",
+    "region": "四川",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-506",
+    "source": "exam4",
+    "origin": "2017年422联考《行测》题（陕西卷）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①而除了目视，自然还提供各种声音，这种双重的组合才使自然超拔出人所能创造的境界。\n②人能绘下长江万里图令人动容，但永远不如长江的真情实景令人感动；人能录下蝉的鸣唱，但永远不能代替看美丽的蝉在树梢唱出动人的歌声。\n③自然是没有结局的，明白了这一点，艺术家就难免兴起“念天地之悠悠，独怆然而涕下”的寂寞之感。\n④世上有无数艺术家，全是从自然中吸取灵感，但再好的艺术家，总无法完全捕捉自然的魂魄，因为自然是有声音有画面，还是活的，时刻都在变化的，这些全是艺术达不到的境界。\n⑤失去对自然声音感悟的人是可悲的，当有人说“风景美得像一幅画”时，境界便低了，因为画是静的，自然的风景是活的、动的。\n⑥最重要的是，再好的艺术一定有个结局。\n将以上6个句子重新排列，语序正确的是：",
+    "options": [
+      "②④⑤①⑥③",
+      "②⑤④⑥①③",
+      "⑤①④⑥③②",
+      "⑤③④⑥①②"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C ⑤①④⑥③②",
+    "answer_letters": "C",
+    "explanation": "对比选项，确定首句。首句分别为②句和⑤句，②句通过转折强调画作远没有实景令人感动，⑤句指出失去对自然声音感悟的人是可悲的，二者无明显首句特征，且不好判断先后顺序，保留。\n继续寻找其他线索，①句通过“而”指出除了目视，自然还提供各种声音，故①句之前应该提到目视的相关内容，结合选项，①句之前分别是⑤句和⑥句，⑤句指出失去对自然声音感悟的人是可悲的，当有人说“风景美得像一幅画”时，境界便低了，强调只看不听的人境界低，可以与①句除了目视，自然还提供各种声音内容衔接，保留；⑥句指出再好的艺术一定有个结局，与①句内容无关，无法构成衔接，排除B、D两项。\n继续寻找其他线索，⑥句通过程度词“最重要的是”指出，再好的艺术一定有个结局，对比①⑥和④⑥，①句指出除了目视，自然还提供各种声音，与⑥句话题无关，无法构成衔接，排除A项，④句指出艺术达不到自然的境界，与⑥句话题一致，可以衔接，C项当选。\n故正确答案为C。\n【文段出处】《随风吹笛》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2051568",
+    "region": "陕西",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-507",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①绝缘问题已不是一般材料的简单组合和简单工艺所能解决，而需要有一些特定性能的材料，针对具体的绝缘要求做成特定形式的结构才能适应需要\n②随着技术发展，社会对电工产品的经济效益和性能稳定性的要求不断提高，绝缘材料才从材料的大类里分离而出\n③在电工技术发展初期，电工产品对绝缘的要求不高，一般天然材料如棉、麻、丝等纤维，松香、石蜡等有机物质即可满足使用要求\n④这样一来，一批多功能的协和性组合绝缘结构得到了开发，绝缘技术也发展到了一个新的阶段\n⑤因而，当时没有专门用于绝缘的材料，也没有绝缘工艺和绝缘结构的概念\n⑥随着使用电压的不断提高，电工产品使用领域的扩展，环境因素对绝缘的影响越来越显著\n将以上6个句子重新排列，语序正确的一项是：",
+    "options": [
+      "②③⑤⑥④①",
+      "②③⑥⑤①④",
+      "③⑤②⑥①④",
+      "③⑤⑥②④①"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C ③⑤②⑥①④",
+    "answer_letters": "C",
+    "explanation": "对比选项，确定首句。②句介绍随着技术发展以及要求的提高，绝缘材料才从材料大类里分离出来，③句介绍在电工技术发展初期，电工产品对绝缘的要求不高，一般天然材料就能满足要求，按照时间顺序，应先介绍技术发展初期绝缘材料的情况，再介绍技术进一步发展后绝缘材料的情况，故③句应在②句之前，③句适合做首句，排除A、B两项。\n继续观察题干语句，发现④句出现指代词“这样”，并强调一批绝缘结构得到了开发，故④句之前应同样论述与绝缘结构有关的话题，并介绍其得以开发的缘由。对比C、D两项可知，④句之前分别是①句和②句。①句介绍解决绝缘问题需要有一些特定材料针对绝缘需求做成特定结构，与④句话题一致，内容对应得当，故①句与④句构成指代词捆绑，C项当选。②句介绍随着技术发展以及要求的提高，绝缘材料从材料大类里分离出来，并未提及与绝缘结构相关的话题，故②句无法与④句构成指代词捆绑，D项排除。\n故正确答案为C。\n【文段出处】新华网-科普《绝缘材料》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283851",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-508",
+    "source": "exam4",
+    "origin": "2022年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "在人口老龄化趋势加快和经济社会快速转型的背景下，社会适老化改造已经到了刻不容缓的地步。根据第七次全国人口普查数据，我国60岁及以上老年人口达2.6亿，占全国总人口的18.7%，且老年人口规模还在持续快速增长。但我国城乡住宅普遍存在“不适老”的问题，大部分老旧小区未安装电梯和设置无障碍坡道。此外，大多数老年人因为不会使用智能手机，在出行、就医、消费等方面遭遇了许多不便。老年人口的基本生活需要与社会“不适老”之间的矛盾已经十分突出。\n在此段之前最可能讲的是：",
+    "options": [
+      "推进社会适老化改造是解决老年人生活不便的当务之急，也是社会文明进步的重要标志",
+      "养老问题已成为社会关注的焦点，适老化成为当下的社会热词",
+      "要转变认知观念，提升全社会的适老化意识",
+      "全社会应共同努力，加大适老化改造的力度"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 养老问题已成为社会关注的焦点，适老化成为当下的社会热词",
+    "answer_letters": "B",
+    "explanation": "本题为接语选择题的变形，此段之前论述的内容应与文段话题一致，逻辑衔接恰当。文段开篇指出在当前的背景下，社会适老化改造刻不容缓，接着通过具体数据指出我国老年人口数量多、占比大且持续快速增长，后文在转折后通过“此外”引导的并列结构，从“住宅”和“智能手机”两个方面阐述了我国社会“不适老”的表现，指出老年人口的基本生活需要与社会“不适老”之间的矛盾已经十分突出。整个文段先强调“社会适老化改造”已刻不容缓，后分析“社会适老化改造”的原因，即当前社会存在“不适老”的情况，故前文应提出“社会适老化”的话题，对应B项。\nA项，提到推进社会适老化改造可以解决老年人生活不便的问题，文段在最后提及老年人生活不便的情况，故A项与文段末尾话题的衔接更恰当，更适合放在文段之后论述，排除；\nC、D两项，均为“社会适老化改造”的具体对策，应放在文段之后论述，排除。\n故正确答案为B。\n【文段出处】光明日报《构建老年友好型社会须推进适老化改造》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5102256",
+    "region": "内蒙古",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-509",
+    "source": "exam4",
+    "origin": "2023年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①水的颜色来源于水对太阳光的散射、反射和吸收，由于波长不同，水对不同光波的吸收率也不一样。\n②蓝光难以被水吸收，最容易被散射和反射，可以在深不见底的海洋中传播很远，这样就形成了海水的蓝色\n③如果我们的视线像鸟儿一样升上高空，俯瞰地球，会发现这是一颗充满水的星球\n④海洋、河流、湖泊散布各处，海洋的碧蓝色构成了地球的主色调\n⑤当白色的太阳光射入海中，其中的红光、黄光、绿光容易被水吸收，逐渐消失不见\n⑥在人们的印象里，海洋是蓝色的，然而，当我们从中舀起一瓢海水，却是无色透明的液体，这究竟是为什么呢？\n将以上6个句子重新排列，语序正确的是（    ）。",
+    "options": [
+      "①②⑥⑤③④",
+      "②③⑥⑤①④",
+      "③④⑥①⑤②",
+      "④③⑤⑥②①"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C ③④⑥①⑤②",
+    "answer_letters": "C",
+    "explanation": "对比选项，确定首句。①句指出水的颜色来源于水对太阳光的散射、反射和吸收，即水的颜色与太阳光有关，②句介绍了海水是蓝色的原因，③句指出地球是一颗充满水的星球，④句指出地球的主色调是海洋的碧蓝色，按照日常逻辑顺序，应先介绍地球中充满了水这一情况，再引出海洋的碧蓝色构成了地球的主色调，随后解释海水为何是蓝色的，故③句应置于④句之前，④应放在②句之前，排除A、B、D三项，锁定C项。\n验证C项，③句先指出地球是一颗充满水的星球，④句指出海洋的碧蓝色是地球的主色调，⑥句提出问题，为什么水是无色的，而海洋是蓝色的，①⑤②三句围绕这一问题进行回答，因为水的颜色来源于水对太阳光的散射、反射和吸收，太阳光中的红光、黄光、绿光容易被水吸收，但蓝光难以被水吸收，最容易被散射和反射，可以在深不见底的海洋中传播很远，所以形成了海水的蓝色，C项逻辑恰当，当选。\n故正确答案为C。\n【文段出处】《春来江水绿如蓝：春天的江水到底是绿还是蓝》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "17058805",
+    "region": "选调",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-510",
+    "source": "exam4",
+    "origin": "2019年420联考《行测》题（四川卷）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①人文关怀是一所大学最可爱的地方\n②正直的情操、完满的人格，勇于担当责任，敢于坚守真理······到底该成为什么样的人，是远比学习具体知识更为重要的大学课程\n③大学不仅要教书，更要育人，最高远的渴求除却知识，更应有智慧\n④于细微处流露的真情与责任背后，是一所大学所秉持的价值观和所追求的精神气象\n⑤虽然无形，却充盈各处，虽然柔软，却无比坚韧\n⑥舆论场里热议的“清华温度”恰恰说明了今天人们对于“大学之道，在明明德”的向往与共识\n将以上6个句子重新排列，语序正确的是：",
+    "options": [
+      "②⑤⑥③①④",
+      "①⑤④⑥③②",
+      "③②⑥④⑤①",
+      "⑥②①③⑤④"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B ①⑤④⑥③②",
+    "answer_letters": "B",
+    "explanation": "对比选项，确定首句，四个选项首句均不同，②“正直的情操······更为重要的大学课程”、①“人文关怀······最可爱的地方”、③“大学不仅······更要······”、⑥“恰恰说明了”，均无明显首句特征，不易辨析，保留。\n整体浏览六个句子，发现⑤句首出现了转折词“虽然”，缺乏主语，故其前面句子应出现主语，且主语的特点是“无形、充盈各处、柔软、坚韧”，四个选项中⑤前分别是②、①、④、③，①出现明显的主语“人文关怀”，且⑤论述的特点符合“人文关怀”，①⑤衔接恰当，锁定B项。\n②尾句出现“到底该成为什么样的人”，不可作为⑤的主语，二者衔接不当，排除A项。④“于细微处······背后······精神气象”在语法上与⑤衔接不当，排除C项。③论述“大学”的任务，主语是“大学”，“大学”的特点不是“无形、充盈各处、柔软、坚韧”，③⑤衔接不当，排除D项。\n故正确答案为B。\n【文段出处】《人文关怀是大学最可爱之处》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2377254",
+    "region": "四川",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-511",
+    "source": "exam4",
+    "origin": "2018年山东省选调生优选计划笔试综合测试（节选）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①但是这种定义是有误导性的\n②它通常被视为人工智能的一部分，或者更确切地说，被视为一种机器学习\n③这些预测系统之所以能够成功，关键在于它们是建立在海量数据的基础之上的\n④大数据的核心就是预测\n⑤大数据不是要教机器像人一样思考。相反，它是把数学算法运用到海量的数据上来预测事情发生的可能性\n⑥一封邮件被作为垃圾邮件过滤掉的可能性，输入的“teh”应该是“the”的可能性，都是大数据可以预测的范围\n将以上6个句子重新排列，语序正确的是（    ）。",
+    "options": [
+      "④②①⑤⑥③",
+      "⑤②①④⑥③",
+      "④⑥②⑤①③",
+      "⑤③④②①⑥"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A ④②①⑤⑥③",
+    "answer_letters": "A",
+    "explanation": "对比首句，④句指出大数据的核心是“预测”，⑤句指出“大数据不是······，它是······来预测事情发生的可能性”，先否定“大数据是教机器像人一样思考”这一观点，故其前面应先提出此观点，观察其它句子，②句中提及“机器学习”，⑤句应在②句之后，故⑤句不适合作首句，④句适合作首句，排除B、D两项。\n接着观察选项，发现①句出现在转折关联词“但是”，结合A、C两项发现，①②⑤的顺序，要么为②①⑤，要么为②⑤①，结合三句表述，明显应该先通过②句指出“被视为一种机器学习”，之后通过转折指出“误导性”，然后通过⑤句具体论述“大数据不是要教机器像人一样思考”，故A项当选。\n验证A项，文段先指出大数据的核心是预测，接着提出一种误导性定义，然后进行否定，指出大数据是预测事情发生的可能性，并举例说明，最后尾句进行总结，指出预测成功的关键是建立在海量数据上，A项符合逻辑，当选。\n故正确答案为A。\n【文段出处】《大数据时代》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2657340",
+    "region": "选调",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-512",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①而纪录片恰恰可以充当人们走近非遗的“桥梁”\n②以期给观众带来人文精神和审美体验的双重享受\n③非物质文化遗产古老而传统，有些还有着较高的门槛，大众要深入了解并不容易\n④最初，田野考察中拍摄影像的目的，主要是做好非遗的记录和留存工作，侧重真实性、准确性\n⑤也因此被寄予了更多传播、普及非遗的期待\n⑥而面向大众的影视纪录作品，在真实记录非遗技艺的同时，还努力追求镜头美、语言美、叙事美\n将以上6个句子重新排列，语序正确的是：",
+    "options": [
+      "④⑤③⑥②①",
+      "③⑤⑥④①②",
+      "③①④⑥②⑤",
+      "④③⑤⑥②①"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人类的信息需求有80%与地理空间位置有关，而在全球普遍面临日益严重的资源环境问题的形势下，遥感宏观、动态、精确等特点，在国民经济、社会发展和国防安全中起着越来越重要的作用。地球观测组织（GEO）确定的遥感9大应用领域，        了灾害、卫生、能源、气候、水、天气、生态系统、农业、生物多样性等，更是涉及了人类生活的方方面面。\n        人们对事物的认知，总是先看到表面，然后涉及实质，尤其是对自然科学研究而言，观察-总结-归纳-演绎推理-实证是通用的研究逻辑。研究者更注重用数学建立起自然世界的研究对象之间的映射关系，以便用数学方法解释自然规律并进一步预测规律。因此相较于定性的描述，定量的刻画和应用更是自然科学的关键所在。自然科学的分析、对规律现象的确定性描述，这都离不开“数据”或者“量化”这一研究基础。\n        20世纪70年代以来，卫星遥感主要采取垂直观测方式，以获得地表二维信息，对获取的数据则基于地面目标漫反射的假定，作一些简单校正后利用地面目标的光谱特性作地表分类或经验判读。早期遥感的应用，更多的是基于定性描述，也就是通过可视的地物颜色、纹理、形状、大小等要素来对地物的各种属性进行推断并进行运用。但是，随着需求的发展，定性遥感越来越难以满足科研和应用的需求。\n        例如，卫星遥感通过云图可以很直观地显示各种气团的运动趋势，但中、长期天气预报的准确性仍不令人满意。其主要原因之一就是在大气动力学模型中，需要知道影响地面和大气温度的大气下垫面反照率和影响气流运动的粗糙度这些量化的信息，而定性的分析显然不能满足这个需求。\n        很自然地，人们开始着眼于通过遥感的方式来获取地物更多量化信息的研究，并期望定量遥感能承载更多的应用需求。\n        对应于定性遥感而言，定量遥感是从地物反射或发射的电磁辐射里，来推演得到地物某些特征定量化描述的手段。通俗地说，就是在遥感获取的各项电磁辐射信号的基础上，通过数字的或者物理的模型，将遥感信息与观测地表目标联系起来，定量地反演或推算目标的各种自然属性信息。\n        我们以全球气候变化研究为例。在全球气候变化研究中，定量的遥感数据产品起着至关重要的作用。它们不仅能够作为输入参数集来驱动数值过程模型运行、评价和验证其模拟结果，还可以通过适时地输入更新结合数据同化的方法确定过程模型的某些状态变量或者参数，以提高不同时空尺度的碳、水、氮通量等模拟精度并进行预测。在行业部门的各种业务应用中，各种评估对量化指标的旺盛需求，也对遥感的定量化提出了更高要求。",
+    "material_title": null,
+    "answer": "C ③①④⑥②⑤",
+    "answer_letters": "C",
+    "explanation": "对比选项，确定首句。③句指出非物质文化遗产门槛较高的问题，④句指出田野考察中拍摄影像的目的，均可以作首句，不易判断。\n继续观察，⑤句出现并列关联词“也”，指出被寄予了更多期待，体现出一种期望，应该与前文句子表意相同，呈现并列关系，对比选项中的④⑤、③⑤、②⑤以确定捆绑，④句指出田野考察中拍摄影像的目的，③句指出非物质文化遗产门槛较高的问题，强调大众不易深入了解，均与期望无关，②句指出“以期”给观众带来双重享受，可与⑤句更多“期待”形成并列捆绑，锁定C项，排除A、B、D三项。\n验证C项，③句指出非物质文化遗产门槛较高的问题，随即①句指出纪录片可帮助人们走近非遗，④⑥两句指出拍摄影像最初是为了做好非遗的记录和留存工作，现在也开始追求美，②⑤两句指出出现这样的变化是为了给观众带来双重享受，因此被寄予更多期待，语义完整流畅，逻辑恰当，验证无误。\n故正确答案为C。\n【文段出处】人民日报《在光影中感受非遗魅力》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5691997",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-513",
+    "source": "exam4",
+    "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "过去近20年间，地球深部生命研究取得的重要进展之一便是发现了海底洋壳生物圈，洋壳的体积庞大，是全球海洋沉积物总体积的5倍左右，栖息于此的微生物规模巨大，不可忽视，它们对全球生物地球化学元素循环和海底地貌风化都具有重要的潜在影响。然而，受采样技术和条件的限制，目前对洋壳岩石生物圈的研究和认识还十分有限。此前，有限的研究几乎全部集中于洋壳表层的玄武岩中，而对占洋壳体积近三分之二的下洋壳，尽管认为其也是深部微生物的可栖息环境之一，但尚缺少直接的证据，对栖息于此的微生物及其对极端环境的应对策略研究还是空白。\n这是一篇文章的开头，这篇文章最可能介绍：",
+    "options": [
+      "海底洋壳生物圈的发现过程和重要意义",
+      "全球海洋沉积物在海底的分布特征",
+      "海底地貌风化对微生物生存的影响",
+      "海洋下洋壳中的深部微生物及其生存策略"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①今天，世界上超过15亿人使用筷子，也就是说每五人中就有一人用筷子进餐。西方学者林恩·怀特等人根据取食方式，将世界文化一分为三，分别是手指取食、刀叉取食、筷子取食所构成的三大饮食文化圈。筷子取食方式主要流行在亚洲地区，筷子的发明地中国更是典型代表。\n②但是在古代中国，筷子在很长一段时间内并不是主要的饮食工具，出现最早且被用作主要取食工具的是“匕”，是一种状如匕首、介乎刀和匙之间的餐具，长柄浅斗，像今天的汤勺。\n③饮食史专家倾向于把食物分为两类：谷物类和非谷物类。以就餐而言，前者显然更重要，因为在许多地方，“吃一顿饭”通常就等于“吃了一种谷物”，无论是大米、小麦、小米还是玉米。在汉语中，“饭”泛指所有煮熟的谷物；在现代语境中，“饭”通常指的是“米饭”，也有可能指其他谷物煮熟的“饭”。这种表达方式，说明了谷物食品的重要性。在汉语口语中，非谷物类食物被称为“菜”，有时被称作“下饭菜”，有的方言中直接称为“下饭”。由此可知，“菜”的主要功能是辅助人们摄入谷物食品。\n④在古代中国，“匕”之所以是主要的饮食工具，是因为中国人最初就是用“匕”来取用谷物食品的，筷子最初则是用来夹取非谷物类食品的。这两种配套使用的餐具，在文献中被称为“匕箸”，相当于现代汉语的“勺子和筷子”。在“匕箸”的表述中，“匕”在前，“箸”在后，显示出勺子在进餐工具中的重要地位，从根本上说，显示的是中国古人食谱中“饭”与“菜”的主次关系。今天在朝鲜半岛，我们仍能看到这种饮食传统的延续。就像中国古代的饮食习俗，朝鲜或韩国人通常用勺子取食谷物食品（即米饭），而用筷子夹取非谷物类的食品。\n⑤古代中国人和今天朝鲜半岛居民用勺子和筷子来进食，反映了饮食和文化的双重影响。从上古到唐代，中国北方以及朝鲜半岛的主要粮食是小米。这是一种适合该地区气候的作物，既耐寒又抗涝。不过小米烧熟之后不像有黏性的稻米易于团成块状，因此更适合煮成粥。根据中国礼仪文献，食粥用勺子更好，筷子则主要用于从有汤的菜中夹起食物，或夹取非谷物类的食品，是一种次于勺子的进餐工具。\n⑥筷子的角色在汉代发生了变化，这与小麦粉制成的食品（如面条、饺子、煎饼和烧饼等）在此时开始变得日益流行有关。考古发现证明，古代中国人很早就学会用臼和杵研磨谷物制作面条。世界上最早的面条就是在中国的西北地区发现的，其原料是小米，有超过四千年的历史。到了汉代，由人或动物带动的石磨逐渐普及。除了小米，中国人也开始研磨小麦。这可能是受到中亚文化的影响。在研磨成为一种广为接受的小麦加工方法之前，中国人煮食完整的小麦，即“麦饭”。至少在中国，小麦的食用经历了一个从“粒食”到“粉食”的过程。这一转化并非一蹴而就，因为在面粉出现之后，许多地区仍然保留了食用麦饭的传统，不过毫无疑问，是面粉把小麦变成了更受欢迎的谷物食品。到了唐代末年，即10世纪初，小麦已经变得非常重要，足以动摇小米在中国北方农作物中的霸主地位。\n⑦而在南方地区，稻米从远古时代起就是主粮，南方居民可能很早就使用筷子来取食米饭和其他配食。在宋代，由于选用了来自越南的早熟新品种，水稻产量在中国南方和北方都得到很大提高。到了明代，水稻种植面积持续增长。此外，大约从明代甚至更早开始，人们渐渐采用了合食制，即大家一同坐在桌旁进食，筷子被用来夹取所有食物。于是，勺子渐渐丧失了原来取用谷物类食品的功用，而主要用来舀汤，从以前用来吃饭的“饭匙”变成了“汤匙”，直到今天依然如此。",
+    "material_title": null,
+    "answer": "D 海洋下洋壳中的深部微生物及其生存策略",
+    "answer_letters": "D",
+    "explanation": "此题提问方式比较特殊，为接语选择题的变形。文段开篇引出海底洋壳生物圈这一话题并阐述其重要影响，接下来通过转折关联词“然而”指出目前对其认识和研究不足的现状，尾句先是阐述之前的研究主要集中在“洋壳表层”，而对于“下洋壳”的研究不足，而后通过转折关联词“但”进一步指出对生存于此的微生物及其生存策略研究还是空白，故下文应围绕生存在海洋下洋壳中的深部微生物及其生存于此的策略展开详细论述，对应D项。\nA项，“海底洋壳生物圈”为文段开篇的话题，而后文着重强调对于海洋下洋壳中的深部微生物研究不足，偏离文段最后谈论的核心话题，排除；\nB项，未包含文段论述的核心话题“下洋壳”，偏离文段中心，排除；\nC项，“海底地貌风化”对应文段首句，偏离文段最后谈论的核心话题“下洋壳”，排除。\n故正确答案为D。\n【文段出处】《国际顶尖学术期刊发表同济大学李江涛副教授等最新研究成果：揭示了海洋下洋壳岩石中存在的深部生命圈及其生存策略》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2719301",
+    "region": "国考",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-514",
+    "source": "exam4",
+    "origin": "2017年深圳市公务员录用考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "在旅游业中，如果说游客不文明行为是一种“陋习”，有碍观瞻不能不改的话，那么商家的宰客行为就是一种“顽疾”。如果不大力整治，不仅会妨碍旅游业的健康发展，还可能会“恶化”“癌变”，危及整个行业的生命。\n作者最可能支持的观点是：",
+    "options": [
+      "如果说游客不文明行为是一种“陋习”，那么商家的宰客行为就是一种“顽疾”",
+      "如果商家的宰客行为都不是一种“顽疾”，那么游客的不文明行为也算不上是一种“陋习”",
+      "商家的宰客行为都已危及整个行业的生命了，那么游客的不文明行为也就无须改正了",
+      "如果商家的宰客行为已经“恶化”“癌变”了，那么大力整治也无济于事"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 如果商家的宰客行为都不是一种“顽疾”，那么游客的不文明行为也算不上是一种“陋习”",
+    "answer_letters": "B",
+    "explanation": "第一步：翻译题干。\n游客的不文明行为是一种“陋习” 且 有碍观瞻不能不改商家“宰客”行为就是一种“顽疾”；\n不大力整治妨碍旅游业的健康发展 且 可能“恶化”“癌变”。\n第二步：逐一分析选项。\nA项：翻译为游客的不文明行为是一种“陋习”商家“宰客”行为就是一种“顽疾”，题干翻译中的前半段是一个“且”关系，只肯定其中的一个，是不能推出箭头后的内容，不能推出，排除；\nB项：翻译为商家“宰客”行为不是一种“顽疾”游客的不文明行为不是一种“陋习”，根据否后推否前，可以得出：游客的不文明行为不是一种“陋习”，或者不会“有碍观瞻不能不改”，这个“或”关系为真，其中的一个可能为真，因此该项可能是作者支持的观点，当选；\nC项：翻译为危及整个行业无须改正，是对的肯后，肯后无必然结论，不能推出，排除；\nD项：翻译为“恶化”“癌变”大力整治无济于事，题干并没有提及“整治无济于事”的概念，不能推出，排除。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1798106",
+    "region": "深圳市考",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-515",
+    "source": "exam4",
+    "origin": "2022年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X04",
+    "kp_name": "语句衔接",
+    "stem": "①强调严格执法，让违法者敬法畏法，但绝不是暴力执法、过激执法，要让执法既有力度又有温度\n②要推进严格规范公正文明执法，提高司法公信力\n③同时，一些地方运动式、“一刀切”执法问题仍时有发生，执法不作为问题突出\n④近年来，我们整治执法不规范、乱作为等问题，取得很大成效\n⑤要加强省市县乡四级全覆盖的行政执法协调监督工作体系建设，强化全方位、全流程监督，提高执法质量\n⑥行政执法工作面广量大，一头连着政府，一头连着群众，直接关系群众对党和政府的信任、对法治的信心\n将以上6个句子重新排列，语序正确的一项是：",
+    "options": [
+      "①⑥③②④⑤",
+      "⑥②④③①⑤",
+      "④③②⑤⑥①",
+      "②③⑥⑤④①"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B ⑥②④③①⑤",
+    "answer_letters": "B",
+    "explanation": "对比选项，确定首句。①句指出严格执法的具体做法，②句指出推进严格规范公正文明执法的办法，④句通过“近年来”指出整治执法问题取得很大成效，⑥句引出行政执法的话题，对比发现，①②两句为对策类表述，②句引出要严格执法，①句具体展开如何实现，②句应在①句之前，排除A项。\n接下来，寻找其他线索，③句出现“同时”，介绍行政执法存在的问题，对比选项，③句之前分别是④句和②句，②句提出对策，④句介绍执法工作取得的成效，④③两句衔接恰当，②③两句衔接不当，排除D项。\n进一步分析，⑥句说明行政执法直接关系到群众对法治的信心，指出行政执法的影响，②句提出对策，要推进严格规范公正文明执法，以此提高司法公信力。根据逻辑顺序可知，应先介绍行政执法的影响，再据此提出要如何行政执法，故⑥句应在②句之前，排除C项。\n故正确答案为B。\n【文段出处】《坚定不移走中国特色社会主义法治道路 为全面建设社会主义现代化国家提供有力法治保障》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4637375",
+    "region": "国考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-516",
     "source": "exam4",
     "origin": "河北省2019年度定向招录选调生考试《基本素质和能力测试》题",
     "type": "single",
@@ -10001,7 +17164,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-302",
+    "id": "exam4-517",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -10034,7 +17197,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-303",
+    "id": "exam4-518",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10067,7 +17230,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-304",
+    "id": "exam4-519",
     "source": "exam4",
     "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10100,7 +17263,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-305",
+    "id": "exam4-520",
     "source": "exam4",
     "origin": "2018年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10133,7 +17296,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-306",
+    "id": "exam4-521",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10166,7 +17329,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-307",
+    "id": "exam4-522",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10199,7 +17362,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-308",
+    "id": "exam4-523",
     "source": "exam4",
     "origin": "2021年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -10232,7 +17395,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-309",
+    "id": "exam4-524",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10265,7 +17428,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-310",
+    "id": "exam4-525",
     "source": "exam4",
     "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -10298,7 +17461,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-311",
+    "id": "exam4-526",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -10331,7 +17494,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-312",
+    "id": "exam4-527",
     "source": "exam4",
     "origin": "2021年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -10364,7 +17527,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-313",
+    "id": "exam4-528",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10397,7 +17560,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-314",
+    "id": "exam4-529",
     "source": "exam4",
     "origin": "2021年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10430,7 +17593,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-315",
+    "id": "exam4-530",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -10463,7 +17626,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-316",
+    "id": "exam4-531",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10496,7 +17659,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-317",
+    "id": "exam4-532",
     "source": "exam4",
     "origin": "2021年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -10529,7 +17692,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-318",
+    "id": "exam4-533",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10562,7 +17725,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-319",
+    "id": "exam4-534",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10595,7 +17758,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-320",
+    "id": "exam4-535",
     "source": "exam4",
     "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10628,7 +17791,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-321",
+    "id": "exam4-536",
     "source": "exam4",
     "origin": "2021年新疆生产建设兵团行政执法类公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10661,7 +17824,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-322",
+    "id": "exam4-537",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10694,7 +17857,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-323",
+    "id": "exam4-538",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10727,7 +17890,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-324",
+    "id": "exam4-539",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10760,7 +17923,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-325",
+    "id": "exam4-540",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10793,7 +17956,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-326",
+    "id": "exam4-541",
     "source": "exam4",
     "origin": "2021年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -10826,7 +17989,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-327",
+    "id": "exam4-542",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10859,7 +18022,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-328",
+    "id": "exam4-543",
     "source": "exam4",
     "origin": "2020年北京市公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -10892,7 +18055,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-329",
+    "id": "exam4-544",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -10925,7 +18088,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-330",
+    "id": "exam4-545",
     "source": "exam4",
     "origin": "2018年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -10958,7 +18121,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-331",
+    "id": "exam4-546",
     "source": "exam4",
     "origin": "2025年辽宁省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -10991,7 +18154,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-332",
+    "id": "exam4-547",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11024,7 +18187,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-333",
+    "id": "exam4-548",
     "source": "exam4",
     "origin": "2019年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -11057,7 +18220,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-334",
+    "id": "exam4-549",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -11090,7 +18253,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-335",
+    "id": "exam4-550",
     "source": "exam4",
     "origin": "2023年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11123,7 +18286,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-336",
+    "id": "exam4-551",
     "source": "exam4",
     "origin": "2019年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -11156,7 +18319,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-337",
+    "id": "exam4-552",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -11189,7 +18352,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-338",
+    "id": "exam4-553",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11222,7 +18385,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-339",
+    "id": "exam4-554",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11255,7 +18418,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-340",
+    "id": "exam4-555",
     "source": "exam4",
     "origin": "2020年北京市公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -11288,7 +18451,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-341",
+    "id": "exam4-556",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -11321,7 +18484,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-342",
+    "id": "exam4-557",
     "source": "exam4",
     "origin": "2017年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -11354,7 +18517,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-343",
+    "id": "exam4-558",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11387,7 +18550,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-344",
+    "id": "exam4-559",
     "source": "exam4",
     "origin": "2020年北京市定向选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -11420,7 +18583,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-345",
+    "id": "exam4-560",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -11453,7 +18616,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-346",
+    "id": "exam4-561",
     "source": "exam4",
     "origin": "2019年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11486,7 +18649,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-347",
+    "id": "exam4-562",
     "source": "exam4",
     "origin": "2023年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11519,7 +18682,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-348",
+    "id": "exam4-563",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11552,7 +18715,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-349",
+    "id": "exam4-564",
     "source": "exam4",
     "origin": "2017年北京市公务员录用考试《行测》题",
     "type": "single",
@@ -11585,7 +18748,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-350",
+    "id": "exam4-565",
     "source": "exam4",
     "origin": "2019年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -11618,7 +18781,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-351",
+    "id": "exam4-566",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -11651,7 +18814,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-352",
+    "id": "exam4-567",
     "source": "exam4",
     "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -11684,7 +18847,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-353",
+    "id": "exam4-568",
     "source": "exam4",
     "origin": "2023年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11717,7 +18880,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-354",
+    "id": "exam4-569",
     "source": "exam4",
     "origin": "2018年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -11750,7 +18913,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-355",
+    "id": "exam4-570",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11783,7 +18946,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-356",
+    "id": "exam4-571",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11816,7 +18979,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-357",
+    "id": "exam4-572",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -11849,7 +19012,865 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-358",
+    "id": "exam4-573",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "我国在改革开放后逐渐认识到保护民间文学艺术作品的重要性，并在1990年著作权法规定保护办法另行规定。但时隔三十余年，保护办法仍未出台。尽管如此，在著作权法颁布后，学界就民间文学艺术作品法律保护展开研究讨论，提出多种保护方案，涉及权利客体、权利主体、权利内容、保护期限、权利限制等方面的问题。当然，也有个别学者反对用著作权法保护民间文学艺术作品，主张通过公法加以保护。与此同时，国家版权局也加快推进相关立法，但因质疑声音过大而夭折。\n作者可能赞同下列哪一观点？",
+    "options": [
+      "通过公法保护民间文学艺术作品是最可行的路径",
+      "围绕民间文学艺术作品法律保护的争议流于表面",
+      "国家版权局应就民间文学保护倾听多方面意见",
+      "民间文学艺术作品法律保护缺位状态亟须改变"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 民间文学艺术作品法律保护缺位状态亟须改变",
+    "answer_letters": "D",
+    "explanation": "文段开篇指出我国认识到保护民间文学艺术作品的重要性，并在著作权法中规定对保护办法另行规定。随后通过“但”表转折，指出当前民间文学艺术作品的保护办法仍然没有出台。接着介绍著作权法颁布后，学界针对民间文学艺术作品法律保护曾提出多种保护方案，涉及多方面问题，并指出个别学者主张通过公法加以保护。最后通过“与此同时”表示并列，介绍国家版权局也加快推进相关立法，但因受到强烈质疑而夭折。整个文段都是围绕民间文学艺术作品法律保护缺失这一问题展开论述，意在强调当前亟须出台民间文学艺术作品的保护法，对应D项。\nA项，“通过公法保护民间文学艺术作品”仅为个别学者的观点，“最可行”表述过于绝对，排除；\nB项，文段指出学界就民间文学艺术作品法律保护展开的研究讨论涉及多方面问题，“流于表面”与文意相悖，排除；\nC项，仅对应“与此同时”之后的内容，表述片面，且文段指出国家版权局的立法工作因受到质疑而夭折，并非没有“倾听多方面意见”，排除。\n故正确答案为D。\n【文段出处】《中国特色民间文学艺术作品著作权保护理论的构建》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445707",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-574",
+    "source": "exam4",
+    "origin": "2018年上海市行政执法类考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "“其活动成果难以登‘作品’或‘文章’之堂者”一句中所说的作品、文章指的是        。",
+    "options": [
+      "诗词",
+      "日常应用文",
+      "杂文",
+      "政论"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "不少论著都已用“主题”这个概念来代替过去习用的“主题思想”了。但一些论者依然认为，一部作品、一篇文章，总得表现出一个“思想”。有论者简言之曰：“主题是作者对文章中提出并加以解决的问题的评价。”写作活动的目的都说成是为了表现一个“思想”、一种“评价”的观点，是千千万万人日常从事的活动，撇开其活动成果难以登“作品”或“文章”之堂者。这些天天“生产”出来的千千万万鸿篇短章，其内容和形式是何等纷繁复杂啊！即以文学创作而论，仅仅描绘一种情景，抒发一种情绪，表露一种情趣，宣泄一种感觉，却并不曲折地或直白地宣传某种观点、说明某种看法的篇什，千百年来真可谓汗牛充栋。20世纪的后几十年中，不少人力图阐明古典山水诗中的什么思想，或阐明当代朦胧诗中的什么观点，但结果不是徒劳无益就是主观臆测。在我看来，在这类篇什中，活跃着的是作者的审美意识、感情波涛，而不是理性的“思索”、理念的“评价”。因此，其中并不存在一些教科书上所说的那种“主题”或“主题思想”——或者说，我们应该改变对“主题”或“主题思想”这一概念的理解。",
+    "material_title": null,
+    "answer": "C 杂文",
+    "answer_letters": "C",
+    "explanation": "本题为词句理解题。题干的“作品”“文章”出现在文章中间，需结合前后文进行理解，前文介绍一部作品、一篇文章，需表现出一个“思想”，表达“思想”是千千万万人日常从事的活动，后文介绍鸿篇短章仅描绘一种情景，抒发一种情绪等，并不能表现出“思想”，人们也无法阐明古典山水诗、当代朦胧诗的“思想”，故“作品”“文章”应指代人们日常撰写的有“思想”的作品，C项“杂文”泛指传统诗文之外的多样化文体，以短小犀利、论辩与形象结合为核心特征，常运用幽默讽刺反映社会现实，符合“人们日常撰写的有‘思想’的作品”的特点，当选。\nA项，文章介绍了古典山水诗、当代朦胧诗的“思想”无法被阐明，不符合“有‘思想’”的特点，故“诗词”并非“作品”或“文章”所指代的内容，排除；\nB项，“日常应用文”的核心功能是传递实用信息，其内容多为事务性陈述，如条据、海报、启事、条例、合同等，并无“思想”的承载，排除；\nD项，“政论”指针对当时政治问题发表的评论，话题范围缩小，文章介绍的是“千千万万人日常从事的活动”，排除。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11445957",
+    "region": "上海",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-575",
+    "source": "exam4",
+    "origin": "2023年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "到了惊蛰，春天总算坐稳了他的江山，从此，他将以王者的姿态，号令那些自然界“欣欣然睁开了眼”的“臣民”。\n作者用的修辞是：",
+    "options": [
+      "比拟 比喻 引用",
+      "引用 比拟 借代",
+      "比喻 引用 双关",
+      "双关 借代 比拟"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 比拟 比喻 引用",
+    "answer_letters": "A",
+    "explanation": "A项，“比拟”是把一个事物当作另外一个事物来描述、说明，比拟的辞格是将人比作物、将物比作人，或将甲物化为乙物。根据“春天总算坐稳了他的江山”可知，此处将春天拟作人，使用了“比拟”的修辞手法，只有人才能发出“坐”的动作；“引用”指在说话或写作中引用现成的话，如诗句、格言、成语等，以表达自己思想感情的修辞方法，文中“欣欣然睁开了眼”出自朱自清写的《春》一文，使用了“引用”的修辞手法；“比喻”指打比方，即用某些有类似特点的事物来比拟想要说的某一事物，文段最后将自然界中的生命比作了“臣民”，使用了“比喻”的修辞手法，表述正确，当选；\nB项，“借代”指不直接把所要说的事物名称说出来，而用跟它有关系的另一种事物的名称来称呼它，而文中的“王者”“臣民”与“惊蛰”“春天”并无关系，不属于“借代”的修辞手法，排除；\nC、D两项，“双关”指在一定的语言环境中，利用词的多义或同音的条件，有意使语句具有两种意思，言在此而意在彼，文段并未使用该修辞手法，排除。\n故正确答案为A。\n【文段出处】《惊蛰，春天的号令》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510124",
+    "region": "内蒙古",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-576",
+    "source": "exam4",
+    "origin": "2020年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "作者认为，高铁开通最重要的意义在于",
+    "options": [
+      "促进人力资本的流动",
+      "帮助低技能劳动力就业",
+      "解除异地就业后顾之忧",
+      "推动产业结构的升级"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "交通基础设施建设常被国内外学者用来解释城乡收入差距问题，而关于交通基础设施建设对城乡收入差距的影响方向研究则倍受关注。以京津城际高速铁路的开通为标志，中国交通基础设施建设正在迅速变化。那么，高铁开通将会对城乡收入差距产生怎样的影响？\n        高铁开通对城乡收入差距的影响机理主要表现为：对于部分需要兼顾父母与子女照料的高技能劳动力而言，其在选择劳动区位时往往会产生父母与子女因高房价不能同自己一起进入发达地区的顾虑，        。在交通效率不高的时代，部分高技能劳动力由于无法解决家庭照料和异地就业之间的矛盾而放弃在发达地区的异地就业行为。但是，高铁的出现将缓解这一矛盾，相对于传统的交通运输方式，高铁最大的特点就是缩短了区域之间的时间距离。这一“时空压缩”效应意味着高技能劳动力可以通过随时来往于发达地区与欠发达地区之间来兼顾家庭照料与异地就业。\n        对于低技能劳动力而言，由于高铁的高价特征，其与高技能劳动力对高铁的需求弹性有所差异。对于收入水平相对较低的低技能劳动力而言，其在出行时选择高铁出行的概率要远低于收入较高的高技能劳动力。低技能劳动力与高技能劳动力对高铁的需求弹性差异使得越来越多的高技能劳动力流向发达地区。\n        人力资本在发达地区的集聚不仅促进了发达地区产业升级，也加速了传统产业从发达地区向欠发达地区转移。欠发达地区在承接了由部分发达地区转移的传统产业后，对低技能劳动力的用工需求大幅增加。这为低技能劳动力提供了部分就业机会，低技能劳动力由农业部门转移至工业部门将提高欠发达地区低技能劳动力的整体收入水平，缩小城乡收入差距。\n        此外，高技能劳动力与低技能劳动力存在一定的技能互补性。当高技能劳动力受到高铁开通影响加速向发达地区集聚时，低技能劳动力相对受到高铁开通的影响较小。这会使得发达地区出现低技能劳动力供给相对短缺的情况。低技能劳动力的短缺也将相对提升低技能劳动力工资水平，有利于缩小城乡收入差距。",
+    "material_title": null,
+    "answer": "A 促进人力资本的流动",
+    "answer_letters": "A",
+    "explanation": "文段开篇引出高铁开通影响城乡收入差距的相关话题，提出交通效率不高给高技能劳动力的家庭照料和异地就业之间带来了矛盾。转折之后通过程度词“最大的”强调高铁可以让高技能劳动力随时往来异地，兼顾家庭照料与异地就业。后文具体分析了相关原理，并且具体阐述在解决了高技能劳动异地往返兼顾就业和家庭的问题后，高铁让高技能的劳动力愿意在发达地区创造价值，由此带来的人力资本流动促进地区产业变动、低技能劳动力拥有就业机会，通过“此外”表示并列提出可以让高低技能劳动力互补，促进低技能劳动力收入等一系列好处，后文是在进行具体的解释说明。故整个文段都在强调高铁开通后，高技能与低技能人群可以在发达地区与欠发达地区流动，缩小城乡差距，对应A项。\nB项，仅提到“低技能劳动力”，表述片面，文段还提及到“高技能人群”，排除；\nC项，“解决异地就业后顾之忧”并非文段所强调的重点，且解决就业的后顾之忧仍然是为了促进人力资本流动，故排除；\nD项，属于文段非重点内容且表述片面，文段意在强调“人力流动”，排除。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2452747",
+    "region": "江苏",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-577",
+    "source": "exam4",
+    "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "“西方中心主义”的科学史长期宣扬科学、科学精神、科学思维、科学成就是西方特有的先进事物，中国历史上没有或乏善可陈。如一些观点认为，“在中国，系统化的、自然主义的思维得不到发展”“中国的科学是微不足道的······”这些观点接受“西方中心主义”知识灌输，把中国历史上各种科学技术成就包括一些科学原理的发现和研究，如勾股定理、星体运行规律、医学原理等都贬低成“实用技术”。这种将“科学原理”与“实用技术”割裂的逻辑，本质上是用西方近代科学标准剪裁中国古代科技史，忽视了不同文明对“科学”的多元定义。\n这段文字意在指出“西方中心主义”科学史观的哪一错误？",
+    "options": [
+      "将科学精神与技术应用割裂看待",
+      "忽视中国古代科技成就的实用性价值",
+      "混淆“科学原理”与“实用技术”的概念边界",
+      "以西方近代科学标准否定中国古代科学技术成就"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "每到假期，在良渚古城遗址公园的公众考古区，招募成团的公众考古志愿者总会如约而至，来自浙江省文物考古研究所良渚工作站的专家会耐心地给志愿者讲解良渚文化和考古知识。\n        “________” 杭州市民小杨听得津津有味。第一次体验考古的他兴奋地挥着手铲，走向发掘体验区内画好的方格网，跃跃欲试。\n        良渚古城遗址公园的社教专员先教大家学习如何使用考古手铲、刷子等工具，然后指导大家开始铲边、刮面、捡拾等程序。一把手铲，开启一段探知悠久文明的惊喜之旅。半小时后，小杨捧着刚刚挖出来的文物，向大家展示。专家初步断定，这是一块商周时期的陶片，距今有两三千年的历史。收获惊喜，更要做好保护。志愿者给挖到的 “宝贝” 挨个儿登记、贴标签，并装袋封存，完成考古日志。\n        “参加公众考古活动让我对考古工作有了更直观、更深入的认识，也能更深刻地感受良渚文明的魅力。” 小杨说。",
+    "material_title": null,
+    "answer": "D 以西方近代科学标准否定中国古代科学技术成就",
+    "answer_letters": "D",
+    "explanation": "文段开篇提出“西方中心主义”科学史观对中国古代科学的片面论断，接着举例说明其将中国古代的勾股定理、星体运行规律等科学原理发现贬低为“实用技术”。最后通过“这种”指代上文做总结，强调“西方中心主义”科学史存在割裂“科学原理”与“实用技术”的逻辑，并点明这一逻辑的本质，即用西方近代科学标准剪裁中国古代科技史，忽视中国对“科学”的定义。故“西方中心主义”科学史观的表层现象是割裂“科学原理”与“实用技术”，本质错误则是用西方标准来否定中国古代科技成就，对应D项。\nA项，“将科学精神与技术应用割裂看待”只是题干提到的表层现象，并非其本质错误，排除；\nB项，根据“把中国历史上各种科学技术成就······贬低成‘实用技术’”可知，“西方中心主义”承认中国科技的实用性价值，故“忽视实用性价值”与文意相悖，排除；\nC项，“混淆概念边界”与文意不符，文段说的是“割裂”二者，而非“混淆”，且只对应题干提到的表层现象，排除。\n故正确答案为D。\n【文段出处】《科学史上西方中心的思维定式与历史虚无主义》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12019785",
+    "region": "浙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-578",
+    "source": "exam4",
+    "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "“搭子”泛指具有相同爱好，一起从事某种活动的同伴，当下很多年轻人在日常生活中有各类“搭子”，如“旅游搭子”“饭搭子”“学习搭子”等，与朋友不同，“搭子”是一种更为轻松的社交对象。“搭子”的互动往往被控制在满足特定需求的范围内，通常用化名或简称，相互之间不会主动打听隐私，在降低人际交往成本的同时，还能体验不同的兴趣爱好。从心理学角度来看，“搭子现象”体现人际交往和群体归属的原理。人们倾向于与有共同之处的人建立联系，共同的兴趣爱好、目标追求能让人彼此间找到认同感和归属感。不仅如此，“搭子现象”也体现了年轻人对个性化和自我实现的追求。通过与不同领域、不同背景的人交往合作，年轻人可以拓宽视野、丰富经验，进而实现自我成长和提升。\n以下对“搭子社交”的概括最准确的是（    ）。",
+    "options": [
+      "是年轻人中流行的全新社交模式，旨在替代传统朋友关系，以满足情感需求",
+      "以有相同爱好为基础，在有限互动中降低交往成本并促进个人成长的社交形式",
+      "是一种极度注重兴趣爱好匹配，忽略人际交往深度与情感交流的实用型社交方式",
+      "通过简单组合完成特定事项的临时性社交行为，符合年轻人个性化和自我实现需求"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 以有相同爱好为基础，在有限互动中降低交往成本并促进个人成长的社交形式",
+    "answer_letters": "B",
+    "explanation": "文段开篇通过下定义介绍“搭子”是有相同爱好并一起活动的同伴，是一种更为轻松的社交对象，其互动控制在特定需求范围内，能降低人际交往成本，体验不同的兴趣爱好。接着从心理学角度说明“搭子”基于共同的兴趣爱好建立联系，能让人有认同感和归属感。随后通过“不仅如此······也”表并列，指出年轻人通过与不同领域，不同背景的人交往合作，拓宽视野、实现自我成长。故文段重点指出“搭子社交”是以有相同爱好为基础，在有限互动中降低交往成本并促进个人成长的社交形式，对应B项。\nA项，文段仅说明“搭子”与朋友不同，“替代传统朋友关系”表述过于绝对，排除；\nC项，“忽略人际交往深度与情感交流”表述错误，文段只是说互动控制在特定范围内，并非直接忽略情感交流，且“注重兴趣爱好匹配”仅对应并列前半部分，表述片面，排除；\nD项，“临时性社交行为”文段未明确提及，无中生有，且“年轻人个性化和自我实现需求”仅对应并列后半部分，表述片面，排除。\n故正确答案为B。\n【文段出处】桂林日报《年轻人怎就迷上了“搭子社交”？》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13432343",
+    "region": "深圳市考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-579",
+    "source": "exam4",
+    "origin": "2019年北京市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "下列哪项可以作为支持第2段观点的例证？",
+    "options": [
+      "盘旋在支架上的牵牛花的藤在旋转时，一律按逆时针方向盘旋而上，如果人为地将其缠成左旋，它生出新藤后仍不改右旋特性",
+      "奥地利生物学家孟德尔发现，把一种开紫花的豌豆种和一种开白花的豌豆种结合在一起，第一次结出来的豌豆开紫花，第二次紫白相间，第三次全白",
+      "18世纪法国科学家德梅朗发现，含羞草叶片在恒定的黑暗环境下仍表现出24小时的波动性变化",
+      "山东济宁府北宋土层中出土的莲子“沉睡千年”后在浙江杭州复活，生出了嫩绿茎叶"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "阅读以下文字，完成51-55题\n        记忆是一项原理复杂又十分个性化的生理活动。①记忆的形成机制尚没有确切的结论，如何衡量记忆的效果也是众说纷纭，更不要说对何时的记忆更高效进行判定和解析了。②无论我们记忆的是一篇文章还是一段旋律，都离不开相关神经元的活动。区别只在于有哪些神经元参与，有多少神经元参与，以及神经活动的频率高低等。当足够多的电活动使神经元开始形成稳定联系后，相关的记忆便得到巩固。③在这个过程中，神经元的活力、体内激素水平的高低，都会影响记忆的形成。④\n        虽然人体是复杂的系统，但总会存在一个相对合适的状态。这个状态合适的时间，便是记忆相对高效的时间。而身体状态随着时间呈现出周期性调整，这是生物体存在节律性的一种表现。2017年，诺贝尔生理学或医学奖被授予三位研究“生物节律的分子机制”的科学家。人类用上百年的时间证明：生物体的状态随着时间的进展，受到内源性的调节。这种24小时的生物节律，完全是因为在生物体内有若干蛋白呈现周期性的相互作用。\n        记忆是一种生理功能，它的形成和巩固，需要相应结构的配合。功能依附在结构之上，结构越合适，功能便越强大。但是，究竟什么影响着记忆力呢？这完全因人而异，比如，充足的睡眠、愉快的心情、强烈的刺激，甚至是之前的学习基础，都可能是重要的因素。另外，人体内存在着一种自主性的生物钟。外部环境的改变，并不会对这套机制产生决定性的影响。但是，这套自主性的生物钟，只是影响记忆的众多因素之一。我们并不能一刀切地宣布，什么时间是记忆最好的时候。从研究的角度来说，想要知道自主性生物钟对记忆的影响，需要先把其他所有因素都排除掉。被试者必须完全均一，不能有个性化的情感，不能有个性化的认知，也不能有个性化的饮食。这显然很难做到。\n        对记忆的研究，应该立足于改善我们的学习状态，大多数人完全没有必要知道生物钟究竟影响了多少记忆。每个人所处的环境不同，测试结果可能和当地的气候有关，也可能和我们吃的东西有关······我们只要花一些时间，在不同的时间段做同样的学习，过一段时间比较效果，用这种方法摸索出适合自己记忆的方法。",
+    "material_title": null,
+    "answer": "C 18世纪法国科学家德梅朗发现，含羞草叶片在恒定的黑暗环境下仍表现出24小时的波动性变化",
+    "answer_letters": "C",
+    "explanation": "根据文章第2段，开头指出人体存在相对合适的状态，接着对其进行进一步解释，然后通过指代词“这”对前文总结强调生物体存在节律性。接着列举科学家的例子进行解释说明，强调“生物体的状态随着时间的进展，受到内源性的调节”，最后通过指代词“这”对前文进行总结，强调生物体存在周期性的24小时的生物节律。对应C项，含羞草片在黑暗环境下的仍24小时波动性变化符合观点中24小时的生物节律的特征。其中，“在恒定的黑暗环境下仍表现”，即不管黑暗还是光明均会发生变化，对应“随时间的进展，受到内源性的调节”，“24小时波动性变化”对应“24小时的生物节律”，可以作为观点的例证。\n A项，牵牛花藤的右旋特性没有体现出“24小时的生物节律”，不符合文段观点，排除；\nB项，豌豆开花体现出的是生物体的状态随着杂交导致的内源性变化而变化，并且没有体现出24小时的周期性调节，排除；\nD项，古莲子萌发，并未体现出“24小时的生物节律”，排除。\n故正确答案为C项。\n【文段出处】《早晨记忆力最好?原来我们被骗了这么多年》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2274578",
+    "region": "北京",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-580",
+    "source": "exam4",
+    "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "据史料记载，从明代永乐年间开始，官窑瓷器上便有落帝王年号款的传统。然而，十五世纪中期，即明代的正统、景泰、天顺时期，帝位更迭频繁，政局动荡，至今未见任何一件有明确纪年的陶瓷器物。由于不书年款，史料记载语焉不详，这三朝的官窑面貌一直模糊不清，被称为中国陶瓷史上的“空白期”或“黑暗期”。\n这段时期之所以被称为“空白期”或“黑暗期”是因为：",
+    "options": [
+      "瓷器上未落帝王年号款",
+      "帝位更迭频繁，政局动荡",
+      "未有这三朝的陶瓷器物存世",
+      "史料记载语焉不详"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "今夫权衡规矩，一定而不易，不为秦楚变节，不为胡越改容，常一而不邪，方行而不流，一日刑之，万世传之，而以无为为之。故国有亡主，而世无废道；人有困穷，而理无不通。由此观之，无为者，道之宗。故得道之宗，应物无穷；任人之才，难以至治。\n        汤、武，圣主也，而不能与越人乘斡舟而浮于江湖；伊尹，贤相也，而不能与胡人骑骡马而服驹駼；孔、墨博通，而不能与山居者入榛薄险阻也。由此观之，则人知之于物也，浅矣。而欲以遍照海内，存万方，不因道之数，而专己之能，则其穷不达矣。故智不足以治天下也，桀之力，制觡伸钩，索铁歙金，椎移大牺，水杀鼋鼍，陆捕熊罴，然汤革车三百乘，困之鸣条，擒之焦门。由此观之，勇力不足以持天下矣。\n        智不足以为治，勇不足以为强，则人材不足任，明也。而君人者不下庙堂之上，而知四海之外者，因物以识物，因人以知人也。故积力之所举，则无不胜也。众智之所为，则无不成也。坎井之无鼋鼍，隘也；园中之无修木，小也。夫举重鼎者，力少而不能胜也，及至其移徙之，不待其多力者。故千人之群无绝梁，万人之聚无废功。",
+    "material_title": null,
+    "answer": "A 瓷器上未落帝王年号款",
+    "answer_letters": "A",
+    "explanation": "文段开篇介绍背景，从明代永乐年间开始，官窑瓷器有落帝王年号款的传统。随后通过“然而”转折强调，因帝位更迭频繁、政局动荡，明代正统、景泰、天顺三朝的瓷器缺乏明确纪年。接着通过“由于”表示，因为这一时期的瓷器上没有写年款，史料记载模糊，很难明确这三朝瓷器的具体面貌，因此这一时期被称为中国陶瓷史上的“空白期”或“黑暗期”。由此可见，瓷器上没有落帝王年号款直接导致了我们无法准确找到属于这三朝的瓷器，最终造成了这一时期成为了中国陶瓷史上的“空白期”“黑暗期”，对应A项。\nB项，“帝位更迭频繁，政局动荡”对应转折后面官窑瓷器上不落帝王年号款的原因，并非这段时期被称为“空白期”或“黑暗期”的原因，排除；\nC项，文段仅论述“未见任何一件有明确纪年的陶瓷器物”，并非“未有这三朝的陶瓷器物存世”，偷换概念，排除；\nD项，造成“空白期”“黑暗期”的核心原因是未见到明确属于这一时期的瓷器，史料记载详实与否并非最核心的因素，排除。\n故正确答案为A。\n【文段出处】文汇报《解密中国陶瓷史上的“空白期”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5423764",
+    "region": "上海",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-581",
+    "source": "exam4",
+    "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "生活的起起落落，其实和四时变换是一样的道理，生活总会有高潮和低谷，但即便在低谷之中，我们也不必感到悲伤，在对未来的期待中，我们永远拥有不灭的希望。与此同时，我们也能用行动为自己赋予渡过难关的力量。\n上述内容用一句诗来表达，最恰当的是：",
+    "options": [
+      "三十功名尘与土，八千里路云和月",
+      "仰天大笑出门去，我辈岂是蓬蒿人",
+      "人有悲欢离合，月有阴晴圆缺",
+      "长风破浪会有时，直挂云帆济沧海"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "孙坚字文台，吴郡富春人，盖孙武之后也。\n        少为县吏。年十七，与父共载船至钱唐，会海贼胡玉等从匏里上掠取贾人财物，方於岸上分之，行旅皆住，船不敢进。坚谓父曰：“此贼可击，请讨之。”父曰：“非尔所图也。”坚行操刀上岸，以手东西指麾，若分部人兵以罗遮贼状。贼望见，以为官兵捕之，即委财物散走。坚追，斩得一级以还。父大惊。由是显闻，府召署假尉。\n        会稽妖贼许昌起於句章，自称阳明皇帝，与其子韶扇动诸县，众以万数。坚以郡司马募召精勇，得千馀人，与州郡合讨破之。是岁，熹平元年也。刺史臧旻列上功状，诏书除坚盐渎丞，数岁徙盱眙丞，又徙下邳丞。",
+    "material_title": null,
+    "answer": "D 长风破浪会有时，直挂云帆济沧海",
+    "answer_letters": "D",
+    "explanation": "文段开篇说明生活有高潮和低谷，接着通过转折标志词“但”强调在低谷时，我们要充满希望，并通过实际行动渡过难关。故文段重在强调希望与行动。D项“长风破浪会有时，直挂云帆济沧海”意为相信总有一天，我们能乘长风破万里浪，高高挂起云帆，在沧海中勇往直前，体现了面对困难时不绝希望，勇于拼搏，与文段重点相符，当选。\nA项，“三十功名尘与土，八千里路云和月”意为多年功名犹如尘土微不足道，还需披星戴月付出更大的努力，强调要建功立业，精忠报国，偏离文段中心，排除；\nB项，“仰天大笑出门去，我辈岂是蓬蒿人”意为仰面朝天纵声大笑着走出门去，我怎么会是长期身处草野之人，表现出狂傲自负与踌躇满志的人物形象，偏离文段中心，排除；\nC项，“人有悲欢离合，月有阴晴圆缺”意为人们有离别的痛苦、团聚的欢欣，月亮也会有阴伏晴出、团圆亏损，强调人事总处在变化之中，有好的时候也有不好的时候，对应“四时变换”，为转折之前的内容，非重点，排除。\n故正确答案为D。\n【文段出处】《阴霾终究会被阳光驱散 困难终究会被努力打败》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651933",
+    "region": "上海",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-582",
+    "source": "exam4",
+    "origin": "2020年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "对于高校人工智能师资短缺的原因，以下理由不符合原文意思的是：",
+    "options": [
+      "高校人工智能师资薪酬低",
+      "高校的人工智能课程应用性不足",
+      "人工智能人才总体缺口大",
+      "企业拥有更好的大数据研究条件"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人工智能近些年的快速发展与行业人才的需求特点，导致人工智能人才出现了巨大缺口。据数据显示，中国人工智能人才缺口已超过500万。巨大的人才缺口下，高校的人工智能人才教育不能缺位。但中国人工智能人才的教育现状并非无可挑剔。\n        就目前来看，中国缺乏顶尖的人工智能人才。国际人工智能协会评选出的208位院士中，中国籍仅占4席，不仅如此，中国高校还缺乏相应的人工智能师资力量。目前，全球人工智能领域在整体上存在人才匮乏的现状，大约只有10万人工智能人才。近些年来，受到企业高薪酬、大数据研究条件等因素影响，高校中人工智能师资的流失率不断增加。\n        据研究报告显示，全球共有超过360所具有人工智能研究方向的高校，其中美国拥有近170所，中国仅30多所。虽然一些中国高校开设了相关课程，但总体上缺乏人工智能的基础教学能力，在独自培养具有动手能力的应用型人才上有所欠缺。\n        随着人工智能站上风口，相关人才成为企业争夺的焦点，科大讯飞董事长刘庆峰表示，人工智能领域确实存在人才短缺的问题，导致中国目前人工智能人才的工资比硅谷、英国要高很多。人工智能发展作为国家战略，必须人才先行。",
+    "material_title": null,
+    "answer": "B 高校的人工智能课程应用性不足",
+    "answer_letters": "B",
+    "explanation": "A项，根据第二段“近些年来，受到企业高薪酬、大数据研究条件等因素影响，高校中人工智能师资的流失率不断增加”可知，“高校人工智能师资薪酬低”是高校人工智能师资短缺的原因之一，排除；\nB项，根据第三段“虽然一些中国高校开设了相关课程，但总体上缺乏人工智能的基础教学能力，在独自培养具有动手能力的应用型人才上有所欠缺”可知，“高校的人工智能课程应用性不足”是中国人工智能人才的教育现状之一，不是高校人工智能师资短缺的原因之一，当选；\nC项，根据第二段“目前，全球人工智能领域在整体上存在人才匮乏的现状，大约只有10万人工智能人才”可知，“人工智能人才总体缺口大”是高校人工智能师资短缺的原因之一，排除；\nD项，根据第二段“近些年来，受到企业高薪酬、大数据研究条件等因素影响，高校中人工智能师资的流失率不断增加”可知，“企业拥有更好的大数据研究条件”是高校人工智能师资短缺的原因之一，排除。\n本题为选非题，故正确答案为B。\n【文段出处】《高校加大人工智能人才培养力度 “机器人工程”专业成热门》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4678640",
+    "region": "选调",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-583",
+    "source": "exam4",
+    "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "算法书写时代是人类与人类的创造物即人工智能共同参与意义建构、分享创造性权能的历史阶段。在人工智能写作勾勒的图景中，首先呈现的是人机共生的创作界面。人类负责确立基本框架、情感基调和审美方向，人工智能则凭借庞大的数据库和计算能力生成变体文本。紧接着，人类继续对文本进行筛选、编辑并且最终确定。在这个过程中，人工智能在不断训练中得以迭代，人类的想象力边界也在与人工智能的协作中得以激发，一种新型的“创意”在人机相互生成、相互激励的关系中涌现，从而形成一种意义共创系统。\n根据这段文字，下列最符合作者态度的是：",
+    "options": [
+      "人工智能作品是人类集体智慧的结晶",
+      "人工智能写作可能引发新的伦理困境",
+      "人类应在人机互动过程中保持主体性",
+      "算法书写时代的作品原创性或将改变"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "古代两河流域的界碑是一种石碑，一般上半部刻着宗教题材的浮雕，如各种神灵的形象和武器等，下半部以楔形文字刻写着各类文献。界碑主要存在于公元前16世纪至公元前12世纪的加喜特巴比伦时期，但界碑的起源可追溯至早王朝时期，一直存在于加喜特王朝之后的伊新第二王朝和新巴比伦王朝时期。①\n        目前，全世界收藏的界碑及残片约有160余块，其中保存较好的约有100块。两河流域80%以上界碑的制作材料为石灰岩，除此之外还有闪长岩和花岗岩。从造型上看，界碑的形制主要是长方体的石碑造型，圆柱形、圆锥形、椭圆形（蛋形）、方柱形、金字塔形、方尖碑形等也较为常见。从规模大小上来看，界碑最高不超过1米，最小的只有10厘米左右。②\n        两河流域的神灵和象征主要有三种类型：一是各种天体符号。太阳、月亮和星星等天体对人们的生活和生产具有至关重要的作用，因此在两河流域，人们对这些天体进行崇拜。二是各种动植物形象。人们崇拜的动物主要有蛇龙、狮子、龟、蝎子、蛇、狗等，人们崇拜的植物主要是谷穗。三是人的形象。在一些情况下，神也会以人的形象出现。这些拟人化了的神灵主要是一些地位较高并且与人类具有密切关系的神灵，比如在创世史诗中创造了世界万物和人类的马尔杜克神，经常以一位智慧老人的形象出现。③\n        铭文是界碑上最重要和最宝贵的部分，大多数界碑都刻有记载土地交易行为的铭文。根据铭文内容中的参与者，我们可以把铭文划分为两大类。一类铭文有国王（或王室成员）参与，内容多为土地的授予、土地所有权的重新认定、祭司圣职俸禄的授予以及赋役的豁免等。这类活动可定义为公共活动，记载这些活动的铭文称之为“公共事务铭文”。刻写“公共事务铭文”的界碑多放置在田间地头或者神庙的公共场所。另一类铭文没有国王参与，可以定义为私人活动。在这类“私人事务铭文”中，交易双方多为普通自由民。刻写“私人事务铭文”的界碑通常体积较小，为扁平的泥板状石碑。这些界碑一般由个人保管，并不放置在公共场所。“私人事务铭文”主要记载土地房屋等不动产买卖活动、私人土地授予活动、神庙俸禄的授予活动以及私人交易活动纠纷。④\n        两河流域从早王朝时期就出现了在石头上刻写土地交易的行为。这种石碑被命名为“古代界碑”。加喜特人应该是在“古代界碑”的影响之下形成了自己更加复杂的界碑。长期以来，学界认为加喜特巴比伦王朝是两河流域历史上的“黑暗时代”，一是因为该王朝的实力相对较弱，缺乏耀眼功绩；二是因为加喜特王朝遗留下来的史料相对较少，对该王朝的认识依旧如“雾里看花”。",
+    "material_title": null,
+    "answer": "D 算法书写时代的作品原创性或将改变",
+    "answer_letters": "D",
+    "explanation": "文段开篇指出算法书写时代是人类与人工智能共同参与意义建构、分享创造性权能的阶段，接着具体阐述人机共生的创作流程，即：人类先负责确立基本框架、情感基调和审美方向，人工智能生成变体文本，随后，人类对文本进行筛选、编辑并确定。尾句“在这个过程中”指代前文进行总结，指出人类与人工智能相互生成、相互激励，形成意义共创系统。故文段重点强调算法书写时代的作品为人机协作共创的成果，因此D项认为“算法书写时代的作品原创性或将改变”表述温和，且符合这段文字中的作者态度，当选。\nA项，“人类集体智慧”表述片面，文段强调人机共创，排除；\nB项，“伦理困境”文段未提及，无中生有，排除；\nC项，“保持主体性”在这段文字中并无十分明确的体现，排除。\n故正确答案为D。\n粉笔补充：该文段所在原文从标题到内容确实在强调人机互动中人的创作主体性，但这一态度是在文章后半部分内容中加以体现。而题目选取的文段仅为当下状态的客观描述，与该段文字最为契合的只有D项。\n【文段出处】光明日报《人机互动中强化人的创作主体性》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833731",
+    "region": "内蒙古",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-584",
+    "source": "exam4",
+    "origin": "2020年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "关于范仲淹的救荒措施带来的后果，以下选项中描述不恰当的一项是：",
+    "options": [
+      "造成杭州城万人空巷，老百姓每天出门游玩",
+      "导致监察官员上奏弹劾范仲淹劳民伤财",
+      "令灾民有机会通过贸易、饮食服务、出卖体力等从官府或私人处得到工作机会",
+      "使杭州成为两浙地区唯一社会安定的地方，外地灾民也纷纷逃荒到杭州"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "皇祐二年，吴中大饥，殍殣枕路，是时范文正领浙西，发粟及募民存饷，为术甚备，吴人喜竞渡，好为佛事。希文乃纵民竞渡，太守日出宴于湖上，自春至夏，居民空巷出游。又召诸佛寺主首谕之曰：“饥岁工价至贱，可以大兴土木之役。”于是诸寺工作鼎兴。又新敖仓吏舍，日役千夫。\n        监司奏劾杭州不恤荒政，嬉游不节，及公私兴造，伤耗民力。文正乃自条叙所以宴游及兴造，皆欲以发有余之财以惠贫者。贸易、饮食、工技、服力之人，仰食于公私者，日无虑数万人，荒政之施，莫此为大。是岁，两浙唯杭州晏然，民不流徙，皆公之惠也。岁饥，发司农之粟，募民兴利，近岁遂著为令。既已恤饥，因之以成就民利，此先王之美泽也。",
+    "material_title": null,
+    "answer": "D 使杭州成为两浙地区唯一社会安定的地方，外地灾民也纷纷逃荒到杭州",
+    "answer_letters": "D",
+    "explanation": "A项，文章第一段“希文乃纵民竞渡，太守日出宴于湖上，自春至夏，居民空巷出游”的意思是“范仲淹就鼓励民间多举办赛事，太守每日出游宴饮于西湖上，自春天到夏天，城中居民大规模出游，尽情玩赏。”，该项表述正确，排除。\nB项，文章第二段“监司奏劾杭州不恤荒政，嬉游不节，及公私兴造，伤耗民力”的意思是“监察机关弹劾杭州长官范仲淹不体恤荒政，嬉戏游乐而无节制，以及官府、私家兴建房舍，伤耗民间财力”，该项表述正确，排除。\nC项，文章第三段“贸易、饮食、工技、服力之人，仰食于公私者，日无虑数万人，······”的意思是“那些从事贸易、饮食行业的人，工匠、民夫，仰仗官府、私家养活的，每天大概可达几万人”，该项表述正确，排除。\nD项，文章第四段“是岁，两浙唯杭州晏然，民不流徙，皆公之惠也”的意思是“这一年两浙路灾区唯有杭州平安无事，百姓没有流亡的，这都是范仲淹的恩惠。”，文段并未体现“外地灾民也纷纷逃荒到杭州”，该选项表述不恰当。\n本题为选非题，故正确答案为D。\n【文段出处】《范文正浙西救灾》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2453087",
+    "region": "上海",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-585",
+    "source": "exam4",
+    "origin": "广东省2019年选调优秀大学毕业生笔试 综合行政能力测验题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "由于基层政府普遍人手不足，承担的任务十分繁杂，很难完成上级部门制定的“创新事项”考核。一些地方为了达成“工作创新”，便忙着到处参观取经，将别人的方案“依葫芦画瓢”盲目照搬过来。殊不知，          。可以想见，这种“创新”会有什么样的结果。\n以下最适合填在划线处的是（  ）。",
+    "options": [
+      "种瓜得瓜，种豆得豆",
+      "橘生淮南为橘，生于淮北则为枳",
+      "一方水土养一方人，创新方案亦是如此",
+      "这些形形色色的纸面创新往往并不符合实际"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 橘生淮南为橘，生于淮北则为枳",
+    "answer_letters": "B",
+    "explanation": "横线位于文段中间，应结合上下文内容进行分析。前文提到“一些地方为了达成‘工作创新’······将别人的方案······盲目照搬过来”。说明在创新过程中有些地方不顾本地情况，盲目照搬他人的创新成果。尾句“可以想见······结果”，说明这种做法产生的效果并不理想。空中所填的语句既要体现当地忽视客观环境的做法，又要体现出不良后果。B项意思是环境变了，事物的性质也变了，“创新”不能生搬硬套，同样的方案在别的地方可能是“橘”，到了本地却可能变成“枳”，符合文段语境，当选。\nA项，“种瓜得瓜，种豆得豆”比喻做了什么事，就会得到什么样的结果，强调的是因果关系，体现不出不好的结果，排除；\nC项，“一方水土养一方人”，比喻一定的环境造就一定的人才，体现不出不好的结果。排除；\nD项，“纸面创新往往并不符合实际”表述错误，文段意思是把别人的“创新”用到自己身上是不符合实际的，并不是强调这种创新只是停留于纸面，停留于理论层面，排除。\n故正确答案为B。\n【出处】半月谈：《形式主义的深处是什么》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2261926",
+    "region": "广东",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-586",
+    "source": "exam4",
+    "origin": "2019年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "这篇文章着重说明的是",
+    "options": [
+      "知识产权过度保护也将造成危害",
+      "知识产权实质上是财产权问题",
+      "知识产权与公共领域的相互关系",
+      "知识产权保护需注意其两面性"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "知识产权广义上是关于无形智力成果的专有权利，是通过排除他人的主张和干预而独占智力成果的开发和使用，进而获得独占权益的制度。基于知识产权的                         属性，财产理论成为知识产权制度的核心理论。具体到知识产权与公共领域的二元关系中，则是一方面强调权利人作为财产权主体控制其权属范围内的一切资源而排除资源自由流动的可能性；另一方面将公共领域作为知识产权潜在的“对手”，主张公共领域的边界和层次的发展压缩了知识产权的权属范围，限制了知识产权作为一项财产权利的功能实现。\n        为了避免公共资源的过度使用而造成资源损耗，通过财产制度赋予主体对特定资源的所有权，可以确保资源的使用受到合理规范和控制。同时，财产所有权的确立在减少资源损耗的基础上增加财产使用带来的收益，引导财产主体进一步投入、开发和使用资源本身，形成资源不断增值和收益的良性循环。\n        智力成果作为知识产权的客体具有无形属性，在创造、传播和使用过程中不会产生“公有物的悲剧”中资源过度使用的困境。然而智力成果缺少法律制度的规范而允许不受限制的自由使用，造成的不利后果则是权利主体无法就智力成果的价值进行有效的收益，最终导致智力创造活动激励不足而无以为继。巧合的是，财产化智力资源能提供充裕的行为激励而解决这个问题。在经济学理论的背景下，知识产权依托财产理论实现重要的制度功能——鼓励智力创造活动，这又与知识产权制度的根本目的相契合。\n        问题在于，财产理论并不能完全解释资源的开发和使用。资源的财产化发展到一定程度反而会阻碍后续开发和使用行为。知识产权领域也有类似的矛盾。在传统的生物制药领域，基于专利申请而不断增加的专利数量不仅没有进一步促进研发创新，反而由于权属复杂分散难以整合而导致后续研发的成本过高，最终阻碍生物制药行业的发展。类似的，版权领域内的演绎行为的权利传统上归属于作品原作者。然而，滑稽戏仿等创作行为本身是对原作品进行丰富和发展的合理手段，通过转化性的创作来体现不同于原作者的目的和意图，能有效丰富社会整体文化艺术作品的数量和质量。实践中各国在版权立法方面将滑稽戏仿规定为版权的例外并允许类似行为的实施。显然，坚持绝对的演绎权利必然压缩演绎作者创作的空间，抑制基于原作品的演绎行为。因此，知识产权制度在理论构建过程中不能依赖财产化思路将智力资源完全专有化，而应该在财产化的过程中兼顾其他策略来实现知识产权的制度目的。",
+    "material_title": null,
+    "answer": "D 知识产权保护需注意其两面性",
+    "answer_letters": "D",
+    "explanation": "篇章首先介绍了知识产权及其核心理论财产理论，并说明了两者间的关系，引出话题。接着文段提出观点，说明为了避免公共资源的过度使用而造成资源损耗，通过财产制度赋予主体对特定资源的所有权，可以确保资源的使用受到合理规范和控制，以此详细说明知识产权的客体智力成果依托财产理论的重要性。最后文段指出问题，财产理论并不能完全适用于知识产权，并通过“因此”给出结论，即知识产权应该在财产化的过程中兼顾其他策略来实现知识产权的制度目的。\n故篇章主要论述了知识产权需要财产理论的保护，并说明其不能只依赖财产理论的保护，否则会产生问题。即论述了用财产理论保护知识产权是把双刃剑，对应选项为D。\nA项，未提及通过财产理论保护知识产权的好处及必要性，表述片面，排除；\nB项，财产理论仅是知识产权的核心理论，且文段表明还需兼顾其他策略，故表述过于绝对，排除；\nC项，“相互关系”表述不具体明确，且文段主要论述的是知识产权与财产理论间的关系，排除。\n故正确答案为D。\n【文段出处】《孙阳：论公共领域的功能实现》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2367895",
+    "region": "江苏",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-587",
+    "source": "exam4",
+    "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "免密支付本质是技术进步对消费体验的重塑，但其健康发展必须建立在尊重消费者权利的基础之上。从多次跳转到“一键取消”，从信息隐蔽到公开透明，这不仅关乎每一位消费者的切身利益，更关系到市场健康与消费信心的可持续。只有构建起“事前告知—事中控制—事后补救”的全链条保障机制，才能使免密支付真正成为便利生活的工具，而非侵害权益的陷阱。\n对上述文段主旨概括准确的是：",
+    "options": [
+      "免密技术的主要风险是消费者信息不透明",
+      "免密技术健康发展需要兼顾技术进步与用户权益",
+      "一键取消功能是保障免密支付安全的核心",
+      "健全的全链条保障机制决定了免密支付的成败"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "古代两河流域的界碑是一种石碑，一般上半部刻着宗教题材的浮雕，如各种神灵的形象和武器等，下半部以楔形文字刻写着各类文献。界碑主要存在于公元前16世纪至公元前12世纪的加喜特巴比伦时期，但界碑的起源可追溯至早王朝时期，一直存在于加喜特王朝之后的伊新第二王朝和新巴比伦王朝时期。①\n        目前，全世界收藏的界碑及残片约有160余块，其中保存较好的约有100块。两河流域80%以上界碑的制作材料为石灰岩，除此之外还有闪长岩和花岗岩。从造型上看，界碑的形制主要是长方体的石碑造型，圆柱形、圆锥形、椭圆形（蛋形）、方柱形、金字塔形、方尖碑形等也较为常见。从规模大小上来看，界碑最高不超过1米，最小的只有10厘米左右。②\n        两河流域的神灵和象征主要有三种类型：一是各种天体符号。太阳、月亮和星星等天体对人们的生活和生产具有至关重要的作用，因此在两河流域，人们对这些天体进行崇拜。二是各种动植物形象。人们崇拜的动物主要有蛇龙、狮子、龟、蝎子、蛇、狗等，人们崇拜的植物主要是谷穗。三是人的形象。在一些情况下，神也会以人的形象出现。这些拟人化了的神灵主要是一些地位较高并且与人类具有密切关系的神灵，比如在创世史诗中创造了世界万物和人类的马尔杜克神，经常以一位智慧老人的形象出现。③\n        铭文是界碑上最重要和最宝贵的部分，大多数界碑都刻有记载土地交易行为的铭文。根据铭文内容中的参与者，我们可以把铭文划分为两大类。一类铭文有国王（或王室成员）参与，内容多为土地的授予、土地所有权的重新认定、祭司圣职俸禄的授予以及赋役的豁免等。这类活动可定义为公共活动，记载这些活动的铭文称之为“公共事务铭文”。刻写“公共事务铭文”的界碑多放置在田间地头或者神庙的公共场所。另一类铭文没有国王参与，可以定义为私人活动。在这类“私人事务铭文”中，交易双方多为普通自由民。刻写“私人事务铭文”的界碑通常体积较小，为扁平的泥板状石碑。这些界碑一般由个人保管，并不放置在公共场所。“私人事务铭文”主要记载土地房屋等不动产买卖活动、私人土地授予活动、神庙俸禄的授予活动以及私人交易活动纠纷。④\n        两河流域从早王朝时期就出现了在石头上刻写土地交易的行为。这种石碑被命名为“古代界碑”。加喜特人应该是在“古代界碑”的影响之下形成了自己更加复杂的界碑。长期以来，学界认为加喜特巴比伦王朝是两河流域历史上的“黑暗时代”，一是因为该王朝的实力相对较弱，缺乏耀眼功绩；二是因为加喜特王朝遗留下来的史料相对较少，对该王朝的认识依旧如“雾里看花”。",
+    "material_title": null,
+    "answer": "B 免密技术健康发展需要兼顾技术进步与用户权益",
+    "answer_letters": "B",
+    "explanation": "文段开篇引出“免密支付”话题，说明其本质是技术进步对消费体验的重塑，随后通过“但”转折提出观点，即免密支付的健康发展必须建立在尊重消费者权利的基础上。接着论述尊重消费者权利的举措对消费者、市场健康及消费信心的正向作用，并通过“只有······才······”进一步论证，指出构建消费者权利全链条保障机制是免密支付健康发展的关键。故文段重点在转折后，强调免密支付的健康发展在保障技术进步的同时，还需要尊重消费者权利，对应B项。\nA项，文段仅提及信息隐蔽是免密支付的问题之一，并未说明“消费者信息不透明”是主要风险，无中生有，排除；\nC项，“一键取消功能”对应文段中保障消费者权利的举例内容，并非保障免密支付安全的核心，排除；\nD项，文段仅强调全链条保障机制能让免密支付发挥便利作用、避免权益侵害，并未说明其健全与否能决定免密支付成败，选项表述绝对，且夸大了全链条保障机制的作用，与文段主旨不符，排除。\n故正确答案为B。\n【文段出处】人民网《人民热评：给“免密支付”上好“安全锁”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833685",
+    "region": "内蒙古",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-588",
+    "source": "exam4",
+    "origin": "2017年四川省公务员考试《行测》题（定向乡镇）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "人民网舆情监测室数据显示，关注2017年政府工作报告的网民中，20—30岁的年轻人占比最高，“全面二孩”“住房”“南海问题”“民法总则”等成为关注和评论的焦点，从梁启超发出“少年强则国强”的呼喊，到五四运动中进步学生的担当，再到远渡重洋寻觅救国良策的早期留学生，年轻人的积极参与，见证了许多关键的时间节点，对今天的“80后”“90后”，也曾有批评之声，但他们已经证明了自己是有责任、敢担当的“汶川一代”“奥运一代”。\n下列说法与文章不符的是：",
+    "options": [
+      "年轻人历来是国家政治生活的重要参与者",
+      "年轻人参与政治生活的方式随时代在改变",
+      "年轻人通过自己的方式为大国小家做贡献",
+      "年轻人的未来追求是国家建设的重要力量"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 年轻人的未来追求是国家建设的重要力量",
+    "answer_letters": "D",
+    "explanation": "A项，根据文段“20—30岁的年轻人占比最高······年轻人的积极参与，见证了许多关键的时间节点”可知，文段论述了不同时代的年轻人是如何积极参与国家的政治生活的，表述正确，排除；\nB项，根据文段“从梁启超······到五四运动中······再到远渡重洋······”可知，文段介绍了不同时代的年轻人是如何参与到政治生活中的，有作为网民积极关注焦点问题的，有学生运动中积极参与的等等，可见不同时代的年轻人参与政治生活的方式在随时代发生变化，表述正确，排除；\nC项，根据文段“从梁启超发出‘少年强则国强’的呼喊······‘汶川一代’‘奥运一代’”可知，无论是作为网民积极关注社会焦点问题，还是五四运动时救国的学生，以及现如今的“汶川一代”“奥运一代”，年轻人都在以自己的方式来为国家做贡献，表述正确，排除；\nD项，文段并未提及“年轻人的未来追求”是否是国家建设的“重要力量”，无中生有，当选。\n本题为选非题，故正确答案为D。\n【文段出处】《数读舆情：政治参与需要年轻人的光芒》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4768523",
+    "region": "四川",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-589",
+    "source": "exam4",
+    "origin": "2019年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "根据所给材料，十六、十七世纪的欧洲生活中最不可能出现的场景是：",
+    "options": [
+      "厨师用美洲的红辣椒代替胡椒调味",
+      "商人通过茶叶贸易获得了大量利润",
+      "新的音乐形式成为贵族热衷的话题",
+      "城郊的异域风情餐厅开始受人追捧"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "根据所给材料，回答51～55题：\n①1492年，哥伦布发现了新大陆，后人将此定位为“世界的开端”和“全球化进程的开始”。然而，让人意想不到的是，当哥伦布开启这次创造历史的伟大航行时，竟然是揣着香料梦想上路的。香料是推动欧洲国家探索世界的催化剂，对香料的渴望和欲求激发了葡萄牙、西班牙等国家的全球探索，成为改变世界的原动力。\n②香料为何具有如此大的魅力？过去的解释大致是：欧洲中世纪末期，食物容易腐化，使用香料不仅可以掩盖异味，还可以起到防腐保鲜的作用。然而，这种解释仍然无法让我们理解当时香料在欧洲人心目中的分量。一种物品引发的极度欲望，单看使用价值是无法理解和解释的。如果香料仅仅是一种调味品，永远不可能带来“世界的开端”。\n③事实上，哥伦布时代的欧洲人对香料的渴求，更多是基于某种神秘的想象。在哥伦布发现新大陆之前，欧洲人一直在使用东方的香料。香料来自神秘的东方，为这种想象提供了空间。而且欧洲中世纪有一种说法流传甚广：天堂中飘着香料的味道，基督教众神和死去的帝王们，身上也都带有香料之气。\n④因此，人们认为，香料必然产自天堂。所以，当哥伦布向西航行的时候，他认为自己是在向着天堂航行，如果能够找到香料，就证明他抵达了天堂。可怜的是，直到去世，哥伦布仍然固执地认为，他离天堂只有一步之遥。\n⑤香料也是欧洲贵族彰显身份的标志。在欧洲基督时代之前的希腊时期，就有一条从印度通向欧洲大陆的香料之路，不过当时输入欧洲的香料数量较少，自然成为奢侈品。直到罗马帝国时期，随着香料大量涌入，香料价格开始下降。但是，尽管如此，对罗马人而言，香料仍是品味、地位和财富的象征，是罗马帝国贵族显示排场的法宝，以至于罗马帝国后期的哲人批评香料使人变得虚弱，消磨阳刚之气，导致罗马帝国出现奢靡之风。\n⑥那时候欧洲人甚至用香料来治病。在欧洲黑死病爆发时期，人们佩戴装有香料的香盒，认为可以抵制瘟疫。当时主导欧洲的医学学说还是希波克拉底的“体液学说”，认为人体由血液、黏液、黄胆汁和黑胆汁四种体液组成，维持四体液平衡是健康的基础，四体液脱离自然的正常状态，是发生疾病的原因。依据“体液学说”，人的衰老是“内部热力”不断减少的过程，而使用具有温热作用的香料足以延缓衰老过程。\n⑦香料后来失宠了，原因显得很吊诡。欧洲人最初对香料的狂热欲求，开启了纷纷涌向东方寻找香料的历史，也陆续见证了欧洲几大帝国的兴衰。几百年的反复争夺，使得香料产地扩散，产量剧增，再也无法成为某个帝国的摇钱树了。\n⑧香料失宠的另一个原因，则在于新航路开辟后，可以调和味道的蔬菜出现，取代了香料的功能。十六、十七世纪时，人们产生了新的嗜好，先是烟草风靡全球，随后则是咖啡和茶，这些商品比香料更加有利可图。\n⑨随着香料在基督教中象征意义的消失和欧洲消费主义的发展，贵族们彰显地位的消费品转向了首饰、音乐、服装、住房、艺术和交通工具。新的时代到来，人们烹饪偏好的改变，更使香料的烹饪功能丧失殆尽。欧洲中世纪的烹饪，寻求的是食物味道的转化，后来寻求的则是食物的原汁原味。随着民族意识的崛起，食物被贴上了民族的标签，香料被欧洲看作异域的标志，只有耽于感官享受的民族才会热衷于此。与之相反，欧洲理性主义时代最为贬斥的就是一味追求感官享受，而不诉诸理性。",
+    "material_title": null,
+    "answer": "D 城郊的异域风情餐厅开始受人追捧",
+    "answer_letters": "D",
+    "explanation": "A项，根据第⑧自然段“香料失宠的另一个原因，则在于新航路开辟后，可以调和味道的蔬菜出现，取代了香料的功能”可知，“用美洲的红辣椒代替胡椒调味”可能出现，排除；\nB项，根据第⑧自然段“十六、十七世纪时，人们产生了新的嗜好，先是烟草风靡全球，随后则是咖啡和茶，这些商品比香料更加有利可图”可知，“通过茶叶贸易获得了大量利润”可能出现，排除；\nC项，根据第⑨自然段“随着香料在基督教中象征意义的消失和欧洲消费主义的发展，贵族们彰基地位的消费品转向了首饰，音乐、服装、住房、艺术和交通工具”可知，“新的音乐形式成为贵族热衷的话题”可能出现，排除；\nD项，根据第⑨自然段“随着民族意识的崛起，食物被贴上了民族的标签，香科被欧洲看作异城的标志，只有耽于感官享受的民族才会热衷于此。与之相反，欧洲理性主义时代最为贬斥的就是一味追求感官享受，而不诉诸理性”可知，异域风情餐厅在欧洲并不会受人追捧，故不可能出现，当选。\n此题为选非题，故正确答案为D。\n【文段出处】《香料传奇：欲望创造的历史》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2264472",
+    "region": "国考",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-590",
+    "source": "exam4",
+    "origin": "2018年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "上文第一段的主要内容是      。",
+    "options": [
+      "论证扬长避短的重要性",
+      "如何灵活利用长处和短处",
+      "说明长处、短处可以相互转化",
+      "传授把短处转化为长处的方法"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "阅读下面的文章，回答下列四题。\n        兵有长短，敌我一也。敢问：“吾之所长，吾出而用之，彼将不与吾校；吾之所短，吾蔽而置之，彼将强与吾角，奈何？”曰：“吾之所短，吾抗而暴之，使之疑而却；吾之所长，吾阴而养之，使之狎而堕其中。此用长短之术也。”\n        善用兵者，使之无所顾，有所恃。无所顾，则知死之不足惜；有所恃，则知不至于必败。尺箠当猛虎，奋呼而操击；徒手遇蜥蜴，变色而却步，人之情也。知此者，可以将矣。袒裼而案剑，则乌获不敢逼；冠胄衣甲，据兵而寝，则童子弯弓杀之矣。故善用兵者以形固。夫能以形固，则力有馀矣。",
+    "material_title": null,
+    "answer": "B 如何灵活利用长处和短处",
+    "answer_letters": "B",
+    "explanation": "第一段首先提出了问题，“吾之所长，吾出而用之，彼将不与吾校；吾之所短，吾蔽而置之，彼将强与吾角，奈何”，意思为我方的长处，我拿出来运用，敌人却不与我较量；我方的短处，我隐蔽起来，敌人却竭力与我对抗，怎么办呢？之后给出了回答，“吾之所短，吾抗而暴之，使之疑而却；吾之所长，吾阴而养之，使之狎而堕其中。此用长短之术也”，意思为我方的短处，我故意显露出来，使敌人心生疑虑而退却；我方的长处，我暗中隐蔽起来，使敌人轻漫而陷入圈套。这就是灵活运用自己的长处和短处的方法，故文段重在说明长处和短处经过灵活使用，可以起到更好的效果。对应B项。\nA项“扬长避短”指发挥长处，规避缺点，文段论述的是将长处和短处的处置方法对调，以迷惑敌人，故与文意不符，排除；\nC项“相互转化”意思是让长处变成短处，短处变为长处，文段强调的是将短处显露，将长处隐蔽，无相互转化的含义，偷换概念，排除；\nD项“短处转化为长处”为C项“互相转化”的一部分，与文意不符，排除。\n故正确答案为B。\n【文段出处】《心术》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2137366",
+    "region": "上海",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-591",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "陶瓷是陶器和瓷器的总称。早在公元前8000年前的新石器时代，我们的祖先就发明了陶器。到了距今约2000年的东汉时期，成熟的瓷器也登上了历史舞台，进入百姓生活中。现如今，随着科学技术的迅猛发展，更多新型陶瓷以其高韧性、高抗弯强度和高耐磨性等优点被广泛用于各行各业。目前，科研人员还在研发更多超轻、耐用、耐高温、耐腐蚀的陶瓷材料，有望用于未来航天器的隔热保护。\n下列说法与文意不符的是：",
+    "options": [
+      "陶器的出现比瓷器的发明要早六千年",
+      "东汉时期陶器已经进入百姓生活之中",
+      "新型陶瓷材料以其特殊物理性质应用广泛",
+      "新型陶瓷材料未来有用于航天的发展前景"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "提示词工程师，一个与人工智能（AI）相关的新职业悄然兴起。其职责是与生成式人工智能进行高质量对话，用设计、管理与优化相关行业的提示词来进行大模型训练，配合技术提升整体产品表现。可以这么理解：人工智能已经开始进入无数具体的行业领域，如同刚入职的“新人”，需要一位行业资深前辈贴身“传帮带”，助其快速适应业务、成为“熟手”。\n        这些“传帮带”的师父们，就是AI训练应用场景下的提示词工程师。在国内招聘平台上，这个岗位仍处于动态定义的过程中，未必严谨地以“提示词工程师”的字样出现，可能名为AI训练师，或是AI产品运营，也可能叫作AI“文生图”绘画师，但岗位描述都指向人工智能生成内容训练。毫无疑问，从需求端已经能感受到这一职业的水涨船高。\n        初看这个新职业，总有些            ，因为它超出了专业对口的思维方式。说它是与AI技术相关吧，它要求从业者有其他垂直领域的专业性，尤其是法律、宗教、艺术这样的领域；说它是内容生产吧，它的从业者又必须高度理解AI逻辑，有产品经理思维打底。它非文非理、非农非工，既跨界又难以充分量化，要求的是一种人文与技术的综合性，以及一种高度开放的思维、技术伴随式学习能力。\n        有论者分析，这个职业可能是暂时的，因为它适配的是大语言模型进入具体应用场景的阶段。但其实，这个职业本身也正处于生成之中，谁又能定论没有新的发育可能呢？其所内含的职业精神本就指向人文精神与人工智能的动态调适。当AI快速进入人类生存的各个层面、各个细分领域，这种调适每个人都要经历，并指向了两个相辅相成的方面——既包含我们对AI的适应（使用、伴随学习、合作创造），也包括我们对AI的规训（日常训练、伦理制约）。未来，这就是一个人的社会化的基本内容，而“提示词工程师”则会成为每个现代人的一个侧面。\n        值得注意的是，对于我们怎么找工作、怎么看待工作，“提示词工程师”兴起还带来了另外一个重要的信号：未来，最容易被替代的工作是那些易于标准化的职业、易于模式化的流程，不容易被替代的则是那些具有“人”的综合性特征的职业。后者，可能是独特的艺术家、具有原创性的创作者、技术人文复合型人才，也可能是插花师、护士、电工这样具有人的“具身性”的职业。换句话说，在AI的吞噬中稍稍保持的竞争性，要么来自一个确实高度复杂的思维，要么来自一个可以面对面的肉身。\n        风吹云走，这样的职业分化已经近在眼前。此刻看似能“上岸”的职业、此刻被争抢的“饭碗”，是否有想象中那么稳定？可能还需选择者长思。",
+    "material_title": null,
+    "answer": "A 陶器的出现比瓷器的发明要早六千年",
+    "answer_letters": "A",
+    "explanation": "A项，根据“到了距今约2000年的东汉时期，成熟的瓷器也登上了历史舞台”可知，文段仅论述了“成熟瓷器”出现的时间，而非瓷器首次出现的时间，且在文段出现的具体年份中，“公元前8000年前的新石器时代”与“距今约2000年的东汉时期”，两者间隔时间也并非“六千年”，表述错误，当选；\nB项，根据“早在公元前8000年前的新石器时代，我们的祖先就发明了陶器。到了距今约2000年的东汉时期，成熟的瓷器也登上了历史舞台，进入百姓生活中”可知，一方面陶器早在新石器时代就被发明使用，另一方面成熟瓷器通过“也”与前文论述的陶器并列，说明陶器在东汉时期同样进入百姓生活中，表述正确，排除；\nC项，根据“更多新型陶瓷以其高韧性、高抗弯强度和高耐磨性等优点被广泛用于各行各业”可知，表述正确，排除；\nD项，根据“科研人员还在研发更多超轻、耐用、耐高温、耐腐蚀的陶瓷材料，有望用于未来航天器的隔热保护”可知，表述正确，排除。\n本题为选非题，故正确答案为A。\n【文段出处】知网《陶瓷家族新成员》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5919296",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-592",
+    "source": "exam4",
+    "origin": "天津市选调2018年应届优秀大学毕业生到基层培养锻炼考试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "以下不能作为“它（艺术客体）对观赏主体来说就带有模糊性”的依据的一项是：",
+    "options": [
+      "观赏主体是有个性的、有社会经验的，且拥有特殊的主观条件。",
+      "观赏主体在社会生活中，所形成的感受个性常常是千差万别的。",
+      "观赏主体掌握艺术客体的内在意义时，会有哪怕是短暂的思索。",
+      "观赏主体在接触艺术客体的时候，结合着自己的特殊感受。"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①艺术接触者掌握艺术语言的内涵，并不容易。主体的感觉与判断虽是由客体的特定形态所引起的，但客体自身的特殊内容即未直接说出，它对观赏主体来说就带有模糊性。\n②四川民谣里的“扯倒叶叶藤藤动”，和成语“一叶知秋”相似，当作局部与全局的关系的一种生动概括来理解，当作对于复杂得多的社会现象的一种比喻来理解，不能否认这些用语有模糊性。\n③那么为什么它能普遍流行为人们所乐于应用而赋予概括作用？这是因为社会经验有个性的主体，拥有特殊的主观条件，在接触这些带一般性的语言时，结合着自己的特殊感受，经过或迟或速的思索，领悟其中的深刻意蕴。因为它的意蕴可能普遍作用于广大的语言接触者的领悟，所以它的意蕴有广泛的社会作用。\n④习惯语中的“不假思索”，其实有片面性。不论接受者多么聪明，当他掌握对象的内在意义时，也不能没有即使短暂得不曾自觉的思索。所谓审美的敏感，也是以有所思索引起来的。\n⑤大家都承认，白居易的语言形式通俗。通俗得不识字的老妪都能听懂，但是老妪所能听懂的诗意，对诗意的深度的掌握，是否可能和更有理解能力的读者的理解深度相等同？\n⑥当然不能。即使同样熟悉诗词的知识分子，对白居易的名作《草》的意蕴的理解也有矛盾。例如其中诗句“野火烧不尽，春风吹又生”，有人把这些原上草当作卑微小人的象征来理解，有人却认为这是对战斗者的顽强意志的比喻。为什么同一客体可能引起这种对立的理解？这种理解的审美个性的差别，主要是以不同主体在社会生活中形成的感受个性为条件的。",
+    "material_title": null,
+    "answer": "C 观赏主体掌握艺术客体的内在意义时，会有哪怕是短暂的思索。",
+    "answer_letters": "C",
+    "explanation": "文章①中提出“它对观赏主体来说就带有模糊性”，后文进行解释说明，通过对文段分析可知，“模糊性”即艺术客体具有主观性，并非客观，不同主体在面对时会产生不同理解。\nA项，由③中“这是因为社会经验有个性的主体，拥有特殊的主观条件”可知，主体带有个性且具有主观性，由此“客体”带有模糊性，该项为其具有模糊性的依据，排除。\nB项，由⑥中“为什么同一客体可能引起这种对立的理解？这种理解的审美个性的差别，主要是以不同主体在社会生活中形成的感受个性为条件的”可知，对于同一诗词，理解能力不同的人的理解同样不同，该项为其具有模糊性的依据，排除。\nC项，选项仅客观陈述观赏主体在掌握艺术客体的内在意义时会有所思考，并不能作为“艺术客体对观赏主体来说就带有模糊性”的依据，当选。\nD项，由③中“在接触这些带一般性的语言时，结合着自己的特殊感受”可知，观赏主体在接受艺术客体时，会结合“自己的特殊感受”，该项为其具有模糊性的依据，排除。\n本题为选非题，故正确答案为C。\n【文段出处】《月与指月》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2166010",
+    "region": "天津",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-593",
+    "source": "exam4",
+    "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "蜜蜂和谐的社会合作行为与其更多地使用右触须有关。仅用右触须进行沟通和联系的蜜蜂与那些仅用左触须进行沟通和联系的蜜蜂相比，前者彼此之间能更快地进行联系，并且更有可能进行积极的互动。但后者则更有可能通过做出攻击性的“C-反应”进行消极的互动，即把它们的刺和爪子指向其他蜜蜂，包括那些来自它们自己蜂巢中的蜜蜂，这也是一种敌意行为，表示了一种不太合作的行动。不过，使用右触须的蜜蜂也有“C-反应”，它们相对于使用左触须的蜜蜂来说，更倾向于对来自另一蜂巢的蜜蜂做出攻击性的“C-反应”。\n下列说法与文段不符的是：",
+    "options": [
+      "常使用右触须的蜜蜂更可能对自己人不友善",
+      "常使用右触须的蜜蜂更可能对外来者不友善",
+      "常使用左触须的蜜蜂可能对外来者不友善",
+      "常使用左触须的蜜蜂可能对自己人不友善"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①近年来，生成式人工智能在文本、图像、音乐等领域大放异彩。然而，随着生成式人工智能变得越来越强大，人们越来越难以鉴别AI生成的内容。\n②在文本、图像和音乐中，AI生成的文本是最难以检测的。因为现有的图像和音乐生成技术尚未像文本生成技术一样发达，AI生成的图像和音乐往往有某些非自然的视觉或听觉特征。也就是说，AI生成的内容可能在整体上效果较好，但具体到细节就显得不够自然。此外，在图像和音乐中，还可以人工添加人类难以发现的水印，在后期检测中通过水印筛选出AI生成的作品。\n③然而在文本中却难以直接添加人类不可见的水印，这是因为文本与图像和音乐不同，每一个文字都是完全可见的。同时，可用于训练AI的文本数据也远多于图像和音乐。在庞大的、基于人类写作的语料库的训练之下，AI已经非常擅长模拟人类的表达方式和语言习惯，甚至能够调整文本的风格和语气，这使得AI生成的文本难以直接检测。\n④尽管AI生成的文本与人类创作的文本难以分辨，甚至在语言形式上堪比人类的创作，但AI生成的内容极有可能带有事实性的错误。它在海量数据中进行学习与整合，但并不能像人类一样对信息进行精准的甄别与判断，从而不能保证所生成内容的可靠性。当这些无法准确辨别来源的内容流入社会信息网络时，就可能迅速扩散，从而导致虚假信息的肆意传播，也会带来学术作弊、版权争议等种种问题。\n⑤比如，在某市的“取消机动车依尾号限行”假新闻事件中，造假者用AI技术生成的“假新闻”行文严谨、语气措辞得当，也基本符合官方通报的格式。AI“一本正经”地胡说八道，导致了错误信息大规模传播。国外某科技新闻网站在三个月之内上线了70多篇用AI技术生成的新闻报道，却被发现其中存在大量基础性错误，包括计算错误、金融概念误解等，不得不暂时叫停AI项目重新审核。",
+    "material_title": null,
+    "answer": "A 常使用右触须的蜜蜂更可能对自己人不友善",
+    "answer_letters": "A",
+    "explanation": "A项，根据“仅用右触须进行沟通和联系的蜜蜂与那些仅用左触须进行沟通和联系的蜜蜂相比······但后者则更有可能通过做出攻击性的‘C-反应’进行消极的互动，即把它们的刺和爪子指向其他蜜蜂，包括那些来自它们自己蜂巢中的蜜蜂”可知，常使用左触须的蜜蜂更可能对自己人不友善，“右触须”偷换概念，当选；\nB项，根据“使用右触须的蜜蜂也有‘C-反应’，它们相对于使用左触须的蜜蜂来说，更倾向于对来自另一蜂巢的蜜蜂做出攻击性的‘C-反应’”可知，常使用右触须的蜜蜂更可能对外来者不友善，表述正确，排除；\nC、D两项，根据“仅用右触须进行沟通和联系的蜜蜂与那些仅用左触须进行沟通和联系的蜜蜂相比······但后者则更有可能通过做出攻击性的‘C-反应’进行消极的互动，即把它们的刺和爪子指向其他蜜蜂，包括那些来自它们自己蜂巢中的蜜蜂”可知，常使用左触须的蜜蜂也可能对外来者不友善，也可能对自己人不友善，均表述正确，排除。\n本题为选非题，故正确答案为A。\n【文段出处】《蜜蜂那些有趣的行为》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13504627",
+    "region": "内蒙古",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-594",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "作者认为影响载人空间站发射和运行安全的最大因素在于：",
+    "options": [
+      "太阳质子引发高能辐射环境变化",
+      "空间环境高层大气密度迅速上升",
+      "太阳活动周循环进入新上升阶段",
+      "太阳的强爆发活动及地磁暴活动"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "我们习惯了出门要先看看天气预报。其实在太空中也是如此——空间环境预报对保证航天员的工作、保障载人空间站的安全非常重要。\n        中科院空间环境预报中心承担着空间环境预报的任务，不仅要为发射任务提供空间环境保障服务，还将开启          的空间环境保障模式，不间断地为我国载人空间站的在轨安全运行保驾护航。\n        影响载人空间站发射和运行安全的轨道空间环境主要是大气环境、高能辐射环境和流星体环境等。这些环境的变化主要受太阳活动和地磁活动的制约。太阳活动是近地空间环境的扰动源，大的太阳爆发活动直接影响近地空间环境，如产生太阳质子事件引起高能辐射环境的变化。地磁暴期间，高层大气密度会迅速上升，导致低轨道上航天器的阻力增加，从而改变航天器的正常运行轨道，增大航天器定轨和轨道预测的误差。\n        载人空间站各个舱段的发射期（2021-2022年）处于第25太阳活动周的开始和上升阶段，太阳爆发活动的强度和频次相对低一些。但是这并不意味着空间环境就可以平静无虞了。太阳上的冕洞经常连续几个太阳自转周（27天）引起地磁扰动，偶发的日冕物质抛射也会时不时引起地磁暴。\n        最重要的是，载人空间站的运行期为10余年，将横跨第25太阳活动周，甚至延长至第26太阳活动周。长期的在轨运行，工程任务将越来越复杂，也将面临更加复杂多变的空间环境要素威胁。\n        首先，空间站是一个大型航天器，更容易遭受空间粒子辐射、原子氧腐蚀、碎片撞击等效应影响。它在轨时间很长，这就使得空间环境影响的累计效应非常突出。其次，空间站要正常运行，必备一个高压供电系统，太空中的等离子体环境会导致弧光放电、电流泄露等效应突出。再次，空间站将一直运行在低轨道区域，大气环境和碎片环境恶劣，轨道衰变、机械碰撞效应更为显著。对于航天员而言，需要常驻在空间站，并开展出舱、交会对接等航天活动，遭受空间辐射的概率大大增加。空间站长期运行任务中，将包括核心舱、货运飞船、载人飞船、实验舱1、实验舱2、光学舱等频繁的发射和回收，航天任务重。要保障这些飞行任务的空间安全，需要的空间环境安全窗口更多。\n        预报中心早在天和核心舱发射前一年就进入保障状态，对空间站任务期的整体空间环境态势及其对任务的可能影响进行了全面的分析，为后续预报任务的制定和实行奠定了基础。\n        自2020年6月以来，预报中心对现有的空间环境预报保障系统进行了全面的升级和改造，重点增加了针对空间站轨道预报的支持产品和针对航天员辐射安全的预警评估产品，并于2021年1月完成了整个系统的建设和改造任务。\n        从核心舱发射前三个月开始，预报中心持续不断地向工程有关部门提供空间环境预报报告，对发射窗口的空间环境状况进行精密的分析和预测，并分析空间环境可能对核心舱的影响，给出了精确的短期预报结论：太阳不会发生强爆发活动，地磁不会发生强扰动，预计发射窗口的空间环境是安全的。从4月29日核心舱入轨开始，预报中心进入空间站在轨飞行空间环境保障任务状态。空间环境预报员24小时值班，时刻监视空间环境的变化，及时报告空间环境态势，评估空间环境变化对载人空间站可能带来的威胁，协助空间站系统和航天员及时规避未知的空间环境危害，保障载人空间站的安全稳定运行。",
+    "material_title": null,
+    "answer": "D 太阳的强爆发活动及地磁暴活动",
+    "answer_letters": "D",
+    "explanation": "“影响载人空间站发射和运行安全的因素”出现在文章第三段，根据“影响载人空间站发射和运行安全的轨道空间环境主要是大气环境、高能辐射环境和流星体环境等。这些环境的变化主要受太阳活动和地磁活动的制约”以及“大的太阳爆发活动直接影响近地空间环境”“地磁暴期间，高层大气密度会迅速上升，导致低轨道上航天器的阻力增加，从而改变航天器的正常运行轨道，增大航天器定轨和轨道预测的误差”可知，最大的影响因素是“太阳爆发活动”和“地磁暴活动”，对应D项。\nA项，根据“太阳活动是近地空间环境的扰动源，大的太阳爆发活动直接影响近地空间环境，如产生太阳质子事件引起高能辐射环境的变化”可知，“太阳质子”仅对应“太阳爆发活动”，表述片面，排除；\nB项，根据文段“地磁暴期间，高层大气密度会迅速上升”可知，“高层大气密度迅速上升”仅对应“地磁暴活动”，表述片面，排除；\nC项，“太阳活动周循环进入新上升阶段”文章并未提及，无中生有，排除。\n故正确答案为D。\n【文段出处】《这些新科技，为航天员护航》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651523",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-595",
+    "source": "exam4",
+    "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "根据上下文判断，文中提到的四部作品《X战警》《三体》《少数派报告》《心理测量者》：",
+    "options": [
+      "都是科幻作品",
+      "有科幻作品也有学术著作",
+      "有科幻作品、调查报告和学术著作",
+      "都是学术著作"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "我们的颅骨包裹着的果冻状物体，重约1400克，湿润黏稠，脆弱易毁，却隐藏着不可穿透的无限宇宙。人们向来着迷于触碰这片不可触及的宇宙：在《X战警》中，拥有读心能力的X教授是最强大的变种人之一；在《三体》中，拥有碾压性科技的外星智慧生命“三体人”唯独不能看穿人类的思想，由此诞生的“面壁计划”让个体的大脑成为人类的最后一道防线。部分人类个体（“面壁者”）仅在自己的大脑中完成战略计划的制定和执行，不以任何形式与外界交流，通过将行为与思想分离，使敌人无法判断其真实意图。\n        如今，读心术已不再是独属于至高者的领域。随着当代神经科学，尤其是电脑图（EEG）、脑磁图（MEG）以及神经影像学技术的发展，读心术似乎已在地平线上显现，易朽的凡人也能触手可及。人类的每个心理状态都对应着特定的大脑活动模式，通过EEG或功能性磁共振成像（FMRI）等手段测量大脑活动，随后用计算机进行模式识别，就能“解码”出与这一特定大脑活动模式相关联的心理状态，并有可能从大脑活动中直接读取人们的想法——这也就是“读脑术”（brain-reading）或“解码心理状态”（decoding of mental states ）。如今，借助相关技术我们已能解码出非常具体的视觉图像、记忆内容，乃至决策与意图。\n        不过，在伦理层面，人们对读心术有着数不清的担忧。譬如在《少数派报告》与《心理测量者》描绘的反乌托邦世界中，基于解码大脑活动而设计出的先知系统能够提前侦测有犯罪意图的潜在犯，并在其尚未实施犯罪行为之前就进行逮捕乃至处决，但这带来了灾难性的后果——读心术不仅有可能侵犯人们的隐私与自由，甚至有可能带来一个恐怖的新世界。\n        读心术蕴含的力量使人心驰神往，也令人心生畏惧。它带来了前所未有的机遇，也伴随着前所未见的风险。在这一背景下，神经伦理学应运而生。一方面，神经科学领域的进展给传统的哲学与伦理学领域注入了新的活力，饱受争论却停滞不前的问题也被革新。比如，在人类是否拥有自由意志的问题上，以往的哲学家只能纸上谈兵，但本杰明·里贝特（Benjamin Libet）却通过实验发现，能够根据人们做出行动的几秒之前的大脑活动预测出未来的行为，这代表着人们或许并无自由意志。另一方面，神经科学这一学科本身以及与之相关的神经技术又派生出崭新的伦理学问题，一些隐蔽却持续存在的问题也被淬亮。比如，以读脑术为基础的谎言检测若被证实有效，这项技术是否应被大规模使用？",
+    "material_title": null,
+    "answer": "A 都是科幻作品",
+    "answer_letters": "A",
+    "explanation": "定位原文，《X战警》《三体》出现在文章第一段，根据“在《X战警》中，拥有读心能力的X教授是最强大的变种人之一；在《三体》中，拥有碾压性科技的外星智慧生命‘三体人’唯独不能看穿人类的思想”可知，“变种人”“外星智慧生命”均为脱离现实世界的设定，故《X战警》《三体》均为人类对读心领域的幻想载体，属于科幻作品。\n《少数派报告》《心理测量者》出现在文章第三段，根据“譬如在《少数派报告》与《心理测量者》描绘的反乌托邦世界中，基于解码大脑活动而设计出的先知系统能够提前侦测有犯罪意图的潜在犯，并在其尚未实施犯罪行为之前就进行逮捕乃至处决······”可知，《少数派报告》《心理测量者》描绘了一个读心术盛行的世界，故《少数派报告》《心理测量者》均属于科幻作品。\n综上所述，《X战警》《三体》《少数派报告》《心理测量者》均为科幻作品，对应A项。\nB、C、D三项均表述错误，排除。\n故正确答案为A。\n【文段出处】信睿周报《解码大脑带来的神经伦理学危机：自由意志、测谎仪与“读心术”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11226551",
+    "region": "上海",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-596",
+    "source": "exam4",
+    "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "最适合做这段文字标题的是：",
+    "options": [
+      "筷子是如何“后来居上”的",
+      "何为“匕”，何为“箸”",
+      "中国古代饮食习惯的变迁",
+      "文化交流对饮食工具的影响"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①今天，世界上超过15亿人使用筷子，也就是说每五人中就有一人用筷子进餐。西方学者林恩·怀特等人根据取食方式，将世界文化一分为三，分别是手指取食、刀叉取食、筷子取食所构成的三大饮食文化圈。筷子取食方式主要流行在亚洲地区，筷子的发明地中国更是典型代表。\n②但是在古代中国，筷子在很长一段时间内并不是主要的饮食工具，出现最早且被用作主要取食工具的是“匕”，是一种状如匕首、介乎刀和匙之间的餐具，长柄浅斗，像今天的汤勺。\n③饮食史专家倾向于把食物分为两类：谷物类和非谷物类。以就餐而言，前者显然更重要，因为在许多地方，“吃一顿饭”通常就等于“吃了一种谷物”，无论是大米、小麦、小米还是玉米。在汉语中，“饭”泛指所有煮熟的谷物；在现代语境中，“饭”通常指的是“米饭”，也有可能指其他谷物煮熟的“饭”。这种表达方式，说明了谷物食品的重要性。在汉语口语中，非谷物类食物被称为“菜”，有时被称作“下饭菜”，有的方言中直接称为“下饭”。由此可知，“菜”的主要功能是辅助人们摄入谷物食品。\n④在古代中国，“匕”之所以是主要的饮食工具，是因为中国人最初就是用“匕”来取用谷物食品的，筷子最初则是用来夹取非谷物类食品的。这两种配套使用的餐具，在文献中被称为“匕箸”，相当于现代汉语的“勺子和筷子”。在“匕箸”的表述中，“匕”在前，“箸”在后，显示出勺子在进餐工具中的重要地位，从根本上说，显示的是中国古人食谱中“饭”与“菜”的主次关系。今天在朝鲜半岛，我们仍能看到这种饮食传统的延续。就像中国古代的饮食习俗，朝鲜或韩国人通常用勺子取食谷物食品（即米饭），而用筷子夹取非谷物类的食品。\n⑤古代中国人和今天朝鲜半岛居民用勺子和筷子来进食，反映了饮食和文化的双重影响。从上古到唐代，中国北方以及朝鲜半岛的主要粮食是小米。这是一种适合该地区气候的作物，既耐寒又抗涝。不过小米烧熟之后不像有黏性的稻米易于团成块状，因此更适合煮成粥。根据中国礼仪文献，食粥用勺子更好，筷子则主要用于从有汤的菜中夹起食物，或夹取非谷物类的食品，是一种次于勺子的进餐工具。\n⑥筷子的角色在汉代发生了变化，这与小麦粉制成的食品（如面条、饺子、煎饼和烧饼等）在此时开始变得日益流行有关。考古发现证明，古代中国人很早就学会用臼和杵研磨谷物制作面条。世界上最早的面条就是在中国的西北地区发现的，其原料是小米，有超过四千年的历史。到了汉代，由人或动物带动的石磨逐渐普及。除了小米，中国人也开始研磨小麦。这可能是受到中亚文化的影响。在研磨成为一种广为接受的小麦加工方法之前，中国人煮食完整的小麦，即“麦饭”。至少在中国，小麦的食用经历了一个从“粒食”到“粉食”的过程。这一转化并非一蹴而就，因为在面粉出现之后，许多地区仍然保留了食用麦饭的传统，不过毫无疑问，是面粉把小麦变成了更受欢迎的谷物食品。到了唐代末年，即10世纪初，小麦已经变得非常重要，足以动摇小米在中国北方农作物中的霸主地位。\n⑦而在南方地区，稻米从远古时代起就是主粮，南方居民可能很早就使用筷子来取食米饭和其他配食。在宋代，由于选用了来自越南的早熟新品种，水稻产量在中国南方和北方都得到很大提高。到了明代，水稻种植面积持续增长。此外，大约从明代甚至更早开始，人们渐渐采用了合食制，即大家一同坐在桌旁进食，筷子被用来夹取所有食物。于是，勺子渐渐丧失了原来取用谷物类食品的功用，而主要用来舀汤，从以前用来吃饭的“饭匙”变成了“汤匙”，直到今天依然如此。",
+    "material_title": null,
+    "answer": "A 筷子是如何“后来居上”的",
+    "answer_letters": "A",
+    "explanation": "文章第①、②段介绍三大饮食文化圈，引出本文核心话题“筷子”，并指出“筷子在很长一段时间内并不是主要的饮食工具”；第③、④段由食物的“饭”“菜”之分，引出“勺子”取食谷物、“筷子”取食非谷物的功能；第⑤段描述唐代及以前，中国及朝鲜半岛的主要粮食小米适合煮成粥，引出“勺子”在该阶段相对于筷子的优势地位；第⑥段指出从汉代开始，“筷子”的角色随着食用“面条”等而发生变化，第⑦段介绍因南方种植水稻以及“合食制”的出现，筷子被用来夹取所有食物，已然成为主角，而勺子成为配角。故整篇文章主要介绍“筷子”从“并不是主要的饮食工具”到“被用来夹取所有食物”的地位变化，对应A项。\nB项，对应第④段内容，分别指代“勺子”与“筷子”，与文章主要围绕“筷子”角色变化阐述不符，排除；\nC项，“饮食习惯”是用来解释为何“筷子”变成“主要的饮食工具”的原因，非重点，排除；\nD项，文段的核心话题是“筷子”，并非“文化交流”，偷换主题，排除。\n故正确答案为A。\n【文段出处】《筷子：饮食与文化》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2719442",
+    "region": "国考",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-597",
+    "source": "exam4",
+    "origin": "2020年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "语言经济学作为一门新兴的交叉学科，是运用经济学的概念、分析方法及工具，把语言作为变量，不仅研究语言本身产生、发展、演化和变迁的规律和路径，语言对个体的作用机理和传导机制等内容，而且考察语言在经济活动中的作用以及语言和经济活动之间的关系，并在此基础上，为语言教育、翻译等语言产业的发展及相关语言政策的制定提供建议。\n根据上文意思，下面说法有误的是                    。",
+    "options": [
+      "语言经济学是运用经济学的方法研究不同语言的产生和演化",
+      "语言经济学的研究重点是语言、语言政策及其演变对经济活动的影响",
+      "语言经济学的研究目的是使语言更好地服务于经济发展和社会生活",
+      "从学科发展的角度来看，语言经济学将有效促进语言学和经济学之间的跨学科互动，对推动经济学和语言学的发展都有着重要意义"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "皇祐二年，吴中大饥，殍殣枕路，是时范文正领浙西，发粟及募民存饷，为术甚备，吴人喜竞渡，好为佛事。希文乃纵民竞渡，太守日出宴于湖上，自春至夏，居民空巷出游。又召诸佛寺主首谕之曰：“饥岁工价至贱，可以大兴土木之役。”于是诸寺工作鼎兴。又新敖仓吏舍，日役千夫。\n        监司奏劾杭州不恤荒政，嬉游不节，及公私兴造，伤耗民力。文正乃自条叙所以宴游及兴造，皆欲以发有余之财以惠贫者。贸易、饮食、工技、服力之人，仰食于公私者，日无虑数万人，荒政之施，莫此为大。是岁，两浙唯杭州晏然，民不流徙，皆公之惠也。岁饥，发司农之粟，募民兴利，近岁遂著为令。既已恤饥，因之以成就民利，此先王之美泽也。",
+    "material_title": null,
+    "answer": "B 语言经济学的研究重点是语言、语言政策及其演变对经济活动的影响",
+    "answer_letters": "B",
+    "explanation": "根据提问可知，本题为细节判断题。\nA项，对应文段“研究语言本身产生、发展、演化和变迁的规律和路径”，选项表述正确，排除；\nB项，由文段“不仅研究语言本身产生、发展、演化和变迁的规律和路径，语言对个体的作用机理和传导机制等内容，而且考察语言在经济活动中的作用以及语言和经济活动之间的关系，并在此基础上，为语言教育、翻译等语言产业的发展及相关语言政策的制定提供建议”可知，文段并未提到语言政策对经济活动的影响，无中生有，当选。\nC项，对应文段“考察语言在经济活动中的作用以及语言和经济活动之间的关系，并在此基础上，为语言教育、翻译等语言产业的发展及相关语言政策的制定提供建议”可知，语言经济学可以对这两个方面带来有利影响，表述正确，排除；\nD项，对应文段“语言经济学作为一门新兴的交叉学科”以及“考察语言在经济活动中的作用以······提供建议”可知，两个学科融合发展会带来很好的结果，表述正确，排除。\n本题为选非题，故正确答案为B。\n【文段出处】《经济学视角下的语言》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2453026",
+    "region": "上海",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-598",
+    "source": "exam4",
+    "origin": "2018年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X05",
+    "kp_name": "片段阅读·主旨",
+    "stem": "上文第二段的主要内容是说明      。",
+    "options": [
+      "用兵要随机应变",
+      "用兵要体恤士兵",
+      "用兵要时刻警惕毫不松懈",
+      "用兵要利用各种有利条件"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "阅读下面的文章，回答下列四题。\n        兵有长短，敌我一也。敢问：“吾之所长，吾出而用之，彼将不与吾校；吾之所短，吾蔽而置之，彼将强与吾角，奈何？”曰：“吾之所短，吾抗而暴之，使之疑而却；吾之所长，吾阴而养之，使之狎而堕其中。此用长短之术也。”\n        善用兵者，使之无所顾，有所恃。无所顾，则知死之不足惜；有所恃，则知不至于必败。尺箠当猛虎，奋呼而操击；徒手遇蜥蜴，变色而却步，人之情也。知此者，可以将矣。袒裼而案剑，则乌获不敢逼；冠胄衣甲，据兵而寝，则童子弯弓杀之矣。故善用兵者以形固。夫能以形固，则力有馀矣。",
+    "material_title": null,
+    "answer": "D 用兵要利用各种有利条件",
+    "answer_letters": "D",
+    "explanation": "第二段首先提出了“善用兵者，使之无所顾，有所恃”，即善于用兵的人，要使士兵无所顾忌，但有所依靠，随后进行了具体解释，通过“知此者，可以将矣”指出，知道这个道理就可以带兵了，尾句通过“故”引出重点，即“善用兵者以形固。夫能以形固，则力有馀矣”，意思为“善于用兵打仗的人，利用各种条件来巩固自己，能够利用各种条件来巩固自己，那就威力无穷了”，故文段强调善用各种有利条件能有效带兵作战，对应D项。\nA项“随机应变”指根据情况，灵活应对，第二段并没有提及灵活应对之意，无中生有，排除；\nB项“体恤”指为他人着想，对他人进行帮助，与文段“善用兵者，使之无所顾，有所恃”是指要使士兵无所顾忌，但有所依靠，意思相近，为利用各种有利条件的一个方面，表述片面，排除；\nC项“时刻警惕无所松懈”指不能松懈，与文段“冠胄衣甲，据兵而寝，则童子弯弓杀之矣”是指头戴着盔，身穿铠甲，靠着武器而睡觉，那小童也敢弯弓射杀了，意思相近，亦为片面的表述，排除。\n故正确答案为D。\n【文段出处】《心术》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2137368",
+    "region": "上海",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-599",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -11882,7 +19903,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-359",
+    "id": "exam4-600",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11915,7 +19936,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-360",
+    "id": "exam4-601",
     "source": "exam4",
     "origin": "2024年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11948,7 +19969,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-361",
+    "id": "exam4-602",
     "source": "exam4",
     "origin": "2019深圳市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -11981,7 +20002,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-362",
+    "id": "exam4-603",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12014,7 +20035,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-363",
+    "id": "exam4-604",
     "source": "exam4",
     "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -12047,7 +20068,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-364",
+    "id": "exam4-605",
     "source": "exam4",
     "origin": "2024年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -12080,7 +20101,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-365",
+    "id": "exam4-606",
     "source": "exam4",
     "origin": "2018深圳市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -12113,7 +20134,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-366",
+    "id": "exam4-607",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -12146,7 +20167,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-367",
+    "id": "exam4-608",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -12179,7 +20200,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-368",
+    "id": "exam4-609",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -12212,7 +20233,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-369",
+    "id": "exam4-610",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -12245,7 +20266,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-370",
+    "id": "exam4-611",
     "source": "exam4",
     "origin": "2020年北京市公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -12278,7 +20299,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-371",
+    "id": "exam4-612",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（陕西卷）（网友回忆版）",
     "type": "single",
@@ -12311,7 +20332,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-372",
+    "id": "exam4-613",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12344,7 +20365,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-373",
+    "id": "exam4-614",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12377,7 +20398,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-374",
+    "id": "exam4-615",
     "source": "exam4",
     "origin": "2016年江苏省公务员录用考试《行测》题（A类）",
     "type": "single",
@@ -12410,7 +20431,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-375",
+    "id": "exam4-616",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -12443,7 +20464,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-376",
+    "id": "exam4-617",
     "source": "exam4",
     "origin": "天津市选调2018年应届优秀大学毕业生到基层培养锻炼考试题（网友回忆版）",
     "type": "single",
@@ -12476,7 +20497,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-377",
+    "id": "exam4-618",
     "source": "exam4",
     "origin": "2018年广州市公务员录用考试 《行测》题（3月24日网友回忆版）",
     "type": "single",
@@ -12509,7 +20530,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-378",
+    "id": "exam4-619",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12542,7 +20563,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-379",
+    "id": "exam4-620",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -12575,7 +20596,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-380",
+    "id": "exam4-621",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -12608,7 +20629,370 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-381",
+    "id": "exam4-622",
+    "source": "exam4",
+    "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "根据文意，下列推断正确的一项是：",
+    "options": [
+      "清代浅海与深海渔民的身份分类，完全基于作业方式的差异",
+      "深海渔业的雇工经营模式，导致了季节性人口流动的频繁",
+      "合股经营方式的出现，是清代渔业技术专业化的直接结果",
+      "清代海洋渔业的发展，使得渔民完全脱离了近岸居所"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①不同的海洋环境塑造了不同的生态系统，清代人们已经意识到近海（包括近岸滩涂和浅海）和深海的渔业资源差异，并发展出不同渔业生产方式，进而围绕捕捞等海洋资源利权的划分，形成了一系列民间组织和惯例。譬如，生产方式区分投射到渔业社区组织上，出现浅海和深海渔民的身份分类。社区身份概念被用来指称海上供其作业的渔场，海洋渔业经营与地方宗族、社庙等密切结合，充分显示出民间秩序对渔业生产的支撑。\n②随着滨海沙田、海坪围垦扩大，近岸水陆演化速度加快，无机环境如海底地貌和洋流发生改变，有机环境海洋生物分布与季节性鱼群洄游路线亦随之改变，渔场发生扩展或转移，海洋捕捞界限迅速向外海推进。近岸沙田、滩涂分布着大量鱼塘、鸭埠、禾虫埠、蚝塘，捕捞和养殖业快速发展，浅海则多定置渔业和礁石附生品采捞作业等。相应于水平或垂直的不同作业空间、不同作业季节和方式，捕捞权利呈现分层和多样化态势。这些多元的海洋资源权益的形成过程亦十分复杂，有的可能依据身份制度，有的可能是祖业优先权，甚至有些是靠直接的暴力手段维系。以乾隆年间伴随珠江三角洲水环境变化而频发的蚶埕、蚝塘等滩涂边界纠纷为例，民间会发展出“打山口”（即以争议处的某个端点为中心，向陆地选取两个90度垂直的目标，以此划定范围）等多种方式来界定权属范围和公用区域。而对于外海渔场的分配，则采取先占先得、轮流抑或抓阄等办法来处理。\n③深海（外海）作业多采取敲罟、拖风等大规模协同捕捞方式。大规模深海捕捞都需要采取雇工经营（如一个敲罟单位所需渔工约200人），打造购置大型船只、网具的花费高达数百两。大量投资的内在需求和可观的盈利导致更多资本进入渔业经营，合股等复杂的筹资经营方式普遍出现。\n④由于生产技术专业化和资本投入的增加，清代海洋渔业迅速发展。在此背景下，船只与人员流动性加大。越界采捕成为常态，深海捕捞和近岸养殖的雇工经营带来频繁的季节性人口流动，外海岛屿成了渔民季节性活动乃至长期居住之所。",
+    "material_title": null,
+    "answer": "B 深海渔业的雇工经营模式，导致了季节性人口流动的频繁",
+    "answer_letters": "B",
+    "explanation": "A项，根据第①段“譬如，生产方式区分投射到渔业社区组织上，出现浅海和深海渔民的身份分类······海洋渔业经营与地方宗族、社庙等密切结合”可知，选项中“完全基于”的表述过于绝对，排除；\nB项，根据第④段“越界采捕成为常态，深海捕捞和近岸养殖的雇工经营带来频繁的季节性人口流动······长期居住之所”可知，选项表述正确，当选；\nC项，根据第③段“大量投资的内在需求和可观的盈利导致更多资本进入渔业经营，合股等复杂的筹资经营方式普遍出现”可知，合股经营方式的出现是由于大量投资的内在需求和可观的盈利，而非清代渔业技术专业化的直接结果，选项表述有误，排除；\nD项，根据第④段“越界采捕成为常态······外海岛屿成了渔民季节性活动乃至长期居住之所”可知，选项中“完全脱离”的表述过于绝对，排除。\n故正确答案为B。\n【文段出处】光明日报-《打通民间之俗与王朝之制：海洋渔政视角下的清代海疆治理》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19452409",
+    "region": "上海",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-623",
+    "source": "exam4",
+    "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "在传统画论中，诸如“神”“妙”“能”“逸”等术语暗示了一系列内化的批评标准，关注的是画家内在的感受能力和情绪状态，而不是能否准确地再现外部世界，或画面本身的形式感，与功能性较强的人物故事画或肖像画相比，山水画的题材处理相对自由，千树万树，只要把握“常理”，即可自由生发。苏轼说：“余尝论画，以为人禽宫室器用皆有常形，至于山石竹木，水波烟云，虽无常形，而有常理。”“常理”即自然万物的勃勃生机，需要画家超越肉眼所见的真实，用心灵去感受万物的生命与气质，有了这样的自由，山水画更便于展示“书写”的技巧与趣味。早在荆浩的《笔记法》中，“筋”“肉”“骨”“血”这一类书法创作经验已经完成了向山水画的转移，《笔记法》为画家提供了丰富的形式语言，当然，也提出了更高的技术要求。\n下列对材料的理解，正确的是：",
+    "options": [
+      "“神”“妙”“能”“逸”等术语是专门用于评价传统山水画家的内化标准",
+      "画家需把握自然万物的“常理”，方能更自如地在山水画中展示“书写”的技巧与趣味",
+      "书法创作较之山水画创作，技术要求更高",
+      "人禽宫室器用，因其有常形，故可用作人物故事画或肖像画的题材，而山石竹木，水波烟云，因其无常形则不可"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 画家需把握自然万物的“常理”，方能更自如地在山水画中展示“书写”的技巧与趣味",
+    "answer_letters": "B",
+    "explanation": "A项，根据“诸如‘神’‘妙’‘能’‘逸’等术语暗示了一系列内化的批评标准”可知，“专门用于”无中生有，排除；\nB项：根据“山水画的题材处理相对自由，千树万树，只要把握‘常理’，即可自由生发”和“‘常理’即自然万物的勃勃生机······有了这样的自由，山水画更便于展示‘书写’的技巧与趣味”可知，画家只有把握住“常理”，便能更好地展示“书写”的技巧和趣味，表述正确，当选；\nC项，根据“《笔记法》为画家提供了丰富的形式语言，当然，也提出了更高的技术要求”可知，山水画创作需要更高的技术要求，表述错误；且文段并未涉及书法创作和山水画创作之间的对比，属于无关对比，排除；\nD项，根据“余尝论画，以为人禽宫室器用皆有常形，至于山石竹木，水波烟云，虽无常形，而有常理”可知，人物故事画或肖像画的题材与有常形和无常形无关，无中生有，排除。\n故正确答案为B。\n【文段出处】《中国绘画史图鉴》| 山水卷",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2730758",
+    "region": "深圳市考",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-624",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "关于利拉赫·韩达尼及其团队的研究，下列说法正确的是（    ）。",
+    "options": [
+      "构建了能够识别植物声音的机器模型",
+      "建立了类似真空环境的吸声室",
+      "对植物在压力下的发声机制作出解释",
+      "发现蝙蝠能够听到植物的声音"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人们常说“万物有灵”，这里的“物”也包括植物。植物能与昆虫等生物进行各式各样的“互动”，有些互动似乎是通过声音来实现的。①\n        近年来，科学家发现植物能对动物发出的声音做出反应。比如，当一些植物“听到”传粉昆虫发出的声音，就会增加花蜜中糖的浓度；有的植物会改变基因表达，从而对声音进行响应。与此同时，科学家还发现，一些植物会通过振动，发出超声波。比如，有研究人员通过连接在松树切片上的传感器，探测到松树切片发出的声音。②\n        此前还发现植物缺水或受伤时，颜色、气味、形状等表型会发生变化，尚未研究过的问题是：压力状态下的植物，能发出在空中传播的声音吗？为了回答这个问题，生物学家利拉赫·韩达尼及其团队利用超声波传声器，记录了番茄和烟草这两种植物在健康与压力状态下发出的声音，对比发现，处于压力状态下的植物并不沉默，它们会发出气泡膜破裂般的声音，频率很高，超出人耳的听觉范围。这一研究成果最近发表在《细胞》杂志上。\n        研究人员在安静的地下环境中创建了一个吸声室，采用两种方法，使植物处于压力状态：一是几天不浇水，使之缺水；一是剪断它们的茎部，使之受伤。在吸声室里，他们捕捉到植物发出类似气泡膜破裂的短促声响，音量与正常人的谈话相当，只是频率很高，人类无法直接听见。③\n        研究表明，缺水的番茄植株，每小时发出大约35次声响；受伤的番茄植株稍微安静，发出大约25次声响。烟草植株总体上要比番茄植株安静，在缺水情况下每小时发出大约11次声响，受伤状态下发出大约15次声响。水分充足、未经修剪的植物基本保持安静，每小时只发出1次声响。④\n        在记录下这些植物的声音后，研究人员训练了一种可以根据发出的声音，识别植物种类与状态的机器学习算法。这种机器学习模型能够区分番茄与烟草、识别植物的脱水与受损程度，准确率高达70%。目前研究人员尚未明确这些声音的产生机制，但是认为可能是由植物维管系统中气泡的形成和破裂造成的。并非只有番茄和烟草这两种植物会“说话”。此前，该研究团队在进行初步调查时，曾经发现玉米、小麦、葡萄和仙人掌等许多植物，在压力状态下都会发出声音。这些声音是超声波，频率约在20～100千赫兹范围内，音调很高，通常超出人的听觉范围。不过，有些动物可能可以听到，比如蝙蝠、老鼠和飞蛾等，可能就生活在一个充满植物声音的世界里。\n        那么，这些声音是植物“有意”发出的吗？这是研究人员想要了解的另一个问题。目前，他们尚不清楚植物发出这些声音是否是为了与其他生物进行交流，但是认为这些声音的存在，具有重大的生态和进化意义。无论植物是否有意发声，检测到植物的声音，都有可能助力农业发展。比如，                    。人们通过接收来自农田或温室的某种特定声音，就可以判断作物是不是缺水了。\n        目前，研究人员正在研究其他动物和植物对这些声音的反应，也在探索我们在自然环境中识别与解读这些声音的能力。",
+    "material_title": null,
+    "answer": "C 对植物在压力下的发声机制作出解释",
+    "answer_letters": "C",
+    "explanation": "A项，根据第六段“在记录下这些植物的声音后，研究人员训练了一种可以根据发出的声音，识别植物种类与状态的机器学习算法。这种机器学习模型能够区分番茄与烟草、识别植物的脱水与受损程度”可知，机器模型可识别植物种类与状态，“识别植物声音”表述错误，排除；\nB项，整篇文章并未提及“真空环境”，无中生有，排除；\nC项，根据第六段“目前研究人员尚未明确这些声音的产生机制，但是认为可能是由植物维管系统中气泡的形成和破裂造成的”可知，文段中的“认为可能是······”可理解为对声音的产生机制作出的解释，表述正确，当选；\nD项，根据第六段“该研究团队在进行初步调查时，曾经发现玉米、小麦、葡萄和仙人掌等许多植物······有些动物可能可以听到，比如蝙蝠、老鼠和飞蛾等”可知，文段中阐述的是“可能”，“能够听到”表述过于绝对，排除。\n故正确答案为C。\n【文段出处】搜狐《听到了！植物真的在发声！》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893755",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-625",
+    "source": "exam4",
+    "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "充分保障业主“炒掉物业”的权利，背后实际上涉及一系列微观治理机制的厘清和完善。成立业主委员会的门槛如何优化，基层部门如何为业主权利的保障提供更积极的配合，对于业主与物业的“纠纷”如何构建高效、权威的外部调解机制，针对物业企业的市场规范又还有哪些制度“漏洞”需要补上，这些都有待于更系统的梳理。而当业主“炒掉物业”不再具备新闻价值，或就证明相关调整真正达致了理想状况。\n下列说法与上文意思相符的是（    ）",
+    "options": [
+      "业主“炒掉物业”已不再具备新闻价值",
+      "要通过改革来保障业主权利和规范物业服务",
+      "物业管理属于市场行为，政府不应介入",
+      "完善内部调节机制更有利于解决业主与物业的纠纷"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①近年来，生成式人工智能在文本、图像、音乐等领域大放异彩。然而，随着生成式人工智能变得越来越强大，人们越来越难以鉴别AI生成的内容。\n②在文本、图像和音乐中，AI生成的文本是最难以检测的。因为现有的图像和音乐生成技术尚未像文本生成技术一样发达，AI生成的图像和音乐往往有某些非自然的视觉或听觉特征。也就是说，AI生成的内容可能在整体上效果较好，但具体到细节就显得不够自然。此外，在图像和音乐中，还可以人工添加人类难以发现的水印，在后期检测中通过水印筛选出AI生成的作品。\n③然而在文本中却难以直接添加人类不可见的水印，这是因为文本与图像和音乐不同，每一个文字都是完全可见的。同时，可用于训练AI的文本数据也远多于图像和音乐。在庞大的、基于人类写作的语料库的训练之下，AI已经非常擅长模拟人类的表达方式和语言习惯，甚至能够调整文本的风格和语气，这使得AI生成的文本难以直接检测。\n④尽管AI生成的文本与人类创作的文本难以分辨，甚至在语言形式上堪比人类的创作，但AI生成的内容极有可能带有事实性的错误。它在海量数据中进行学习与整合，但并不能像人类一样对信息进行精准的甄别与判断，从而不能保证所生成内容的可靠性。当这些无法准确辨别来源的内容流入社会信息网络时，就可能迅速扩散，从而导致虚假信息的肆意传播，也会带来学术作弊、版权争议等种种问题。\n⑤比如，在某市的“取消机动车依尾号限行”假新闻事件中，造假者用AI技术生成的“假新闻”行文严谨、语气措辞得当，也基本符合官方通报的格式。AI“一本正经”地胡说八道，导致了错误信息大规模传播。国外某科技新闻网站在三个月之内上线了70多篇用AI技术生成的新闻报道，却被发现其中存在大量基础性错误，包括计算错误、金融概念误解等，不得不暂时叫停AI项目重新审核。",
+    "material_title": null,
+    "answer": "B 要通过改革来保障业主权利和规范物业服务",
+    "answer_letters": "B",
+    "explanation": "A项，根据“而当业主‘炒掉物业’不再具备新闻价值，或就证明相关调整真正达致了理想状况”可知，相关调整达到理想状况时，“炒掉物业”才不具备新闻价值，并非目前已不再具备新闻价值，表述时态错误，排除；\nB项，根据“充分保障业主‘炒掉物业’的权利，背后实际上涉及一系列微观治理机制的厘清和完善······这些都有待于更系统的梳理”可知，“保障业主权利和规范物业服务”需要优化业主委员会成立门槛、构建外部调解机制等一系列改革举措，符合文意，当选；\nC项，根据“基层部门如何为业主权利的保障提供更积极的配合”可知，政府应该介入，故“政府不应介入”表述与文意相悖，排除；\nD项，根据“对于业主与物业的‘纠纷’如何构建高效、权威的外部调解机制”可知，构建的是外部调解机制，而非内部调节机制，概念偷换，排除。\n故正确答案为B。\n【文段出处】光明网《光明网评论员：业主“炒掉物业”，何时不再是新闻》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12882007",
+    "region": "内蒙古",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-626",
+    "source": "exam4",
+    "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "前颞上回是位于耳朵上方的一小块脑组织，左右各一个，主要负责声音信号的处理，和语言能力有关。“人的左脑负责语言和逻辑思维，右脑负责空间意识和直觉”这一说法是有道理的，原因就在于左右脑前颞上回的神经结构有所不同。左脑前颞上回向其他部位伸展的神经树突数量较少，长度也较短。这样的结构提高了神经信号的传导速度，却降低了信号来源的广度。右脑前颞上回则正相反，向外伸展的神经树突数量较多，走的距离也长，这样的结构牺牲了神经信号的传导速度，却让右脑接收信息的来源更广，可供选择的信息更多，更容易找出隐藏在大脑深处的被遗忘的信息，而灵感就是这么来的。\n下列说法与原文意思相符的是（    ）。",
+    "options": [
+      "人的左右脑对语言能力的分工不同源于左右脑结构的重大差异",
+      "灵感来临时，右脑前颞上回比左脑前颞上回更活跃",
+      "由于右脑前颞上回的神经树突数量多、距离长，因而右脑的反应速度比左脑慢",
+      "灵感与以往知识或经验的积累有关"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 灵感来临时，右脑前颞上回比左脑前颞上回更活跃",
+    "answer_letters": "B",
+    "explanation": "A项，根据“人的左脑负责语言和逻辑思维······神经结构有所不同”可知，分工不同是源于“左右脑前颞上回的神经结构”的不同，而非“左右脑结构”，表述不准确，且“重大差异”程度过重，排除；\nB项，根据“右脑前颞上回······灵感就是这么来的”可知，灵感的出现主要是来自于右脑对大脑深处被遗忘信息的调动，与左脑关系不大，因此“右脑前颞上回更活跃”符合文意，当选；\nC项，根据“左脑······提高了神经信号的传导速度”和“右脑······牺牲了神经信号的传导速度”可知，文段仅介绍了“神经信号”传导速度的快慢，未提及“反应速度”如何，且未将二者进行对比，排除；\nD项，根据尾句中“更容易找出隐藏在大脑深处的被遗忘的信息，而灵感就是这么来的”可知，“灵感”是与“大脑深处的被遗忘的信息”有关的，而非“以往知识或经验的积累”，排除。\n故正确答案为B。\n【文段出处】《灵光如何才能一现》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2730712",
+    "region": "深圳市考",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-627",
+    "source": "exam4",
+    "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "根据文意，下列说法正确的一项是        。",
+    "options": [
+      "古希腊人之所以在宴席上拼命吃，是因为其土地贫瘠、食物匮乏",
+      "古波斯人在菜中加入大量糖，主要是为了展示其农业技术的先进",
+      "污蔑他族饮食、赞美本族饮食，是一种成本低廉却有效的群体团结方式",
+      "《饮食之道》作者认为，从本质论视角看餐桌比从多元视角看更科学"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①常言道：“最美的味道，是地道的家乡风味。”可什么是“地道”？什么是“家乡风味”？\n②《饮食之道：餐桌上的文化人类学》的作者们去吃章鱼烧，经行家指点，其源是神户的明石烧，当地老人遥指小店，仅存五个座位，可滋味不过如此。作者认为，世上并无严格意义上的家乡风味——韩国菜的辣椒来自美洲；日本民众曾长期素食，明石烧的历史并不长；墨西哥国民美食是玉米饼，如今卷的是韩式烤肉和美式干酪；元代《饮膳正要》所记的马思答吉汤（即鹰嘴豆炖羊脚），今已成法国菜、伊朗菜、西班牙菜，还是智利“国菜”·······\n③既然如此，人类为何仍赞美家乡风味？\n④因为几千年来，农业受制于自然，家乡风味代表着先民对周边环境的征服：美洲发展出“三姐妹”（玉米、豆类和南瓜）组合；中东则有小麦、苦野豌豆、牛奶；中国先民开发出稻米、大豆的“黄金配”。农业辛苦，需强制种植，靠巫术、预言、祖先崇拜、土地赞美、感恩仪式等将人们留在原地。\n⑤农业改变了人类的组织模式，这是一个人类学过程，却常被误认为文明史过程。每个民族都把自己讲述为“文明”，把别人讲述为“野蛮”。\n⑥古希腊人不知宴席有多道菜，一上来就拼命吃；波斯人只尝几口，一边鄙夷地看着古希腊人，一边等下道菜。古波斯帝国占据了富庶的两河流域和埃及，他们在菜中加入大量糖，以示富裕；古希腊土地贫瘠狭小，只能赞美质朴，厌恶古波斯人的奢华。\n⑦其实，每个民族的饮食都既奢华又质朴，但污蔑“他们”的食物、赞美“我们”的食物，是最便宜的团结之道。于是，面包、葡萄酒、茶、咖啡等都被打上文化符号，随着现代民族国家出现，追述过去来打造纯粹民族菜，渐成风气。在韩国菜馆，服务员给《饮食之道》的作者们每上一道菜，便加上一段脚注，而大米、大豆、筷子、瓷盘等都是从中国传入的。\n⑧文化无最优，味道无最美，从本质论看餐桌，与从多元视角看餐桌，迥然不同。在这个被理性拿捏的世界中，“饮食之道”可还原它的丰富与质感，这正是本书的魅力所在。",
+    "material_title": null,
+    "answer": "C 污蔑他族饮食、赞美本族饮食，是一种成本低廉却有效的群体团结方式",
+    "answer_letters": "C",
+    "explanation": "A项，根据第⑥段“古希腊人不知宴席有多道菜，一上来就拼命吃”“古希腊土地贫瘠狭小，只能赞美质朴，厌恶古波斯人的奢华”可知，文段并未在“古希腊人在宴席上拼命吃”与“古希腊土地贫瘠、食物匮乏”之间建立因果联系，强加因果，排除；\nB项，根据第⑥段“古波斯帝国占据了富庶的两河流域和埃及，他们在菜中加入大量糖，以示富裕”可知，古波斯人在菜中加入大量糖是为了展示“富裕”而非“农业技术的先进”，表述错误，排除；\nC项，根据第⑦段“每个民族的饮食都既奢华又质朴，但污蔑‘他们’的食物、赞美‘我们’的食物，是最便宜的团结之道”可知，表述正确，当选；\nD项，根据第⑧段“文化无最优，味道无最美，从本质论看餐桌，与从多元视角看餐桌，迥然不同”可知，文章并未对“本质论视角”与“多元视角”进行谁更科学的对比，无关对比，排除。\n故正确答案为C。\n【文段出处】西藏青年报《吃，远比你想的要复杂》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19452388",
+    "region": "上海",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-628",
+    "source": "exam4",
+    "origin": "2024年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "结合材料，下列说法不正确的一项是：",
+    "options": [
+      "望远镜是在利用玻璃纤维实现通信革命之后发明的",
+      "玻璃广泛应用于社会生活中已经有约一千年历史",
+      "目前玻璃已成为薄膜电池产业链中最重要材料之一",
+      "玻璃材料是未来的“明星”"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "①玻璃作为一种由天然矿物（石英砂）加工而成的无定形材料，拥有悠久的历史。从4000多年前在美索不达米亚和古埃及被发明之后，玻璃在很长一段时间内，都是作为稀有的装饰与礼器材料使用，如公元前14世纪古埃及法老图坦卡蒙陵墓中法老胸针上的玻璃圣甲虫等。直至公元10世纪以后，随着透明玻璃组分的诞生以及吹制法等工艺的不断成熟，玻璃开始规模化生产并被制成容器、窗花、镜子等，广泛应用于生活中。\n②玻璃之所以能够长时间保存，是因为它具有特殊的非晶态结构和稳定的化学性质。从微观结构来看，玻璃内部的原子排列杂乱无章，就像液体一样；然而从宏观层面来看，玻璃会表现出固体的特征，这被称为“玻璃态”，是非晶态固体的一种。尽管玻璃内部的原子是无规则的，但如果我们将观测范围缩小，就会发现近邻原子的排列具有一定的规律，这被称为“短程有序”。在玻璃内部存在着一种被称为硅氧四面体的构造单元，即一个硅原子位于中心，四个氧原子分别连接在四个顶点上，这种牢固的构造单元赋予玻璃耐高温、耐腐蚀、耐氧化和高硬度等特性。后来人类不断研究玻璃特性、创新玻璃品种，玻璃已成为当下日常生活中最为常见的材料。\n③进入16世纪，玻璃的功能性特征进一步被发现。16世纪末，显微镜被发明，接着，望远镜问世。人类借助玻璃奇特的物理特性，不仅放大了肉眼可见的物体，而且观察到超越视觉自然局限的世界，掀起光学技术革命。当时间来到近代，从居里夫人使用玻璃器皿发现元素钋和镭、开创放射性理论，到高锟利用玻璃纤维实现通信革命，再到阿列克谢·叶基莫夫在有色玻璃中发现量子点，众多改变世界的重大科学发现中都有玻璃的身影。可以说，                    ，通过不同元素组合赋予材料新的生命力，助推人类的科技进步，单就这一点来说，玻璃是一项平凡而又重要的材料创造。\n④太阳能事业同时也是玻璃事业，目前主流的太阳能发电电池基本都需要玻璃。对晶硅电池封装材料来说，透光率是决定其转换效率的关键因素之一。玻璃的透光率达91.6%以上，是晶硅电池封装的首选和必备材料。碲化镉和钙钛矿薄膜电池对前电极材料的透光率和导电率同时提出较高要求，在玻璃表面制备均匀、高透、低阻的透明导电氧化物薄膜，成为实现前电极功能的关键路径。目前玻璃在钙钛矿电池成本中的占比已超30%，是薄膜电池产业链中最重要的材料之一。当前，我国新能源玻璃的工艺、材料、应用已实现高效协同，上游玻璃全球市场占有率超过90%，中游电池组件全球占比超过80%。\n⑤当前，新一轮科技革命和产业变革深入发展，推动颠覆性创新不断涌现，跨学科、跨领域的交叉融合逐渐成为材料研究和创新的必然趋势，催生新的学科前沿、科技领域和创新形态。玻璃新材料也持续深化与信息科学、能源科学、生命科学、空间科学等领域的交叉创新，开展前沿技术探索，将为显示技术、智慧医疗、空间科技等未来科技和产业发展提供新的路径选择。\n⑥万物显示引领万物互联，开启未来生活的智慧新图景。随着玻璃向极薄方向发展，玻璃可以作为透明保护层，通过功能复合显示更加清晰、更加集成的图像阵列，使手机、平板电脑、电视的显示屏幕可以像卷轴一样轻松卷起、伸缩并随身携带。未来，该技术将在保证汽车安全性能的前提下，让车辆近60%面积的玻璃区域具备透明显示器功能，使增强现实等前沿技术在汽车领域的应用成为现实，打造新一代HMI（人机界面）方案。此外，在智慧医疗领域，在玻璃衬片上精密置入应变传感器、超级电容器等微型电子元器件，形成可贴合在人体表面的电子皮肤贴片，能够实时监测人体生理信号，如心率、血压、体温等，实现远程诊断和治疗，同时可以用来增强智能机器人的感知能力和交互能力。",
+    "material_title": null,
+    "answer": "A 望远镜是在利用玻璃纤维实现通信革命之后发明的",
+    "answer_letters": "A",
+    "explanation": "A项：根据第③段“16世纪末，显微镜被发明，接着，望远镜问世”“当时间来到近代，从居里夫人使用玻璃器皿发现元素钋和镭、开创放射性理论，到高锟利用玻璃纤维实现通信革命”可知，望远镜的发明在通信革命之前，该项表述错误，当选。\nB项：根据第①段“直至公元10世纪以后······广泛应用于生活中”可知，“约一千年历史”表述正确，排除。\nC项：根据第④段“目前玻璃在钙钛矿电池成本中的占比已超30%，是薄膜电池产业链中最重要的材料之一”可知，该项表述正确，排除。\nD项：根据第⑤段“玻璃新材料也持续深化与信息科学、能源科学、生命科学、空间科学等领域的交叉创新，开展前沿技术探索，将为显示技术、智慧医疗、空间科技等未来科技和产业发展提供新的路径选择”可知，该项表述正确，排除。\n本题为选非题，故正确答案为A。\n【文段出处】人民网《创新玻璃材料  创造智能生活（科技名家笔谈）》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19181432",
+    "region": "吉林",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-629",
+    "source": "exam4",
+    "origin": "2021年北京市公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "下列说法与本文不相符的是：",
+    "options": [
+      "细胞表面的糖可以用于细胞识别",
+      "凝集素的功能是结合细胞表面的糖",
+      "人体中的酶能够引导糖分子拼接成聚糖",
+      "聚糖合成技术已在疟疾治疗中得到应用"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "人体内每种细胞的表面都有一层独特的含糖外衣。细胞之间进行相互作用时，比如细菌和病毒感染人体时，必须识别糖代码并进行适当的“分子握手”。如果能够破解细胞“甜言蜜语”中的奥秘，掌握阅读和书写这种细胞语言的技巧，我们将获得一种强有力的干预细胞活动的新方法，从而控制和治疗相关疾病。然而要做到这一点并不容易，作为细胞语言的糖代码非常复杂。\n        英国科学家在解释糖代码的复杂性时说，试着想象你是一种细菌，正在接近宿主细胞，在其表面上的生物分子“森林”上跳伞。你首先遇到的是由糖构成的“树枝”，它们通过蛋白质“树干”与细胞膜相连。任何想进入宿主细胞的细菌都必须                    。这是一个很高的要求，因为含糖“树枝”的形状太复杂了。糖代码（称为糖组）含有数十种不同的糖，这些糖在被称为聚糖的支链中融合在一起。阅读糖代码不仅仅是逐字解码，而是要认识每种糖的形状并理解它的含义。\n        在自然界中负责抓取细胞表面糖的是被称为凝集素的蛋白质，其内部空腔与特定的糖紧紧贴合在一起。我们知道凝集素的发现已有100多年的历史，并且最近已经开始进行人工制造。但仅仅对不同的凝集素进行整理分类并没有提高我们对糖代码的理解。而当化学家分离出特定的糖并确定了它们的结构之后，我们才对糖代码有了进一步的了解。由于它们如此的庞大、复杂，最好的方法是利用质谱仪，将它们分解为一系列的小片段，借助算法重建母体分子。到了21世纪初，科学家已经确定了一些装饰某些类型细胞的糖。2002年，英国伦敦帝国理工学院的科学家提出了一种方法，将数百个单糖固定在一个培养皿上，然后用各种凝集素和其他分子对它们进行清洗，看看哪些分子会互相结合。这是理解糖代码的一种自动化方法。不久之后，人们尝试利用这种方法，来探究艾滋病病毒和H1N1流感病毒在感染人体的过程中，与人体细胞表面上的哪些糖类进行了结合。然而，我们对于细胞的糖代码仍然知之甚少。\n        单纯阅读糖代码相对简单，但是如何书写或重写它们呢？这意味着将单个糖分子拼接成聚糖，这是一项艰苦的工作，包括要引导每种糖以正确的方式进行化学反应等。在人体内，这项工作由各种酶负责。不过，这项工作具有更加重要的意义。研究致病微生物表面的聚糖有助于开发更具针对性的疫苗。这种疫苗可使人体的免疫系统发现这些聚糖并杀死致病微生物。一些针对流感和脑膜炎的疫苗已经含有糖的成分，将来，这种方法可以有效治疗包括疟疾在内的其他疾病。",
+    "material_title": null,
+    "answer": "D 聚糖合成技术已在疟疾治疗中得到应用",
+    "answer_letters": "D",
+    "explanation": "A项，根据第1段“细胞之间进行相互作用时，比如细菌和病毒感染人体时，必须识别糖代码并进行适当的‘分子握手’”可知，细胞表面的糖可以用于细胞识别，表述正确，排除；\n\nB项，根据第3段“在自然界中负责抓取细胞表面糖的是被称为凝集素的蛋白质”可知，凝集素可以结合细胞表面的糖，表述正确，排除；\nC项，根据第4段“······这意味着将单个糖分子拼接成聚糖，这是一项艰苦的工作，······在人体内，这项工作由各种酶负责”可知， 人体中的酶能够引导糖分子拼接成聚糖，表述正确，排除；\nD项，根据第4段“研究致病微生物表面的聚糖有助于开发更具针对性的疫苗······将来，这种方法可以有效治疗包括疟疾在内的其他疾病”可知，现在尚未在疟疾治疗中应用，故“已在疟疾治疗中得到应用”，表述有误，当选。\n本题为选非题，故正确答案为D。\n【文段出处】《细胞的“甜言蜜语”》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2742350",
+    "region": "北京",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-630",
+    "source": "exam4",
+    "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "唐代名医孙思邈认为：“天下物类皆是灵药，万物之中，无一物而非药者。”换言之，只要运用得当，任何东西都有可能是药物。事实上，传统中药种类繁多，包括草木类、矿物类、动物类和食物类药物。例如，药物学专著《本草纲目》收载药物近1900种，其中包含水、尘土、纺织品等千奇百怪的物质。因此，传统中药学的核心是透过治疗的镜头探察整个物质世界。\n下列说法中不符合作者观点的是：",
+    "options": [
+      "整个世界本就是一个巨大的药材库",
+      "传统中药学通过观察世界进行治疗",
+      "药物的种类超出了人们的一般认知",
+      "药物与非药物之间并没有本质区别"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 传统中药学通过观察世界进行治疗",
+    "answer_letters": "B",
+    "explanation": "A项，根据“天下物类皆是灵药，万物之中，无一物而非药者”以及“只要运用得当，任何东西都有可能是药物”可知，整个世界都可视为药材库，与文意相符，排除；\nB项，根据“传统中药学的核心是透过治疗的镜头探察整个物质世界”可知，文段指出以治疗为视角去探察万物，而非“通过观察世界进行治疗”，逻辑颠倒，与原文不符，当选；\nC项，根据“药物学专著《本草纲目》收载药物近1900种，其中包含水、尘土、纺织品等千奇百怪的物质”可知，药物种类繁多且千奇百怪，超出了人们的一般认知，与文意相符，排除；\nD项，根据“天下物类皆是灵药，万物之中，无一物而非药者”“换言之，只要运用得当，任何东西都有可能是药物”可知，药物与非药物之间并没有本质区别，与文意相符，排除。\n本题为选非题，故正确答案为B。\n【文段出处】北京日报客户端《毒药能治病？这本书揭秘中古时期丰富的中药文化》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070104",
+    "region": "云南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-631",
+    "source": "exam4",
+    "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "宋刻本是我国雕版印刷史上第一座高峰的实物见证，其版式具有鲜明的时代特征，反映了宋代印刷技术与审美的高度结合。它包括版框、行格、书口、字数等，对其进行系统考察，可以直观地研究宋代不同时期、不同地域、不同系统的版刻风格与技术演进。就版式而言，北宋刻本的一个重要特点是书口标识简单，无鱼尾，常以横线代之。至南宋，版式日趋精巧，出现细黑口、书耳等。由于刻书者更加追求书籍的观赏性，在书口上更加讲究，往往添饰一些标志，于是单黑鱼尾、双黑鱼尾、花鱼尾等相应而出。\n根据这段文字，下列说法错误的是：",
+    "options": [
+      "北宋刻本常以横线作为书口的标识",
+      "北宋刻本与南宋相比略缺少观赏性",
+      "北宋刻书者常在书口添加鱼尾标志",
+      "宋代不同地域的刻本风格略有差异"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "古代两河流域的界碑是一种石碑，一般上半部刻着宗教题材的浮雕，如各种神灵的形象和武器等，下半部以楔形文字刻写着各类文献。界碑主要存在于公元前16世纪至公元前12世纪的加喜特巴比伦时期，但界碑的起源可追溯至早王朝时期，一直存在于加喜特王朝之后的伊新第二王朝和新巴比伦王朝时期。①\n        目前，全世界收藏的界碑及残片约有160余块，其中保存较好的约有100块。两河流域80%以上界碑的制作材料为石灰岩，除此之外还有闪长岩和花岗岩。从造型上看，界碑的形制主要是长方体的石碑造型，圆柱形、圆锥形、椭圆形（蛋形）、方柱形、金字塔形、方尖碑形等也较为常见。从规模大小上来看，界碑最高不超过1米，最小的只有10厘米左右。②\n        两河流域的神灵和象征主要有三种类型：一是各种天体符号。太阳、月亮和星星等天体对人们的生活和生产具有至关重要的作用，因此在两河流域，人们对这些天体进行崇拜。二是各种动植物形象。人们崇拜的动物主要有蛇龙、狮子、龟、蝎子、蛇、狗等，人们崇拜的植物主要是谷穗。三是人的形象。在一些情况下，神也会以人的形象出现。这些拟人化了的神灵主要是一些地位较高并且与人类具有密切关系的神灵，比如在创世史诗中创造了世界万物和人类的马尔杜克神，经常以一位智慧老人的形象出现。③\n        铭文是界碑上最重要和最宝贵的部分，大多数界碑都刻有记载土地交易行为的铭文。根据铭文内容中的参与者，我们可以把铭文划分为两大类。一类铭文有国王（或王室成员）参与，内容多为土地的授予、土地所有权的重新认定、祭司圣职俸禄的授予以及赋役的豁免等。这类活动可定义为公共活动，记载这些活动的铭文称之为“公共事务铭文”。刻写“公共事务铭文”的界碑多放置在田间地头或者神庙的公共场所。另一类铭文没有国王参与，可以定义为私人活动。在这类“私人事务铭文”中，交易双方多为普通自由民。刻写“私人事务铭文”的界碑通常体积较小，为扁平的泥板状石碑。这些界碑一般由个人保管，并不放置在公共场所。“私人事务铭文”主要记载土地房屋等不动产买卖活动、私人土地授予活动、神庙俸禄的授予活动以及私人交易活动纠纷。④\n        两河流域从早王朝时期就出现了在石头上刻写土地交易的行为。这种石碑被命名为“古代界碑”。加喜特人应该是在“古代界碑”的影响之下形成了自己更加复杂的界碑。长期以来，学界认为加喜特巴比伦王朝是两河流域历史上的“黑暗时代”，一是因为该王朝的实力相对较弱，缺乏耀眼功绩；二是因为加喜特王朝遗留下来的史料相对较少，对该王朝的认识依旧如“雾里看花”。",
+    "material_title": null,
+    "answer": "C 北宋刻书者常在书口添加鱼尾标志",
+    "answer_letters": "C",
+    "explanation": "A项，根据“北宋刻本的一个重要特点是书口标识简单，无鱼尾，常以横线代之”可知，表述正确，排除；\nB项，根据“至南宋，版式日趋精巧，出现细黑口、书耳等。由于刻书者更加追求书籍的观赏性”可知，南宋版式更加追求观赏性，表述正确，排除；\nC项，根据“至南宋，版式日趋精巧，出现细黑口、书耳等，由于刻书者更加追求书籍的观赏性，在书口上更加讲究，往往添饰一些标志，于是单黑鱼尾、双黑鱼尾、花鱼尾等相应而出”可知，南宋刻书者常在书口添加鱼尾标志，偷换概念，当选；\nD项，根据“宋刻本是我国雕版印刷史上第一座高峰的实物见证······对其进行系统考察，可以直观地研究宋代不同时期、不同地域、不同系统的版刻风格与技术演进”可知，宋代不同地域的刻本风格存在差异，表述正确，排除。\n本题为选非题，故正确答案为C。\n【文段出处】光明日报《楮墨千秋：存世宋刻本的独特魅力》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833684",
+    "region": "内蒙古",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-632",
+    "source": "exam4",
+    "origin": "2017年四川省公务员考试《行测》题（定向乡镇）",
+    "type": "single",
+    "subject": "言语理解",
+    "kp": "KP-X06",
+    "kp_name": "片段阅读·细节",
+    "stem": "《2017年中国网民失眠地图》在京发布，调研结果显示：80%参与者曾有失眠经历，其中上海、广州比例最高，长沙、北京、深圳紧随其后，有失眠经历的人群中入睡困难是最主要的失眠表现；超过57%调研参与者不能全面了解失眠危害，仅4.5%认为出现失眠应该马上治疗。有失眠经历的人超过57%的人还表示坚决不吃药。\n下列说法与文意相符的是：",
+    "options": [
+      "工作压力越大越容易导致失眠",
+      "一线城市的网民深陷失眠的困境",
+      "经历失眠困扰的网民对其危害认知度低",
+      "大部分的失眠患者拒绝接受治疗"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 经历失眠困扰的网民对其危害认知度低",
+    "answer_letters": "C",
+    "explanation": "A项，“工作压力越大越容易导致失眠”文段并未提及，无中生有，排除；\nB项，根据“80%参与者曾有失眠经历，其中上海、广州比例最高，长沙、北京、深圳紧随其后”可知，文段仅说一些一线城市网民的失眠比例高，并不等同于一线城市的网民都陷入失眠困境，与文意不符，排除；\nC项，根据“超过57%调研参与者不能全面了解失眠危害，仅4.5%认为出现失眠应该马上治疗。有失眠经历的人超过57%的人还表示坚决不吃药”可知，经历失眠困扰的网民对失眠的危害认知度较低，表述正确，当选；\nD项，根据“仅4.5%认为出现失眠应该马上治疗”可知，只是不想马上治疗而非拒绝接受治疗，根据“有失眠经历的人超过57%的人还表示坚决不吃药”可知，吃药只是治疗手段之一，不吃药也并非不去治疗，偷换概念，排除。\n故正确答案为C。\n【文段出处】《中国网民失眠地图发布 北上广深成为高危地带》",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4768514",
+    "region": "四川",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-633",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12641,7 +21025,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-382",
+    "id": "exam4-634",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12674,7 +21058,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-383",
+    "id": "exam4-635",
     "source": "exam4",
     "origin": "2019年四川省选调优秀大学毕业生到基层工作《行测》试题（网友回忆版）",
     "type": "single",
@@ -12707,7 +21091,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-384",
+    "id": "exam4-636",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12740,7 +21124,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-385",
+    "id": "exam4-637",
     "source": "exam4",
     "origin": "2024年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -12773,7 +21157,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-386",
+    "id": "exam4-638",
     "source": "exam4",
     "origin": "2018年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -12806,7 +21190,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-387",
+    "id": "exam4-639",
     "source": "exam4",
     "origin": "2026年黑龙江公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -12839,7 +21223,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-388",
+    "id": "exam4-640",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -12872,7 +21256,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-389",
+    "id": "exam4-641",
     "source": "exam4",
     "origin": "2018年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -12905,7 +21289,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-390",
+    "id": "exam4-642",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -12938,7 +21322,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-391",
+    "id": "exam4-643",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -12971,7 +21355,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-392",
+    "id": "exam4-644",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -13004,7 +21388,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-393",
+    "id": "exam4-645",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -13037,7 +21421,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-394",
+    "id": "exam4-646",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -13070,7 +21454,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-395",
+    "id": "exam4-647",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13103,7 +21487,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-396",
+    "id": "exam4-648",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13136,7 +21520,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-397",
+    "id": "exam4-649",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13169,7 +21553,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-398",
+    "id": "exam4-650",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13202,7 +21586,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-399",
+    "id": "exam4-651",
     "source": "exam4",
     "origin": "2020年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -13235,7 +21619,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-400",
+    "id": "exam4-652",
     "source": "exam4",
     "origin": "2019年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13268,7 +21652,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-401",
+    "id": "exam4-653",
     "source": "exam4",
     "origin": "2017年422联考《行测》题（山东卷）",
     "type": "single",
@@ -13301,7 +21685,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-402",
+    "id": "exam4-654",
     "source": "exam4",
     "origin": "河南省2019年统一考试录用司法所公务员《行测》题（网友回忆版）",
     "type": "single",
@@ -13334,7 +21718,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-403",
+    "id": "exam4-655",
     "source": "exam4",
     "origin": "2026年黑龙江公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -13367,7 +21751,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-404",
+    "id": "exam4-656",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13400,7 +21784,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-405",
+    "id": "exam4-657",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13433,7 +21817,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-406",
+    "id": "exam4-658",
     "source": "exam4",
     "origin": "2018年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -13466,7 +21850,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-407",
+    "id": "exam4-659",
     "source": "exam4",
     "origin": "2017年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -13499,7 +21883,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-408",
+    "id": "exam4-660",
     "source": "exam4",
     "origin": "2016年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -13532,7 +21916,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-409",
+    "id": "exam4-661",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -13565,7 +21949,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-410",
+    "id": "exam4-662",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -13598,7 +21982,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-411",
+    "id": "exam4-663",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13631,7 +22015,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-412",
+    "id": "exam4-664",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13664,7 +22048,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-413",
+    "id": "exam4-665",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -13697,7 +22081,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-414",
+    "id": "exam4-666",
     "source": "exam4",
     "origin": "2023年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -13730,7 +22114,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-415",
+    "id": "exam4-667",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -13763,7 +22147,550 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-416",
+    "id": "exam4-668",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "野性消费：指消费者在特定情形下，为了表达对相关企业产品的支持而有意忽略产品性能、个人消费能力或需求的情感性购买行为。\n下列属于野性消费的是：",
+    "options": [
+      "陈女士自驾游时，看见一个孩子在路边卖土豆，得知他的父亲遭遇车祸后，毫不犹豫买下全部土豆，并开车把他送回了几公里外的家",
+      "某地发生自然灾害后，某服装企业低调捐赠了数百万元赈灾物资，网友深受感动，涌入其直播间下单，很多人一买就是几十件",
+      "老马包子铺多年来一直向每位进店消费的环卫工赠送两个包子。网友拍到后顶上了热搜，许多顾客纷纷前来购买",
+      "刚工作的小邓喜欢“花明天的钱，圆今天的梦”，昨天手机碎屏后立马用分期付款的方式购买了一款心仪已久的折叠屏手机"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 某地发生自然灾害后，某服装企业低调捐赠了数百万元赈灾物资，网友深受感动，涌入其直播间下单，很多人一买就是几十件",
+    "answer_letters": "B",
+    "explanation": "第一步：找出定义关键词。\n“消费者为了表达对相关企业产品的支持”、“有意忽略产品性能、个人消费能力或需求的情感性购买行为”。\n第二步：逐一分析选项。\nA项：孩子在路边卖的土豆，不属于企业产品，不符合“消费者为了表达对相关企业产品的支持”，不符合定义，排除；\nB项：该服装企业的捐赠行为使网友深受感动，涌入其直播间下单，说明网友的购买行为是为了表达对该企业产品的支持，符合“消费者为了表达对相关企业产品的支持”，很多人一买就是几十件，说明在购买时有意忽略个人需求，符合“有意忽略产品性能、个人消费能力或需求的情感性购买行为”，符合定义，当选；\nC项：老马包子铺不明确是否为企业，不符合“消费者为了表达对相关企业产品的支持”，且许多顾客纷纷前来购买包子不明确是否有意忽略产品性能、个人消费能力或需求，不符合“有意忽略产品性能、个人消费能力或需求的情感性购买行为”，不符合定义，排除；\nD项：小邓购买了心仪已久的手机，说明是因喜爱该手机而购买，不符合“消费者为了表达对相关企业产品的支持”，且分期付款不代表有意忽视个人消费能力或需求，不符合“有意忽略产品性能、个人消费能力或需求的情感性购买行为”，不符合定义，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 关键词定位法+排除法：先圈定三个硬性要件'相关企业产品''为表达支持而买''有意忽略性能/消费能力/需求'；A项卖方是孩子（非企业）、D项动机是产品本身'心仪已久'（非支持企业），可秒排除；C项'包子铺'主体与'忽略需求'均不明确；唯B项'网友深受感动→直播间下单→一买几十件'三要件完整锁定\n\n⚠ 易错点：\n- ⚠ A项的慈善救助行为易被误判为野性消费：帮忙买土豆送孩子回家更'感动'，但忽略定义中'企业产品'这一主体要件，属要件错位\n- ⚠ D项分期付款易被误当'忽略个人消费能力'：需看购买动因是'心仪已久'（喜爱产品本身），而非情感性支持企业，且分期本身不代表有意忽视能力\n- ⚠ C项易脑补'支持小店善举'而误选：定义要求主体为'相关企业'且'有意忽略需求'，仅'纷纷前来购买'两个要件均不明确，不可主观补足",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5755708",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-669",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "滑动门时刻：指双方交往过程中，当一方发出寻求理解和支持的信号时，对方及时予以积极回应，从而进一步提高双方关系质量的关键时机。\n下列属于滑动门时刻的是：",
+    "options": [
+      "小袁：“今天天气太好了，前天有个朋友说江边的风景很漂亮，花儿也开得很灿烂。”小康：“天气确实不错，要不咱们现在就去？”",
+      "妈妈躺在床上看手机，儿子走过来，发现妈妈正在看桂林的视频，就说：“哇，桂林真漂亮啊！”妈妈马上说：“这不是我们前年一起去时拍的吗？”",
+      "弟弟：“每次周末都宅在家里，除了刷手机还是刷手机，无聊死了！”哥哥：“那你想干嘛？天天上班本来就很累，周末待在家就是最好的休息。”",
+      "余老外出旅游回来后，一到家就兴冲冲地向女儿展示手机里的风景照。正在电脑上忙乎的女儿抬起头，瞅了一眼：“好好好，这些照片拍得太有水平了！”"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 小袁：“今天天气太好了，前天有个朋友说江边的风景很漂亮，花儿也开得很灿烂。”小康：“天气确实不错，要不咱们现在就去？”",
+    "answer_letters": "A",
+    "explanation": "第一步：找出定义关键词。\n“双方交往过程中”、“当一方发出寻求理解和支持的信号时”、“对方及时予以积极回应”。\n第二步：逐一分析选项。\nA项：小袁说今天天气好、江边风景漂亮，小康回应天气确实不错，并提议两人一同前往，说明小康对小袁的话做出了积极回应，符合“双方交往过程中”、“当一方发出寻求理解和支持的信号时”、“对方及时予以积极回应”，符合定义，当选。\nB项：儿子说视频中的桂林很漂亮，妈妈通过反问的语气表示这是他们前年一起去时拍的，说明妈妈并没有对儿子的话给予积极回应，不符合“当一方发出寻求理解和支持的信号时”、“对方及时予以积极回应”，不符合定义，排除。\nC项：弟弟抱怨周末宅在家里刷手机很无聊，哥哥通过反问的语气表示周末待在家就是最好的休息，说明哥哥并没有对弟弟的话给予积极回应，不符合“当一方发出寻求理解和支持的信号时”、“对方及时予以积极回应”，不符合定义，排除。\nD项：余老兴冲冲地向女儿展示旅游时拍的风景照，正在电脑上忙乎的女儿只是抬起头，瞅了一眼，举动略显敷衍，说明她并没有对爸爸的行为给予积极回应，不符合“当一方发出寻求理解和支持的信号时”、“对方及时予以积极回应”，不符合定义，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 关键词法：锁定'寻求理解和支持的信号'与'及时积极回应'两关键词，快速扫描每个选项中回应方的话语——出现反问否定（B、C）或敷衍应付'好好好'（D）的直接排除，唯一接住话头并给出支持性提议的A即为答案\n\n⚠ 易错点：\n- ⚠ B项妈妈提到'我们前年一起去'看似有共同话题联结，易误判为积极回应，实则未接住儿子'桂林真漂亮'的欣赏信号\n- ⚠ C项哥哥'有回应'但属反驳式回应，'有回应'不等于'积极回应'，勿混淆\n- ⚠ D项女儿口头夸'拍得太有水平了'看似肯定，需结合'正在忙乎''瞅了一眼'的敷衍行为综合判断，勿被表面夸赞语迷惑",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "17900844",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-670",
+    "source": "exam4",
+    "origin": "2017年江苏省公务员录用考试《行测》题（C类）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "随机试验：指在同一条件下会出现多种可能结果且可以重复进行的试验；试验的所有可能结果虽预先可知，但每次具体实验的结果却无法预知。\n下列属于随机试验的是：",
+    "options": [
+      "将一壶淡水加热到沸腾，观察其状态变化的实验",
+      "在狮子身上安装定位设备了解其生活习性的实验",
+      "为检测某辆新款汽车的安全性能所做的撞击实验",
+      "抛一枚硬币观察带有数字的一面朝上次数的实验"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 抛一枚硬币观察带有数字的一面朝上次数的实验",
+    "answer_letters": "D",
+    "explanation": "第一步：找到定义关键词。\n“在同一条件下会出现多种可能结果且可以重复进行的试验”、“试验的所有可能结果虽预先可知，但每次具体实验的结果却无法预知”。\n第二步：逐一分析选项。\nA项：将一壶淡水加热到沸腾，观察状态变化的实验，这种实验可重复进行，但是在同一条件下不可能出现多种结果，出现的结果只有一种，就是水加热至沸腾后，由液态变成气态，每次实验的具体结果是可以预知的，不符合定义，排除；\nB项：在狮子上安装定位设备了解其生活习性的实验，同一头狮子是可以重复实验，但是狮子的情况和习性都不相同，实验的所有的结果并不都是可预知的，不符合定义，排除；\nC项：为检测某辆新款汽车的安全性能所做的撞击实验，同一辆汽车的撞击实验是不可以重复进行的实验，而实验的结果是可以预知的，同时实验的结果并不具备多种可能性，排除；\nD项：抛一枚硬币观察带有数字的一面朝上次数的实验，实验可以重复进行，且每次实验的结果具有两种可能性，一是带有数字的一面朝上，二是带有数字的一面朝下，其实验的所有结果是可以具体得知的，那就是带有数字的一面朝上的概率是，但是每次实验的结果带有数字的一面到底是朝上还是朝下却不可预知，符合定义，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 关键词排除法：抓住'可重复、结果多种、结果预先可知、单次不可预知'四个关键词快速扫选项——A、C'结果唯一可预知'先排，B'结果不可列举'再排，锁定D。\n\n⚠ 易错点：\n- ⚠ 只验证'可重复进行'而忽略'多种可能结果'：A项可重复但结果唯一，易因大意误选A。\n- ⚠ 忽略'所有可能结果预先可知'这一要件：B项狮子习性不可穷尽列举，若只看'能重复观察'易误选B。\n- ⚠ 忽略'可重复'须针对同一对象：C项同一辆车撞击后不可重复，易因'撞击实验看似可反复做'误选C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2042302",
+    "region": "江苏",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-671",
+    "source": "exam4",
+    "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "社会生活中存在着确定性现象和不确定性现象。确定性现象是在一定条件下必然会发生或必然不会发生的现象。不确定性现象又称为随机现象，是在一定条件下可能发生也可能不发生的现象。\n根据定义，以下为随机现象的是：",
+    "options": [
+      "在一个标准大气压条件下，纯净水加热到时会沸腾",
+      "2022年卡塔尔世界杯决赛中，阿根廷队击败法国队夺得冠军",
+      "2022年下半年全球经济下行，2023年全球经济发展面临挑战",
+      "5G+工业互联网形成远程设备操控、无人智能巡检等应用实践"
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-671-optA.webp",
+      "",
+      "",
+      ""
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B 2022年卡塔尔世界杯决赛中，阿根廷队击败法国队夺得冠军",
+    "answer_letters": "B",
+    "explanation": "第一步：找出定义关键词。\n确定性现象：“在一定条件下必然会发生或必然不会发生”；\n不确定性现象（随机现象）：“在一定条件下可能发生也可能不发生”。\n第二步：逐一进行分析。\nA项：在一个标准大气压条件下，纯净水加热到时会沸腾，是必然会发生的现象，不符合“在一定条件下可能发生也可能不发生”，不符合“随机现象”定义，排除；\nB项：2022年卡塔尔世界杯决赛中，阿根廷队和法国队的对战结果是不确定的，有随机性，阿根廷队击败法国队夺得冠军有可能会发生，也有可能不会发生，符合“在一定条件下可能发生也可能不发生”，符合“随机现象”定义，当选；\nC项：2022年下半年全球经济下行，在此情形下会对2023年全球经济发展带来影响，无论面临的困难是大还是小，对于2023年全球经济发展来说都是挑战，不符合“在一定条件下可能发生也可能不发生”，不符合“随机现象”定义，排除；\nD项：5G+工业互联网是指利用以5G为代表的新一代信息通信技术，构建与工业经济深度融合的新型基础设施、应用模式和工业生态，5G+工业互联网一定会形成相关的应用实践，不符合“在一定条件下可能发生也可能不发生”，不符合“随机现象”定义，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 关键词法：抓住随机现象核心要件'可能发生也可能不发生'，对每个选项自问'该事件结果事先是否唯一'——A（物理规律必然沸腾）、C（必然面临挑战）、D（必然形成应用实践）结果均唯一，只有B（球赛胜负）结果不唯一，秒选B\n\n⚠ 易错点：\n- ⚠ B项是2022年已发生的事实，易误认为'已发生的事件不是随机现象'，忽略定义考察的是现象性质（赛前结果具有随机性）而非事后概率\n- ⚠ C项被'全球经济'的不确定表象迷惑，未注意到'面临挑战'在下行背景下是必然结论，无论困难大小都成立\n- ⚠ 误将A项的物理必然现象当作随机现象，混淆'确定性现象'与'随机现象'的判定方向",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5496068",
+    "region": "湖北",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-672",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "文字讨好症：指网络对话过程中，通过调整用词、添加语气词或特定符号避免聊天时带来的冷漠与疏离，让对话变得更加轻松、愉悦、舒适。\n下列属于文字讨好症的是：",
+    "options": [
+      "小胡正忙得不可开交，突然收到同事微信，请他帮忙校对文档有没有错误，小胡回复“”，同事回复道：“好，有问题随时沟通。”",
+      "小刘刚把年终考核表发给人事秘书就收到回复：“格式不对，请重新修改！”小刘立即回复：“嗯嗯，好的好的，你们太能折腾了。”",
+      "遇到同事吐槽领导，老赵虽然不太认同，但总是习惯性地附和；听到朋友的旅游经历，不管喜不喜欢，都会竖起大拇指：“哇哇哇！太棒了！”",
+      "小秦下班到家累瘫在沙发上，突然收到客户投诉信息，立刻坐起来逐字逐句推敲回复用语，“好哒”“好滴”“”不断在屏幕上跳动"
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-672-optA.webp",
+      "",
+      "",
+      "assets/exam4/exam4-672-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "D 小秦下班到家累瘫在沙发上，突然收到客户投诉信息，立刻坐起来逐字逐句推敲回复用语，“好哒”“好滴”“”不断在屏幕上跳动",
+    "answer_letters": "D",
+    "explanation": "第一步：找出定义关键词。\n“网络对话过程中”、“调整用词、添加语气词或特定符号”、“避免聊天时带来的冷漠与疏离，让对话变得更加轻松、愉悦、舒适”。\n第二步：逐一分析选项。\nA项：小胡正忙时接到同事请求帮助的信息，回复“OK”的表情，是用简洁的回复以节约时间，同事回复“随时沟通”，属于正常的工作交流，不符合“调整用词、添加语气词或特定符号”、“避免聊天时带来的冷漠与疏离，让对话变得更加轻松、愉悦、舒适”，不符合定义，排除；\nB项：小刘收到需要修改文件格式的信息后回复“嗯嗯，好的好的，你们太能折腾了”，属于不耐烦的语气，不符合“避免聊天时带来的冷漠与疏离，让对话变得更加轻松、愉悦、舒适”，不符合定义，排除；\nC项：听到朋友的旅游经历，老赵都会竖起大拇指进行附和，说明两人的对话方式为面对面，不符合“网络对话过程中”，不符合定义，排除；\nD项：小秦下班后收到客户的投诉信息并回复，符合“网络对话过程中”，推敲回复用语，并发送“好哒”“好滴”的词语以及“抱拳”的表情，符合“调整用词、添加语气词或特定符号”、“避免聊天时带来的冷漠与疏离，让对话变得更加轻松、愉悦、舒适”，符合定义，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 要点排除法：先抓最硬的场景前提'网络对话'秒杀C项（面对面竖大拇指），再用目的要件'轻松愉悦'排除B项（'太能折腾了'明显不耐烦），最后用手段要件排除A项（仅回OK是省事非讨好），锁定D\n\n⚠ 易错点：\n- ⚠ 忽略'网络对话过程中'这一前提，C项有'哇哇哇'、竖大拇指等形式要素，最易误选\n- ⚠ 只看手段不看目的：B项'嗯嗯，好的好的'表面像语气词讨好，但'你们太能折腾了'实为抱怨不耐烦，易误选\n- ⚠ A项回复表情符号貌似符合'特定符号'，但其目的是节约时间而非避免冷漠疏离，手段与目的混淆",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16095275",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-673",
+    "source": "exam4",
+    "origin": "2020年北京市定向选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "政府购买公共服务是指将原来由政府直接提供的、为社会公共服务的事项交给有资质的社会组织或市场机构来完成，并根据社会组织或市场机构提供服务的数量和质量，按照一定的标准进行评估后支付服务费用，即“政府承担、定项委托、合同管理、评估兑现”，是一种新型的政府提供公共服务方式。\n下列哪项属于政府购买的公共服务？",
+    "options": [
+      "国家为保护农民利益和种粮积极性，委托中储粮总公司作为托市收购政策的执行主体，组织国有粮库对稻农实行敞开收购",
+      "政府购买了物业公司的保洁服务",
+      "某市交管部门为方便市民出行，租用电信公司的短信平台定期给市民发送提醒短信",
+      "政府购买了建筑公司的建筑咨询意见"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 某市交管部门为方便市民出行，租用电信公司的短信平台定期给市民发送提醒短信",
+    "answer_letters": "C",
+    "explanation": "第一步：找出定义关键词。\n“原来由政府直接提供的、为社会公共服务的事项”、“交给有资质的社会组织或市场机构来完成”、“根据提供服务的数量和质量，政府评估后支付费用”。\n第二步：逐一分析选项。\nA项：国家委托中储粮总公司组织国有粮库对稻农实行敞开收购，但不明确政府是否会支付费用，不符合“根据提供服务的数量和质量，政府评估后支付费用”，不符合定义，排除；\nB项：政府购买了物业公司的保洁服务，但保洁服务原来不由政府直接提供，且不明确该保洁服务是否为社会公共服务，不符合“原来由政府直接提供的、为社会公共服务的事项”，不符合定义，排除；\nC项：交管部门将方便市民出行的公共服务交给电信公司完成，符合“原来由政府直接提供的、为社会公共服务的事项”、“交给有资质的社会组织或市场机构来完成”，租用电信公司的短信平台发送短信，说明交管部门可以根据短信的数量和质量来支付费用，符合“根据提供服务的数量和质量，政府评估后支付费用”，符合定义，当选；\nD项：政府购买了建筑公司的建筑咨询意见，不明确该建筑咨询意见是否为社会公共服务，不符合“原来由政府直接提供的、为社会公共服务的事项”，不符合定义，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 要件排除法：先锁定三个定义要件，再用‘主体+服务性质+支付方式’三问快速排错——A问‘付钱吗？’（不明确），B问‘原来政府直接提供吗？’（否），D问‘是公共服务吗？’（否），仅C三问皆过\n\n⚠ 易错点：\n- ⚠ 只关注‘政府购买’表象，忽略‘原来由政府直接提供’这一来源要件，误选B或D（花钱买的≠政府购买公共服务）\n- ⚠ 忽略‘评估后支付费用’要件，A项有委托、有公共目的但无明确付费机制，易误选A\n- ⚠ 将‘社会公共服务’扩大化为‘对社会有利的事情’，D项建筑咨询意见并非公共服务事项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5833638",
+    "region": "选调",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-674",
+    "source": "exam4",
+    "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "社交称谓缺位：指面对面交往过程中，由于汉语本身对交际对象没有确切、得体的称呼词语而造成尴尬的现象。\n下列属于社交称谓缺位的是（    ）。",
+    "options": [
+      "董先生在超市偶遇多年不见的高中同学，聊了半天也没想起他的名字，最后只好用“老同学”这个称呼混了过去",
+      "小赵性格内向，又不擅长推测别人的年龄，每次在电梯间碰到邻居时都不知道怎样打招呼，生怕自己得罪了人",
+      "刚读大学的小孙昨天在街上遇到小朋友喊她“阿姨”，听到这个称呼她当场就愣住了，因为她觉得自己也还是个孩子",
+      "小丁第一次到汪老师家中做客，见到她丈夫时竟然找不到合适的称呼，情急之下憋出了“师爸”这个词，窘得真想找个地缝钻进去"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 小丁第一次到汪老师家中做客，见到她丈夫时竟然找不到合适的称呼，情急之下憋出了“师爸”这个词，窘得真想找个地缝钻进去",
+    "answer_letters": "D",
+    "explanation": "第一步：找出定义关键词。\n“面对面交往过程中”、“由于汉语本身对交际对象没有确切、得体的称呼词语”、“造成尴尬”。\n第二步：逐一分析选项。\nA项：偶遇多年不见的高中同学，没想起他的名字，只好称呼其为“老同学”，是因为时间久远忘记了如何称呼对方，不符合“由于汉语本身对交际对象没有确切、得体的称呼词语”，不符合定义，排除；\nB项：小赵性格内向，又不擅长推测别人的年龄，碰到邻居时不知道怎么打招呼，是因为他个人的性格不知道如何称呼对方，不符合“由于汉语本身对交际对象没有确切、得体的称呼词语”，不符合定义，排除；\nC项：小朋友喊刚读大学的小孙“阿姨”，该称呼对于二人的年龄来说是确切的，小孙听到称呼后愣住，觉得自己还是个孩子，是因为她个人心理上不适应、不习惯，不符合“由于汉语本身对交际对象没有确切、得体的称呼词语”，不符合定义，排除；\nD项：小丁见到老师的丈夫时找不到合适的称呼，符合“面对面交往过程中”，情急之下称呼其为“师爸”，是因为汉语中没有专属女性老师配偶的称谓，符合“由于汉语本身对交际对象没有确切、得体的称呼词语”，窘得想找个地缝钻进去，符合“造成尴尬”，符合定义，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 关键词法：抓'由于汉语本身没有确切、得体的称呼词语'这一归因要件，A归于遗忘、B归于性格、C归于心理，唯D归于语言称谓空缺，直接锁定D\n\n⚠ 易错点：\n- ⚠ A项看似'找不到称呼'，实则'老同学'即称呼可用，尴尬源于忘了名字而非语言缺位，勿混淆\n- ⚠ B项'不知道怎样打招呼'易被误读为称谓缺位，但归因是个人性格而非汉语本身无词\n- ⚠ C项只看到'尴尬'结果要件就误选，忽略前提是称呼'阿姨'本身确切得体",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5698013",
+    "region": "江苏",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-675",
+    "source": "exam4",
+    "origin": "2019年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "社会性处罚：指存在失信行为的人员所受到的与自身失信行为没有直接关联的来自其他部门的限制和处罚。\n下列属于社会性处罚的是",
+    "options": [
+      "以“站不起来”为理由强占他人座位的高铁“霸座男”，当场受到了乘警的严肃批评，下车后被移送公安机关接受治安处罚。这一事件曝光后，当事人的恶劣行为又遭到了全国网民的一致谴责",
+      "由于数据造假，某教授在国际期刊上发表的论文被撤稿。在网民的谴责声中，该教授又被撤销了基于该论文所获得的绩效奖励、省部级科研项目、荣誉称号、社会兼职",
+      "春节前夕，恶意拖欠农民工工资的部分包工头，被有关部门和各种媒体曝光，引起社会各界密切关注。根据银行、保险、铁路等部门的规定，这些违规者申请信用卡、购买保险以及动车和高铁票时都将受到限制",
+      "长江沿岸的一家化工企业，多次不顾禁令向长江偷偷排污，最近被省有关部门通报批评，吊销了企业生产执照，它的上级主管部门及主要负责人也都受到了严厉的处罚"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 春节前夕，恶意拖欠农民工工资的部分包工头，被有关部门和各种媒体曝光，引起社会各界密切关注。根据银行、保险、铁路等部门的规定，这些违规者申请信用卡、购买保险以及动车和高铁票时都将受到限制",
+    "answer_letters": "C",
+    "explanation": "第一步：找出定义关键词。\n“存在失信行为的人员”、“所受到的与自身失信行为没有直接关联的来自其他部门的限制和处罚”。\n第二步：逐一分析选项。\nA项：以“站不起来”为理由强占他人座位的高铁“霸座男”，符合“存在失信行为的人员”，当场受到了乘警的严肃批评，被移送公安机关接受治安处罚，这是与自身失信行为有直接关联的限制和处罚，不符合“所受到的与自身失信行为没有直接关联的来自其他部门的限制和处罚”，不符合定义，排除；\nB项：某教授数据造假，符合“存在失信行为的人员”，论文被撤稿，撤销了基于该论文所获得的绩效奖励、省部级科研项目、荣誉称号、社会兼职，均是与自身失信行为有直接关联的处罚，不符合“所受到的与自身失信行为没有直接关联的来自其他部门的限制和处罚”，不符合定义，排除；\nC项：恶意拖欠农民工工资的包工头，符合“存在失信行为的人员”，申请信用卡、购买保险以及动车和高铁票时都将受到限制，符合“所受到的与自身失信行为没有直接关联的来自其他部门的限制和处罚”，符合定义，当选；\nD项：长江沿岸的一家化工企业，多次不顾禁令向长江偷偷排污，不符合“存在失信行为的人员”，不符合定义，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 关键词排除法：抓住核心关键词'没有直接关联'，A（霸座→治安处罚）、B（造假→撤稿撤奖）、D（排污→吊销执照）三者的处罚均与失信行为直接挂钩，一眼排除，仅C是'欠薪'换来'限乘限贷'的跨部门无关联处罚\n\n⚠ 易错点：\n- ⚠ A项'全国网民一致谴责'看似'社会性'，易误认为符合，但它不是来自'部门'的限制处罚，且乘警处罚与行为直接关联，双重不符\n- ⚠ B项'撤销荣誉称号、社会兼职'看似跨领域处罚，但官方表述'基于该论文所获得的'表明其与造假行为存在直接关联，不能只看处罚领域跨部门\n- ⚠ D项易只关注处罚内容而忽略主体要件，'企业'不是定义限定的'人员'，属于主体要件偷换",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2367816",
+    "region": "江苏",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-676",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "骑楼：指底层沿街面后退且留出公共人行空间的建筑物。\n下列建筑物不属于骑楼的是：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-676-optA.webp",
+      "assets/exam4/exam4-676-optB.webp",
+      "assets/exam4/exam4-676-optC.webp",
+      "assets/exam4/exam4-676-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "C",
+    "answer_letters": "C",
+    "explanation": "第一步：找出定义关键词。\n“底层沿街面后退”、“留出公共人行空间”。\n第二步：逐一分析选项。\nA项：该项图片显示为“海口骑楼老街”，图中的沿街建筑，上面是楼房，下面是沿街廊道，该廊道既是居室(或店面)的外廊，又是室内室外的过渡空间，符合“底层沿街面后退”，同时该沿街廊道可供行人通过，符合“留出公共人行空间”，符合定义，排除；\nB项：该项图片显示为“文昌铺前老街”，图中的沿街建筑，上面是楼房，下面是沿街廊道，该廊道既是居室(或店面)的外廊，又是室内室外的过渡空间，符合“底层沿街面后退”，同时该沿街廊道可供行人通过，符合“留出公共人行空间”，符合定义，排除；\nC项：该项图片显示为“凤凰古城”，图中的街道两旁是建筑物的外墙，并未出现街面后退的情况也无法供行人通过，不符合“底层沿街面后退”和“留出公共人行空间”，不符合定义，当选；\nD项：该项图片显示为“海口骑楼老街”，图中的沿街建筑，上面是楼房，下面是沿街廊道，该廊道既是居室(或店面)的外廊，又是室内室外的过渡空间，符合“底层沿街面后退”，同时该沿街廊道可供行人通过，符合“留出公共人行空间”，符合定义，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 关键词法+图片排除法：抓住'底层后退'和'公共人行空间'两个可见特征，快速扫四张图，A/B/D均有底层骑廊通道，C图建筑外墙直接临街、无廊道，直接锁定C\n\n⚠ 易错点：\n- ⚠ 忽略'不属于'的选非问法，误选符合定义的A/B/D\n- ⚠ 只凭'老街/古街'的表面相似性判断，未核对底层是否后退留出人行廊道这一实质要件\n- ⚠ 忽略'且'字要求两要件同时满足，只验证单一要件就下结论",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651715",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-677",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "温情执法：指执法人员在依法查处违法行为的过程中，综合考量各种特殊因素，对违法者进行灵活处置以体现法治温度的执法行为。\n下列不属于温情执法的是：",
+    "options": [
+      "冬天，许多菜农在路边叫卖，给城市交通卫生带来了挑战。区城管部门调研后划出28个覆盖全区的固定销售点，与菜农签订“摊前三包”协议，菜农卖得更安心了，城市面貌大有改观",
+      "民警发现电信诈骗嫌疑人王某潜回家中后迅速抓捕。当时，王某刚把4岁女儿从幼儿园接回家。民警为避免小女孩受惊，迅速收起警察证和手铐。以吃饭为名把王某带了出去",
+      "交警小周在公路上进行安全巡逻时，发现一辆电动三轮车严重超员。处罚过程中得知因为老人突然生病，全家人带他到县城治疗，小周用警车把他们送到医院",
+      "某县卫生健康执法人员在查处无证行医过程中，发现郑某正在出租屋行医。得知小诊所是他家最主要的经济来源，郑某已考取职业资格证书，县卫生部门协助他办理了医生执业证书和执业许可证"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 冬天，许多菜农在路边叫卖，给城市交通卫生带来了挑战。区城管部门调研后划出28个覆盖全区的固定销售点，与菜农签订“摊前三包”协议，菜农卖得更安心了，城市面貌大有改观",
+    "answer_letters": "A",
+    "explanation": "第一步：找出定义关键词。\n“执法人员”、“在依法查处违法行为的过程中”、“对违法者进行灵活处置以体现法治温度”。\n第二步：逐一分析选项。\nA项：区城管部门所做的工作是“调研后划出28个覆盖全区的固定销售点，与菜农签订‘摊前三包’协议”，并非查处违法行为，不符合“在依法查处违法行为的过程中”，不符合定义，当选；\nB项：民警抓捕诈骗嫌疑人王某，符合“执法人员”、“在依法查处违法行为的过程中”，为避免小女孩受惊，民警迅速收起警察证和手铐，以吃饭为名把王某带了出去，符合“对违法者进行灵活处置以体现法治温度”，符合定义，排除；\nC项：交警小周在巡逻时处罚电动三轮车严重超员行为，符合“执法人员”、“在依法查处违法行为的过程中”，小周得知超员的原因是老人突然生病，便用警车把他们送到医院，符合“对违法者进行灵活处置以体现法治温度”，符合定义，排除；\nD项：卫生健康执法人员在查处无证行医过程中，符合“执法人员”、“在依法查处违法行为的过程中”，得知郑某的难处，县卫生部门协助他办理了医生执业证书和执业许可证，符合“对违法者进行灵活处置以体现法治温度”，符合定义，排除。\n本题为选非题，故正确答案为A。\n\n⚡ 最快解法：⚡ 核心要件定位法——锁定'在依法查处违法行为的过程中'这一情境要件，快速扫描：B有'抓捕'、C有'处罚'、D有'查处'，唯独A项是'调研后划点签约'的事前服务，无查处行为，直接锁定A\n\n⚠ 易错点：\n- ⚠ 只看主体是'城管部门'和结果'城市面貌大有改观'，忽略A项根本没有'查处违法行为'的过程，属于要件缺失型陷阱\n- ⚠ 将'给城市交通卫生带来了挑战'误读为城管已在查处占道经营，混淆'问题存在'与'依法查处'\n- ⚠ 选非题惯性思维按'符合定义'去找，反而排除A误选B/C/D",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16095255",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-678",
+    "source": "exam4",
+    "origin": "2020年上海市行政执法类考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "第一印象效应是指交往双方形成的第一次印象对今后交往关系的影响。\n下列选项中属于第一印象效应的是：",
+    "options": [
+      "马明穿着红衬衫，满头大汗跑到公司面试，面试官觉得马明不像学生，没录用他",
+      "小东通过亲戚进入某公司，并且认识了公司的领导，领导一直对小东照顾有加",
+      "老李因为犯罪而入狱一年，出狱后找工作时，很多单位听说他坐过牢而不愿招他",
+      "张桦到了新公司后，因为其性格和善，待人热忱，与周围的同事相处融洽"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 马明穿着红衬衫，满头大汗跑到公司面试，面试官觉得马明不像学生，没录用他",
+    "answer_letters": "A",
+    "explanation": "第一步：找出定义关键词。\n“交往双方形成的第一次印象对今后交往关系的影响”。\n第二步：逐一分析选项。\nA项：马明穿着红衬衫，满头大汗跑到公司面试，面试官觉得马明不像学生，这说明二人初次见面时，马明给面试官留下的第一次印象不佳，结果没录用他，说明第一次印象影响了马明的后续录用，对双方今后的交往关系产生了影响，符合“交往双方形成的第一次印象对今后交往关系的影响”，符合定义，当选；\nB项：小东通过亲戚进入某公司，并且认识了公司的领导，领导一直对小东照顾有加，未提及领导对小东的第一次印象如何，不符合“交往双方形成的第一次印象对今后交往关系的影响”，不符合定义，排除；\nC项：老李出狱后找工作时，很多单位听说他坐过牢而不愿招他，这些单位是因为老李坐牢的经历而不招他，不是受第一次印象的影响，不符合“交往双方形成的第一次印象对今后交往关系的影响”，不符合定义，排除；\nD项：张桦到了新公司后，因为其性格和善，待人热忱，与周围的同事相处融洽，张桦是因为性格好才能与同事相处融洽，不是受第一次印象的影响，不符合“交往双方形成的第一次印象对今后交往关系的影响”，不符合定义，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 关键词法：先抓定义中'第一次'这一时间限定词，扫选项找'初次见面场景→印象→后续影响'的因果链；A项'跑到面试→不像学生→没录用'链条完整秒锁，B/C/D均无'第一次印象'情节，直接排除\n\n⚠ 易错点：\n- ⚠ C项干扰性强：'听说坐过牢'易被误认为形成了印象，但该信息源于传闻而非'交往双方'初次见面，偷换了印象的形成来源\n- ⚠ D项易混淆：'性格和善与人融洽'是持续相处的结果，易忽略定义对'第一次'的限定而误判\n- ⚠ B项易误判为符合：'照顾有加'是长期照顾行为，题干未交代领导第一印象如何，属要件缺失而非隐性满足",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5660568",
+    "region": "上海",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-679",
+    "source": "exam4",
+    "origin": "2026年黑龙江公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "竞技运动情景中的运动决策是运动员做出反应的过程。在竞技运动情景中主要存在两种类型的决策，分别是认知决策和直觉决策。认知决策是指以逻辑思维为基础的决策，类似于一般情景中的活动，通过概率或决策策略进行。直觉决策是指以运动直觉为基础，是在快速运动、时间压力大或结果不确定的复杂运动情景中，运动员作出具有快速、直接、或然性特点的决策。\n下列哪个选项属于认知决策？",
+    "options": [
+      "在棒球比赛中，球一出手，击球员就能通过球的缝线旋转模式瞬间判断出这是快速球还是曲球",
+      "篮球比赛中，外线球员接到球后，将球传给背身单打能力强的内线球员，助其篮下投篮得分",
+      "在拳击比赛中，拳击手凭借对攻防节奏的感知，瞬间做出低头、偷袭或后退等闪避动作，以避开对方的重拳",
+      "在足球比赛中场时，足球教练根据对方球队的防守特点和对方球员状态制定下一轮进攻战术，并布置给队员"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 篮球比赛中，外线球员接到球后，将球传给背身单打能力强的内线球员，助其篮下投篮得分",
+    "answer_letters": "B",
+    "explanation": "第一步：找出定义关键词。\n认知决策：“运动员以逻辑思维为基础的决策”、“通过概率或决策策略进行”；\n直觉决策：“运动员以运动直觉为基础”、“在快速运动、时间压力大或结果不确定的复杂运动情景中”、“快速、直接、或然性特点”。\n第二步：逐一分析选项。\nA项：棒球比赛中，球一出手，击球员瞬间判断出球的类型，但并未做出相应的决策，不符合“运动员以逻辑思维为基础的决策”， 不符合“认知决策”定义，排除；\nB项：篮球比赛中，外线球员接到球后传给背身单打能力强的内线球员，说明在接到球之后，外线球员做出了一定的判断，符合“运动员以逻辑思维为基础的决策”、“通过概率或决策策略进行”，符合“认知决策”定义，当选；\nC项：拳击比赛中，拳击手瞬间做出低头、偷袭或后退等闪避动作，符合“以运动直觉为基础”、“在快速运动、时间压力大或结果不确定的复杂运动情景中”、“快速、直接、或然性特点”，符合“直觉决策”定义，不符合“认知决策”定义，排除；\nD项：足球比赛中场时，教练根据对方防守特点和球员状态制定下一轮进攻战术，教练不是“运动员”，不符合“运动员以逻辑思维为基础的决策”，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 主体+标志词排除法：先抓定义主体'运动员'秒排D（教练不是运动员）；再抓直觉决策标志词'瞬间''凭感知''快速、直接'秒排C和A（A更因'只有判断没有决策'被排）；B项'接球后传给能力强的内线'是接球后的策略性选择，直接锁定B。\n\n⚠ 易错点：\n- ⚠ 把A项'瞬间判断球路'误当认知决策：判断≠决策，A只完成判断、未做出决策动作\n- ⚠ C项'凭感知瞬间闪避'是直觉决策的教科书式描述，混淆两类决策易误选C\n- ⚠ 忽略D项主体偷换：'教练'制定战术不符合定义主体'运动员'",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833791",
+    "region": "黑龙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-680",
+    "source": "exam4",
+    "origin": "2018年421联考《行测》题（陕西卷）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "商业生态系统是指组织和个人组成的经济联合体，其成员包括核心企业、消费者、市场中介、供应商、风险承担者等，在一定程度上还包括竞争者，这些成员之间构成了价值链，不同的链之间相互交织形成了价值网，物质、能量和信息等通过价值网在联合体成员间流动和循环，从而形成整体的竞争优势。\n根据以上定义，下列企业行为与商业生态系统不符合的一项是：",
+    "options": [
+      "日立公司强调如何利用企业的内部资源来形成竞争优势",
+      "滴滴公司通过建设一个信息平台，撬动圈内其他企业和个人的资源",
+      "飞利浦和美国电话电报公司合作，也同德国西门子公司合作",
+      "苹果公司和微软公司的关系很复杂，既合作又竞争"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 日立公司强调如何利用企业的内部资源来形成竞争优势",
+    "answer_letters": "A",
+    "explanation": "第一步：找出定义关键词。\n“组织和个人组成的经济联合体”、“包括核心企业、消费者、市场中介、供应商、风险承担者等，在一定程度上还包括竞争者”、“经济联合体成员之间构成价值链进而形成价值网”、“形成整体竞争优势”。\n第二步：逐一分析选项。\nA项：日立公司利用企业内部资源形成竞争优势，内部资源只涉及成员中的核心企业，而不是多成员构成的联合体，不符合“经济联合体成员之间构成价值链进而形成价值网”，不符合定义，当选； \nB项：滴滴公司撬动圈内其他企业和个人的资源，说明滴滴公司与其他企业和个人构成了经济联合体，符合“经济联合体成员之间构成价值链进而形成价值网”、“形成整体竞争优势”，符合定义，排除；\nC项：飞利浦和美国电话电报公司以及德国西门子公司合作，说明飞利浦公司和另外两个公司构成经济联合体，符合“经济联合体成员之间构成价值链进而形成价值网”、“形成整体竞争优势”，符合定义，排除；\nD项：苹果公司和微软公司合作，说明苹果公司和微软公司构成经济联合体，符合“经济联合体成员之间构成价值链进而形成价值网”、“形成整体竞争优势”，符合定义，排除。\n本题为选非题，故正确答案为A。\n\n⚡ 最快解法：⚡ 关键词法+选非排查：抓'经济联合体/价值网/整体竞争优势'三要件，快速发现A项'内部资源'是唯一只涉及单一主体、无外部成员联结的选项，直接锁定\n\n⚠ 易错点：\n- ⚠ 选非题看反，误把符合定义的B/C/D当成答案\n- ⚠ D项'竞争'字眼易误判为不符合，忽略定义明示'在一定程度上还包括竞争者'，且'既合作'已构成联合\n- ⚠ A项含'形成竞争优势'字样，易被表面相似性迷惑，忽略其主体是'企业内部'而非'联合体成员间'",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2188179",
+    "region": "陕西",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-681",
+    "source": "exam4",
+    "origin": "2019年福建省选调生考试《行政职业能力测验》",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "工厂布置，是指工厂在厂区范围内，对车间（科室）、仓库、设施、厂内运输线路、动力线路、供气管道、三废处理、绿化等各组成部分进行合理安排和组合。\n下列不属于工厂布置的一项是（    ）。",
+    "options": [
+      "化工厂的烟囱由东边挪到西边，以避免将灰尘吹向城区",
+      "厂长与副厂长进出大门时可以不登记",
+      "为了降尘，厂里决定购买树种在厂区布置一条绿化带",
+      "工厂按其功能被划分为行政办公区、职工宿舍区和生活娱乐区"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 厂长与副厂长进出大门时可以不登记",
+    "answer_letters": "B",
+    "explanation": "第一步：找出定义关键词。\n“车间（科室）、仓库、设施、厂内运输线路、动力线路、供气管道、三废处理、绿化等各组成部分”、“合理安排和组合”。\n第二步：逐一分析选项。\nA项：挪动化工厂的烟囱避免将灰尘吹向城区，是对工业废气的合理安排，符合“车间（科室）、仓库、设施、厂内运输线路、动力线路、供气管道、三废处理、绿化等各组成部分”、“合理安排和组合”，符合定义，排除；\nB项：厂长与副厂长进出大门时可以不登记，不是对组成部分的合理安排和组合，不符合“车间（科室）、仓库、设施、厂内运输线路、动力线路、供气管道、三废处理、绿化等各组成部分”、“合理安排和组合”，不符合定义，当选；\nC项：工厂为降尘布置绿化带，是对绿化的合理安排，符合“车间（科室）、仓库、设施、厂内运输线路、动力线路、供气管道、三废处理、绿化等各组成部分”、“合理安排和组合”，符合定义，排除；\nD项：工厂按功能划分区域，是对车间（科室）的合理安排，符合“车间（科室）、仓库、设施、厂内运输线路、动力线路、供气管道、三废处理、绿化等各组成部分”、“合理安排和组合”，符合定义，排除。\n本题为选非题，故正确答案为B。\n\n⚡ 最快解法：⚡ 关键词定位法+行为特征排除：抓住核心行为'对组成部分进行合理安排和组合（空间布局）'，扫一眼选项——B项是'登记制度'而非'布局安排'，直接锁定B，无需细比A/C/D\n\n⚠ 易错点：\n- ⚠ 忽略'不属于'的选非问法，误把符合定义的A/C/D当答案\n- ⚠ 被B项'进出大门'的厂区场景迷惑，误认为涉及厂区即符合定义，实则其为管理制度而非空间布局\n- ⚠ 对'各组成部分'理解过宽，未识别列举后'等'字兜底的是布局类要素，D项宿舍区、娱乐区属功能区组合仍在定义射程内",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4705669",
+    "region": "福建",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-682",
+    "source": "exam4",
+    "origin": "2025年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "生态建筑诱导空间：指在建筑设计中巧妙利用自然元素构建出的具有引导性的空间布局，以促进建筑内外部的能量交换，引导建筑内部的人员流动，提升建筑物的生态效能及使用舒适度。\n下列属于生态建筑诱导空间的是：",
+    "options": [
+      "某办公大楼将空调出风口设置在走廊顶部，利用空气对流原理，使冷气能够在整层楼内均匀分布",
+      "某图书馆设置了巨大的玻璃穹顶，阳光直接透过穹顶洒在中庭绿植上，各个方向的读者都能自然而然进入中庭四周的阅读区域",
+      "李先生的茶餐厅前面竖立着两个造型别致的霓虹灯招牌，灯光闪烁，五颜六色，周边街道的游客一眼就能看见",
+      "郑女士很喜欢自家的老屋，四周院墙上爬满了千姿百态的凌霄，阳光完全晒不进庭院，堂屋内仿佛自带空调"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 某图书馆设置了巨大的玻璃穹顶，阳光直接透过穹顶洒在中庭绿植上，各个方向的读者都能自然而然进入中庭四周的阅读区域",
+    "answer_letters": "B",
+    "explanation": "第一步：找出定义关键词。\n“利用自然元素构建出的具有引导性的空间布局”、“促进建筑内外部的能量交换，引导建筑内部的人员流动，提升建筑物的生态效能及使用舒适度”。\n第二步：逐一分析选项。\nA项：将空调出风口设置在走廊顶部，利用空气对流原理，未体现引导人员流动，不符合“促进建筑内外部的能量交换，引导建筑内部的人员流动，提升建筑物的生态效能及使用舒适度”，不符合定义，排除；\nB项：某图书馆设置了巨大的玻璃穹顶，阳光直接透过穹顶洒在中庭绿植上，符合“利用自然元素构建出的具有引导性的空间布局”，各个方向的读者都能自然而然进入中庭四周的阅读区域，符合“促进建筑内外部的能量交换，引导建筑内部的人员流动，提升建筑物的生态效能及使用舒适度”，符合定义，当选；\nC项：茶餐厅前造型别致的霓虹灯招牌，未体现自然元素，不符合“利用自然元素构建出的具有引导性的空间布局”，不符合定义，排除；\nD项：郑女士老屋外的院墙上爬满了千姿百态的凌霄，阳光完全晒不进庭院，不符合“促进建筑内外部的能量交换，引导建筑内部的人员流动，提升建筑物的生态效能及使用舒适度”，不符合定义，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 关键词排除法：先抓两个最硬要件——‘自然元素’与‘引导人员流动’。A（空调=人工设备）、C（霓虹灯=人工光）一步排除；B与D同用自然元素再辨方向：B‘阳光洒入中庭+读者自然进入阅读区’是促进交换并引流，D‘阳光完全晒不进’是阻断交换，故秒选B\n\n⚠ 易错点：\n- ⚠ A项‘空气对流原理’貌似利用自然规律，但载体是‘空调出风口’这一人工设备，易误判为符合‘自然元素’\n- ⚠ D项凌霄确为自然元素，易只看‘自然元素’单要件而误选，忽略定义要求‘促进能量交换’而D是‘阳光完全晒不进’的阻隔\n- ⚠ 忽视‘引导建筑内部的人员流动’这一要件，若只盯能量维度可能误选A",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11367803",
+    "region": "江苏",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-683",
+    "source": "exam4",
+    "origin": "2025年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X07",
+    "kp_name": "定义判断",
+    "stem": "达人探店：指网络博主为了打通商品与消费者的信息隔膜，以直播、视频等形式展示真实的产品体验和消费场景，并在网络平台上发布个人评价的行为。\n下列属于达人探店的是：",
+    "options": [
+      "高先生是网上小有名气的食评家，直播时常常让老板和大厨当场下不了台，被网友称为“六亲不认”，收获了大量粉丝，很多餐馆因此改进了菜品和服务",
+      "某知名穿搭博主经常购买各品牌的当季新款时装，在各种社交媒体发布变装视频，其穿搭风格被一些网友模仿",
+      "健身教练石先生录制了健身教学网课，为提升课程销量，在社交平台上发布了包含大量学员体验及评价的推介视频",
+      "带爸妈外出游玩时，胡女士有时会对当地景点的适老性设施情况进行评价，拍摄成攻略短视频，被网民赞誉为史上最靠谱的老年旅游活地图"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 高先生是网上小有名气的食评家，直播时常常让老板和大厨当场下不了台，被网友称为“六亲不认”，收获了大量粉丝，很多餐馆因此改进了菜品和服务",
+    "answer_letters": "A",
+    "explanation": "第一步：找出定义关键词。\n“网络博主”、“为了打通商品与消费者的信息隔膜”、“以直播、视频等形式展示真实的产品体验和消费场景”、“在网络平台上发布个人评价”。\n第二步：逐一分析选项。\nA项：高先生是网上小有名气的食评家，符合“网络博主”、“在网络平台上发布个人评价”，他在直播时常常让老板和大厨当场下不了台，符合“以直播、视频等形式展示真实的产品体验和消费场景”，符合定义，当选；\nB项：某知名穿搭博主经常购买各品牌的当季新款时装，并在各种社交媒体发布变装视频，这属于自身穿搭风格的展示，并非为了让消费者了解商品本身的情况，不符合“为了打通商品与消费者的信息隔膜”，不符合定义，排除；\nC项：健身教练石先生在社交平台上发布包含大量学员体验及评价的推介视频是为了提升课程销量，不符合“为了打通商品与消费者的信息隔膜”，不符合定义，排除；\nD项：带爸妈外出游玩时，胡女士会拍摄攻略短视频，并对当地景点的适老性设施情况进行评价，主要针对的是适老性设施而非景点本身，并非为了让消费者了解商品本身的情况，不符合“为了打通商品与消费者的信息隔膜”，不符合定义，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 关键词法——锁定目的要件'为了打通商品与消费者的信息隔膜'：B是风格展示、C是销量推介、D是设施攻略，均偏离该要件，直接锁定A\n\n⚠ 易错点：\n- ⚠ C项有'社交平台+体验及评价视频'的表面特征，易忽略其目的是'提升课程销量'（广告属性）且评价来自学员而非博主本人\n- ⚠ D项易被'短视频+评价+靠谱'迷惑，误当消费分享，忽略其评价对象是'适老性设施'而非景点商品/服务本身\n- ⚠ B项'知名博主+社交媒体发布视频'表面最像，易忽略变装视频展示的是博主个人风格而非商品真实体验，缺个人评价环节",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12101025",
+    "region": "江苏",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-684",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -13796,7 +22723,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-417",
+    "id": "exam4-685",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（陕西卷）（网友回忆版）",
     "type": "single",
@@ -13829,7 +22756,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-418",
+    "id": "exam4-686",
     "source": "exam4",
     "origin": "2024年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -13862,7 +22789,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-419",
+    "id": "exam4-687",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -13895,7 +22822,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-420",
+    "id": "exam4-688",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -13928,7 +22855,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-421",
+    "id": "exam4-689",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -13961,7 +22888,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-422",
+    "id": "exam4-690",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -13994,7 +22921,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-423",
+    "id": "exam4-691",
     "source": "exam4",
     "origin": "2020年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -14027,7 +22954,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-424",
+    "id": "exam4-692",
     "source": "exam4",
     "origin": "2024年青海省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14060,7 +22987,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-425",
+    "id": "exam4-693",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -14093,7 +23020,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-426",
+    "id": "exam4-694",
     "source": "exam4",
     "origin": "2017年黑龙江省公务员录用考试《行测》题（公检法卷）",
     "type": "single",
@@ -14126,7 +23053,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-427",
+    "id": "exam4-695",
     "source": "exam4",
     "origin": "2024年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -14159,7 +23086,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-428",
+    "id": "exam4-696",
     "source": "exam4",
     "origin": "2016年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
@@ -14192,7 +23119,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-429",
+    "id": "exam4-697",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -14225,7 +23152,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-430",
+    "id": "exam4-698",
     "source": "exam4",
     "origin": "2024年青海省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14258,7 +23185,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-431",
+    "id": "exam4-699",
     "source": "exam4",
     "origin": "2025年新疆公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -14291,7 +23218,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-432",
+    "id": "exam4-700",
     "source": "exam4",
     "origin": "2018年新疆生产建设兵团面向社会招录公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14324,7 +23251,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-433",
+    "id": "exam4-701",
     "source": "exam4",
     "origin": "2023年甘肃公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14357,7 +23284,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-434",
+    "id": "exam4-702",
     "source": "exam4",
     "origin": "2025年湖南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14390,7 +23317,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-435",
+    "id": "exam4-703",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -14423,7 +23350,337 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-436",
+    "id": "exam4-704",
+    "source": "exam4",
+    "origin": "2023年甘肃公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "衣食住行 对于 （    ） 相当于 （    ） 对于 琴棋书画",
+    "options": [
+      "亭台楼阁；花鸟鱼虫",
+      "油盐酱醋；望闻问切",
+      "王侯将相；山川河岳",
+      "锅碗瓢盆；笔墨纸砚"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 锅碗瓢盆；笔墨纸砚",
+    "answer_letters": "D",
+    "explanation": "逐一代入选项。\nA项：衣食住行泛指穿衣、吃饭、住房、行路四种日常生活中的基本需要，四字为并列关系，亭台楼阁是四种不同的建筑，四字为并列关系；花鸟鱼虫是观赏用的花草、鸟儿、鱼儿、爬虫，四字为并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，前后逻辑关系一致，保留；\nB项：衣食住行泛指穿衣、吃饭、住房、行路四种日常生活中的基本需要，四字为并列关系，油盐酱醋是四种烹调佐料，四字为并列关系；望闻问切是中医诊断学四种诊察疾病的基本方法，四字为并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，前后逻辑关系一致，保留；\nC项：衣食住行泛指穿衣、吃饭、住房、行路四种日常生活中的基本需要，四字为并列关系，王侯将相为古代社会的高级官职，四字为并列关系；山川河岳四字不是并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，前后逻辑关系不一致，排除；\nD项：衣食住行泛指穿衣、吃饭、住房、行路四种日常生活中的基本需要，四字为并列关系，锅碗瓢盆是四种厨房日常生活用品，四字为并列关系；笔墨纸砚是四种书画用具，四字为并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，前后逻辑关系一致，保留；\n对比ABD项，拆成单字后，内部均为并列关系，但D项的“衣食住行”与“锅碗瓢盆” 均属于生活范畴，“笔墨纸砚”与“琴棋书画” 均属于文化范畴，关系更为紧密，故择优选择D项。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 代入法+二级辨析：先用'拆字并列'排除C（山川河岳非并列），再以范畴匹配快速锁定——衣食住行=生活、琴棋书画=文化，D项'锅碗瓢盆=生活、笔墨纸砚=文化'双重对应当选\n\n⚠ 易错点：\n- ⚠ 只验证到'四字并列'一级就选A或B，漏掉二级范畴辨析（生活范畴vs文化范畴）\n- ⚠ 未察觉C项'山川河岳'内部'山川'与'河岳'语义重复，误当作并列结构\n- ⚠ 将'望闻问切'误认为与'琴棋书画'同属文化活动，忽略其为中医专业诊法",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509598",
+    "region": "甘肃",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-705",
+    "source": "exam4",
+    "origin": "2020年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "（    ）之于 实事求是 相当于 南辕北辙 之于 （    ）。",
+    "options": [
+      "按图索骥——方枘圆凿",
+      "上下求索——守株待兔",
+      "刻舟求剑——声东击西",
+      "量体裁衣——背道而驰"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 量体裁衣——背道而驰",
+    "answer_letters": "D",
+    "explanation": "逐一代入选项。\nA项：按图索骥比喻按照线索去寻找；实事求是是指从实际情况出发，不夸大，不缩小，正确地对待和处理问题，二者没有必然联系，南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反；方枘圆凿比喻格格不入、不相容、不适宜，二者没有必然联系，前后逻辑关系不一致，排除；\nB项：上下求索比喻百折不挠，不遗余力地去追求和探索；实事求是是指从实际情况出发，不夸大，不缩小，正确地对待和处理问题，二者没有必然联系，南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反；守株待兔指希望不经过努力而得到成功的侥幸心理，比喻死守狭隘经验，不知变通，二者没有必然联系，前后逻辑关系不一致，排除；\nC项：刻舟求剑比喻办事刻板，没有发展的眼光；实事求是是指从实际情况出发，不夸大，不缩小，正确地对待和处理问题，二者没有必然联系，南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反；声东击西指造成要攻打东边的声势，实际上却攻打西边，二者没有必然联系，前后逻辑关系不一致，排除；\nD项：量体裁衣本义是按照身材尺寸裁剪衣服，比喻做事从实际情况出发；实事求是是指从实际情况出发，不夸大，不缩小，正确地对待和处理问题，二者为近义关系，南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反；背道而驰比喻行动方向和所要达到的目标完全相反，二者为近义关系，前后逻辑关系一致，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 代入法+寓意造句：先给'实事求是''南辕北辙'定寓意关键词（'从实际出发''方向与目的相反'），逐项代入造句比对，只有D项两组都形成'同一寓意'的近义关系\n\n⚠ 易错点：\n- ⚠ 被字面意象迷惑：'声东击西''刻舟求剑'含'东西''舟剑'等方向/行走类字眼，易误以为与'南辕北辙'方向义相关，实际寓意是'虚实迷惑''办事刻板'\n- ⚠ 二级辨析缺位：多个选项与锚点词'似乎沾边'，必须比较前后两组关系性质是否完全同构（近义对近义），仅一边沾边即排除\n- ⚠ 成语积累不准：'背道而驰'与'南辕北辙'、'量体裁衣'与'实事求是'若只知字面不解比喻义，无法判定近义关系",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2452684",
+    "region": "江苏",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-706",
+    "source": "exam4",
+    "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "望尘莫及 对于 （    ） 相当于 （    ） 对于 雪中送炭",
+    "options": [
+      "后来居上；济困扶贫",
+      "不可逾越；落井下石",
+      "瞠乎其后；趁火打劫",
+      "高不可攀；乐于助人"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 高不可攀；乐于助人",
+    "answer_letters": "D",
+    "explanation": "逐一代入选项。\nA项：“望尘莫及”是指只望见走在前面的人带起的尘土而追赶不上，形容远远落后，“后来居上”是指后起的超过先前的，二者是反义关系；“济困扶贫”意思是扶持贫穷的人接济困难的人，“雪中送炭”用来比喻在别人急需的时候给以帮助，二者是近义关系，前后逻辑关系不一致，排除；\nB项：“望尘莫及”是指只望见走在前面的人带起的尘土而追赶不上，形容远远落后，“不可逾越”是指不能超过，形容障碍、阻力很大，二者是近义关系；“落井下石”是指别人掉进井里，不但不救，反而往井下投石，用来比喻乘人之危，加以打击、陷害，“雪中送炭”用来比喻在别人急需的时候给以帮助，二者是反义关系，前后逻辑关系不一致，排除；\nC项：“望尘莫及”是指只望见走在前面的人带起的尘土而追赶不上，形容远远落后，“瞠乎其后”是指在别人后面干瞪眼赶不上，形容远远落在后面，二者是近义关系；“趁火打劫”是指趁人家失火的时候去抢人家的东西，泛指趁紧张危急的时候侵犯别人的权益，“雪中送炭”用来比喻在别人急需的时候给以帮助，二者是反义关系，前后逻辑关系不一致，排除；\nD项：“望尘莫及”是指只望见走在前面的人带起的尘土而追赶不上，形容远远落后，“高不可攀”是指高得没法攀登，多指难以达到或攀附，二者是近义关系；“乐于助人”是指很乐意帮助别人，“雪中送炭”用来比喻在别人急需的时候给以帮助，二者是近义关系，前后逻辑关系一致，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 逐一代入法+两空联动排除：先看第二空与『雪中送炭』的关系——A项济困扶贫、D项乐于助人为近义，B项落井下石、C项趁火打劫为反义；再看第一空：A项『望尘莫及—后来居上』为反义（与第二空近义冲突，排除A），D项『望尘莫及—高不可攀』同为『够不着』的近义，前后一致，选D\n\n⚠ 易错点：\n- ⚠ 只验证一个空就下结论：A项第二空『济困扶贫』与雪中送炭是近义、迷惑性最强，但第一空『望尘莫及—后来居上』是反义，必须前后两空同时验证\n- ⚠ 忽略前后关系的维度一致性：填空式类比要求前后关系同质（同为近义或同为反义），B、C均为『一近一反』的干扰设计\n- ⚠ 对『高不可攀』的语义误判：易误以为其仅形容地位高不可及，与『望尘莫及』的『追赶不上』无关，实际二者都表示『难以达到/赶不上』，属近义",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5101613",
+    "region": "云南",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-707",
+    "source": "exam4",
+    "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "莫愁前路无知己：天下谁人不识君",
+    "options": [
+      "纸上得来终觉浅：绝知此事要躬行",
+      "商女不知亡国恨：隔江犹唱后庭花",
+      "春色满园关不住：一枝红杏出墙来",
+      "不识庐山真面目：只缘身在此山中"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 不识庐山真面目：只缘身在此山中",
+    "answer_letters": "D",
+    "explanation": "第一步：判断题干词语间逻辑关系。\n题干诗句的意思是不要担心前路茫茫没有知己，普天之下都认识你。因为“普天之下都认识你”，所以“不要担心前路茫茫没有知己”。“天下谁人不识君”为因，“莫愁前路无知己”为果，二者为因果对应关系。\n第二步：判断选项词语间逻辑关系。\nA项：诗句的意思是从书本上得来的知识毕竟是不够完善的，因此如果想要深入理解其中的道理，必须要亲自实践才行。因为“从书本上得来的知识不够完善”，所以“必须要亲自实践才行”。“纸上得来终觉浅”是因，“绝知此事要躬行”是果，顺序与题干相反，与题干逻辑关系不一致，排除；\nB项：诗句的意思是卖唱的歌女不懂什么叫亡国之恨，所以隔着江水还高唱着《玉树后庭花》。因为“歌女不懂什么叫亡国之恨”，所以“隔着江水还能高唱”。“商女不知亡国恨”是因，“隔江犹唱后庭花”是果，顺序与题干相反，与题干逻辑关系不一致，排除；\nC项：诗句的意思是一扇柴门虽然关住了游人，却关不住满园春色，一枝红色的杏花早已探出墙来。“一枝红杏出墙来”侧面体现了“春色满园”，不是“春色满园”的原因，与题干逻辑关系不一致，排除；\nD项：诗句的意思是我之所以认不清庐山真正的面目，是因为我人身处在庐山之中，因为“我人身处在庐山之中”，所以“认不清庐山真正的面目”。“只缘身在此山中”是因，“不识庐山真面目”是果，二者为因果对应关系，与题干逻辑关系一致，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 翻译造句法+因果方向标记：先给题干定性为'果前因后'（谁人不识君是因，莫愁无知己是果），再快速扫选项——A、B均'因前果后'直接排除，C非因果排除，D项'只缘'二字秒定位原因在后，锁定答案\n\n⚠ 易错点：\n- ⚠ 只识别出'因果关系'就选A/B，漏比因果先后顺序——题干为果前因后，A、B为因前果后，方向相反\n- ⚠ C项误当因果：'红杏出墙'是对'春色满园'的体现印证，不是其原因\n- ⚠ 不翻译诗句、仅凭字面相似（D项'不识'与题干'不知己'字面接近）盲选，应先语义定性再比对",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5102376",
+    "region": "云南",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-708",
+    "source": "exam4",
+    "origin": "2022年天津市公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "执手相看泪眼 对于 （    ） 相当于 （    ） 对于 悼亡",
+    "options": [
+      "托孤 老眼平生空四海",
+      "思乡 家祭无忘告乃翁",
+      "离别 十年生死两茫茫",
+      "感怀 曾经沧海难为水"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 离别 十年生死两茫茫",
+    "answer_letters": "C",
+    "explanation": "逐一代入选项。\nA项：“执手相看泪眼”的含义是握着手互相瞧着，满眼泪花，表达了词人与恋人离别时难分难舍的情感，与“托孤”无明显逻辑关系；“老眼平生空四海”意为我平生就喜欢登高临远眺望四海，原词表达的是词人忧虑国事、痛心神州陆沉的悲愤之情，与“悼亡”无明显逻辑关系，前后逻辑关系不一致，排除；\nB项：“执手相看泪眼”的含义是握着手互相瞧着，满眼泪花，表达了词人与恋人离别时难分难舍的情感，与“思乡”无明显逻辑关系；“家祭无忘告乃翁”意为（若收复中原失地的那一天到来时），举行家祭不要忘记告诉我，表达了诗人的爱国之情和对旧业光复的坚定信念，与“悼亡”无明显逻辑关系，前后逻辑关系不一致，排除；\nC项：“执手相看泪眼”的含义是握着手互相瞧着，满眼泪花，表达了词人与恋人离别时难分难舍的情感，与“离别”构成对应关系；“十年生死两茫茫”意为你我夫妻生死诀别已经整整十年，表达了词人对爱侣悼亡后的思念之情，与“悼亡”构成对应关系，前后逻辑关系一致，当选；\nD项：“执手相看泪眼”的含义是握着手互相瞧着，满眼泪花，表达了词人与恋人离别时难分难舍的情感，“感怀”是指有所感触而怀念，二者无明显逻辑关系；“曾经沧海难为水”意为经历过波澜壮阔的大海，别处的水再也不值得一观，暗喻了诗人对爱妻坚贞不渝的感情，是悼亡亡妻之作，与“悼亡”构成对应关系，前后逻辑关系不一致，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 代入法+主题定位口诀：先判定题干句'执手相看泪眼'＝离别（柳永《雨霖铃》），再看第二空哪句诗是悼亡主题——苏轼《江城子》'十年生死两茫茫'与元稹'曾经沧海难为水'都是悼亡诗，须做二级辨析回到前半组：'离别'精确对应、'感怀'宽泛不对应，锁定C\n\n⚠ 易错点：\n- ⚠ 只看后半组就选D：'曾经沧海难为水'确实是悼亡诗，后半组关系成立，但'执手相看泪眼'与'感怀'不构成对应，填空式必须前后两组同时成立\n- ⚠ 对'家祭无忘告乃翁'主题误判：此句是陆游临终嘱托收复中原的爱国遗嘱，并非悼念亡父的悼亡诗\n- ⚠ 被'感怀'这类宽泛词迷惑：任何抒情诗似乎都可说'感怀'，对应关系必须选最精确的主题词",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5102612",
+    "region": "天津",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-709",
+    "source": "exam4",
+    "origin": "2024年山西省县级纪委监委公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "杀鸡取卵：饮鸩止渴",
+    "options": [
+      "呼风唤雨：雷厉风行",
+      "扬汤止沸：抱薪救火",
+      "如出一辙：独具一格",
+      "峰回路转：否极泰来"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 扬汤止沸：抱薪救火",
+    "answer_letters": "B",
+    "explanation": "第一步：判断题干词语间逻辑关系。\n杀鸡取卵是指为了要得到鸡蛋，不惜把鸡杀了，比喻贪图眼前利益而不顾长远利益；饮鸩止渴是指喝毒酒解渴，比喻用错误的办法来解决眼前的困难而不顾严重后果，二者是近义关系。\n第二步：判断选项词语间逻辑关系。\nA项：呼风唤雨原指神仙道士神通广大，施展法术可以刮风下雨，后比喻运用自然或社会的力量，有时也比喻反动派进行煽动性的活动；雷厉风行形容执行政策法令等严格而迅速，也形容办事声势猛烈，行动迅速，二者不是近义关系，与题干逻辑关系不一致，排除；\nB项：扬汤止沸指把锅里开着的水舀起来再倒回去，以阻止锅中水的沸腾，比喻办法不正确，不能从根本上解决问题；抱薪救火指抱着柴草去救火，比喻用错误的方法去消除灾祸，结果使灾祸反而扩大，二者是近义关系，与题干逻辑关系一致，保留；\nC项：如出一辙形容两种言论或行动一模一样；独具一格指单独有一种特别的风格、格调，二者是反义关系，与题干逻辑关系不一致，排除；\nD项：峰回路转形容山峰、道路曲折迂回，比喻事情经历挫折、失败后，出现新的转机；否极泰来指坏运到了头好运就来了，二者是近义关系，与题干逻辑关系一致，保留。\n对比B、D两项，题干中的杀鸡和取卵，饮鸩和止渴都是动宾结构，B项中的扬汤和止沸，抱薪和救火都是动宾结构，而D项中的峰回和路转是主谓结构，故B项和题干逻辑关系更为一致，当选。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 二级辨析法：先按语义关系排除非近义的A、C；B、D同为近义后，用'成语内部结构'口诀——题干'杀鸡取卵''饮鸩止渴'全为动宾，B'扬汤止沸''抱薪救火'全为动宾，D'峰回路转'为主谓，锁定B\n\n⚠ 易错点：\n- ⚠ 只辨语义近义就仓促选D，漏掉二级辨析（成语内部动宾/主谓结构）这一决定性比较维度\n- ⚠ 对'扬汤止沸'望文生义误解为'从根本上解决问题'（实为治标不治本、方法不当），错判B项语义\n- ⚠ 忽略题干两成语'手段不当致不良后果'的贬义色彩与寓意方向，混入感情色彩不符的干扰项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "17097267",
+    "region": "山西",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-710",
+    "source": "exam4",
+    "origin": "2024年黑龙江省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "国产灯：蘑菇灯：护眼灯",
+    "options": [
+      "社区公园：迷你公园：主题公园",
+      "上皮细胞：扁平细胞：生殖细胞",
+      "自制玩偶：人形玩偶：装饰玩偶",
+      "水生植物：喜阴植物：防风植物"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 自制玩偶：人形玩偶：装饰玩偶",
+    "answer_letters": "C",
+    "explanation": "第一步：判断题干词语间逻辑关系。\n“国产灯”“蘑菇灯”“护眼灯”从灯的制作来源、外形、功能3个不同角度进行划分，三者互为交叉关系。\n第二步：判断选项词语间逻辑关系。\nA项：“社区公园”指为一定居住用地范围内的居民服务，具有一定活动内容和设施的集中绿地，是从服务对象的角度进行划分；“迷你公园”则是从公园规模的角度进行划分，前两词为交叉关系。“主题公园”指以营利为目的兴建的，占地、投资达到一定规模，为游客有偿提供休闲体验、文化娱乐产品或服务的园区，主要包括以大型游乐设施为主体的游乐园，大型微缩景观公园，以及提供情景模拟、环境体验为主要内容的各类影视城、动漫城等园区，主题公园规模大，与前两词均构成并列关系，与题干逻辑关系不一致，排除；\nB项：“上皮细胞”是位于皮肤或腔道表层的细胞，和“生殖细胞”为并列关系，与题干逻辑关系不一致，排除；\nC项：“自制玩偶”“人形玩偶”“装饰玩偶”从玩偶的制作来源、外形、功能3个不同角度进行划分，三者互为交叉关系，与题干逻辑关系一致，保留；\nD项：“水生植物”“喜阴植物”“防风植物”从植物的生存环境、需要阳光的程度、防风能力的程度3个不同角度进行划分，三者互为交叉关系，与题干逻辑关系一致，保留。\n对比C、D两项，题干和C项词语均依次根据制作来源、外形、功能来命名，故C项与题干逻辑关系更为一致，当选。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 交叉验证+角度对应法：先用'同一事物可同时兼具三重身份'造句验证三词互为交叉，排除并列项；再对剩余交叉项按'修饰语角度的顺序对应'做二级辨析（来源→外形→功能逐位比对）\n\n⚠ 易错点：\n- ⚠ 只验证到交叉关系就匆忙作答，忽略D项也互为交叉，缺二级辨析而可能误选D\n- ⚠ 误把A项三词当成交叉关系，忽略官方解析指出'主题公园'规模大与前两词为并列关系\n- ⚠ 认为D项'防风'也是功能维度即可匹配，忽略D项首词'水生'是生存环境角度，与题干'国产'的来源角度不对应",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11881044",
+    "region": "黑龙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-711",
+    "source": "exam4",
+    "origin": "2023年河南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "锅碗瓢盆 对于 （    ） 相当于 （    ） 对于 琴棋书画",
+    "options": [
+      "亭台楼阁；花鸟鱼虫",
+      "油盐酱醋；梅兰竹菊",
+      "王侯将相；山川河岳",
+      "衣食住行；笔墨纸砚"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 衣食住行；笔墨纸砚",
+    "answer_letters": "D",
+    "explanation": "逐一代入选项。\nA项：锅碗瓢盆是四种厨房日常生活用品，四字为并列关系，亭台楼阁是四种不同的建筑，四字为并列关系，二者无明显逻辑关系；花鸟鱼虫是观赏用的花草、鸟儿、鱼儿、爬虫，四字为并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，但二者无明显逻辑关系，前后逻辑关系不一致，排除；\nB项：锅碗瓢盆是四种厨房日常生活用品，四字为并列关系，油盐酱醋是四种烹调佐料，四字为并列关系，且二者均属于生活范畴；梅兰竹菊指梅花、兰花、竹、菊花，四字为并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，但二者无明显逻辑关系，前后逻辑关系不一致，排除；\nC项：锅碗瓢盆是四种厨房日常生活用品，四字为并列关系，王侯将相为贵族的四种称谓，四字为并列关系，二者无明显逻辑关系；山川河岳四字不是并列关系，琴棋书画指古琴、围棋、书法、国画，四字为并列关系，但二者无明显逻辑关系，前后逻辑关系不一致，排除；\nD项：锅碗瓢盆是四种厨房日常生活用品，四字为并列关系，衣食住行泛指穿衣、吃饭、住房、行路四种日常生活中的基本需要，四字为并列关系，且二者均属于生活范畴；笔墨纸砚是四种书画用具，四字为并列关系，琴棋书画原指古琴、围棋、书法、国画，后泛指弹琴、弈棋、写字、绘画，用来表示个人的文化素养，四字为并列关系，且二者均属于文化范畴，前后逻辑关系一致，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 二元代入法（排除法）：先锁定'四个并列名词+范畴一致'这一双重标准，D项'衣食住行'配生活（锅碗瓢盆）、'笔墨纸砚'配文化（琴棋书画）双双吻合；B项后半'梅兰竹菊'不配文化即可秒杀B\n\n⚠ 易错点：\n- ⚠ 只验证前半代入词：B项'锅碗瓢盆—油盐酱醋'同为生活范畴极具迷惑性，未再验证后半'梅兰竹菊—琴棋书画'即误选B，代入法必须前后两组都过一遍\n- ⚠ 忽略内部结构一致性：C项'山川河岳'四字并非严格并列（川与河近义重复），与'琴棋书画'的四字并列结构不匹配，只看范畴不看结构易误判\n- ⚠ 对'琴棋书画'的泛化义（个人文化素养）与'笔墨纸砚'（书画用具）的关系把握不准，误以为用具与活动构成对应关系而非同范畴并列",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509802",
+    "region": "河南",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-712",
+    "source": "exam4",
+    "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "雷击：停电：电梯停运",
+    "options": [
+      "生病：住院：四肢酸疼",
+      "通胀：加息：资金回流",
+      "增收：免签：航班增加",
+      "奋斗：成长：自立自强"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 通胀：加息：资金回流",
+    "answer_letters": "B",
+    "explanation": "第一步：判断题干词语间逻辑关系。\n“雷击”导致“停电”，“停电”导致“电梯停运”，三者为因果对应关系。\n第二步：判断选项词语间逻辑关系。\nA项：“生病”导致“住院”，二者为因果对应关系，但“住院”一般不会导致“四肢酸疼”，二者不是因果对应关系，与题干逻辑关系不一致，排除；\nB项：“通胀”指通货膨胀，“加息”指央行提高利息的行为，“通胀”时货币购买力下降，投资者为避免所持货币贬值，往往会兑换成其他货币，造成资金外流，此时各国央行往往会用“加息”来激励储蓄、抑制交易，进而应对“通胀”，“加息”后利率变高，会吸引投资者将货币兑换回来，造成“资金回流”。“通胀”导致“加息”，“加息”导致“资金回流”，三者为因果对应关系，与题干逻辑关系一致，保留；\nC项：“免签”指外籍人士过境时，不必申请签证即可过境，由于“免签”简化了过境程序，可能吸引外籍游客入境，因此“免签”会导致“航班增加”，“航班增加”会导致“增收”，三者为因果对应关系，但词语顺序与题干不一致，与题干逻辑关系不一致，排除；\nD项：“奋斗”使人“成长”，“成长”使人“自立自强”，三者为因果对应关系，与题干逻辑关系一致，保留。\n对比B、D两项，题干的“电梯停运”和B项的“资金回流”均为主谓结构，而D项的“自立自强”为并列结构，因此B项与题干逻辑关系更为一致，当选。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 因果链造句法+末词结构辨析：先用'导致'串联三词排除A（断链）、C（顺序颠倒），再对B、D比第三词语法结构——'资金回流'与'电梯停运'同为主谓，锁定B\n\n⚠ 易错点：\n- ⚠ 只看是否皆为因果对应，漏掉C项因果顺序与题干相反这一排除依据\n- ⚠ B、D均能造通因果句时未做二级辨析（'资金回流'主谓结构 vs '自立自强'并列结构）而误选D\n- ⚠ 误认为'住院'会导致'四肢酸疼'而错留A",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16095251",
+    "region": "江苏",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-713",
+    "source": "exam4",
+    "origin": "2020年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X08",
+    "kp_name": "类比推理",
+    "stem": "（    ）之于 实事求是 相当于 南辕北辙 之于（    ）",
+    "options": [
+      "按图索骥——方枘圆凿",
+      "上下求索——左顾右盼",
+      "量体裁衣——背道而驰",
+      "刻舟求剑——声东击西"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 量体裁衣——背道而驰",
+    "answer_letters": "C",
+    "explanation": "逐一代入选项。\nA项：按图索骥比喻按着线索去寻找，实事求是是指从实际情况出发，不夸大、不缩小，正确地对待和处理问题，二者没有必然联系；南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反，方枘圆凿比喻格格不入、不相容、不适宜，二者没有必然联系，前后逻辑关系不一致，排除；\nB项：上下求索比喻百折不挠，不遗余力地去追求和探索，实事求是是指从实际情况出发，不夸大、不缩小，正确地对待和处理问题，二者没有必然联系；南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反，左顾右盼指到处看，二者没有必然联系，前后逻辑关系不一致，排除；\nC项：量体裁衣本义是按照身材尺寸裁剪衣服，比喻做事从实际情况出发，实事求是是指从实际情况出发，不夸大、不缩小，正确地对待和处理问题，二者为近义关系；南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反，背道而驰比喻行动方向和所要达到的目标完全相反，二者为近义关系，前后逻辑关系一致，当选；\nD项：刻舟求剑比喻办事刻板，没有发展的眼光，实事求是是指从实际情况出发，不夸大、不缩小，正确地对待和处理问题，二者没有必然联系；南辕北辙指的是心想往南而车子却向北行，比喻行动和目的正好相反，声东击西指造成要攻打东边的声势，实际上却攻打西边，二者没有必然联系，前后逻辑关系不一致，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 代入法+比喻义速判：抓住'实事求是'核心义'从实际出发'，四个第一空中只有'量体裁衣'（按身材裁衣）与之近义；再验证第二空'背道而驰'与'南辕北辙'同为'行动与目的相反'，秒选C\n\n⚠ 易错点：\n- ⚠ 只比字面形式不比比喻义：'按图索骥'与'量体裁衣'都含'按照（图/尺寸）做某事'的结构，若只看句式相似易误选A，实须比较语义关系\n- ⚠ 忽略填空式类比须前后两组关系同时一致：只验证一侧搭配就下结论，可能被单侧匹配的干扰项误导\n- ⚠ 混淆干扰成语的比喻义：'声东击西'是虚晃迷惑的用兵策略，与'南辕北辙'的'方向与目的相反'不同；'方枘圆凿'强调'不相容'而非'方向相反'",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2452644",
+    "region": "江苏",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-714",
     "source": "exam4",
     "origin": "2021年四川省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14456,7 +23713,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-437",
+    "id": "exam4-715",
     "source": "exam4",
     "origin": "2016年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -14489,7 +23746,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-438",
+    "id": "exam4-716",
     "source": "exam4",
     "origin": "2023年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
     "type": "single",
@@ -14522,7 +23779,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-439",
+    "id": "exam4-717",
     "source": "exam4",
     "origin": "2022年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -14555,7 +23812,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-440",
+    "id": "exam4-718",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -14588,7 +23845,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-441",
+    "id": "exam4-719",
     "source": "exam4",
     "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -14621,7 +23878,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-442",
+    "id": "exam4-720",
     "source": "exam4",
     "origin": "2023年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -14654,7 +23911,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-443",
+    "id": "exam4-721",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -14687,7 +23944,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-444",
+    "id": "exam4-722",
     "source": "exam4",
     "origin": "2018年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -14720,7 +23977,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-445",
+    "id": "exam4-723",
     "source": "exam4",
     "origin": "2017年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -14753,7 +24010,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-446",
+    "id": "exam4-724",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -14786,7 +24043,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-447",
+    "id": "exam4-725",
     "source": "exam4",
     "origin": "2019年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -14819,7 +24076,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-448",
+    "id": "exam4-726",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -14852,7 +24109,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-449",
+    "id": "exam4-727",
     "source": "exam4",
     "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -14885,7 +24142,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-450",
+    "id": "exam4-728",
     "source": "exam4",
     "origin": "2022年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -14918,7 +24175,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-451",
+    "id": "exam4-729",
     "source": "exam4",
     "origin": "2024年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -14951,7 +24208,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-452",
+    "id": "exam4-730",
     "source": "exam4",
     "origin": "2019年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -14984,7 +24241,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-453",
+    "id": "exam4-731",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -15017,7 +24274,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-454",
+    "id": "exam4-732",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -15050,7 +24307,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-455",
+    "id": "exam4-733",
     "source": "exam4",
     "origin": "2022年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15083,7 +24340,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-456",
+    "id": "exam4-734",
     "source": "exam4",
     "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -15116,7 +24373,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-457",
+    "id": "exam4-735",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -15149,7 +24406,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-458",
+    "id": "exam4-736",
     "source": "exam4",
     "origin": "2016年北京市公务员录用考试《行测》题",
     "type": "single",
@@ -15182,7 +24439,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-459",
+    "id": "exam4-737",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -15215,7 +24472,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-460",
+    "id": "exam4-738",
     "source": "exam4",
     "origin": "2017年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15248,7 +24505,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-461",
+    "id": "exam4-739",
     "source": "exam4",
     "origin": "2026年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -15281,7 +24538,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-462",
+    "id": "exam4-740",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -15314,7 +24571,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-463",
+    "id": "exam4-741",
     "source": "exam4",
     "origin": "2017年422联考《行测》题（陕西卷）",
     "type": "single",
@@ -15347,7 +24604,403 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-464",
+    "id": "exam4-742",
+    "source": "exam4",
+    "origin": "2021年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "今年入夏以来，全球持续出现高温天气。对于高温天气产生的原因，一种观点认为，入夏以来，高温天气的出现是由全球气候变暖造成的。在全球气候变暖的大背景下，高温这样的灾害性天气会有增多的趋势。反对者则认为高温天气的出现并不一定是由全球气候变暖造成的，而是与大气环流特征的变化相关。大气环流特征的变化会导致多种极端天气频繁地发生，包括高温天气。\n以下哪项如果为真，最能支持第一种观点？",
+    "options": [
+      "全球气候变暖是由大气环流特征变化导致的",
+      "高温天气是暖气团控制下的温度较高的炎热天气",
+      "全球气候变暖通过改变大气环流特征来改变高温等极端天气事件的强度和发生频率",
+      "气象学家们认为，造成持续高温天气的原因很复杂，既有直接原因，也有间接原因"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 全球气候变暖通过改变大气环流特征来改变高温等极端天气事件的强度和发生频率",
+    "answer_letters": "C",
+    "explanation": "第一步：找出论点和论据。\n论点：本题要求支持第一种观点，先找到第一种观点，即入夏以来，高温天气的出现是由全球气候变暖造成的。\n论据：在全球气候变暖的大背景下，高温这样的灾害性天气会有增多的趋势。\n本题论点和论据都在强调高温天气和全球气候变暖的关系，话题一致，因此优先考虑补充论据的方式进行加强。且本题中“第一种观点”和“第二种观点”在“打架”，因此如果能反驳第二种观点，即说明大气环流特征的变化不会导致高温天气的出现，也可以起到支持第一种观点的效果。\n第二步：逐一分析选项。\nA项：该项说的是大气环流特征变化导致全球气候变暖，说明大气环流特征变化确实会导致高温天气的出现，而论点说的是全球气候变暖导致高温天气的出现，削弱论点，无法加强，排除；\nB项：该项解释了高温天气的具体内容，与论点讨论的全球气候变暖导致高温天气的出现无关，无法加强，排除；\nC项：该项说的是全球气候变暖通过改变大气环流特征来影响高温天气，解释了全球气候变暖影响高温天气的内在机理，说明全球气候变暖是导致高温天气出现的根本原因，可以加强，当选；\nD项：该项说的是造成持续高温天气的原因既有直接原因，也有间接原因，但不明确全球气候变暖是否为高温天气出现的原因，无法加强，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 排除法+因果链搭桥：先在草稿纸写出双方因果链（变暖→高温 vs 环流→高温），A项因果方向相反（环流→变暖）秒排，B、D无因果或不明确，C项把两链串成『变暖→环流→高温』实现搭桥，直接锁定\n\n⚠ 易错点：\n- ⚠ 误选A：A项表面提到了『全球气候变暖』，但其因果方向是『大气环流→变暖』，属于因果倒置，配合反对者观点反而使环流成为根源，是削弱项\n- ⚠ 误判C：C项承认了反对者所说的大气环流作用，易被误认为在支持第二种观点；实际C把环流变化定位为变暖的中介环节，根本原因仍是全球变暖\n- ⚠ 被D迷惑：『原因很复杂，既有直接原因也有间接原因』看似包容变暖，但未明确变暖与高温的因果关系，属于不明确加强的典型干扰",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2741734",
+    "region": "山东",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-743",
+    "source": "exam4",
+    "origin": "2026年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "冬天白昼变短，温度下降，阳光变得弥足珍贵。这种情况本应让我们每天都睡不醒，至少也要多睡一会儿。然而，我们的睡眠质量往往在每年的这个时候变差。医学专家认为，冬季所经历的光照不足是原因之一，因为光线通过眼睛内的感光器帮助人体设定昼夜节律，从而影响我们的睡眠-觉醒周期。\n以下哪项如果为真，最能支持医学专家的观点?",
+    "options": [
+      "睡眠质量也受到冬季食用高糖、高脂食物影响",
+      "冬季使用暖气导致空气干燥，会影响睡眠质量",
+      "眼睛内的感光器能检测周围环境中的明暗周期",
+      "冬季较低的光照水平可能导致季节性情感障碍"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 眼睛内的感光器能检测周围环境中的明暗周期",
+    "answer_letters": "C",
+    "explanation": "第一步：找出论点和论据。\n论点：冬季所经历的光照不足是这个时候睡眠质量变差的原因之一。\n论据：光线通过眼睛内的感光器帮助人体设定昼夜节律，从而影响我们的睡眠-觉醒周期。\n本题论点讨论的是光照和睡眠质量之间的关系，而论据讨论的是眼睛内的感光器和睡眠质量之间的关系，论点和论据话题不一致，加强优先考虑搭桥，即在“光照”和“眼睛内的感光器”之间建立联系。\n第二步：逐一分析选项。\nA项：该项指出睡眠质量也受到冬季食用高糖、高脂食物影响，即说明有冬季有其他原因会导致睡眠质量变差，而论点说的是冬季所经历的光照不足是睡眠质量变差的原因之一，话题不一致，无法加强，排除；\nB项：该项指出冬季使用暖气导致空气干燥，会影响睡眠质量，即说明有冬季有其他原因会导致睡眠质量变差，而论点说的是冬季所经历的光照不足是睡眠质量变差的原因之一，话题不一致，无法加强，排除；\nC项：该项指出眼睛内的感光器能检测周围环境中的明暗周期，环境中的明暗和光照有关，是在“光照”与“眼睛内的感光器”之间建立联系，为搭桥项，可以加强，当选；\nD项：该项指出冬季较低的光照水平可能导致季节性情感障碍，而论点说的是冬季所经历的光照不足是睡眠质量变差的原因之一，话题不一致，无法加强，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 关键词搭桥法：圈出论点核心词『光照』和论据核心词『感光器』，快速扫四个选项找同时提及两个概念的句子——C项『感光器能检测明暗周期』一句含双关键词，直接锁定，其余三项话题均跑偏\n\n⚠ 易错点：\n- ⚠ 误选D：D项虽含『冬季较低的光照水平』看似呼应论点，但其结果『季节性情感障碍』偷换了论点的结果『睡眠质量变差』，同词开头不等于同话题\n- ⚠ 误以为A/B是加强：A、B只是给出冬季睡眠差的另外原因，与『光照不足』这条原因的论证无关，属于无关他因而非支持\n- ⚠ 忽视论点与论据的话题断裂：只看论据觉得已经能支持睡眠结论，未发现『光照如何被感光器接收』才是需要补上的缺失环节",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833888",
+    "region": "内蒙古",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-744",
+    "source": "exam4",
+    "origin": "2023年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "目前，风能技术员是某国受伤率最高的职业之一，从业人员较少。但随着国家能源需求向可再生能源转变，该国将越来越需要从事这样高风险性职业的人才，以保证国家能源的正常供应。由于风能技术人才紧缺，该国此类岗位的薪酬不断提高。对此有专家建议，在加大风能技术人才培养的同时，该国还应积极引进国际风能技术人才。\n要使该建议成立，必须补充的前提是（    ）。",
+    "options": [
+      "风能技术员在工作中面临的风险在短期内不会下降",
+      "该国风能技术人才培养无法完全满足能源发展需求",
+      "风能技术员岗位薪酬的不断提高将制约能源产业的发展",
+      "国际风能技术人才的技术水平不低于该国培养的风能技术人才"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 该国风能技术人才培养无法完全满足能源发展需求",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：在加大风能技术人才培养的同时，该国还应积极引进国际风能技术人才。\n论据：随着国家能源需求向可再生能源转变，该国将越来越需要从事这样高风险性职业的人才，以保证国家能源的正常供应。由于风能技术人才紧缺，该国此类岗位的薪酬不断提高。\n本题论点和论据都在讨论风能技术人才紧缺的问题，论点和论据话题一致，且提问方式为“前提”，加强优先考虑补充必要条件。\n第二步：逐一分析选项。\nA项：该项讨论的是风能技术员的工作风险不会下降，而论点讨论的是加大风能技术人才培养和引进国际风能技术人才，话题不一致，无法加强，排除；\nB项：该项讨论的是该国风能技术人才培养无法满足能源发展需求，所以才需要引进国际风能技术人才，是题干论点成立的必要条件，可以加强，当选；\nC项：该项讨论的是风能技术员的岗位薪酬与能源产业发展的关系，而论点讨论的是引进国际风能技术人才，话题不一致，无法加强，排除；\nD项：该项讨论的国际风能技术人才的技术水平不低于该国培养的风能技术人才，如果国际风能技术人才的技术水平略低于该国培养的风能技术人才，在该国对风能技术人才有需求的情况下，照样可以从海外引进风能技术人才，不是论点成立的必要条件，无法加强，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 否定代入法（前提假设题专用）：直接锁定涉及'引进国际人才是否必要'的B项，反向代入——'该国培养能完全满足需求'，则建议中'还应引进国际人才'立即失去依据；A、C话题不一致秒排，D否定后论点不受影响排除。\n\n⚠ 易错点：\n- ⚠ 混淆'加强项'与'必要前提'：D项能加强论点但非前提，否定D后'引进低一些水平的人才也行'，论点照样成立，易误选D\n- ⚠ 忽略论点中'同时'体现的双措施结构：前半句'加大培养'与后半句'引进国际人才'之间是'仅靠前者不够'的关系，B项恰恰补上这一缺口，易被忽略而错选\n- ⚠ 被题干背景信息'受伤率最高''薪酬不断提高'带偏，错选A或C等与论点话题无关的干扰项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510237",
+    "region": "广东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-745",
+    "source": "exam4",
+    "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "相传，在一场关于“琴的声音从何而来”的辩论中，有人认为琴声在琴上，有人认为琴声在琴师的手指上，苏轼听后赋诗一首：“若言琴上有琴声，放在匣中何不鸣？若言声在指头上，何不于君指上听？”\n以下选项中，与苏轼的论证方式不同的是（    ）。",
+    "options": [
+      "有人认为，李贺应当避讳其父“晋肃”名号，不宜考取进士，韩愈称：“父名晋肃，子不得举进士；若父名仁，子不得为人乎？”",
+      "甲：“语言可以创造财富。”乙：“如果语言可以创造财富，那么，夸夸其谈的人就可以成为世界首富了。”",
+      "甲：“神是全知、全能、全善的。”乙：“神若愿阻恶但无力，则非全能；若能阻恶但不愿，则非全善；若既愿又能，那为何恶仍在？”",
+      "家国兴亡自有时，吴人何苦怨西施。西施若解倾吴国，越国亡来又是谁？"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 甲：“神是全知、全能、全善的。”乙：“神若愿阻恶但无力，则非全能；若能阻恶但不愿，则非全善；若既愿又能，那为何恶仍在？”",
+    "answer_letters": "C",
+    "explanation": "第一步：分析题干论证方式。\n苏轼没有直接反对“琴声在琴上”“琴声在琴师的手指上”这两个观点，而是假设了“如果琴声来自于琴，那么放在琴匣里为什么发不出声音？如果琴声发自手指，那么为什么不在手指上听琴声？”，推出了荒谬的结论，从而证明观点是错误的。\n第二步：逐一分析选项。\nA项：韩愈没有直接反对“父名晋肃子不得举进士”这一观点，而是假设了“父亲名叫晋肃，因为父亲的名字，儿子就不能参加进士考试，那么如果父亲名‘仁’，难道儿子就不能做人了吗？”，推出了荒谬的结论，从而证明观点是错误的，与苏轼的论证方式相同，排除；\nB项：乙没有直接反对“语言可以创造财富”这一观点，而是假设了“如果语言可以创造财富，那夸夸其谈的人就可以成为世界首富”，推出了荒谬的结论，从而证明观点是错误的，与苏轼的论证方式相同，排除；\nC项：乙是在解释为什么“神不是全知、全能、全善的”，并非先假设其观点再推出荒谬的结论，与苏轼的论证方式不同，当选；\nD项：该项没有直接反对“西施能导致吴国灭亡”这一观点，而是反问“越国的灭亡又是由谁导致的呢？”，即假设了“如果西施能使吴国灭亡，那越国灭亡又是因为谁呢？”从而证明观点是错误的，与苏轼的论证方式相同，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 结构模板代入法：把苏轼诗压缩成口诀'若言P真，何不/何以荒谬Q'，逐项找假设引导词（若言/如果/若）+荒谬反问——A'若父名仁则不得为人'、B'若语言创造财富则谈者成首富'、D'若西施倾吴则越亡无解'都能代入模板；C是直接揭示'既愿又能→恶仍在'的自相矛盾，属于解释性直接反驳，代入不了'先假设P真'句式，秒选C。\n\n⚠ 易错点：\n- ⚠ 只比句式不比结构：C项也含反问'那为何恶仍在'，易被误认为也是归谬反问；区别在于C未先假设对方观点为真再引申荒谬，而是直接揭示矛盾。\n- ⚠ 把归谬法与一般反问、反证法混为一谈：归谬法的标志是'若言/如果/若'类假设词+由该假设推出的荒谬后果。\n- ⚠ 忽略选非问法：题目要求选'不同'的一项，易顺惯性选成与苏轼论证方式相同（相同）的A、B或D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13432358",
+    "region": "深圳市考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-746",
+    "source": "exam4",
+    "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "中国互联网络信息中心发布报告显示，截至2018年12月，我国短视频用户规模达6.48亿，其中青少年用户占了很大比重，开展青少年防沉迷工作刻不容缓。相关主管部门组织短视频平台企业研发了青少年防沉迷系统，进入“青少年模式”后，每日使用时长将限定为累计40分钟，打赏、充值、提现、直播等功能将不可用，每天22时至次日6时期间，禁止使用短视频App。\n以下哪项如果为真，最能质疑该模式的有效性？",
+    "options": [
+      "用户使用“青少年模式”需提交身份证信息等，增加了泄露个人隐私的风险",
+      "不加选择地浏览视频内容，可能会对青少年价值观产生负面影响",
+      "该系统通过大数据分析来识别疑似青少年用户，可能会“误伤”成年人",
+      "“青少年模式”目前尚无法识别网络使用者的真实身份"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D “青少年模式”目前尚无法识别网络使用者的真实身份",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：相关主管部门组织短视频平台企业研发了青少年防沉迷系统，进入“青少年模式”后，每日使用时长将限定为累计40分钟，打赏、充值、提现、直播等功能将不可用，每天22时至次日6时期间，禁止使用短视频App，该模式对于青少年防沉迷是有效的。\n论据：无。\n本题只有论点，没有论据，削弱优先考虑否论点，即青少年防沉迷系统中“青少年模式”对青少年防沉迷没有作用。\n第二步：逐一分析选项。\nA项：论点讨论“青少年模式”是否能起到防沉迷的作用，而该项说用户使用“青少年模式”会增加泄露个人隐私的风险，增加泄露个人隐私的风险与该模式是否有防沉迷的作用无关，无法削弱，排除；\nB项：论点讨论“青少年模式”是否能起到防沉迷的作用，而该项说不加选择浏览视频内容可能会影响青少年价值观，二者话题不一致，无法削弱，排除；\nC项：论点讨论“青少年模式”是否能起到防沉迷的作用，而该项说该系统可能会“误伤”成年人，二者话题不一致，无法削弱，排除；\nD项：该项说“青少年模式”目前尚无法识别网络使用者的真实身份，即“青少年模式”无法识别出用户是否为青少年，就没有办法对所有真正的青少年起到防沉迷的作用，可以质疑该模式的有效性，可以削弱，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 话题对照法：题干关键词'防沉迷的有效性'，A谈隐私、B谈价值观、C谈误伤成年人，三项话题均偏移'对青少年防沉迷是否有效'，只有D谈'无法识别真实身份→限制措施无法作用于青少年'，直接秒选D\n\n⚠ 易错点：\n- ⚠ 误选C：'误伤成年人'看似是系统缺陷，但只是把限制扩大到非目标人群，并未削弱'对青少年限制有效'这一点，属于话题不一致\n- ⚠ 误选A：'增加泄露隐私风险'是措施带来的另一后果（副作用），不能否定措施对防沉迷本身的作用\n- ⚠ 忽略隐含前提：限制时长、禁用时段等措施生效默认依赖'能识别出青少年身份'，D攻击的正是这一默认假设，考生若只盯表面限制条款会漏选",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2719447",
+    "region": "国考",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-747",
+    "source": "exam4",
+    "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "时间贫困正成为当代青年最普遍的体验之一，简单来说是在日常工作生活中产生的时间不够用的感受，也即要做的事情太多，但可支配的时间太少。一项关于当代青年时间贫困的调查研究显示，六成以上的受访青年感觉时间贫困，且随着城市线级的变化，受访青年时间贫困的比例也有所变化。一线城市受访青年感觉时间贫困的比例最高，四线、五线城市则相对更低。调查认为，城市线级与青年时间贫困率直接正相关。\n下列说法如果为真，有助于得出调查结论的是（    ）。",
+    "options": [
+      "城市线级越高，新产业、新业态越集聚，青年面临更多的工作机遇和挑战",
+      "城市线级越高，平均通勤时间往往越长，大大挤压了青年人的可支配时间",
+      "从人口年龄结构来看，城市线级越高，青年人口在城市总人口中的占比越高",
+      "城市线级越高，物质精神生活越丰富，会有更多消磨青年时间的“时间杀手”"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 城市线级越高，平均通勤时间往往越长，大大挤压了青年人的可支配时间",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：城市线级与青年时间贫困率直接正相关。\n论据：六成以上的受访青年感觉时间贫困，且随着城市线级的变化，受访青年时间贫困的比例也有所变化。一线城市受访青年感觉时间贫困的比例最高，四线、五线城市则相对更低。\n本题论点和论据都在讨论城市线级和青年时间贫困率之间的关系，话题一致，加强优先考虑补充论据。\n第二步：逐一分析选项。\nA项：该项说的是城市线级和青年工作机遇和挑战之间的关系，但论点讨论的是城市线级与青年时间贫困率之间的关系，话题不一致，无法加强，排除；\nB项：该项说的是城市线级越高，平均通勤时间往往越长，大大挤压了青年人的可支配时间，说明青年的可支配时间确实会受到城市线级的影响，即城市线级与青年时间贫困率正相关，补充论据，可以加强，当选；\nC项：该项说的是城市线级越高，青年人口在城市总人口中的占比越高，但论点讨论的是城市线级与青年时间贫困率之间的关系，话题不一致，无法加强，排除；\nD项：该项说的是城市线级越高，物质精神生活越丰富，会有更多消磨青年时间的“时间杀手”，说明城市线级越高，可供青年选择消遣时间的方式就越多，但不明确青年是否会因此感觉到可支配的时间变少，为不明确项，无法加强，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 关键词定位法：锁定论点核心词'城市线级+时间贫困（可支配时间）'，只有B项同时含'城市线级越高'和'挤压可支配时间'两个核心词，其余三项均缺'可支配时间/时间贫困'关键词，直接锁定B\n\n⚠ 易错点：\n- ⚠ A项'工作机遇和挑战'易被误读为'要做的事情太多'，但它未建立与'可支配时间太少/时间不够用感受'的联系，属话题跳跃的迷惑项\n- ⚠ D项'时间杀手'迷惑性强，易把'消磨时间'等同于'时间贫困'，但题干定义强调的是'可支配时间不够用的感受'，D为不明确项而非有效加强\n- ⚠ C项易误认为'青年占比高'能解释'贫困青年绝对数多'，但论点讨论的是'时间贫困率'（比例）而非人数，属偷换概念",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13432349",
+    "region": "深圳市考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-748",
+    "source": "exam4",
+    "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "近年来，宠物食品厂商争相推出“高端猫粮”，号称采用区别于普通猫粮的优质原料，添加更全营养素，如高比例添加去骨鲜肉、加入维生素或益生菌等，其售价往往也远高于普通猫粮。不少宠物医院建议，为更好呵护猫咪健康，有条件的家庭最好购买高端猫粮。\n以下选项如果为真，最能反驳宠物医院建议的是（    ）。",
+    "options": [
+      "商业数据表明，高端猫粮的市场占有率和用户青睐度日趋走低",
+      "据统计，日常饮食引发的肠道问题是猫咪健康的首要危害因素",
+      "不同品种、成长阶段、健康状态的猫咪，其营养需求存在差异",
+      "尚无权威研究证明对人类有益的维生素等对猫咪也有同样功效"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 不同品种、成长阶段、健康状态的猫咪，其营养需求存在差异",
+    "answer_letters": "C",
+    "explanation": "第一步：找出论点和论据。\n论点：为更好呵护猫咪健康，有条件的家庭最好购买高端猫粮。\n论据：宠物食品厂商争相推出“高端猫粮”，号称采用区别于普通猫粮的优质原料，添加更全营养素，如高比例添加去骨鲜肉、加入维生素或益生菌等。\n本题论据说的是高端猫粮的优势，论点说的是最好购买高端猫粮，论据可以合理得到论点，因此二者话题一致，削弱优先考虑削弱论点。\n第二步：逐一分析选项。\nA项：该项说的是高端猫粮的市场占有率和用户青睐度走低，和论点中讨论的是否要购买高端猫粮无关，无法削弱，排除；\nB项：该项说的是日常饮食引发的肠道问题是猫咪健康的首要危害因素，但不明确食用高端猫粮能否避免这个问题，无法削弱，排除；\nC项：该项说的是不同品种、成长阶段、健康状态的猫咪，其营养需求存在差异，说明在不同情况下应当选择不同营养素配比的猫粮，而不是购买含有更全营养素的高端猫粮，削弱论点，可以削弱，当选；\nD项：该项说的是无权威证明对人类有益的维生素对猫咪也有效，说明添加了维生素的高端猫粮是否比普通猫粮更好是不明确的，但在高端猫粮中还含有其他营养素，如高比例去骨鲜肉、益生菌等，这些营养素如果能更好呵护猫咪健康，那么高端猫粮也是值得购买的，无法削弱，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 削弱题三步快解：①圈论点关键词'最好购买高端猫粮'；②用'是否直接否定该建议'为标尺快速排A（销量≠健康）、排B（危害来源≠解决方案）、排D（'尚无证明'=不明确+忽略其他营养素）；③C'营养需求因猫而异'正中'更全营养素一刀切'的要害，锁定C\n\n⚠ 易错点：\n- ⚠ 误选D：混淆'尚无权威研究证明有效'与'证明无效'（诉诸无知），且忽略高端猫粮还含去骨鲜肉、益生菌等卖点，仅否定维生素一种添加物不足以削弱整体建议\n- ⚠ 误选B：把'日常饮食引发肠道问题'误当削弱理由，实则未建立高端猫粮与肠道问题的关联，属话题错位的不明确项\n- ⚠ 误选A：混淆'市场销量/用户偏好走低'与'对健康无用'，商业数据不能反驳健康层面的购买建议",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13432367",
+    "region": "深圳市考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-749",
+    "source": "exam4",
+    "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "一项研究分析了飞机产生的航迹云与全球变暖的关系。航迹云是由喷气发动机排放的烟尘凝结水蒸气形成的云，更持久的航迹云会造成更多的全球变暖。研究人员认为，飞机飞行高度越高，带来的气候变暖越严重。\n以下哪项如果为真，最能支持研究人员的观点?",
+    "options": [
+      "飞机飞行的高度越高，就会有越多的烟尘排放",
+      "航空业多达一半的变暖效应是由航迹云引起的",
+      "高空飞行的飞机对气候的非二氧化碳影响同样重大",
+      "飞机飞行的高度越高，产生的航迹云持续时间越长"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 飞机飞行的高度越高，产生的航迹云持续时间越长",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：飞机飞行高度越高，带来的气候变暖越严重。\n论据：航迹云是由喷气发动机排放的烟尘凝结水蒸气形成的云，更持久的航迹云会造成更多的全球变暖。\n本题论点说的是“飞机飞行高度”和“气候变暖”之间的关系，论据说的是“航迹云持续时间”和“气候变暖”之间的关系，二者话题不一致，加强优先考虑搭桥，即建立“航迹云持续时间”与“飞机飞行高度”之间的联系。\n第二步：逐一分析选项。\nA项：该项指出飞机飞行的高度越高，就会有越多的烟尘排放，排放的烟尘不明确是否会形成航迹云，为不明确项，无法加强，排除；\nB项：该项指出航空业多达一半的变暖效应是由航迹云引起的，说的是“航迹云”与“变暖效应”之间的关系，而论点讨论的是“飞机飞行高度”与“气候变暖”之间的关系，话题不一致，无法加强，排除；\nC项：该项指出高空飞行的飞机对气候的非二氧化碳影响同样重大，讨论的是对“气候的非二氧化碳”的影响，而论点讨论的是对“气候变暖”的影响，话题不一致，无法加强，排除；\nD项：该项指出飞机飞行的高度越高，产生的航迹云持续时间越长，建立了“航迹云持续时间”与“飞机飞行高度”之间的联系，为搭桥项，可以加强，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 搭桥法：圈出论点核心词'飞行高度'和论据核心词'航迹云持续时间'，直接锁定同时含这两个词并建立单向联系的选项D；A/B/C均缺'高度→航迹云持久'这一环，秒排除\n\n⚠ 易错点：\n- ⚠ 误选A：'烟尘排放越多'≠'航迹云更持久'，烟尘到航迹云之间存在断链，是不明确项而非加强项\n- ⚠ 误选B：'航迹云→变暖'是论据原话的重复，没建立论点需要的'高度'关联，属无关加强\n- ⚠ 被C迷惑：'气候的非二氧化碳影响'偷换了论点的'气候变暖'概念，话题不一致",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15419151",
+    "region": "湖北",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-750",
+    "source": "exam4",
+    "origin": "2025年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "众所周知，随着年龄的增加，人体会逐渐老化，健康状况也会下降。而关于“年龄”的概念，除了通常的时序年龄之外，还有所谓的“生物学年龄”，生物学年龄是指反映人体组织或器官结构与功能状况的年龄。近期一篇研究计算了英国生物样本库中341159名志愿者的心血管生物学年龄，进而发现随着生物学年龄的增加，他们罹患心血管疾病并因此死亡的风险都会增加，而志愿者的时序年龄却差异很大。因此有不少人认为，生物学年龄比时序年龄总体上更能反映出人体的健康状况。\n为了使此论点成立，需要补充的前提是（    ）。",
+    "options": [
+      "有研究表明部分孕妇的生物学年龄会在生育结束后下降",
+      "已有多个研究证实了生物学年龄与人体健康状况的正相关性",
+      "没有证据表明时序年龄越大的人生物学年龄一定会越大",
+      "研究表明时序年龄大但生物学年龄较小的个体罹患疾病的风险小于同龄个体"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 研究表明时序年龄大但生物学年龄较小的个体罹患疾病的风险小于同龄个体",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：生物学年龄比时序年龄总体上更能反映出人体的健康状况。\n论据：随着生物学年龄的增加，志愿者罹患心血管疾病并因此死亡的风险都会增加，而志愿者的时序年龄却差异很大。\n本题论点和论据均在讨论“生物学年龄比时序年龄更能反映健康状况”，论点论据话题一致，加强优先考虑补充论据。\n第二步：逐一分析选项。\nA项：选项指出部分孕妇的生物学年龄会在生育结束后下降，但未提及这些孕妇的身体健康状况，不明确项，无法加强，排除；\nB项：选项指出有研究证实了生物学年龄与人体健康状况的正相关性，说明生物学年龄确实能够反映人体的健康状况，但没有跟时序年龄进行比较，不明确哪一个更能反映人体的健康状况，不明确项，无法加强，排除；\nC项：选项指出没有证据表明时序年龄越大的人生物学年龄一定会越大，但不清楚时序年龄与生物学年龄的明确关系，且未提及这些人的身体健康状况，不明确项，无法加强，排除；\nD项：选项指出时序年龄大但生物学年龄较小的个体罹患疾病的风险小于同龄个体，说明个体罹患疾病的风险与生物学年龄的关系更紧密，即生物学年龄比时序年龄更能反映出人体的健康状况，补充论据，可以加强，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 比较结构关键词法——抓住论点中'比…更能'这一比较级，正确选项必须双要素（两种年龄）齐备且体现生物学年龄对患病风险的决定性；B项只有生物学年龄单要素，一眼排除，直接锁定D\n\n⚠ 易错点：\n- ⚠ B项最强迷惑项：只证实'生物学年龄与健康正相关'，但缺少'与时序年龄比较'这一论点核心要素，属单边加强、比较对象缺位\n- ⚠ C项易被误认为切断两年龄关联即可支持论点，实际既未提及健康状况也不构成任何加强\n- ⚠ 忽略论点中'总体上''更能'的限定词，误以为任何支持生物学年龄有效的选项都能加强，导致错选B",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11226891",
+    "region": "上海",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-751",
+    "source": "exam4",
+    "origin": "2021年北京市公务员录用考试《行测》题（区级及以上卷）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "某高校准备选派2021年第一批出国访学的中青年学者，选派分为高级访问学者以及青年骨干教师两类，选派的条件分别为：前者要求是教师或者科研人员，年龄在40周岁以上且具有高级职称；后者要求是具有博士学位的近三年新进校的教师。\n关于该校选派出的2021年第一批出国访学人员，以下哪项判断一定为真？",
+    "options": [
+      "选派为青年骨干教师的都不具有高级职称",
+      "没有博士学位的都在40周岁以上",
+      "科研人员都不是近三年新进校的",
+      "具有博士学位的都是近三年新进校的"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 没有博士学位的都在40周岁以上",
+    "answer_letters": "B",
+    "explanation": "第一步：翻译题干。\n①2021年第一批出国访学人员分为两种：高级访问学者与青年骨干教师；\n②高级访问学者（教师或者科研人员）且40周岁以上且具有高级职称；\n③青年骨干教师具有博士学位且是近三年新进校的教师。\n第二步：逐一分析选项。\nA项：该项中的“青年骨干教师”是对条件③的肯前，由于肯前可以推出肯后，可以得出“具有博士学位且是近三年新进校的教师”为真，但据此无法判断其是否具有高级职称，故无法确定该选项的真假性，排除；\nB项：该项中的“没有博士学位”是对条件③的否后，由于否后可以推出否前，可以得出“青年骨干教师”为假。再结合条件①可知，“高级访问学者”为真，则是对条件②的肯前，由于肯前可以推出肯后，则可以得出“（教师或者科研人员）且40周岁以上且具有高级职称”为真，进而可知“40周岁以上”为真，即该选项一定为真，当选；\nC项：根据该项中的“科研人员”无法判断条件②后面部分的真假性，所以无法据此进行进一步的推理，故无法确定该选项的真假性，排除；\nD项：根据该项中的“具有博士学位”无法判断条件③后面部分的真假性，所以无法据此进行进一步的推理，故无法确定该选项的真假性，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 否后否前+二分前提搭桥：看到'没有博士学位'→否定③后件→否前得'非青年骨干'→由'只分两类'得'是高级访问学者'→肯②前件得'40周岁以上'，直接锁定B\n\n⚠ 易错点：\n- ⚠ 忽略题干'选派分为两类'这一穷尽性前提，否前③后无法搭桥到②，误判B推不出而排除\n- ⚠ 把选派'条件'误当充分条件反向使用，如由'具有博士学位'直接推'是青年骨干教师'（D项陷阱）\n- ⚠ 对③肯前后臆断'近三年新进校教师必无高级职称'（A项陷阱，题干并未说两类职称不相容）",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2742272",
+    "region": "北京",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-752",
+    "source": "exam4",
+    "origin": "2025年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "近年来，某国经济持续低迷。2023年该国国内生产总值萎缩1.3%，2024年乐观估计将萎缩1.1%。与此同时，能源成本高、数字化程度低和缺乏熟练劳动力等结构性问题凸显。因此，有分析人士认为，结构性问题是导致该国经济持续低迷的原因。\n如果以下为真，能支持这一结论的是?",
+    "options": [
+      "受地区因素影响，该国能源供应紧张，使得该国的制造业举步维艰",
+      "各项分析指标表明，该国预期经济复苏缓慢且具有很大的不确定性",
+      "该国在工业数字化改革方面进程缓慢，目前仍停留在传统工业阶段",
+      "该国采取过于宽松的货币政策，通货膨胀压力增大，影响经济稳定"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 受地区因素影响，该国能源供应紧张，使得该国的制造业举步维艰",
+    "answer_letters": "A",
+    "explanation": "第一步：找出论点和论据。\n论点：结构性问题是导致该国经济持续低迷的原因。\n论据：近年来，某国经济持续低迷。2023年该国国内生产总值萎缩1.3%，2024年乐观估计将萎缩1.1%。与此同时，能源成本高、数字化程度低和缺乏熟练劳动力等结构性问题凸显。\n论据和论点讨论的都是该国结构性问题和经济低迷之间的关系，话题一致，加强优先考虑补充论据。\n第二步：逐一分析选项。\nA项：选项指出受地区因素影响，该国能源供应紧张，使得该国的制造业举步维艰，说明能源的结构性问题导致制造业举步维艰，进而导致该国经济持续低迷，补充论据，可以加强，当选；\nB项：选项指出该国预期经济复苏缓慢且具有很大的不确定性，说的是该国经济的发展趋势，而论点说的是该国经济低迷的原因，二者话题不一致，无法加强，排除；\nC项：选项指出该国在工业数字化改革方面进程缓慢，目前仍停留在传统工业阶段，但停留在传统工业阶段不代表经济低迷，无法加强，排除；\nD项：选项指出该国采取过于宽松的货币政策，通货膨胀压力增大，影响经济稳定，说明该国的货币政策会影响经济稳定，但不明确结构性问题是否会导致该国经济低迷，无法加强，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 关键词搭桥法：锁定论点因果链'结构性问题→经济低迷'，直接找选项中'结构性问题的具体表现→经济低迷的具体表现'的桥接项；A项'能源供应紧张（结构问题）→制造业举步维艰（低迷表现）'双向衔接秒选；B谈趋势、C有因无果、D换他因，均排除\n\n⚠ 易错点：\n- ⚠ B项'复苏缓慢'与'经济低迷'字面相关，易误选——实则讨论未来发展趋势而非低迷原因，属话题偷换（趋势≠原因）\n- ⚠ C项重复题干已有的结构性问题（数字化程度低），易误以为'呼应题干即加强'——实际只有因没有果，未搭起因果之桥\n- ⚠ D项'影响经济稳定'看似印证经济有问题，实为引入货币政策这一他因，与论点因果方向无关，甚至有他因削弱之嫌",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12882039",
+    "region": "内蒙古",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-753",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X09",
+    "kp_name": "前提假设",
+    "stem": "有几个城市可能是在2022年与其他城市结对的？",
+    "options": [
+      "6个",
+      "5个",
+      "4个",
+      "3个"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "有甲、乙、丙、丁、戊、己6个城市，其中的两个城市在2021年结成一对友好城市，其余4个城市中的2个在2022年结成一对友好城市，剩余的2个城市在2023年也结成一对友好城市，已知：\n（1）乙的结对城市不是丁\n（2）甲的结对城市不是乙就是丙\n（3）甲和乙均不是在2021年结对的\n（4）丁和戊均不是在2023年结对的",
+    "material_title": null,
+    "answer": "A 6个",
+    "answer_letters": "A",
+    "explanation": "第一步：分析题干条件。\n（1）乙的结对城市不是丁；\n（2）甲乙/甲丙；\n（3）甲和乙均不是在2021年结对的；\n（4）丁和戊均不是在2023年结对的。\n第二步：根据题干条件进行推理。\n根据条件（2）可知，甲的结对城市是乙或丙，因此可优先从甲和乙入手进行假设。\n假设一：当甲和乙结对时，根据条件（3）可知，甲和乙只能在2022年或2023年结对。当甲和乙在2022年结对时，根据条件（4）可知，丁和戊在2021年结对，那么丙和己在2023年结对；当甲和乙在2023年结对时，丙、丁、戊、己均可在2021年或2022年结对。\n\n假设二：当甲和丙结对时，根据条件（3）可知，甲和丙只能在2022年或2023年结对。当甲和丙在2022年结对时，根据条件（4）可知，丁和戊在2021年结对，那么乙和己在2023年结对；当甲和丙在2023年结对时，根据条件（1）可知，乙和丁不能结对，根据条件（3）（4）可知，丁和戊不在2023年结对，乙不在2021年结对，因此，丁/戊/己可在2021年结对，乙/戊/己可在2022年结对。\n\n综上，6个城市均可能是在2022年与其他城市结对的。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 假设分类法＋并集计数：抓住条件（2）'甲的搭档只有乙或丙'二选一切入，枚举'甲乙2022/甲乙2023/甲丙2022/甲丙2023'四种情形，逐城核对是否至少在一种情形中落入2022年——甲乙（情形一）、丙丁戊己（甲乙2023分支）、乙戊/乙己（甲丙2023分支）均可凑出，六城齐活直接选最大值6个。\n\n⚠ 易错点：\n- ⚠ 只验证一种结对情形就下结论（如只看甲乙2022年），漏掉'甲乙2023年结对'分支，误以为2022年只能出现甲乙而少算\n- ⚠ 忽略条件（3）对乙的独立限制'乙不是在2021年结对的'，在甲丙2023年结对时误把乙放进2021年，漏判乙可在2022年\n- ⚠ 把'可能'当'必然'：只要某城在任一合法情形中能出现在2022年就应计入，而非要求所有情形都出现",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893689",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-754",
     "source": "exam4",
     "origin": "2019年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -15380,7 +25033,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-465",
+    "id": "exam4-755",
     "source": "exam4",
     "origin": "2021年四川省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -15413,7 +25066,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-466",
+    "id": "exam4-756",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -15446,7 +25099,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-467",
+    "id": "exam4-757",
     "source": "exam4",
     "origin": "2016年重庆市公务员录用考试《行测》题（下半年）",
     "type": "single",
@@ -15479,7 +25132,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-468",
+    "id": "exam4-758",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -15512,7 +25165,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-469",
+    "id": "exam4-759",
     "source": "exam4",
     "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -15545,7 +25198,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-470",
+    "id": "exam4-760",
     "source": "exam4",
     "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -15578,7 +25231,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-471",
+    "id": "exam4-761",
     "source": "exam4",
     "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15611,7 +25264,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-472",
+    "id": "exam4-762",
     "source": "exam4",
     "origin": "2017年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -15644,7 +25297,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-473",
+    "id": "exam4-763",
     "source": "exam4",
     "origin": "2021年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -15677,7 +25330,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-474",
+    "id": "exam4-764",
     "source": "exam4",
     "origin": "2021年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15710,7 +25363,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-475",
+    "id": "exam4-765",
     "source": "exam4",
     "origin": "2026年四川省考/选调公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15743,7 +25396,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-476",
+    "id": "exam4-766",
     "source": "exam4",
     "origin": "2021年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15776,7 +25429,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-477",
+    "id": "exam4-767",
     "source": "exam4",
     "origin": "2020年海南公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15809,7 +25462,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-478",
+    "id": "exam4-768",
     "source": "exam4",
     "origin": "2019年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15842,7 +25495,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-479",
+    "id": "exam4-769",
     "source": "exam4",
     "origin": "2020年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -15875,7 +25528,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-480",
+    "id": "exam4-770",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -15908,7 +25561,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-481",
+    "id": "exam4-771",
     "source": "exam4",
     "origin": "2024年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -15941,7 +25594,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-482",
+    "id": "exam4-772",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -15974,7 +25627,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-483",
+    "id": "exam4-773",
     "source": "exam4",
     "origin": "2020年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -16007,7 +25660,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-484",
+    "id": "exam4-774",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -16040,7 +25693,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-485",
+    "id": "exam4-775",
     "source": "exam4",
     "origin": "2021年青海省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16073,7 +25726,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-486",
+    "id": "exam4-776",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -16106,7 +25759,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-487",
+    "id": "exam4-777",
     "source": "exam4",
     "origin": "2026年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16139,7 +25792,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-488",
+    "id": "exam4-778",
     "source": "exam4",
     "origin": "2022年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -16172,7 +25825,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-489",
+    "id": "exam4-779",
     "source": "exam4",
     "origin": "2026年广西区考公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16205,7 +25858,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-490",
+    "id": "exam4-780",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -16238,7 +25891,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-491",
+    "id": "exam4-781",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16271,7 +25924,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-492",
+    "id": "exam4-782",
     "source": "exam4",
     "origin": "2018年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -16304,7 +25957,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-493",
+    "id": "exam4-783",
     "source": "exam4",
     "origin": "2020年四川省公务员考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -16323,7 +25976,7 @@ const EXAM4_DATA = [
       "",
       "",
       "",
-      "assets/exam4/exam4-493-optD.webp"
+      "assets/exam4/exam4-783-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -16342,7 +25995,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-494",
+    "id": "exam4-784",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（河北卷）（网友回忆版）",
     "type": "single",
@@ -16375,7 +26028,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-495",
+    "id": "exam4-785",
     "source": "exam4",
     "origin": "2022年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16408,7 +26061,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-496",
+    "id": "exam4-786",
     "source": "exam4",
     "origin": "2017年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -16441,7 +26094,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-497",
+    "id": "exam4-787",
     "source": "exam4",
     "origin": "2024年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -16474,7 +26127,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-498",
+    "id": "exam4-788",
     "source": "exam4",
     "origin": "2023年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -16507,7 +26160,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-499",
+    "id": "exam4-789",
     "source": "exam4",
     "origin": "2020年北京市公务员录用考试《行测》题（区级及以上卷）（网友回忆版）",
     "type": "single",
@@ -16540,7 +26193,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-500",
+    "id": "exam4-790",
     "source": "exam4",
     "origin": "2020年浙江公务员考试《行测》（B类）试题（网友回忆版）",
     "type": "single",
@@ -16573,7 +26226,535 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-501",
+    "id": "exam4-791",
+    "source": "exam4",
+    "origin": "2019年420联考《行测》题（黑龙江省直卷）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "如今，基于互联网的新型科普方式层出不穷。浅阅读、视频直播以及游戏互动等方式，使得如今获取科学知识的渠道越来越多、门槛也越来越低。研究者认为，尽管“互联网+科普”令科学知识的获取和传播方式发生了很大变化，但这不是对科普传播的一种颠覆，而是显示了公民科学素养的提升。\n以下哪项如果为真，最能质疑研究者的观点？",
+    "options": [
+      "新闻应用、微博等资讯类媒体是用户了解科学热点事件的最主要渠道",
+      "在许多科学热点事件的传播过程中，公众很难见到权威科学家的身影",
+      "数据表明，用户普遍乐于通过图文资讯这样轻松愉悦的形式获取知识",
+      "比起明星八卦，在社交媒体转发科普内容更能为转发者本人形象加分"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 在许多科学热点事件的传播过程中，公众很难见到权威科学家的身影",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：“互联网科普”不是对科普传播的一种颠覆，而是显示了公民科学素养的提升。\n论据：无。\n本题无论据，只能通过直接否论点进行削弱。可以说 “互联网科普”是对科普传播的一种颠覆，并没有显示出公民科学素养的提升。\n第二步：逐一分析选项。\nA项：该项说的是用户获取知识的最主要渠道是哪些，而论点说的是互联网传播科学知识是否会让公民科学素养的提升，与论点话题不一致，无法削弱，排除；\nB项：该项说很难见到权威科学家的身影，说明公众接触到的科学知识是并不权威的，即科学素养没有提升，直接否定题干论点，当选；\nC项：该项说的是用户喜欢用图文资讯的方式获取知识，而论点说的是互联网传播知识是否会让公民科学素养提升，话题不一致，无法削弱，排除；\nD项：该项说的是转发科普内容会使转发者形象加分，说明比起转发明星八卦，公众对于转发科普内容的人评价更高，显示出公众更重视科学，即显示了公众科学素养的提升，属于加强，不能削弱，排除。\n故正确答案为B。\n注：本题通过查询原文，如下图所示，张谦女士提出了观点“互联网+科普”不是对科普传播的一种颠覆，而是有利于公民科学素养的提升。后面的便开始分析提出这个观点的原因，所以在此题中D项是加强项，而非削弱项。\n\n⚡ 最快解法：⚡ 论点关键词法+方向排除：先锁论点核心词'公民科学素养的提升'，A、C与该话题不一致直接排除；再看D项'形象加分'是正向评价、方向为加强，排除；剩B'很难见到权威科学家'说明知识不权威、素养未提升，直接否定论点，秒选B\n\n⚠ 易错点：\n- ⚠ D项最具迷惑性：'转发科普为形象加分'看似与科普传播方式有关，实际是公众更重视科学的表现，属于加强项，误选D即掉坑\n- ⚠ 误认为谈'渠道''形式'（A、C）就是在削弱'互联网+科普'，忽略论点核心是'科学素养是否提升'，话题一致性辨析缺位\n- ⚠ 未识别题干'只有论点、无论据'的结构，仍去找切断论证关系的选项而非直接否定论点的选项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2376594",
+    "region": "黑龙江",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-792",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "张先生的孩子简直就是一个“麻烦制造者”，在学校上课经常与身旁同学交头接耳，不时还与老师唱反调；在家里边写作业边听音乐，不到10分钟就又开始上蹿下跳；批评两句他根本不放在心上，反而嘻皮笑脸对你做个鬼脸。张先生觉得自家的孩子浑身上下到处是缺点，对他的未来充满了焦虑。\n以下哪项如果为真，最有助于缓解张先生目前的焦虑？",
+    "options": [
+      "每个孩子都有自己的行为和性格特点，这些特点可能与其父母或他人不尽相同，但不一定是真正的缺点",
+      "孩子思维活跃、行动自在，敢于打破常规、表达自我，恰恰是其充满活力、有创新潜能的表现",
+      "孩子不把家长批评放在心上，是因为在他们看来，家长的批评实际上是关心爱护自己的表现",
+      "如果孩子过于安静，不喜欢结交同学，对家长的批评总保持沉默，家长也会感到焦虑"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 孩子思维活跃、行动自在，敢于打破常规、表达自我，恰恰是其充满活力、有创新潜能的表现",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：张先生觉得自家的孩子浑身上下到处是缺点，对他的未来充满了焦虑。\n论据：张先生的孩子简直就是一个“麻烦制造者”，在学校上课经常与身旁同学交头接耳，不时还与老师唱反调；在家里边写作业边听音乐，不到10分钟就又开始上蹿下跳；批评两句他根本不放在心上，反而嘻皮笑脸对你做个鬼脸。\n论点说的是张先生因觉得孩子充满缺点而对其未来充满焦虑，论据说的是孩子的一些表现，二者均讨论孩子充满缺点，话题一致，削弱优先考虑削弱论点。\n第二步：逐一分析选项。\nA项：说的是孩子与他人不同的特点不一定是真正的缺点，但孩子与他人不同的特点是否会影响孩子未来的发展并不清楚，不明确选项，无法削弱，排除；\nB项：说的是孩子的表现从另一个角度看恰恰是优点，说明孩子并非充满缺点，进而也无须对其未来充满焦虑，直接削弱论点，可以削弱，当选；\nC项：说的是孩子为什么不把家长批评放在心上，只解释了孩子其中一个缺点的形成原因，与张先生对孩子未来充满焦虑无关，无法削弱，排除；\nD项：说的是即使孩子的表现与现在完全相反，张先生也会焦虑，但不能明确说明目前孩子的表现张先生是否会对其未来充满焦虑，二者话题不一致，无关项，无法削弱，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 削弱力度比较法：先定位论点'浑身是缺点→焦虑'，锁定'直接否定缺点定性'的选项；B把同一行为定性为优点，一步否定论点，秒选；A含'不一定'为弱化表述，C、D话题跑偏可快速排除\n\n⚠ 易错点：\n- ⚠ 误选A：'不一定是真正的缺点'属模糊/不确定表述，且未谈及对未来的影响，削弱力度远弱于B的肯定式重新定性\n- ⚠ 误选C：混淆'解释原因'与'削弱论点'——C只解释孩子为何不把批评放在心上，没有否定该行为是缺点，与'对未来焦虑'无涉\n- ⚠ 误选D：D讲的是孩子表现完全相反时家长也会焦虑，属'话题不一致'的无关项，误以为'别人也焦虑'能缓解张先生焦虑",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651711",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-793",
+    "source": "exam4",
+    "origin": "2018年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "日前，研究人员发明了一种弹性超强的新材料，这种材料可以由1英寸被拉伸到100英寸以上，同时这一材料可以自行修复且能通过电压控制动作。因此研究者认为，利用该材料可以制成人工肌肉，替代人体肌肉，从而为那些肌肉损伤后无法恢复功能的患者带来福音。\n以下哪项如果为真，不能支持研究者的观点？",
+    "options": [
+      "该材料制成的人工肌肉在受到破坏或损伤后能立即启动修复机制，比正常肌肉的康复速度快",
+      "该材料在电刺激下会发生膨胀或收缩，具有良好的柔韧性，与正常肌肉十分接近",
+      "目前，该材料研制成的人工肌肉尚不能与人体神经很好的契合，无法实现精准抓取物体等动作",
+      "一般材料如果被破坏，需通过溶剂修复或热修复复原，而该材料在室温下就能自行恢复"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 目前，该材料研制成的人工肌肉尚不能与人体神经很好的契合，无法实现精准抓取物体等动作",
+    "answer_letters": "C",
+    "explanation": "第一步：找出论点和论据。\n论点：利用弹性超强的新材料可以制成人工肌肉，替代人体肌肉，从而为那些肌肉损伤后无法恢复功能的患者带来福音。\n论据：研究人员发明了一种弹性超强的新材料，这种材料可以由1英寸被拉伸到100英寸以上，同时这一材料可以自行修复且能通过电压控制动作。\n第二步：逐一分析选项。\nA项：该材料制成的人工肌肉比正常肌肉的康复速度快。说明这种新材料制成的人工肌肉确实给那些肌肉损伤后无法恢复功能的患者带来了福音，通过补充论据的方式加强了题干论点，排除；\nB项：该材料制成的人工肌肉具有良好的柔韧性，与正常肌肉十分接近。说明用人工肌肉替代人体肌肉是可行的，可以给那些肌肉损伤后无法恢复功能的患者带来福音，通过补充论据的方式加强了题干论点，排除；\nC项：人工肌肉尚不能与人体神经很好的契合，无法实现精准抓取物体等动作。这说明用人工肌肉替代人体肌肉不可行，不能完成正常的人体动作。该项可以削弱论点，不能加强，当选；\nD项：该材料在室温下就能自行恢复，说明用人工肌肉替代人体肌肉是可行的，即使损坏，也可以自行修复。这就给那些肌肉损伤后无法恢复功能的患者带来福音，通过补充论据的方式加强了题干论点，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 选非题秒杀：先扫一眼四个选项找否定性表述——C项'尚不能''无法'直接否定'替代人体肌肉'的可行性，是唯一削弱项；A/B/D均为顺着论据（拉伸、修复、电压控制）补充可行性的加强项，可快速排除，锁定C\n\n⚠ 易错点：\n- ⚠ 忽略'不能支持'这一选非问法，习惯性去选'最支持'项而误选A或B\n- ⚠ 把C的'尚不能与神经契合'误读为'暂时的小瑕疵、将来可解决'，误以为仍属支持性补充\n- ⚠ D项以'一般材料需溶剂修复或热修复'作对比铺垫，易被绕晕误判为无关项，实际它突出该材料'室温下自行恢复'是对论据的加强",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2133698",
+    "region": "国考",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-794",
+    "source": "exam4",
+    "origin": "2026年贵州省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "一项随机对照研究以某地区90余名36~66岁的肥胖人群作为研究对象，实验组每天早餐前喝220克酸奶，对照组喝相同量的牛奶。该实验持续24周，结果发现，与对照组相比，实验组受试者的身体脂肪平均减少了2.26公斤。研究者认为，喝酸奶可以降低体脂率。\n以下哪项如果为真，最能削弱题干中研究者的结论？",
+    "options": [
+      "市场上的许多酸奶产品添加了糖分以提升口感，但也增加了热量摄入",
+      "实验期间除规律饮食外，实验组有人每天保持了一定强度的有氧锻炼",
+      "酸奶富含钙质及蛋白质等营养成分，餐前半小时喝酸奶可减轻饥饿感",
+      "酸奶中的益生菌对于改善消化功能有显著效果，有助于身体新陈代谢"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 实验期间除规律饮食外，实验组有人每天保持了一定强度的有氧锻炼",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：喝酸奶可以降低体脂率。\n论据：一项随机对照研究以某地区90余名36~66岁的肥胖人群作为研究对象，实验组每天早餐前喝220克酸奶，对照组喝相同量的牛奶。该实验持续24周，结果发现，与对照组相比，实验组受试者的身体脂肪平均减少了2.26公斤。\n本题论点说的是“喝酸奶”可以“降低体脂率”，论据通过实验证明“喝酸奶”可以“减少身体脂肪”，二者话题一致，削弱可以考虑削弱论点，且论点中存在因果关系，削弱还可以考虑他因削弱和因果倒置。\n第二步：逐一分析选项。\nA项：选项指出市场上的许多酸奶因添加糖分会增加热量摄入，但不清楚实验中所选酸奶的糖分情况，且并未直接削弱实验组喝酸奶可以降低体脂率的结论，无法削弱，排除；\nB项：选项指出实验组除规律饮食外，部分人每天还保持了一定强度的有氧锻炼，说明实验组的这部分人也可能是通过有氧锻炼而降低了体脂率，他因削弱，可以削弱，当选；\nC项：选项指出在餐前喝酸奶可以减轻饥饿感，解释了为什么喝酸奶可以降低体脂率，为加强项，无法削弱，排除；\nD项：选项指出酸奶有助于改善消化功能和身体的新陈代谢，解释了为什么喝酸奶可以降低体脂率，为加强项，无法削弱，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 他因削弱定位法：实验对照类题先锁定'实验组与对照组的唯一差异变量（酸奶vs牛奶）'，能削弱的最强选项通常是'实验组还存在其他差异因素'——B项'有氧锻炼'正是酸奶之外的差异因素，直接锁定\n\n⚠ 易错点：\n- ⚠ C、D两项解释了喝酸奶降体脂的机理，是加强项而非削弱项，误以为'解释原理'就是'削弱'\n- ⚠ A项'市场上的许多酸奶'偷换概念，与实验中实际选用的酸奶不是同一对象，且'增加热量'无法解释实验组体脂减少更多\n- ⚠ 误认为B项只说'有人'锻炼、力度不足而放弃B——'部分人'已足以动摇'喝酸奶'作为唯一原因的解释力，在四个选项中仍是最能削弱者",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16069810",
+    "region": "贵州",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-795",
+    "source": "exam4",
+    "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "物业为了防止小区电动车上楼进户进而引起火灾，所以安装了“阻拒”系统，该系统发现一旦小区电梯中进入电动车，就会自动报警，小区物业认为该系统能够有效防止电动车上楼。反对者认为，该措施不一定能够有效。\n以下哪项不能支持反对者的观点？",
+    "options": [
+      "部分住户可能会故意遮挡电动车，使其不被系统识别",
+      "该小区的电动车棚的面积和充电桩的数量都不能满足用户需要",
+      "系统存在误报情况，可能引发住户不满",
+      "系统仅能报警，无法强制阻止电动车上楼"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 系统存在误报情况，可能引发住户不满",
+    "answer_letters": "C",
+    "explanation": "第一步：找出论点和论据。\n论点：安装了“阻拒”系统不一定能有效防止电动车上楼。\n论据：无。\n本题只有论点，没有论据，加强优先考虑补充论据，且本题为选非题，找出可以加强的选项排除即可。\n第二步：逐一分析选项。\nA项：该项指出系统无法识别被用户故意遮挡的电动车，说明安装了“阻拒”系统也不一定能有效防止电动车上楼，补充论据，可以加强，排除；\nB项：该项指出该小区电动车棚的面积和充电桩的数量都不能满足用户需要，说明部分用户可能会将电动车在楼上停放或充电，因此即使系统报警，这些用户仍可能因无视或躲避报警而让电动车上楼，即安装了“阻拒”系统也不一定能有效防止电动车上楼，补充论据，可以加强，排除；\nC项：该项指出系统存在误报情况，可能会引发住户不满，说明当该系统将其它物品错误识别为电动车时，会给住户造成困扰，但这样的误报本身并不影响该系统识别真实的电动车并阻止其上楼，因此安装了“阻拒”系统可以有效防止电动车上楼，无法加强，当选；\nD项：该项指出系统仅能报警，无法强制阻止电动车上楼，说明住户若无视警报，电动车仍然可以上楼进户，即安装了“阻拒”系统也不一定能有效防止电动车上楼，补充论据，可以加强，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 靶心排除法（选非题）：紧扣'系统能否拦住电动车上楼'这一靶心，快速扫描发现A、B、D均直接指向'拦不住'（识别失效/需求外溢/无强制力），全部排除；C说的是'误报惹不满'，与拦截有效性无关，直接锁定。\n\n⚠ 易错点：\n- ⚠ 选非题审题失误，把'不能支持'看成'能支持'而错选加强项\n- ⚠ 被C项'引发住户不满'带偏，误以为住户不满会抵制系统从而支持反对者；实际误报不影响系统对真实电动车的拦截功能\n- ⚠ 混淆'系统拦截是否有效'与'系统使用体验好坏'两个层面",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10886462",
+    "region": "山东",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-796",
+    "source": "exam4",
+    "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "珠穆朗玛峰为什么会成为世界最高峰呢？研究发现，大约89万年前，发源于喜马拉雅山脉的阿润河受大洪水作用，河流改道，由北向南在珠穆朗玛峰附近切割出一条峡谷，汇入巨大的科西河。这一过程侵蚀带走了大量岩石和土壤，研究人员认为，这是珠峰成为世界最高峰的一个原因。\n以下各项如果为真，最能支持研究人员观点的是：",
+    "options": [
+      "阿润河迅速侵蚀河道，带走大量沉积物，使地壳从中释放出来",
+      "另一项研究指出，阿润河与科西河汇合过程，最终使珠峰隆升50米",
+      "河流侵蚀对珠峰成为世界之巅有影响，并且对其他山峰的高度有影响",
+      "大量岩石和土壤被侵蚀带走，珠峰因附近地球外壳质量少而缓慢上升"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 大量岩石和土壤被侵蚀带走，珠峰因附近地球外壳质量少而缓慢上升",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：阿润河受大洪水作用改道汇入科西河，这一过程侵蚀带走大量岩石和土壤，是珠峰成为世界最高峰的一个原因。\n论据：无。\n本题只有论点没有论据，加强优先考虑补充论据。\n第二步：逐一分析选项。\nA项：指出阿润河侵蚀河道带走沉积物使地壳释放，但不明确地壳释放与珠峰成为世界最高峰之间的关系，为不明确项，无法加强，排除；\nB项：指出阿润河与科西河汇合过程使珠峰隆升50米，说明阿润河与科西河的汇合过程增加了珠峰的高度，可能使得珠峰成为世界最高峰，补充论据，可以加强，保留；\nC项：指出河流侵蚀对珠峰成为世界之巅有影响，但未提及影响具体有哪些、影响有多大，为不明确项，无法加强，排除；\nD项：指出大量岩石和土壤被侵蚀带走，珠峰因附近地球外壳质量少而缓慢上升，说明河流侵蚀作用与珠峰高度上升之间的因果关系，解释了为什么河流改道侵蚀带走大量岩石和土壤是珠峰成为世界最高峰的一个原因，补充论据，可以加强，保留。\n对比B、D两项，B项只说明了阿润河与科西河汇合过程使珠峰隆升50米，这可能是珠峰成为世界最高峰的一个原因，而D项明确指出了河流侵蚀作用与珠峰高度上升之间的因果关系，因此D项加强的力度更大，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 论点无据→补充论据法+B/D力度对比：B、D都能加强时，选能'解释因果机制（质量少→上升）'的D；带具体数字的B是迷惑项，仅陈述结果未解释原因\n\n⚠ 易错点：\n- ⚠ 被B项'隆升50米'的具体数字迷惑，误以为数字精确=力度更强，实际B只说明相关性结果，未建立'侵蚀→升高'的因果解释\n- ⚠ A项'地壳释放'看似与升高有关，但存在推理跳跃，是典型不明确项\n- ⚠ 忽略论点限定词'一个原因'，误要求选项证明侵蚀是唯一或主要原因",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15419139",
+    "region": "湖北",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-797",
+    "source": "exam4",
+    "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "某课题组在一项调查中发现，家庭收入对子女教育水平有显著影响。年收入超过20万的家庭，其子女考取重点大学的概率是年收入低于10万家庭子女的1.5倍。课题组认为，家庭收入越高，其子女教育水平也越高。\n以下哪项如果为真，没有支持该课题组的结论？",
+    "options": [
+      "很多家境贫寒的学生学习比普通学生更刻苦，但辍学率也更高",
+      "普通高中的学生考入高水平大学的概率显著低于重点高中的学生",
+      "收入水平高的父母往往对孩子的要求也高，经常会给孩子报补习班",
+      "某重点大学中，家庭年收入20万以上的学生占比高于家庭年收入10万以下的学生"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 普通高中的学生考入高水平大学的概率显著低于重点高中的学生",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：家庭收入越高，其子女教育水平也越高。\n论据：家庭收入对子女教育水平有显著影响。年收入超过20万的家庭，其子女考取重点大学的概率是年收入低于10万家庭子女的1.5倍。\n本题论点论据说的都是“家庭收入”与“子女教育水平”之间的关系，二者话题一致，加强优先考虑补充论据。本题为选非题，将可以加强的选项排除即可。\n第二步：逐一分析选项。\nA项：该项说的是家境贫寒的学生辍学率更高，那么教育水平自然会降低，说明家庭收入越高其子女教育水平也越高，补充论据，可以加强，排除；\nB项：该项将“普通高中”和“重点高中”学生考入高水平大学的概率进行比较，而论点说的是“家庭收入”与“子女教育水平”的关系，话题不一致，无法加强，当选；\nC项：该项说的是收入水平高的父母会对孩子有更高的要求，经常给孩子报补习班，这有利于提高孩子的受教育水平，解释了家庭收入越高其子女教育水平也越高的原因，补充论据，可以加强，排除；\nD项：该项说的是某重点大学中家庭年收入更高的学生占比更高，举例说明家庭收入越高的学生考上重点大学的几率越大，从而说明家庭收入越高其子女教育水平也越高，补充论据，可以加强，排除。\n本题为选非题，故正确答案为B。\n\n⚡ 最快解法：⚡ 话题一致性排除法：紧扣论点核心词『家庭收入』快速扫描四个选项，B项只谈『高中类型（普通/重点高中）』完全不提收入，话题不一致直接锁定；其余三项均与收入或教育水平挂钩，选非题即选B\n\n⚠ 易错点：\n- ⚠ 选非题陷阱：漏看『没有支持』二字，误选三个可加强项之一\n- ⚠ 字面相似干扰：B项『重点高中』『高水平大学』与论据中『重点大学』字面接近，误以为与论据话题一致，实际B项核心变量是『高中类型』而非『家庭收入』\n- ⚠ 对D项的误判：误以为单所重点大学的学生占比属于以偏概全不能加强，忽视其为举例补充论据、方向上支持论点",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5832393",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-798",
+    "source": "exam4",
+    "origin": "2024年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "研究人员观察一群霓虹脂鲤对捕捞行为的反应，它们在水箱里会通过狭窄开口撤离。霓虹脂鲤通过较大开口的速度快于较小开口，但倾向以恒定的速率撤出各种大小的开口——但每组最后几条鱼是例外，它们会通过得更慢。虽然它们在通过各种大小的开口前都会先聚集在周围，但并未观察到逃离的鱼之间发生物理接触。研究人员认为霓虹脂鲤在通过狭窄开口之前会等待或排队，以维系其偏好的社交距离。\n以下哪项如果为真，最能削弱研究人员的观点？",
+    "options": [
+      "霓虹脂鲤会根据环境调整自己的游动速度",
+      "霓虹脂鲤的等待或排队行为只是生物本能",
+      "霓虹脂鲤的个体行为跟群体行为完全不同",
+      "霓虹脂鲤在避险时会表现出独特的行为"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 霓虹脂鲤的等待或排队行为只是生物本能",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：霓虹脂鲤在通过狭窄开口之前会等待或排队，以维系其偏好的社交距离。\n论据：虽然霓虹脂鲤在通过各种大小的开口前都会先聚集在周围，但并未观察到逃离的鱼之间发生物理接触。\n本题论据讨论的是霓虹脂鲤在通过开口前会聚集，但逃离的鱼之间并未发生物理接触，论点是基于此得出的霓虹脂鲤的等待或排队行为是为了维系其偏好的社交距离，论据与论点关系紧密，可以理解为话题一致，削弱优先考虑削弱论点。\n第二步：逐一分析选项。\nA项：该项指出霓虹脂鲤会根据环境调整自己的“游动速度”，但论点讨论的是霓虹脂鲤的等待或排队行为是为了维系其偏好的社交距离，话题不一致，无法削弱，排除；\nB项：该项指出霓虹脂鲤的等待或排队行为“只是生物本能”，说明霓虹脂鲤的等待或排队行为并不是为了维系其偏好的社交距离，削弱论点，可以削弱，当选；\nC项：该项指出霓虹脂鲤的“个体行为”跟群体行为完全不同，但论点讨论的是霓虹脂鲤的等待或排队行为，话题不一致，无法削弱，排除；\nD项：该项指出霓虹脂鲤在避险时会表现出独特的行为，但并未说明“独特的行为”是什么，也并未说明这种行为是否是为了维系其偏好的社交距离，为不明确项，无法削弱，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 削弱论点法（另找他因/目的否定）：先圈出论点中'以维系其偏好的社交距离'这一目的表述，再扫选项找'只是/另有原因'类表述——B项'只是生物本能'即替代解释，直接锁定\n\n⚠ 易错点：\n- ⚠ 误选D：'避险时的独特行为'看似贴合题干捕捞避险情境，但未说明该行为的内容及是否关乎社交距离，是不明确项而非削弱项\n- ⚠ 误选C：'个体行为跟群体行为完全不同'看似与排队（群体现象）相关，但未触及论点中排队的'目的'，属话题不一致\n- ⚠ 忽略论点的目的结构：本论点核心在'以维系…社交距离'，削弱必须打掉这一因果/目的解释，偏离此话题的选项即使贴近题干情节也无效",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15137614",
+    "region": "湖北",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-799",
+    "source": "exam4",
+    "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "水果里的酸是有机酸，比如柠檬中含有的柠檬酸。有机酸还包括苹果酸、水杨酸等。水果中酸含量高出含糖量，吃起来酸味就比较浓，反之甜味则比较浓，水果中有机酸含量和维生素C含量之间并没有必然联系，比如很酸的柠檬，实际上维生素C含量并不高，而大枣、猕猴桃等维生素C含量则很高。\n以上叙述如果为真，最能质疑以下的哪一项？",
+    "options": [
+      "想补充维生素C可以多吃水果",
+      "酸甜水果多含有大量维生素C",
+      "水果的酸味由有机酸含量决定",
+      "水果越酸，维生素C含量越高"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 水果越酸，维生素C含量越高",
+    "answer_letters": "D",
+    "explanation": "第一步：分析题干。\n问法为用题干叙述来削弱选项论点，所以题干叙述内容可视为论据。\n论据：水果里的酸是有机酸，水果中酸含量高出含糖量，吃起来酸味就比较浓，反之甜味则比较浓，水果中有机酸含量和维生素C含量之间并没有必然联系。\n第二步：逐一分析选项。\nA项：提出论点“想补充维生素C可以多吃水果”，题干论据只提到了大枣、猕猴桃的维生素C含量高，但不明确其他水果是否也可以用来补充维生素C，无法削弱选项论点，排除；\nB项：提出论点“酸甜水果多含有大量维生素C”，题干论据说“水果中有机酸含量和维生素C含量之间并没有必然联系”，因此不明确酸甜水果中是否多含有大量维生素C，无法削弱选项论点，排除；\nC项：提出论点“水果的酸味由有机酸含量决定”，题干论据说“水果里的酸是有机酸，水果中酸含量高出含糖量，吃起来酸味就比较浓，反之甜味则比较浓”，可以说明水果的酸味是由有机酸含量决定的，可以加强，无法削弱选项论点，排除；\nD项：提出论点“水果越酸，维生素C含量越高”，即论点认为“水果中有机酸含量越高，维生素C含量就越高，二者有联系”，而题干论据说“水果中有机酸含量和维生素C含量之间并没有必然联系”，可以削弱选项论点，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 关键词对应法：锁定题干核心句'有机酸含量和维生素C含量之间并没有必然联系'及反例'很酸的柠檬维C并不高'，直接找把'酸'与'维C'正向绑定的选项——D项'越酸→维C越高'与之正面冲突，秒选D\n\n⚠ 易错点：\n- ⚠ 误选B：把'没有必然联系'偷换成'完全没有联系'，但'无必然联系'否定不了'多含有'这类或然表述，削弱力度不足\n- ⚠ 误选C：未先辨析质疑方向，C项实为题干可支持的加强项，方向判断反了\n- ⚠ 漏看柠檬反例：'很酸的柠檬维C并不高'正是D项的直接反例，漏看会错过最强质疑依据",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15419150",
+    "region": "湖北",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-800",
+    "source": "exam4",
+    "origin": "2024年青海省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "心理学家曾做过一个实验，将被试者分为两组，给他们看同一张交通事故的照片，并询问有关车速的问题。对第一组问“你认为是以多快的速度相撞的”，而对第二组则问“你认为是以多快的速度猛烈撞击到一起的”。后者是让人想到撞击非常猛烈的表达方式。一周后，再询问被试者“汽车的挡风玻璃是否撞碎了”（实际上并没有撞碎）。结果显示，回答“是”的人，第二组的比例比第一组多两倍以上。心理学家由此得出结论：人类的记忆并不是固定的，而是根据之后获取的信息而变化。\n以下哪项如果为真，最能削弱心理学家的结论？",
+    "options": [
+      "第二组被试者的人数比第一组的多",
+      "第二组被试者的记忆力本来就偏弱",
+      "时隔一周再询问的合理性有待斟酌",
+      "两组被试者在认知水平上没有差距"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 第二组被试者的记忆力本来就偏弱",
+    "answer_letters": "B",
+    "explanation": "第一步：找出论点和论据。\n论点：人类的记忆并不是固定的，而是根据之后获取的信息而变化。\n论据：让两组被试者看同一张交通事故的照片，并询问有关车速的问题。第二组的问题是让人想到撞击非常猛烈的表达方式。一周后，再询问被试者“汽车的挡风玻璃是否撞碎了”（实际上并没有撞碎）。结果显示，回答“是”的人，第二组的比例比第一组多两倍以上。\n本题论据是用实验表明回答不同的问题对人的记忆力存在影响，论点是基于此得出的结论，二者话题一致，削弱优先考虑削弱论点，且论据是对比实验，也可指出实验起点不一致或实验不可靠。\n第二步：逐一分析选项。\nA项：该项指出两组被试者的人数存在差异，但实验对比的是各组中回答“是”的比例，与各组被试者的人数无关，为无关项，无法削弱，排除；\nB项：该项指出第二组被试者的记忆力本来就“偏弱”，说明两组被试者的“记忆力”本身就存在差异，即实验起点不一致，可以削弱，当选；\nC项：该项指出时隔一周再询问的合理性“有待斟酌”，不明确时隔一周再询问对被试者的回答是否会产生影响，为不明确项，无法削弱，排除；\nD项：该项指出两组被试者在认知水平上没有差距，说明实验起点一致，为加强项，无法削弱，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 对比实验找茬法——一旦发现论据是“两组对照实验”，直接扫描选项找“两组被试本身条件存在差异”的表述；B项“记忆力本来就偏弱”一词命中起点不一致，秒选\n\n⚠ 易错点：\n- ⚠ 误选A：误以为人数差异影响结果，忽略实验比较的是“比例”而非绝对人数\n- ⚠ 误选C：把“有待斟酌”当作削弱，实际是不明确项，削弱力度缺失\n- ⚠ 误选D：没识别出“认知水平无差距”是在支持实验起点一致，方向搞反成加强项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16593018",
+    "region": "青海",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-801",
+    "source": "exam4",
+    "origin": "2021年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "某医生认为，受外伤后不宜食用海鲜。因为海鲜属于“发物”，对人体有刺激性，会导致伤口愈合变慢、伤口复发甚至化脓。\n以下哪项如果为真，最能质疑该医生的观点？",
+    "options": [
+      "传统医学对“发物”的定义并不清晰，其作用机制也缺乏实质性证据",
+      "不新鲜或处理不当的海鲜会携带大量致病细菌，食用这种海鲜会使伤口发炎",
+      "一些海鲜中富含长链多不饱和脂肪酸，该物质有助于创伤患者修复神经系统",
+      "伤口愈合时，身体需要消耗更多的蛋白质，海鲜富含优质蛋白质有利于伤口愈合"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 伤口愈合时，身体需要消耗更多的蛋白质，海鲜富含优质蛋白质有利于伤口愈合",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：受外伤后不宜食用海鲜。\n论据：海鲜属于“发物”，对人体有刺激性，会导致伤口愈合变慢、伤口复发甚至化脓。\n本题论点说的是受外伤后不宜食用海鲜，论据是对论点的解释说明，二者话题一致，削弱可以考虑削弱论点或削弱论据。\n第二步：逐一分析选项。\nA项：该项指出传统医学对“发物”的定义并不清晰，其作用机制也缺乏实质性证据，说明无法确定海鲜是否属于“发物”，但未明确指出受外伤是否可以吃海鲜，不明确选项，排除；\nB项：该项指出食用不新鲜或处理不当的海鲜会使伤口发炎，讨论的是“不新鲜或处理不当的海鲜”对伤口的影响，而论点说的是“海鲜”对伤口的影响，主体不一致，无法削弱，排除；\nC项：该项指出一些海鲜有助于创伤患者修复神经系统，说明有些海鲜有利于创伤患者的恢复，削弱论点，可以削弱，保留；\nD项：该项指出海鲜富含优质蛋白质，有利于伤口愈合，说明受外伤后可食用海鲜来促进伤口愈合，削弱论点，可以削弱，保留。\n对比C、D两项，C项说“一些”海鲜有助于修复神经系统，但不明确其他海鲜是否对创伤患者有益，而D项直接表明海鲜有利于伤口愈合，且与论证的话题相关度更高，D项的削弱力度更强，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 话题相关度比较法+限定词排除：锁定论点核心词'伤口愈合'，A不明确排除、B主体偷换排除，C被'一些'和'神经系统'话题偏移削弱力度打折扣，D正面回击'伤口愈合'且无限定词，直接锁定D\n\n⚠ 易错点：\n- ⚠ 误选C：忽略限定词'一些'，且未发现'修复神经系统'与论点核心'伤口愈合'话题相关度低\n- ⚠ 误选A：把'定义不清晰、缺乏证据'当成削弱，实际未明确能否吃海鲜，属不明确选项\n- ⚠ 忽略B的主体偷换：'不新鲜或处理不当的海鲜'不等于论点中的'海鲜'，无法削弱原论点",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5832386",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-802",
+    "source": "exam4",
+    "origin": "2023年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "游隼会掠食黑腹滨鹂，黑腹滨鹂能持续飞行数小时。20世纪70年代，由于杀虫剂的使用游隼的数量减少，黑腹滨鹂持续飞行的时间变少，休憩时间更多；到了90年代，杀虫剂因监管而减少，游隼又回来了，黑腹滨鹂的飞行行为恢复如前。因此，有动物学家认为是对天敌的恐惧改变了黑腹滨鹂的飞行行为。\n以下哪项如果为真，最能反驳动物学家的观点？",
+    "options": [
+      "游隼的数量变化跟杀虫剂的使用没有关系",
+      "滥用杀虫剂会严重影响黑腹滨鹂的食物链",
+      "游隼并不是黑腹滨鹂唯一的天敌",
+      "杀虫剂会对黑腹滨鹂的身体机能造成伤害"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 杀虫剂会对黑腹滨鹂的身体机能造成伤害",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：对天敌的恐惧改变了黑腹滨鹂的飞行行为。\n论据：游隼会掠食黑腹滨鹂，黑腹滨鹂能持续飞行数小时。20世纪70年代，由于杀虫剂的使用游隼的数量减少，黑腹滨鹂持续飞行的时间变少，休憩时间更多；到了90年代，杀虫剂因监管而减少，游隼又回来了，黑腹滨鹂的飞行行为恢复如前。\n本题论点和论据讨论的都是游隼与黑腹滨鹂飞行行为之间的关系，论点论据话题一致，削弱优先考虑削弱论点，且论点存在因果关系，削弱还可以考虑他因削弱或因果倒置。\n第二步：逐一分析选项。\nA项：该项讨论的是游隼的数量变化与杀虫剂的使用无关，而论点讨论的是黑腹滨鹂的飞行行为改变的原因，话题不一致，无法削弱，排除；\nB项：该项讨论的是杀虫剂会影响黑腹滨鹂的食物链，而论点讨论的是黑腹滨鹂的飞行行为改变的原因，话题不一致，无法削弱，排除；\nC项：该项讨论的是黑腹滨鹂的天敌并不唯一，但并未说明是否是其天敌影响了其飞行行为，无法削弱，排除；\nD项：该项指出杀虫剂会对黑腹滨鹂的身体机能造成伤害，身体机能受到伤害有可能会影响其飞行行为，说明除了天敌的影响，还有其他原因可能会改变黑腹滨鹂的飞行行为，他因削弱，可以削弱，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 他因削弱定位法：先提炼论点因果‘恐惧天敌→飞行行为改变’，再扫题干时间线找出与飞行行为同步变化的另一变量‘杀虫剂’，直接命中该变量的选项即最强反驳——选D（杀虫剂伤身体机能→飞不动）\n\n⚠ 易错点：\n- ⚠ 误选A：以为切断‘杀虫剂→游隼减少’就动摇了论证，实则A只质疑论据背景，未触及论点‘恐惧→飞行行为’的因果，话题不一致\n- ⚠ 误选B：认为食物链受影响也能解释飞行变化，但‘食物链→飞行行为’需多搭一层桥，官方判定与论点话题不一致，力度远弱于D直接指向身体机能\n- ⚠ 误选C：混淆‘天敌不唯一’与‘否定天敌恐惧的作用’——C不否认恐惧天敌这一原因，属无关项\n- ⚠ 忽略题干时间线中隐含的双变量结构（游隼数量与杀虫剂剂量同步变化），漏掉他因削弱这一最优解法",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510403",
+    "region": "山东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-803",
+    "source": "exam4",
+    "origin": "2020年北京市定向选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "粒径6毫米以下的塑料颗粒被称为微塑料，通常以碎片、纤维等形式存在。先前对微塑料的研究较多集中于水体环境。从马里亚纳海沟到南极圈冰冻层，都已发现微塑料的存在。之前的研究认为，河流是海洋中微塑料的重要输送来源，最近有研究者证实，微塑料可能会通过大气“长途旅行”，微塑料的体积和重量足够小后便能在大气中漂浮“借东风”散播到很远的地方。\n以下陈述如果为真，哪项无法支持微塑料的随风“长途旅行”现象？",
+    "options": [
+      "人迹罕至的偏远山地，收集大气中的沉积物样本，发现其中含有大量塑料微粒",
+      "科学家从灰尘、雨水和雪中提取沉积物，发现单位平方米中存在不同比例的微塑料",
+      "生活在大西洋300-600米深处的鱼类，有70%都在鱼腹中检出了微塑料",
+      "原本体积较大的塑料，经过光照、氧化、机械磨损等作用，变成了可在大气中漂浮的颗粒"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 生活在大西洋300-600米深处的鱼类，有70%都在鱼腹中检出了微塑料",
+    "answer_letters": "C",
+    "explanation": "第一步：找出论点和论据。\n论点：微塑料可能会通过大气“长途旅行”，微塑料的体积和重量足够小后便能在大气中漂浮“借东风”散播到很远的地方。\n论据：无。\n本题只有论点没有论据，加强优先考虑补充论据。本题为选非题，排除可以加强的选项即可。\n第二步：逐一分析选项。\nA项：该项说的是人迹罕至的偏远山地，收集大气中的沉积物样本，发现其中含有大量塑料微粒，通过举例子的方式说明微塑料可能会通过大气“长途旅行”，补充论据，可以加强，排除；\nB项：该项说的是科学家从灰尘、雨水和雪中提取沉积物，发现单位平方米中存在不同比例的微塑料，通过举例子的方式说明微塑料可能会通过大气“长途旅行”，补充论据，可以加强，排除；\nC项：该项说的是生活在大西洋300-600米深处的鱼类，有70%都在鱼腹中检出了微塑料，即海洋深处存在微塑料，而题干讨论的是微塑料是否会通过大气“长途旅行”，话题不一致，无法加强，当选；\nD项：该项说的是原本体积较大的塑料，经过光照、氧化、机械磨损等作用，变成了可在大气中漂浮的颗粒，说明微塑料的体积和重量可以变得足够小，能够通过大气“长途旅行”，是论点成立的必要条件，可以加强，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 选非题+话题关键词排除法：扫选项锁定'大气/风/漂浮'核心词，A（大气沉积物）、B（灰尘雨水雪）、D（可在大气中漂浮）均扣题可加强，C只谈深海鱼类不提大气传输，直接锁定C\n\n⚠ 易错点：\n- ⚠ 选非题问法看反，误选能加强的A、B、D项\n- ⚠ C项误判为加强项——认为深海有微塑料间接证明'长途旅行'，但题干论点特指'大气'旅行，水体来源（河流输送）是题干已否定的旧观点，话题不一致\n- ⚠ D项误判为无关项——只看到它讲微塑料成因（光照氧化磨损），忽略'变成可在大气中漂浮的颗粒'正是对论点成立条件的直接支持",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5833624",
+    "region": "选调",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-804",
+    "source": "exam4",
+    "origin": "2022年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "研究人员测量了从2009年到2019年南极仅有的两种本土开花植物——南极德尚和南极漆姑草的生长情况。发现这些植物不仅密度越来越大，而且它们的生长速度也在逐年加快。德尚在这10年间增长的数量与1960年到2009年的50年一样多，而漆姑草在同一时期增长了5倍以上。研究人员认为这是气候变暖造成的。\n以下哪项如果为真，最能质疑研究人员的观点？",
+    "options": [
+      "2009年到2019年间南极的温度并没有明显上升",
+      "2009年到2019年间食用这两种植物的海狗数量有所减少",
+      "2009年到2019年间德尚与漆姑草的增长数量存在明显差异",
+      "2009年到2019年间降水的增加也可能造成这两种植物的增加"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 2009年到2019年间南极的温度并没有明显上升",
+    "answer_letters": "A",
+    "explanation": "第一步：找出论点和论据。\n论点：气候变暖造成了2009年到2019年间南极德尚和南极漆姑草的密度越来越大，生长速度逐年加快。\n论据：无。\n本题只有论点没有论据，且论点存在因果关系，削弱可以考虑否定论点也可以考虑因果倒置或他因削弱。\n第二步：逐一分析选项。\nA项：该项指出2009年到2019年间南极的温度没有明显上升，温度没有明显上升说明气候几乎没有变暖，那植物生长情况变化就不是气候变暖导致的，否定论点，可以削弱，保留；\nB项：该项指出2009年到2019年间食用这两种植物的海狗数量减少了，海狗数量变少和气候变暖发生在同一时间，在气候变暖的基础上增加了另外一个同时存在的原因，他因削弱，可以削弱，保留；\nC项：该项指出两种植物的增长数量存在明显差异，而论点在讨论气候变暖导致两种植物密度大和生长速度加快，话题不一致，无关项，无法削弱，排除；\nD项：该项指出2009年到2019年间降水增加也可能造成这两种植物的增加，降水增加与气候变暖发生在同一时间，在气候变暖的基础上增加了另外一个同时存在的原因，他因削弱，可以削弱，保留。\n对比A、B、D三项，否定论点的力度比他因削弱的力度大，A项更合适。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 削弱力度排序法：题干为纯因果论点时，先排除话题不一致的C；A直接断‘温度没有明显上升’＝否定原因存在＝否定论点，B、D只是‘也可能’式他因，按‘否定论点＞他因’直接锁定A\n\n⚠ 易错点：\n- ⚠ 误选B或D：他因削弱确实有削弱作用，但‘最能质疑’要求比较力度，共存的他因（‘也可能造成’）弱于直接否认原因存在的否定论点\n- ⚠ 误认为C能削弱：C说的是两种植物增长数量不同，与增长的原因是否为气候变暖无关，属于话题不一致的无关项\n- ⚠ 看不清A的实质：A不是另立他因，而是釜底抽薪——温度没明显上升说明‘气候变暖’这一前提本身不成立",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4808851",
+    "region": "湖北",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-805",
+    "source": "exam4",
+    "origin": "2024年广东省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "某团队开展了一项关于预防中风的研究。研究对象分为两组，一组食用低钠盐（约75%的氯化钠和25%的氯化钾），一组食用普通盐（约97%的氯化钠）。在5年的跟踪调查中发现，食用低钠盐的群体，其中风发病率显著低于食用普通盐的群体。因此，减少钠的摄入有助于预防中风。\n以下各项如果为真，最不能支持这一结论的是（    ）。",
+    "options": [
+      "食用低钠盐的中风患者的死亡率远低于食用普通盐的中风患者",
+      "两组研究对象在性别、年龄等方面不存在明显差异",
+      "研究期间，两组研究对象每日摄入的盐含量接近",
+      "摄入氯化钾不会影响中风发病率"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 食用低钠盐的中风患者的死亡率远低于食用普通盐的中风患者",
+    "answer_letters": "A",
+    "explanation": "第一步：找出论点和论据。\n论点：减少钠的摄入有助于预防中风。\n论据：研究对象分为两组，一组食用低钠盐（约75%的氯化钠和25%的氯化钾），一组食用普通盐（约97%的氯化钠）。在5年的跟踪调查中发现，食用低钠盐的群体，其中风发病率显著低于食用普通盐的群体。\n本题论点和论据讨论的都是食用钠盐和预防中风之间的关系，二者话题一致，加强优先考虑补充论据，且本题为选非题，排除能够加强的选项即可。\n第二步：逐一分析选项。\nA项：选项说的是得了中风之后的死亡率，而论点讨论的是预防中风，说的是中风之前，话题不一致，无法加强，当选；\nB项：选项说的是两组研究对象在性别、年龄等方面不存在明显差异，排除了性别、年龄等方面对实验结果的干扰，使得实验结果更可靠，补充论据，可以加强，排除；\nC项：选项说的是两组研究对象每日摄入的盐含量接近，排除了摄入的盐含量对实验结果的干扰，使得实验结果更可靠，补充论据，可以加强，排除；\nD项：选项说的是摄入氯化钾不会影响中风发病率，实验中一组食用低钠盐，而低钠盐含有的25%的氯化钾，故排除了氯化钾对实验结果的干扰，使得实验结果更可靠，补充论据，可以加强，排除。\n本题为选非题，故正确答案为A。\n\n⚡ 最快解法：⚡ 话题对比法（关键词定位）：抓住论点核心词'预防中风'（发病前），A项'中风患者的死亡率'（发病后）话题错位，直接锁定；B/C/D均含'排除干扰/替代解释'特征可秒排\n\n⚠ 易错点：\n- ⚠ 混淆'预防中风'（降低发病率，发病前）与'降低中风患者死亡率'（发病后），误认为A也能支持\n- ⚠ 忽视选非题要求，误选B/C/D等能加强的选项\n- ⚠ 未识别D项中氯化钾是低钠盐的成分，错把排除替代解释当成无关项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16593244",
+    "region": "广东",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-806",
+    "source": "exam4",
+    "origin": "2016年国家公务员录用考试《行测》题（副省级）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X10",
+    "kp_name": "加强削弱",
+    "stem": "近来，国外一些学者和媒体对西方民主体制较为集中地进行了反思和批评，指出西方民主正在衰败。对此，有学者认为，西方民主衰败的原因之一是其存在基因缺陷。西方民主是建立在一个假设前提的基础上的，即权利是绝对的。也就是说，权利与义务本应是相对的，但在西方民主模式中，权利绝对化已成为主流，各种权利绝对化，个人主义至上，社会责任缺乏。\n以下哪项如果为真，最能支持学者的观点？",
+    "options": [
+      "西方民主制对权利绝对化的偏好，导致对他人权利与生存环境的忽视",
+      "权利是有限度的，超越了权利的限度，就可能走向权利滥用",
+      "美国两党常把自己的权利放在国家利益之上，互相否决，危害国家和公民的利益",
+      "“程序万能”理论导致了西方民主制度的游戏化，民主被简化为竞选程序"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 西方民主制对权利绝对化的偏好，导致对他人权利与生存环境的忽视",
+    "answer_letters": "A",
+    "explanation": "第一步：找到论点和论据。\n论点：西方民主衰败的原因之一是其存在基因缺陷，即权利是绝对的。\n论据：权利与义务本应是相对的，但在西方民主模式中，权利绝对化已成为主流，各种权利绝对化，个人主义至上，社会责任缺乏。\n题干整个讨论的都是“西方民主衰败的原因”，论据和论点话题一致，所以优先考虑补充论据加强。\n第二步：逐一分析选项。\nA项：指出西方的权利绝对化会导致对他人权利和生存环境的忽视，说明是西方民主制度的基因缺陷（即权利绝对化）导致了个人主义至上、社会责任缺乏，进而导致了西方民主的衰败，解释了原因，补充论据加强，保留；\nB项：权利是有限度的，权利存在界限，但并未说明权利滥用是否会导致西方民主衰败，无关选项，排除；\nC项：美国两党把自己的权利放在国家利益之上，体现了个人主义至上，危害国家和公民的利益，体现了社会责任缺乏，通过列举美国两党的例子，说明是西方民主制度的基因缺陷（即权利绝对化）导致了西方民主的衰败，补充论据加强，保留；\nD项：“程序万能”理论导致的最终结果是民主被简化为竞选程序，但并未言明是否导致西方民主衰败，无关选项，排除。\n比较A、C两项，解释的力度强于举例，所以排除C项。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 加强题三步口诀：①找论点中的因果关系（'原因之一'提示因果）；②排掉不谈'衰败'结果的无关项（B、D）；③A与C都支持时用力度口诀'解释因果＞举例论证'锁定A\n\n⚠ 易错点：\n- ⚠ 误选C：C确实能支持论点（举例加强），但忽略了解释性论据力度强于举例这一力度比较规则\n- ⚠ 误选B：'权利有限度、可能滥用'看似与'权利绝对化'呼应，但它未与'西方民主衰败'建立联系，是无关项\n- ⚠ 误选D：'民主被简化为竞选程序'描述的是制度异化现象，并未说明这是'衰败的原因'，不能加强因果论点",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1746834",
+    "region": "国考",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-807",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -16606,7 +26787,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-502",
+    "id": "exam4-808",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -16639,7 +26820,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-503",
+    "id": "exam4-809",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -16672,7 +26853,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-504",
+    "id": "exam4-810",
     "source": "exam4",
     "origin": "2023年陕西省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16705,7 +26886,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-505",
+    "id": "exam4-811",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16738,7 +26919,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-506",
+    "id": "exam4-812",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -16771,7 +26952,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-507",
+    "id": "exam4-813",
     "source": "exam4",
     "origin": "2026年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -16804,7 +26985,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-508",
+    "id": "exam4-814",
     "source": "exam4",
     "origin": "2022年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -16837,7 +27018,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-509",
+    "id": "exam4-815",
     "source": "exam4",
     "origin": "2018年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -16870,7 +27051,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-510",
+    "id": "exam4-816",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -16903,7 +27084,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-511",
+    "id": "exam4-817",
     "source": "exam4",
     "origin": "2024年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -16936,7 +27117,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-512",
+    "id": "exam4-818",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -16969,7 +27150,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-513",
+    "id": "exam4-819",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -17002,7 +27183,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-514",
+    "id": "exam4-820",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -17035,7 +27216,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-515",
+    "id": "exam4-821",
     "source": "exam4",
     "origin": "2018年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -17068,7 +27249,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-516",
+    "id": "exam4-822",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -17101,7 +27282,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-517",
+    "id": "exam4-823",
     "source": "exam4",
     "origin": "2021年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
     "type": "single",
@@ -17134,7 +27315,271 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-518",
+    "id": "exam4-824",
+    "source": "exam4",
+    "origin": "2024年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "为了更好地对乙的推理进行评价，下列哪个问题最不重要？",
+    "options": [
+      "18-30岁人群的茶叶销售是否主要通过电商平台",
+      "兴趣用户就是真正的茶叶消费者",
+      "短视频平台统计数据是否有偏向",
+      "近三年，年轻人喜欢的茶饮品种类是否有变化"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "茶叶行业是中国传统的特色行业之一，具有悠久的历史和丰富的文化内涵。随着人们健康意识和消费水平的提高，茶叶行业正逐渐走向繁荣。统计数据公布后，很多网友基于此给出各种判断。\n        网友甲：据统计，2021年全国茶叶出口量为36.94万吨，同比增长5.9%，进口额为22.99亿美元，同比增长12.8%，这说明，我国始终保持出口大于进口。\n        网友乙：数据显示，2021年我国18-30岁茶叶消费者占比约为26%，2023年某短视频平台茶行业18岁至30岁兴趣用户占比已经提升至38.4%，这说明茶叶消费者中年轻人占比越来越大。",
+    "material_title": null,
+    "answer": "D 近三年，年轻人喜欢的茶饮品种类是否有变化",
+    "answer_letters": "D",
+    "explanation": "第一步：找出论点和论据。\n论点：茶叶消费者年轻人占比越来越大。\n论据：数据显示，2021年我国18-30岁茶叶消费者占比约为26%，2023年某短视频平台茶行业18岁至30岁兴趣用户占比已经提升至38.4%。\n本题论据说的是2023年某短视频平台茶行业18-30岁兴趣用户的占比大于2021年18-30岁茶叶消费者占比，论点说的是茶叶消费者年轻人占比越来越大，且提问方式为“哪个问题最不重要”，将可以影响“年轻的茶叶消费者占比”的因素排除即可。\n第二步：逐一分析选项。\nA项：该项讨论的是18-30岁人群的茶叶销售是否主要通过电商平台，论据中2023年数据来源于“某短视频平台”，若电商平台不是年轻人的主要购买平台，那么该数据就不具有代表性，无法推出结论，该项是影响论点成立的重要因素，有助于对乙的推理进行评价，排除；\nB项：该项讨论的是“兴趣用户”与“真正的茶叶消费者”的关系，明确了该短视频平台上兴趣用户就是真正的茶叶消费者，说明对于该平台上数据的统计是合理的，有助于对乙的推理进行评价，排除；\nC项：该项讨论的是短视频平台统计数据是否有偏向，论据中2023年数据来源于“某短视频平台”，如果该数据有偏向，就无法推出结论，该项是影响论点成立的重要因素，有助于对乙的推理进行评价，排除；\nD项：该项讨论的是近三年，年轻人喜欢的茶饮品种类是否有变化，与年轻的茶叶消费者占整体消费者的比例无关，对乙的推理没有帮助，当选。\n本题为选非题，故正确答案为D。\n\n⚡ 最快解法：⚡ 论据-论点话题对比法：锁定论点核心词'占比'，A、B、C分别卡论据的'平台来源代表性''兴趣用户≠消费者''数据偏向'三处断点，均作用于此比例论证；D项'茶饮品种类变化'与占比无关，直接选D\n\n⚠ 易错点：\n- ⚠ 忽略'最不重要'的选非问法，误选A、B、C等确实重要的评价问题\n- ⚠ 忽略数据口径差异：2021年统计的是'茶叶消费者'占比，2023年统计的是'兴趣用户'占比，B项正是检验这一偷换概念的关键，容易误判为不重要\n- ⚠ 仅凭'年轻人''茶饮'等表面关键词判断相关性，未围绕'占比/比例'这一论证核心变量分析",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19181477",
+    "region": "吉林",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-825",
+    "source": "exam4",
+    "origin": "2022年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "世界科技强国必须能够在全球范围内吸引人才、留住人才、用好人才。我国要建设世界科技强国。因此，我国必须注重对国际人才的吸引与使用。\n下列选项的逻辑结构与题干最相似的是（    ）。",
+    "options": [
+      "人才的培养培育离不开良好的环境。因此，构筑集聚全球优秀人才的科研创新高地，完善配套制度，就能面向世界汇聚一流人才",
+      "国家科技创新力的根本源泉在于人才，国家、民族长远发展离不开科技创新力。因此，培养创新型人才是国家、民族的长远发展之计",
+      "科技创新离不开科技人员持久的时间和精力投入。因此，要建立让科研人员把主要精力放在科研上的保障机制",
+      "榜样的力量对科技工作者来说是无穷的。两院院士是科技成果的主要贡献者，更应做好表率，激励广大科技工作者不断攻坚克难、勇攀高峰"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 国家科技创新力的根本源泉在于人才，国家、民族长远发展离不开科技创新力。因此，培养创新型人才是国家、民族的长远发展之计",
+    "answer_letters": "B",
+    "explanation": "第一步：分析题干推理结构。\n世界科技强国在全球范围内吸引人才、留住人才、用好人才。我国建设世界科技强国。因此，我国注重对国际人才的吸引与使用。\n题干的论证过程为：12，31，因此32。\n第二步：逐一分析选项。\nA项：翻译为人才的培养培育良好的环境，因此，构筑集聚全球优秀人才的科研创新高地，完善配套制度面向世界汇聚一流人才。第二句中的“构筑集聚全球优秀人才的科研创新高地，完善配套制度”可以等同于“良好的环境”，故该项推理形式为：12，因此23，与题干推理形式不同，排除；\nB项：翻译为国家科技创新力人才，国家、民族长远发展科技创新力，因此，国家、民族的长远发展人才。该项推理形式为：12，31，因此32，与题干推理形式一致，当选；\nC项：翻译为科技创新科技人员持久的时间和精力投入，因此，要建立让科研人员把主要精力放在科研上的保障机制。最后一句话中的“保障机制”在上文中并未提及，故该项推理形式为：12，因此3，与题干推理形式不同，排除；\nD项：翻译为科技工作者榜样的力量，两院院士科技成果的主要贡献者，因此，两院院士做好表率，激励广大科技工作者不断攻坚克难、勇攀高峰。虽然第三句中的“做好表率，激励广大科技工作者不断攻坚克难、勇攀高峰”等同于“发挥榜样的力量”，但第二句中“科技成果的主要贡献者”与第一句中“科技工作者”是两个不同的概念，不能进行串联，故该项推理形式为：12，34，因此32，与题干推理形式不同，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 字母代入法（形式化翻译）：先把题干缩写为'1→2，3→1，所以3→2'，再对各选项做同样的字母翻译，快速对照'是否两句前提+一句结论''中项是否同一''结论是否由递推得出'，B项三条件全部吻合，直接锁定。\n\n⚠ 易错点：\n- ⚠ A项'构筑科研创新高地、完善配套制度'等同'良好的环境'，若误认为其结论与题干同构而忽略缺少'我国→良好环境'前提一环，会错选A。\n- ⚠ D项'科技成果的主要贡献者'与'科技工作者'是两个概念（偷换中项），易误判为串联成功而错选D。\n- ⚠ 忽略结论方向：题干与B项结论均为'3离不开2'（长远发展/我国离不开人才），若只看表面句式'培养…是…之计'而不还原'离不开'关系，可能误判B形式不符。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4673177",
+    "region": "广东",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-826",
+    "source": "exam4",
+    "origin": "2023年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "有人认为，短视频时代的到来并不会减少好友相互交流的时间，因为不喜欢社交的人即使在没有短视频可以“刷”的时候也不会增加与人交流的时间。\n下列选项所犯的逻辑错误与题干最相似的是（    ）。",
+    "options": [
+      "即便不打击犯罪，遵纪守法的人依旧很多，所以犯罪行为并不会影响人们遵纪守法",
+      "某个地方节约水资源意义不大，因为无论怎样加大节约力度，世界上也会有严重缺水的地区",
+      "不喜欢赚钱的人即使不买奢侈品也不会成为富翁，因此，购买奢侈品并不会妨碍人们成为富翁",
+      "课外活动不会影响好学生的成绩，因为喜欢学习的人即使参加了课外活动也不会减少自己学习文化课的时间"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 不喜欢赚钱的人即使不买奢侈品也不会成为富翁，因此，购买奢侈品并不会妨碍人们成为富翁",
+    "answer_letters": "C",
+    "explanation": "第一步：分析题干逻辑关系。\n题干翻译为“短视频时代的到来并不会减少好友相互交流的时间”，因为“不喜欢社交的人即使在没有短视频可以‘刷’的时候也不会增加与人交流的时间”，即“A（短视频）不影响B（相互交流的时间），因为没有A（短视频）也不影响B（相互交流的时间）”。\n第二步：逐一分析选项。\nA项：选项翻译为“犯罪行为并不会影响人们遵纪守法”，因为“不打击犯罪，遵纪守法的人依旧很多”，即“A（犯罪行为）不影响B（遵纪守法），因为有A（犯罪行为）也不影响B（遵纪守法）”，与题干所犯逻辑错误不一致，排除；\nB项：选项翻译为“某个地方节约水资源意义不大”，因为“无论怎样加大节约力度，世界上也会有严重缺水的地区”，即“A（节约水资源）意义不大，因为有A（节约水资源）也不影响B（严重缺水）”，与题干所犯逻辑错误不一致，排除；\nC项：选项翻译为“购买奢侈品并不会妨碍人们成为富翁”，因为“不喜欢赚钱的人即使不买奢侈品也不会成为富翁”，即“A（购买奢侈品）不影响B（成为富翁），因为没有A（购买奢侈品）也不影响B（成为富翁）”，与题干所犯逻辑错误一致，当选；\nD项：选项翻译为“课外活动不会影响好学生的成绩”，因为“喜欢学习的人即使参加了课外活动也不会减少自己学习文化课的时间”，即“A（课外活动）不影响B（学生成绩），因为有A（课外活动）也不影响B（学生成绩）”，与题干所犯逻辑错误不一致，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 字母代换抽结构法：把题干写成'¬A时B也不增→A不减少B'，逐项写出结构式；C项'¬A（不买奢侈品）也不B（不成富翁）→A（买奢侈品）不妨碍B'与题干一字不差地同构，直接锁定，无需细看A、B、D\n\n⚠ 易错点：\n- ⚠ D项表面也出现'某类人+不会减少学习/交流时间'的相似措辞，易误选，但其前提是'有A（参加课外活动）时B不变'，与题干'没有A时B不变'方向相反\n- ⚠ A项中'打击犯罪'与'犯罪行为'是两个不同变量，粗看似'没有A不影响B'，实则偷换了前提与结论的核心概念\n- ⚠ 忽视题干理由仅针对'不喜欢社交的人'这一特定人群（以偏概全结构），只凭语句表面相似度而非结构同构性比对",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5510331",
+    "region": "广东",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-827",
+    "source": "exam4",
+    "origin": "2017年广东省公务员录用考试《行测》题（县级、乡镇统一卷）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "由于按揭贷款的利率下调，人们每月还贷压力减小，因此一家机构预测某地的商品房销售量会增长，但实际上，销售量并未出现明显增长。\n下列哪项如果为真，最能解释以上现象？",
+    "options": [
+      "当地一直存在人口外流的现象",
+      "本地的商品房价格没有明显下降",
+      "有的开发商取消了购房优惠政策",
+      "因经济环境不好，当地人均收入下降"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 因经济环境不好，当地人均收入下降",
+    "answer_letters": "D",
+    "explanation": "第一步：找出需要解释的矛盾现象。\n题干矛盾在于“按揭贷款的利率下调，人们每月还贷压力减小”，“但实际上，销售量并未出现明显增长”，即还贷压力减小的情况下，有多余的资金为什么不买商品房，进而导致商品房销售量未增长的问题。\n第二步：逐一分析选项。\nA项：当地一直存在人口外流的现象，与题干无关，不能解释题干矛盾现象，排除。\nB项：本地商品房价格没有明显下降，意味着商品房的价格降幅很小或者没有变化，但是题干谈及的是还贷压力减小和商品房销售量之间不增长的矛盾，如果是商品房价格有降幅，出现的结果应该是买商品房的人多，不能解释题干矛盾现象，如果是商品房价格没有变化，那么对于购买者来说需求是没变化的，而还贷压力又变小了，该买的依然买，也应该是出现增长，也不能解释题干矛盾现象，排除。\nC项：有的开发商取消购房优惠政策，取消购房优惠政策在一定程度上能够影响消费者，从而影响商品房的销售量，能够解释题干矛盾现象，保留。\nD项：当地人均收入下降，意味着虽然每月还贷压力减小，但是自身的本来收入也减少了，那么还贷完剩余的钱也少，自然没有多余的钱再去购买商品房，从而商品房的销售量没有出现明显增长，能解释题干矛盾现象，保留。\nC项和D项进行比较，C项强调的是部分开发商，数量是多是少并不明确，那么造成的影响也不明确，而D项明确强调了当地居民收入下降导致还完贷款后剩下的资金也减少，更能够影响商品房的销售数量。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 解释力度比较法：先排除与题干变化无关的A项和无法弥合矛盾的B项，再对C、D比较——紧扣'购买力'这一核心变量，D项'收入下降'直接说明没钱买房，且全称明确，力度强于C项'有的'的模糊表述，锁定D\n\n⚠ 易错点：\n- ⚠ 误选A：觉得人口外流会减少购房需求，但'一直存在'是持续现象，解释不了'未出现明显增长'这一与预期不符的新反差\n- ⚠ 误选C：被'取消购房优惠'的表面解释力迷惑，忽略'有的'这一特称量词导致影响不明确，解释力度不足\n- ⚠ 忽略力度比较：见到'能解释'的选项就选，未执行'最能解释'所需的力度比较步骤",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2047750",
+    "region": "广东",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-828",
+    "source": "exam4",
+    "origin": "2018年重庆市公务员录用考试《行测》题（下半年）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "临床发现，父母双方都有高原反应的人比父母双方都没有高原反应的人，会有高原反应的概率要高4倍多，据此，有医生推测：高原反应很可能是先天性遗传。\n下列各项如果为真，最能支持医生的推测的是：",
+    "options": [
+      "父母双方都有高原反应的人，无论如何锻炼和预防，到高原地区后几乎都会出现高原反应",
+      "据统计，父母亲中只有一人有高原反应的人出现高原反应的概率略高于父母双方都没有高原反应的人，远低于父母双方都有高原反应的人",
+      "父母双方都有高原反应的人，到高原适应一段时间后，高原反应减弱速度远低于父母双方都没有高原反应的人",
+      "父母双方都有高原反应的人，到高原地区即使没有高原反应，也依旧存在食欲减退、困倦疲怠等问题"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 父母双方都有高原反应的人，无论如何锻炼和预防，到高原地区后几乎都会出现高原反应",
+    "answer_letters": "A",
+    "explanation": "第一步：找出论点和论据。\n论点：高原反应很可能是先天性遗传。\n论据：临床发现，父母双方都有高原反应的人比父母双方都没有高原反应的人，会有高原反应的概率要高4倍多。 \n论点讨论的是高原反应很可能是先天性遗传，论据讨论的是父母双方都有高原反应的人会出现高原反应的概率更高。论点和论据都是说高原反应很可能是先天性遗传，话题一致，要想加强优先考虑补充论据。\n第二步：逐一分析选项。\nA项：讨论的是父母双方都有高原反应的人几乎都会出现高原反应，表明了高原反应很可能是先天性遗传，可以支持，保留；\nB项：讨论的是父母双方都有高原反应、父母亲中只有一人有高原反应和父母双方没有高原反应的孩子出现高原反应的概率是由高到低的，肯定了论据的真实性，可以支持，保留；\nC项：讨论的是父母双方都有高原反应的人和父母双方都没有高原反应的人，到高原适应一段时间后，高原反应减弱速度的快慢，与论点讨论的话题不一致，无法支持，排除；\nD项：讨论的是父母双方都有高原反应的人到了高原地区之后出现的不良反应，与论点讨论的话题不一致，无法支持，排除。\n比较A、B两项，A项表明父母双方都出现高原反应的孩子几乎都会出现高原反应，即高原反应很可能是先天性遗传，而B项只是说父母双方都出现高原反应的孩子出现高原反应的概率高，但是出现高原反应概率高，不一定说明高原反应是先天性遗传，所以A项的加强力度更强。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 排除法+力度比较法：先按话题一致性排除C、D（谈适应速度、其他不良反应，非遗传话题）；再在A、B间比较——A含'无论如何锻炼和预防'（排除后天他因）且'几乎都会'（必然性），B仅是概率梯度（相关≠遗传），故A强于B，秒选A\n\n⚠ 易错点：\n- ⚠ 误选B：觉得'双方都有＞一方有＞都无'的梯度效应最像遗传规律，忽略了'概率高'仍可能由共同生活环境等混淆因素导致，相关不等于遗传\n- ⚠ 忽略A中'无论如何锻炼和预防'这一排除后天因素的关键限定，误以为A只是重复论据而低估其力度\n- ⚠ 被C项'高原适应'、D项'食欲减退困倦'等表面相关词干扰，未按'话题一致'标准排除",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2402440",
+    "region": "重庆",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-829",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "国内市场只有形成完备的市场体系与商业规则环境，才能为企业参与出口竞争提供真正的市场根基，要形成完备的市场体系，必须深化要素市场化配置体制机制改革，只有促进要素自主有序流动，且提高要素配置效率，才能深化要素市场化配置体制机制改革，要形成完备的商业规则环境，必须推进全方位开放并建立全国统一大市场，且加强执法效率和司法保障。\n根据以上陈述，可以推出下列哪项？",
+    "options": [
+      "只要深化要素市场化配置体制机制改革就能形成完备的市场体系",
+      "如果加强执法效率和司法保障，就能推进全方位开放并建立全国统一大市场",
+      "只有促进要素自主有序流动，且提高要素配置效率，才能使国内市场形成完备的商业规则环境",
+      "除非推进全方位开放并建立全国统一大市场，且加强执法效率和司法保障，否则不能为企业参与出口竞争提供真正的市场根基"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 除非推进全方位开放并建立全国统一大市场，且加强执法效率和司法保障，否则不能为企业参与出口竞争提供真正的市场根基",
+    "answer_letters": "D",
+    "explanation": "第一步：翻译题干。\n①为企业参与出口竞争提供真正的市场根基形成完备的市场体系与商业规则环境；\n②形成完备的市场体系深化要素市场化配置体制机制改革；\n③深化要素市场化配置体制机制改革促进要素自主有序流动 且 提高要素配置效率；\n④形成完备的商业规则环境推进全方位开放并建立全国统一大市场 且 加强执法效率和司法保障；\n将①②③串联可得到⑤：为企业参与出口竞争提供真正的市场根基形成完备的市场体系深化要素市场化配置体制机制改革促进要素自主有序流动 且 提高要素配置效率；\n将①④串联可得到⑥：为企业参与出口竞争提供真正的市场根基形成完备的商业规则环境推进全方位开放并建立全国统一大市场 且 加强执法效率和司法保障。\n第二步：逐一分析选项。\nA项：翻译为：深化要素市场化配置体制机制改革形成完备的市场体系，是对条件②的肯后，肯后无必然结论，无法推出，排除；\nB项：翻译为：加强执法效率和司法保障推进全方位开放并建立全国统一大市场，二者之间无推出关系，无法推出，排除；\nC项：翻译为：国内市场形成完备的商业规则环境促进要素自主有序流动 且 提高要素配置效率，二者之间无法建立联系，无法推出，排除；\nD项：翻译为：为企业参与出口竞争提供真正的市场根基推进全方位开放并建立全国统一大市场 且 加强执法效率和司法保障，是对条件⑥的肯前，根据“肯前必肯后”，可以推出，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 翻译串联法：将'只有A才B''要B必须A'统一写成B→A，把①—④串成以'市场根基'为起点的两条链；再逐项核箭头方向——D项'除非A否则不B'即B→A，与链条⑥同构，直接锁定\n\n⚠ 易错点：\n- ⚠ '除非A否则不B'翻译方向搞反：它表示A是B的必要条件（B→A），不是A→B\n- ⚠ A项把必要条件误当充分条件，混淆肯前与肯后\n- ⚠ B项误以为联言命题肯定一支可推出另一支；C项误把'完备的市场体系'与'完备的商业规则环境'两条平行链条当成一条强行搭桥",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283979",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-830",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "某企业秉持人才为上的理念，一直致力于专业技术人才队伍建设，十年来，该企业招聘的大部分机械工人来自甲职业技术学院，今年招聘的机械工人总数明显增加，但从该学院招聘的机械工人数量却大幅减少，而且招进来的很多人没有经过职业技术学院系统的学习。\n以下哪项如果为真，最能解释该企业今年招聘情况的变化？",
+    "options": [
+      "该企业增设了技术培训部门，以培训新招聘的机械工人",
+      "三年前，该企业的管理层进行了重大重组，决定推广AI的应用",
+      "从去年开始，权威的职业技术学院排行榜上，甲学院落后于乙学院",
+      "很多没有上过职业技术学院的工人很有才华，只是没有机会上学"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 该企业增设了技术培训部门，以培训新招聘的机械工人",
+    "answer_letters": "A",
+    "explanation": "第一步：找出题干矛盾。\n某企业一直致力于专业技术人才队伍建设，十年来招聘的大部分机械工人来自甲职业技术学院，今年招聘的机械工人总数明显增加，但从该学院招聘的机械工人数量却大幅减少，而且招进来的很多人没有经过职业技术学院系统的学习。\n第二步：逐一分析选项。\nA项：该项说的是该企业增设了技术培训部门，以培训新招聘的机械工人，说明新招聘来的人虽没有经过职业技术学院系统的学习，但通过技术培训部门的培训也能掌握相应的技术从而胜任工作，能够解释题干矛盾，当选；\nB项：该项说的是该企业的管理层三年前进行了重大重组，决定推广AI的应用，一方面三年前进行管理层的重大重组，不能解释为什么今年的招聘才和往年不同，另一方面，也不能确定管理层的重大重组及推广AI的应用对人才招聘的影响如何，因此不能解释题干矛盾，排除；\nC项：该项说的是从去年开始，权威的职业技术学院排行榜上，甲学院落后于乙学院，这只能解释为什么该公司从甲学院招聘的机械工人数量大幅减少，但不能解释为什么招进来的很多人没有经过职业技术学院系统的学习，这明显与该企业致力于专业技术人才队伍建设的理念相违背，不能解释题干矛盾，排除；\nD项：该项说的是很多没有上过职业技术学院的工人很有才华，只是没有机会上学，但有才华并不等同于有技术，这也与该企业致力于专业技术人才队伍建设的理念相违背，不能解释题干矛盾，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 矛盾定位法+覆盖面比较：先锁定两个需解释的反常点（从甲学院招聘锐减、非职院系统学习者大量入职），再逐一检验选项能否同时解释两点；A项'企业自设培训部门'是唯一让'无系统学习者'与'专业技术理念'兼容的选项\n\n⚠ 易错点：\n- ⚠ 只解释矛盾的一半：C项能解释'从甲学院招聘减少'，但无法解释'无系统学习者入职'与人才理念的冲突，误选C\n- ⚠ 偷换概念：D项把'有才华'等同于'有专业技术'，有才华的人未必具备岗位所需技术\n- ⚠ 忽略时间对应：B项'三年前'的重组解释不了'今年'的变化，时间错位",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651540",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-831",
+    "source": "exam4",
+    "origin": "2018年福建省选调生考试《行政职业能力测验》",
+    "type": "single",
+    "subject": "判断推理",
+    "kp": "KP-X11",
+    "kp_name": "假言与朴素逻辑",
+    "stem": "边际效应是指经济上在最小成本的情况下达到最大经济利润，从而达到帕累托最优，指的是物品或劳务的最后一单位比起前一单位的效用。如果后一单位的效用比起前一单位的效用大则是边际效用递增，反之则为边际效用递减。感恩边际效应递减指第一次受到来自陌生人的帮助会心存感激，但是多次帮助之后感恩心理便会递减。递减到一定程度上，受助者几乎已经坦然地接受别人的馈赠，并认为这理所应当。\n下列属于感恩边际效应递减的一项是：",
+    "options": [
+      "一个馒头店主，看到很多环卫工人和流浪汉吃不上热乎饭，开办了“爱心馒头”，免费送热乎慢头，这些环卫工人和流浪汉表示非常感激",
+      "一个人吃第一碗面条特别香，第二碗面条很香，第三碗面条还可以，第四碗面条饱了，第五碗面条吃不下，看到第六碗面条产生一种厌倦的心理",
+      "一名患者5年前被查出癌症晚期，一直在一家医院治疗。医院考虑到患者家庭经济条件，5年来给患者垫付了10多万元医疗费，家属备受感动。后来患者不治身亡，其家属不仅不支付拖欠的医疗费用，还向医院索赔",
+      "国产迈腾上市之前，大众汽车公司已经将进口迈腾引进中国，用进口车的售价先拉高消费者的心理接受度，随后再公布国产迈腾汽车的价格，达到对市场的刺激"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 一名患者5年前被查出癌症晚期，一直在一家医院治疗。医院考虑到患者家庭经济条件，5年来给患者垫付了10多万元医疗费，家属备受感动。后来患者不治身亡，其家属不仅不支付拖欠的医疗费用，还向医院索赔",
+    "answer_letters": "C",
+    "explanation": "第一步：找出定义关键词。\n边际效应：“在最小成本的情况下达到最大经济利润”；\n边际效用递增：“后一单位的效用比起前一单位的效用大”；\n边际效用递减：“后一单位的效用比起前一单位的效用小”；\n感恩边际效应递减：“第一次受到来自陌生人的帮助会心存感激”、“多次帮助之后感恩心理递减”、“坦然接受别人的馈赠，并认为理所应当”。\n第二步：逐一分析选项。\nA项：选项只表述了环卫工人和流浪汉表示感激，未体现多次帮助之后的想法，不符合“多次帮助之后感恩心理递减”、“坦然接受别人的馈赠，并认为理所应当”，不符合“感恩边际效应递减”的定义，排除；\nB项：人吃面条的次数越多，越感到厌倦，不涉及陌生人的帮助，不符合“第一次受到来自陌生人的帮助会心存感激”，不符合“感恩边际效应递减”的定义，排除；\nC项：医院5年来给患者垫付了10多万元医疗费，家属备受感动，符合“第一次受到来自陌生人的帮助会心存感激”，但长时间的资助使得家属认为是理所应当的，不仅不支付拖欠的医疗费用，还向医院索赔，符合“多次帮助之后感恩心理递减”、“坦然接受别人的馈赠，并认为理所应当”，符合“感恩边际效应递减”的定义，当选；\nD项：用进口车的售价拉高消费者的心理接受度是一种营销手段，不涉及来自陌生人的帮助，不符合“第一次受到来自陌生人的帮助会心存感激”，不符合“感恩边际效应递减”的定义，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 关键词排除法：紧扣'来自陌生人的帮助'+‘感恩心理递减'+'认为理所应当'三要件，先用'陌生人帮助/感恩'快速排除B（吃面条）、D（营销策略），再用'递减过程'排除只有单次感激的A，锁定C\n\n⚠ 易错点：\n- ⚠ B项强干扰：吃面条完美呈现'后一单位效用比前一单位小'的边际效用递减形态，但缺'陌生人的帮助'与'感恩心理'这一定义限定主体，属'形态相似、要件缺失'陷阱\n- ⚠ 误选A：只看到'表示非常感激'的字面感恩，忽略了定义要求的是'多次帮助之后感恩递减'的动态过程\n- ⚠ 混淆嵌套定义层级：直接拿外层'边际效用递减'去匹配选项，而题目真正要验证的是最内层的'感恩边际效应递减'",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4715058",
+    "region": "福建",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-832",
     "source": "exam4",
     "origin": "2023年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -17167,7 +27612,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-519",
+    "id": "exam4-833",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -17200,7 +27645,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-520",
+    "id": "exam4-834",
     "source": "exam4",
     "origin": "2021年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -17215,7 +27660,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-520-1.webp"
+      "assets/exam4/exam4-834-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17235,7 +27680,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-521",
+    "id": "exam4-835",
     "source": "exam4",
     "origin": "2017年广东省公务员录用考试《行测》题（县级、乡镇统一卷）",
     "type": "single",
@@ -17250,7 +27695,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-521-1.webp"
+      "assets/exam4/exam4-835-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17270,7 +27715,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-522",
+    "id": "exam4-836",
     "source": "exam4",
     "origin": "2025年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -17285,7 +27730,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-522-1.webp"
+      "assets/exam4/exam4-836-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17305,7 +27750,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-523",
+    "id": "exam4-837",
     "source": "exam4",
     "origin": "2024年黑龙江省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -17320,7 +27765,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-523-1.webp"
+      "assets/exam4/exam4-837-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17340,7 +27785,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-524",
+    "id": "exam4-838",
     "source": "exam4",
     "origin": "2017年422联考《行测》题（安徽卷）",
     "type": "single",
@@ -17355,7 +27800,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-524-1.webp"
+      "assets/exam4/exam4-838-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17375,7 +27820,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-525",
+    "id": "exam4-839",
     "source": "exam4",
     "origin": "2019年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -17408,7 +27853,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-526",
+    "id": "exam4-840",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -17423,7 +27868,7 @@ const EXAM4_DATA = [
       "①⑤⑥，②③④"
     ],
     "images": [
-      "assets/exam4/exam4-526-1.webp"
+      "assets/exam4/exam4-840-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17443,7 +27888,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-527",
+    "id": "exam4-841",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -17458,7 +27903,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-527-1.webp"
+      "assets/exam4/exam4-841-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17478,7 +27923,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-528",
+    "id": "exam4-842",
     "source": "exam4",
     "origin": "2020年北京市定向选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -17493,7 +27938,7 @@ const EXAM4_DATA = [
       "①⑤⑥，②③④"
     ],
     "images": [
-      "assets/exam4/exam4-528-1.webp"
+      "assets/exam4/exam4-842-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17513,7 +27958,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-529",
+    "id": "exam4-843",
     "source": "exam4",
     "origin": "2017年河南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -17546,7 +27991,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-530",
+    "id": "exam4-844",
     "source": "exam4",
     "origin": "河南省选调2018年优秀高校毕业生到基层工作考试（网友回忆版）",
     "type": "single",
@@ -17561,7 +28006,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-530-1.webp"
+      "assets/exam4/exam4-844-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17581,7 +28026,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-531",
+    "id": "exam4-845",
     "source": "exam4",
     "origin": "2020年四川省公务员考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -17596,7 +28041,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-531-1.webp"
+      "assets/exam4/exam4-845-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17616,7 +28061,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-532",
+    "id": "exam4-846",
     "source": "exam4",
     "origin": "2020年深圳市考公务员录用考试《行测1》试题（网友回忆版）",
     "type": "single",
@@ -17631,7 +28076,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-532-1.webp"
+      "assets/exam4/exam4-846-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17651,7 +28096,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-533",
+    "id": "exam4-847",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -17666,7 +28111,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-533-1.webp"
+      "assets/exam4/exam4-847-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17686,7 +28131,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-534",
+    "id": "exam4-848",
     "source": "exam4",
     "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -17701,7 +28146,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-534-1.webp"
+      "assets/exam4/exam4-848-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17721,7 +28166,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-535",
+    "id": "exam4-849",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -17736,7 +28181,7 @@ const EXAM4_DATA = [
       "有四种排列"
     ],
     "images": [
-      "assets/exam4/exam4-535-1.webp"
+      "assets/exam4/exam4-849-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17756,7 +28201,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-536",
+    "id": "exam4-850",
     "source": "exam4",
     "origin": "2024年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -17789,7 +28234,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-537",
+    "id": "exam4-851",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -17822,7 +28267,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-538",
+    "id": "exam4-852",
     "source": "exam4",
     "origin": "2017年江苏省公务员录用考试《行测》题(A类)",
     "type": "single",
@@ -17855,7 +28300,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-539",
+    "id": "exam4-853",
     "source": "exam4",
     "origin": "2023年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -17870,7 +28315,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-539-1.webp"
+      "assets/exam4/exam4-853-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17890,7 +28335,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-540",
+    "id": "exam4-854",
     "source": "exam4",
     "origin": "2019年四川省选调优秀大学毕业生到基层工作《行测》试题（网友回忆版）",
     "type": "single",
@@ -17905,7 +28350,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-540-1.webp"
+      "assets/exam4/exam4-854-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17925,7 +28370,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-541",
+    "id": "exam4-855",
     "source": "exam4",
     "origin": "2019年江西省法检统一考录公务员笔试《行测》题（网友回忆版）",
     "type": "single",
@@ -17940,7 +28385,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-541-1.webp"
+      "assets/exam4/exam4-855-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -17960,7 +28405,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-542",
+    "id": "exam4-856",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -17993,7 +28438,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-543",
+    "id": "exam4-857",
     "source": "exam4",
     "origin": "2022年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -18008,7 +28453,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-543-1.webp"
+      "assets/exam4/exam4-857-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18028,7 +28473,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-544",
+    "id": "exam4-858",
     "source": "exam4",
     "origin": "2020年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -18043,7 +28488,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-544-1.webp"
+      "assets/exam4/exam4-858-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18063,7 +28508,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-545",
+    "id": "exam4-859",
     "source": "exam4",
     "origin": "2016年上海市公务员录用考试《行测》题（A类）",
     "type": "single",
@@ -18078,7 +28523,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-545-1.webp"
+      "assets/exam4/exam4-859-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18098,7 +28543,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-546",
+    "id": "exam4-860",
     "source": "exam4",
     "origin": "2019年青海省公务员录用考试《行测》题省市州级（A类）（网友回忆版）",
     "type": "single",
@@ -18113,7 +28558,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-546-1.webp"
+      "assets/exam4/exam4-860-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18133,7 +28578,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-547",
+    "id": "exam4-861",
     "source": "exam4",
     "origin": "2026年贵州省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18148,7 +28593,7 @@ const EXAM4_DATA = [
       "⑤和⑥"
     ],
     "images": [
-      "assets/exam4/exam4-547-1.webp"
+      "assets/exam4/exam4-861-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18168,7 +28613,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-548",
+    "id": "exam4-862",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（海南卷精选）（网友回忆版）",
     "type": "single",
@@ -18183,7 +28628,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-548-1.webp"
+      "assets/exam4/exam4-862-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18203,7 +28648,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-549",
+    "id": "exam4-863",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -18218,13 +28663,13 @@ const EXAM4_DATA = [
       ""
     ],
     "images": [
-      "assets/exam4/exam4-549-1.webp"
+      "assets/exam4/exam4-863-1.webp"
     ],
     "option_images": [
-      "assets/exam4/exam4-549-optA.webp",
-      "assets/exam4/exam4-549-optB.webp",
-      "assets/exam4/exam4-549-optC.webp",
-      "assets/exam4/exam4-549-optD.webp"
+      "assets/exam4/exam4-863-optA.webp",
+      "assets/exam4/exam4-863-optB.webp",
+      "assets/exam4/exam4-863-optC.webp",
+      "assets/exam4/exam4-863-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -18243,7 +28688,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-550",
+    "id": "exam4-864",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18258,7 +28703,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-550-1.webp"
+      "assets/exam4/exam4-864-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18278,7 +28723,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-551",
+    "id": "exam4-865",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -18293,7 +28738,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-551-1.webp"
+      "assets/exam4/exam4-865-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18313,7 +28758,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-552",
+    "id": "exam4-866",
     "source": "exam4",
     "origin": "2025年云南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18328,7 +28773,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-552-1.webp"
+      "assets/exam4/exam4-866-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18348,7 +28793,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-553",
+    "id": "exam4-867",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18363,7 +28808,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-553-1.webp"
+      "assets/exam4/exam4-867-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18383,7 +28828,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-554",
+    "id": "exam4-868",
     "source": "exam4",
     "origin": "2023年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18398,7 +28843,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-554-1.webp"
+      "assets/exam4/exam4-868-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18418,7 +28863,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-555",
+    "id": "exam4-869",
     "source": "exam4",
     "origin": "2024年河南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18433,7 +28878,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-555-1.webp"
+      "assets/exam4/exam4-869-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18453,7 +28898,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-556",
+    "id": "exam4-870",
     "source": "exam4",
     "origin": "2018年北京市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18468,7 +28913,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-556-1.webp"
+      "assets/exam4/exam4-870-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18488,7 +28933,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-557",
+    "id": "exam4-871",
     "source": "exam4",
     "origin": "2019年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -18503,7 +28948,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-557-1.webp"
+      "assets/exam4/exam4-871-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18523,7 +28968,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-558",
+    "id": "exam4-872",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -18538,7 +28983,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-558-1.webp"
+      "assets/exam4/exam4-872-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18558,7 +29003,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-559",
+    "id": "exam4-873",
     "source": "exam4",
     "origin": "2017年广州市公务员录用考试《行测》题（单考区卷）",
     "type": "single",
@@ -18573,7 +29018,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-559-1.webp"
+      "assets/exam4/exam4-873-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18593,7 +29038,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-560",
+    "id": "exam4-874",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（吉林甲级）（网友回忆版）",
     "type": "single",
@@ -18608,7 +29053,7 @@ const EXAM4_DATA = [
       "②③⑥，①④⑤"
     ],
     "images": [
-      "assets/exam4/exam4-560-1.webp"
+      "assets/exam4/exam4-874-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18628,7 +29073,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-561",
+    "id": "exam4-875",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -18643,7 +29088,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-561-1.webp"
+      "assets/exam4/exam4-875-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18663,7 +29108,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-562",
+    "id": "exam4-876",
     "source": "exam4",
     "origin": "2025年天津市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -18696,7 +29141,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-563",
+    "id": "exam4-877",
     "source": "exam4",
     "origin": "2018年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -18711,7 +29156,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-563-1.webp"
+      "assets/exam4/exam4-877-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18731,7 +29176,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-564",
+    "id": "exam4-878",
     "source": "exam4",
     "origin": "2017年广州市公务员录用考试《行测》题（单考区卷）",
     "type": "single",
@@ -18746,7 +29191,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-564-1.webp"
+      "assets/exam4/exam4-878-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18766,7 +29211,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-565",
+    "id": "exam4-879",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -18781,7 +29226,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-565-1.webp"
+      "assets/exam4/exam4-879-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18801,7 +29246,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-566",
+    "id": "exam4-880",
     "source": "exam4",
     "origin": "2019年河北省公务员录用考试《行测》题（县级+乡镇）（网友回忆版）",
     "type": "single",
@@ -18816,7 +29261,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-566-1.webp"
+      "assets/exam4/exam4-880-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18836,7 +29281,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-567",
+    "id": "exam4-881",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -18851,7 +29296,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-567-1.webp"
+      "assets/exam4/exam4-881-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18871,7 +29316,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-568",
+    "id": "exam4-882",
     "source": "exam4",
     "origin": "2018年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -18886,7 +29331,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-568-1.webp"
+      "assets/exam4/exam4-882-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18906,7 +29351,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-569",
+    "id": "exam4-883",
     "source": "exam4",
     "origin": "2018年云南省选调生录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -18921,7 +29366,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-569-1.webp"
+      "assets/exam4/exam4-883-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18941,7 +29386,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-570",
+    "id": "exam4-884",
     "source": "exam4",
     "origin": "2016年江苏省公务员录用考试《行测》题（A类）",
     "type": "single",
@@ -18956,7 +29401,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-570-1.webp"
+      "assets/exam4/exam4-884-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -18976,7 +29421,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-571",
+    "id": "exam4-885",
     "source": "exam4",
     "origin": "2020年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -18991,7 +29436,7 @@ const EXAM4_DATA = [
       "①②③，④⑤⑥"
     ],
     "images": [
-      "assets/exam4/exam4-571-1.webp"
+      "assets/exam4/exam4-885-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19011,7 +29456,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-572",
+    "id": "exam4-886",
     "source": "exam4",
     "origin": "2019年辽宁省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -19026,7 +29471,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-572-1.webp"
+      "assets/exam4/exam4-886-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19046,7 +29491,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-573",
+    "id": "exam4-887",
     "source": "exam4",
     "origin": "2019年青海省法院、检察院录用考试《行测》题",
     "type": "single",
@@ -19061,7 +29506,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-573-1.webp"
+      "assets/exam4/exam4-887-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19081,7 +29526,883 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-574",
+    "id": "exam4-888",
+    "source": "exam4",
+    "origin": "2019年江西省法检统一考录公务员笔试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "以下哪两个图形调换位置之后，使所有的图形能呈现出一定的规律性：",
+    "options": [
+      "③和④",
+      "②和③",
+      "③和⑤",
+      "②和⑤"
+    ],
+    "images": [
+      "assets/exam4/exam4-888-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B ②和③",
+    "answer_letters": "B",
+    "explanation": "元素组成不同，属性无明显规律，考虑数量规律。题干图形多边形被分割、窟窿较多，优先考虑面数量，各图面数量依次是3、4、3、4、5、6，无规律；题干图形特征还呈现出线条交叉明显，可以考虑点数量，各图点数量依次是5、6、6、7、7、7，单独看无规律，可考虑面和点数量相加做运算，“面+点”依次是8、10、9、11、12、13，所以只要图2和图3互换位置后，这道题就呈现“面+点”数量为8、9、10、11、12、13的规律，对应B项。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 面+点求和法+补数定位：快速数出六图面+点依次为8、10、9、11、12、13，发现只差9和10两数错位，直接交换‘和为9’的图③与‘和为10’的图②即可成等差，选B\n\n⚠ 易错点：\n- ⚠ 只数面或只数点，发现各自无规律便放弃，漏掉‘面+点’二次运算这一复合考点\n- ⚠ 交点数漏数：只数外框顶点而漏掉内部分割线与边框或彼此的交叉点，导致求和错误\n- ⚠ 凭直觉选交换对：不逐一验证A/C/D互换后的数列是否仍乱序，误以为多组互换都能成规律",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2444013",
+    "region": "江西",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-889",
+    "source": "exam4",
+    "origin": "2018年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中，选出最合适的一个填入问号处，使之呈现一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-889-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "元素组成不同，无明显属性规律，考虑数量规律。题干每幅图均存在线线相交，优先考虑数交点，分别为6、8、6、6、13、？，并无明显规律。题干每幅图都有圆与直线相交叉，考虑曲直交点，分别是2、4、2、3、6、？，并无明显规律。再次观察发现每幅图都有圆，圆分内外，即可以分别数圆内外的交点，圆内部的交点分别为0、1、2、3、4、？，故？处应选择一个圆内部有5个交点的图形，A项是4个，B项是2个，C项是5个，D项是8个，只有C项符合。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 分区数交点法——总交点（6/8/6/6/13）与曲直交点（2/4/2/3/6）均无规律时，立刻以圆为界只数圆内交点，得0/1/2/3/4等差数列，锁定？处圆内5个交点即选C\n\n⚠ 易错点：\n- ⚠ 只数总交点或曲直交点，发现无规律后慌乱改找属性规律，漏掉'按圆分内外'这一细分角度\n- ⚠ 统计圆内交点时误把圆周上圆与直线的交点（曲直交点）也算进圆内\n- ⚠ D项线条密集，圆内交点数错（实为8个），或忽略线线交叉点的重合与遗漏",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2133614",
+    "region": "国考",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-890",
+    "source": "exam4",
+    "origin": "2018年广州市公务员录用考试 《行测》题（3月25日网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "请选择最适合的一项填入问号处，使之符合之前四个图形的变化规律。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-890-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "元素组成相同，优先考虑位置规律，每幅图形都有5行小圆且每行图形的颜色相同，观察发现，每幅图形均是将前一个图形中最顶端的一行圆平移到该图形的最底端，且颜色与原来相反，故？处是由第四幅图形最顶端的4个白圆，平移到？处的最底端，颜色变成黑色，排除A、C两项，观察B、D两项，不同之处在于顶端的颜色不同，观察发现，相同个数的圆所在行均与上一幅图形的颜色相反，故？处顶端有5个圆，应与第四个图形中5个圆的颜色不同，所以这5个圆应为白色。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 排除法＋首尾行验证：只看？的底行（=图4顶行4个白圆反色→4个黑圆，排除A、C）和顶行（5圆行与图4的5圆黑行反色→白色，排除D），锁定B，无需逐行推导。\n\n⚠ 易错点：\n- ⚠ 误把规律理解为'只有移动的顶端行变色、其余行颜色不变'——按此会推出？顶行5圆为黑而错选D；实际同数量行逐幅颜色必相反（相当于每幅图整体反色）。\n- ⚠ 排除A、C后未对B、D做顶端颜色差异的二级辨析，或看错图4中5圆行的颜色（阴影/黑），导致误选D。\n- ⚠ 忽略'每行圆数1~5循环移动'这一位置前提，只盯颜色不先对应行数，无法确定？的顶行应与图4的哪一行比较。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2172863",
+    "region": "广州市考",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-891",
+    "source": "exam4",
+    "origin": "2016年江苏省公务员录用考试《行测》题（A类）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "悠悠嘻嘎嘻吱吱嘻",
+    "options": [
+      "嘻嘻悠吱悠嘻吱嘎",
+      "悠悠嘻悠嘻嘎嘎吱",
+      "嘻嘻吱悠吱嘎嘎吱",
+      "吱吱悠嘻悠嘻嘻嘎"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 嘻嘻吱悠吱嘎嘎吱",
+    "answer_letters": "C",
+    "explanation": "第一步：分析题干汉字间关系。\n从相同汉字的位置入手：位置1、2汉字相同，位置3、5、8汉字相同，位置6、7汉字相同。\n第二步：判断选项汉字间关系。\nA项：位置3、5、8汉字不相同，位置6、7汉字不相同，与题干不一致，排除。\nB项：位置3、5、8汉字不相同，与题干不一致，排除。\nC项：位置1、2汉字相同，位置3、5、8汉字相同，位置6、7汉字相同，与题干一致，当选。\nD项：位置3、5、8汉字不相同，与题干不一致，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 位置标注法：先在题干上标序号并圈出重复组'1=2、3=5=8、6=7'，然后对选项优先查最易区分的'3、5、8是否同字'这一条，A、B、D三项在此即被排除，直选C\n\n⚠ 易错点：\n- ⚠ 只验证'首两位相同'就匆忙作答——四个选项首两位均相同，必须继续核对位置3、5、8与6、7\n- ⚠ 8字串位置数错，把第4字与第5字混淆，导致'3、5、8同字'这一关键模式判错\n- ⚠ 误去比对汉字含义或读音，本题字符纯属符号换元，与'悠嘻嘎吱'本身的词义无关",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1788646",
+    "region": "江苏",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-892",
+    "source": "exam4",
+    "origin": "2020年深圳市考公务员录用考试《思维能力测验》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从四个选项中选择一个替代问号，使两套图形的规律表现出最大的相似性，最适合的是（    ）。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-892-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "本题考查元素运算。观察发现，左侧三幅图中的圆圈数量分别为5、6、7，每次增加一个圆圈。因此右侧三幅图中的圆圈数量也应依次递增，但因右侧前两幅图形中出现两种不同元素，考虑元素运算。第二组图去掉图一和图二中相同的一个菱形后，图一为两个圆圈，图二为一个菱形，而根据第一组图中可知，图一和图二差值应为1个圆圈，即两个圆圈再加上一个圆圈之后，得到一个菱形，即1个菱形3个圆圈，故“？”处图形经过运算应为7个圆圈，只有C项符合。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 等价代换法：先消去图一、图二中相同的1个菱形，由第一组'每次多1个圆圈'得1菱形=3圆圈；图一=5、图二=6个圆圈当量，问号应为7个圆圈当量，口算代入选项，仅C（1圆+2菱=7）符合\n\n⚠ 易错点：\n- ⚠ 只数图形中元素的总个数（A为5个、B为4个、C为3个、D为3个），误以为按总个数递增找规律而无法解题\n- ⚠ 忽视第一组5、6、7这一'每次多1个圆圈'的差值基准，导致无法建立菱形与圆圈的换算关系\n- ⚠ 换算菱形时漏加图一剩余的2个圆圈，误算成1菱形=2圆圈，推出错误当量",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2730643",
+    "region": "深圳市考",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-893",
+    "source": "exam4",
+    "origin": "2016年广东省公务员录用考试《行测》题（县级以上）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-893-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "本题元素组成完全相同，考查位置变化。\n观察左边图形，将每幅图看成由四个黑色小三角形组成。从图1到图2，图1中上面两个黑三角上下翻转，下面两个黑三角上下翻转得到图2；再将图2看成左边两个黑三角左右翻转，右边两个黑三角左右翻转得到图3。因此右边图形应遵循同样规律，每幅图看成由四个扇形图形组成，从图1到图2，上面两个扇形上下翻转，下面两个扇形上下翻转。从图2到图3，左边两个扇形左右翻转，右边两个扇形左右翻转得到选项D。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 类比套用法：把每幅图拆成'上两块+下两块'四部分，先验证第一组'上/下翻转→左/右翻转'的两步局部翻转次序，第二组直接照搬该次序，最后只核对扇形尖端朝向即可秒选D\n\n⚠ 易错点：\n- ⚠ 第二组线条繁密，误入数线、数交点或样式叠加等数量/样式规律，忽略'元素组成完全相同→位置规律'的优先级\n- ⚠ 混淆'上下翻转（轴对称）'与'旋转180°'：对局部块而言二者朝向结果不同，错用旋转会误选A或C\n- ⚠ 把'逐块局部翻转'错做成'整图整体翻转'，导致扇形整体朝向错误而掉入C等干扰项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1796682",
+    "region": "广东",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-894",
+    "source": "exam4",
+    "origin": "2023年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中选择最合适的一个填入问号处，使之呈现一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-894-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "元素组成不同，优先考虑属性规律。观察发现，题干图形出现等腰元素，优先考虑对称性。第一组图中，每个图形均只有一条纵向的对称轴，第二组图中，前两幅图形也均只有一条纵向的对称轴，所以？处应填入只有一条纵向对称轴的图形，排除B、D两项。继续观察发现，题干图形出现明显的空白面，考虑面数量。第一组图中，图形的面数量依次为2、3、4，第二组图中，图形的面数量依次为2、3、？，故？处应选择一个面数量为4的图形，只有C项符合。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 两步排除法（先属性后数量）：先用'仅一条纵向对称轴'排除B（车头偏侧）、D（旋转对称无竖轴）；再数面——需4个面，A仅2面、C恰4面（梯形+眼眶+瞳孔+五角星），秒定C\n\n⚠ 易错点：\n- ⚠ 只验证对称性就作答，在同为竖轴对称的A、C间误选面数不足的A——缺二级辨析（面数量）\n- ⚠ 先数面会被干扰：B（车厢+驾驶室+双轮）与D（圆+三个月牙）也能凑出4个面，必须先用对称轴完成一级筛选\n- ⚠ 第二组图2的'茎'为开曲线不构成封闭面，误将茎计为面或漏数叶片，导致2、3的数列判断错误",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5430505",
+    "region": "浙江",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-895",
+    "source": "exam4",
+    "origin": "2016年河南省公务员录用考试《行测》题",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中，选择最合适的一个填入问号处，使之呈现出一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-895-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "元素组成不同，考虑属性规律和数量规律。\n解法一：属性规律分为对称性、曲直性、封闭性，对称、封闭无明显规律，题干所有的图形都是直线图形，而选项A、C、D项含有曲线，故根据曲直性选择B选项。\n解法二：考虑数量规律。观察发现，每幅图形都是由两个相同的元素组成，第一幅图是两个四角形，第二幅图是两个三角形，第三幅图是两个六边形，第四幅图是两个长方形，？是也应是由两个相同的元素组成，即B选项，由两个带有直线的三角形组成。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 曲直性排除法：一眼看题干四图全为直线图形，直接排除含曲线的A、C、D，锁定B；再用'每幅图=两个相同元素'二次验证B为两个三角形\n\n⚠ 易错点：\n- ⚠ 只数部分数或笔画数，未先检验曲直性，在含曲线选项中纠结\n- ⚠ 把B项中穿过三角形的线段误当'第三个元素'，怀疑其不符合'两个相同元素'规律\n- ⚠ 先试对称性、封闭性无果后未及时切换到曲直性，漏掉属性规律这一优先考察方向",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2033364",
+    "region": "河南",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-896",
+    "source": "exam4",
+    "origin": "2025年河南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中，选择最合适的一个填入问号处，使之呈现一定规律性。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-896-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "元素组成相同，但无明显位置规律，考虑属性规律。观察发现，题干所有图形均由黑球和白球构成，考虑黑白球分开看，且题干图形的黑球或白球部分较为规整，考虑对称性。图1、图3、图5的黑球部分均为轴对称图形，图2、图4的白球部分均为轴对称图形，故？处图形的白球部分应为轴对称图形，排除A、B两项；继续观察发现，题干已知图形中轴对称部分的对称轴方向依次顺时针旋转，故？处图形中轴对称部分的对称轴方向应为水平，只有C项符合。\n\n故正确答案为C。\n\n⚡ 最快解法：⚡ 黑白分开＋奇偶项交替法：先用'偶数项白球部分为轴对称'排除A、B；再用'对称轴依次顺时针旋转→问号处对称轴应为水平'对比C、D，锁定C。\n\n⚠ 易错点：\n- ⚠ 整体混看黑白球找位置或数量规律而卡壳，忽略'黑白球分开看'的分层思路\n- ⚠ 忽略奇数项看黑球、偶数项看白球的交替规律，误以为五个图形同一颜色球均对称\n- ⚠ 排除A、B后漏比对称轴方向的旋转规律，误选白球对称但对称轴非水平的D项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13504530",
+    "region": "河南",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-897",
+    "source": "exam4",
+    "origin": "2017年江苏省公务员录用考试《行测》题(B类)",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "WTgg我28K",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [],
+    "option_images": [
+      "assets/exam4/exam4-897-optA.webp",
+      "assets/exam4/exam4-897-optB.webp",
+      "assets/exam4/exam4-897-optC.webp",
+      "assets/exam4/exam4-897-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "B",
+    "answer_letters": "B",
+    "explanation": "第一步：分析题干符号间关系。\n从相同符号的位置入手：位置3、4的符号相同；其他位置的符号各不相同。 \n第二步：判断选项符号间关系。\nA项：位置3、4的符号相同，位置6、7的符号也相同，与题干不一致，排除；\nB项：位置3、4的符号相同，其他位置的符号各不相同，与题干保持一致，当选；\nC项：位置3、4的符号不相同，与题干不一致，排除；\nD项：位置3、4的符号相同，位置6、7的符号也相同，与题干不一致，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 位置指纹法：先在题干中标注相同字符所在位置（题干：仅第3、4位同），再逐项核对——凡'第3、4位不同'或'除3、4外还有别处相同（如6、7位同）'的直接排除，唯一全吻合者为答案\n\n⚠ 易错点：\n- ⚠ 只验证'位置3、4相同'就匆忙作答，漏掉'其余位置各不相同'的隐含条件（A、D正是设此陷阱）\n- ⚠ 忽略位置序号必须逐位对应，错把'含有相同字符'当作规律而非'相同字符的位置'\n- ⚠ 形近字符（如2/8、W/T）看混，导致相同位置的判断出错",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2042514",
+    "region": "江苏",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-898",
+    "source": "exam4",
+    "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从四个选项中选择一个替代问号，使之呈现一定规律性，最合适的是（    ）。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-898-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "元素组成相同，但无明显位置规律。观察发现，题干第一组图形均由两个小球组成，且图一到图三中两个小球的距离逐渐变远，观察两个小球的连接方式发现，两个小球依次分别在“一个单独格子”、“两个相邻方块构成的‘日’字形格子”和“四个相邻方块构成的‘田’字形格子”的对角线两端的顶点上；第二组图形前两幅图也满足该规律，故？处图形应为两个小球分别在“四个相邻方块构成的‘田’字形格子”的对角线两端的顶点上，只有A项符合。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 图形规律口诀'元素相同看位置'＋结构递增法：锁定第一组'单格→日→田、均在对角线两端'的渐变规律，第二组直接跳到'田'字对角找两球，排除B/C/D锁定A\n\n⚠ 易错点：\n- ⚠ 只笼统看'距离变远'，忽略所在格子结构'1格→日→田'的精确递增，误选距离看似较远的B或D\n- ⚠ 元素组成相同就先入为主找平移/旋转/翻转，发现'无规律'后放弃而乱选\n- ⚠ 忽视'对角线两端顶点'这一细节约束，错把同列共线（如C）或边线顶点当成对角关系",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13432276",
+    "region": "深圳市考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-899",
+    "source": "exam4",
+    "origin": "2019年河南省选调生选拔考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "请从所给四个选项中选择一个最合适的选项填入问号处，使之呈现一定的规律性。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-899-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "元素组成相同，优先考虑位置规律。九宫格优先横行看，图形都是分内外的，内外分开看，观察外框发现，外部线条沿外框每次逆时针平移一步，观察内部发现，内部线条沿外框4个顶点每次顺时针旋转一个点；第二行满足此规律，外部线条沿外框每次逆时针平移一步，内部线条沿外框5个顶点每次顺时针旋转一个点；因此？处，外部线条应逆时针平移一步，排除BC项，内部线条应沿外框6个顶点每次顺时针旋转一个点，旋转到左上方，排除D项。故正确答案为A。\n\n⚡ 最快解法：⚡ 位置规律口诀'内外分开看'＋排除法：先按外线沿外框逆时针平移一步排除B、C，再按内线沿6个顶点顺时针旋转到左上方排除D，直接锁定A。\n\n⚠ 易错点：\n- ⚠ 只用外线排除了B、C就仓促选答案，未再用内线位置验证，易误选内线不在左上方的D\n- ⚠ 两条轨迹方向记混：外线是逆时针平移、内线是顺时针旋转，方向相反易看反\n- ⚠ 忽略三行外框顶点数递变（4→5→6），把'平移一步/旋转一个点'的落点按固定多边形套用而判断错位",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2377135",
+    "region": "选调",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-900",
+    "source": "exam4",
+    "origin": "2021年新疆生产建设兵团面向社会招录公务员考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "根据左右图形的变化规律，从所给四个选项中，选择最适合的一项填入问号处。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-900-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "元素组成相似，考虑样式规律。左右两侧宫格，每行均由和构成，且左侧到右侧图形个数、位置不同。由左侧的四列变为右侧的三列，考虑相邻两列做黑白运算。观察发现，每行相邻的两个图形做运算，左侧宫格第一列和第二列做运算等于右侧宫格第一列，左侧宫格第二列和第三列做运算等于右侧宫格第二列，左侧宫格第三列和第四列做运算等于右侧宫格第三列，即，，，。经验证，每一行均满足此运算规律；第五行按照此运算规律得到B项。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 相邻列两两对比法：先看右侧第2列前四行全为太阳，而左侧第2、3列对应位置全为'一菱一阳'，秒定'异形→太阳'；再看同形组合均得菱形。第5行直接算：菱形+太阳=太阳、太阳+太阳=菱形、太阳+菱形=太阳→'阳菱阳'，锁定B\n\n⚠ 易错点：\n- ⚠ 把'黑白运算'误当作传统黑+白叠加去背口诀，实际是按两种图形自定义的叠加规则（同形得菱形、异形得太阳），须先从已知行归纳\n- ⚠ 只看行内或整图位置规律（平移/旋转），忽略'列数由4变3'这一相邻列两两运算的关键信号\n- ⚠ 算'太阳+太阳'时受直觉干扰误判为太阳，错选C或A",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3522632",
+    "region": "新疆",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-901",
+    "source": "exam4",
+    "origin": "2018年广东省公务员录用考试《行测》题（县级、乡镇统一卷）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中，选择最合适的一个填在问号处，使之呈现一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-901-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "元素组成不同，属性、数量无规律，考虑特殊规律。第一组图形，图1是两个箭头相交，图2是两个长方形相交，图3是两个三角形相交，即每一幅图形都是两个相同的小图形相交得到的；第二组图应用此种规律，图1是两条直线相交，图2是两条“L”型的线条相交，？处也应为两个相同的小图形相交。A项是两个Z字相交，B项是一个直角和两条直线相交，C项是一个锐角和两条直线相交，D项是一个锐角和一条直线相交，只有A项符合。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 特殊规律拆分法+排除法：口诀'每组图形=两个相同小图形相交'，先由第一组归纳出该规律，再逐项拆分选项看构成个体是否相同，快速锁定A（两个相同Z字相交），其余选项均由不同图形（直角/锐角与直线）拼合，直接排除。\n\n⚠ 易错点：\n- ⚠ 在属性、数量规律上反复纠结浪费考场时间，忽略'元素组成不同'时优先考虑组合方式等特殊规律\n- ⚠ 对B、C、D项拆分不清：把'直角/锐角+两条直线'误判为三个相同图形，忽略各组成个体形状不同\n- ⚠ 误以为第二组规律是'相交线段数量递增'或'交点数量递变'，未从第一组图1~图3'两个相同图形相交'这一本质规律入手",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2185073",
+    "region": "广东",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-902",
+    "source": "exam4",
+    "origin": "2016年青海省选调生行测题（精选）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "根据所给图形的现有规律，选出一个最合理的答案：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-902-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "元素组成相似，考虑样式规律。样式没有规律，继续观察发现，每幅图均由白五角星和黑五角星组成，白五角星数量依次为：1、1、3、1，黑五角星数量依次为：1、2、1、4，第一幅图中，白五角星－黑五角星=0；第二幅图中，白五角星－黑五角星=－1；第三幅图中，白五角星－黑五角星=2，第四幅图中，白五角星－黑五角星=－3，两种颜色五角星数量差的绝对值递增，所以问号处二者数量差的绝对值应为4，只有A项符合。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 作差法：快速数出每幅图黑白星个数并作差，得|差|依次为0、1、2、3，直接锁定|差|=4的选项；口算各选项黑白差值，仅A（白5黑1）满足\n\n⚠ 易错点：\n- ⚠ 只单独数白星或黑星个数（1、1、3、1或1、2、1、4看不出规律）就放弃数量规律，忽略两元素间'作差'这一步\n- ⚠ 差值0、-1、2、-3有正有负，误判为无规律，漏看'绝对值递增'（或正负交替）特征\n- ⚠ 第四幅图黑白星位置交错易数漏数错，或只数总数不分颜色导致规律失灵",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2262893",
+    "region": "选调",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-903",
+    "source": "exam4",
+    "origin": "2022年四川省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中，选择最合适的—个填入问号处，使之呈现一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-903-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "每行图形元素形状相同，优先考虑位置规律。观察发现，第一行中，图1左右翻转得到图2，线条不变，黑白颜色互换；图2到图3位置不变，实线变成虚线，黑白颜色互换。第二行中，图1沿着直线方向翻转得到图2，线条不变，黑白颜色互换；图2到图3位置不变，实线变成虚线，黑白颜色互换。第三行中，图1沿着直线方向翻转得到图2，线条不变，黑白颜色互换；图2到图3位置不变，实线变虚线，黑白颜色互换，只有A项符合。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 规律逆推法：问号（图2）＝第三行图3'虚线还原为实线＋黑白互换一次＋位置不变'，直接比对四个选项中满足'实线＋与图3颜色相反'的唯一图形，秒选A\n\n⚠ 易错点：\n- ⚠ 忽略'实线变虚线'的线型规律，只盯位置和颜色导致比对不全\n- ⚠ 第三行应'沿直线（斜线）方向翻转'，误用左右翻转会选错翻转方位\n- ⚠ 两次黑白互换叠加会抵消（图3颜色与翻转后的图1相同），误以为图3与图2颜色相同而错选C或D",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4818064",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-904",
+    "source": "exam4",
+    "origin": "2025年深圳市考公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "把下面的六个图形分为两类，使每一类都有各自的共同特征或规律，分类正确的一项是（    ）。",
+    "options": [
+      "①③⑤，②④⑥",
+      "①②⑤，③④⑥",
+      "①④⑤，②③⑥",
+      "①⑤⑥，②③④"
+    ],
+    "images": [
+      "assets/exam4/exam4-904-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D ①⑤⑥，②③④",
+    "answer_letters": "D",
+    "explanation": "本题为分组分类题目。元素组成不同，且无明显属性规律，考虑数量规律。观察发现，题干均有线条围成的封闭图形，且封闭图形内外都有小黑点，考虑素数量，封闭图形内部小黑点的个数分别为2、3、3、1、4、4，其中图①⑤⑥封闭图形内部小黑点个数均为偶数，图②③④封闭图形内部的小黑点个数均为奇数，即图①⑤⑥为一组，图②③④为一组。\n故正确答案为D。\n注：封闭图形外部的黑点分为多个部分，故优先考虑封闭图形内部的黑点数量。\n\n⚡ 最快解法：⚡ 奇偶二分法+内部优先：只数每个封闭图形内部的小黑点个数（①2、②3、③3、④1、⑤4、⑥4），偶数组①⑤⑥、奇数组②③④，直接锁定D。\n\n⚠ 易错点：\n- ⚠ 把封闭图形内外的全部黑点一起数：外部黑点被线条分割成多个部分、数量无统一规律，必须只数封闭区域内部的黑点\n- ⚠ 把压在边线上的黑点误计入内部或漏计（如图④斜线上的点在周界上，不属于内部）\n- ⚠ 属性规律（对称、开闭、直曲）走不通后未及时切换到数量规律，或误去数线条数、交点数、外部黑点堆数",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13432364",
+    "region": "深圳市考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-905",
+    "source": "exam4",
+    "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "把下面的六个图形分成两类，使每一类图形都有各自的规律和特性，分类正确的一项是：",
+    "options": [
+      "①②⑤；③④⑥",
+      "①②⑥；③④⑤",
+      "①③④；②⑤⑥",
+      "①⑤⑥；②③④"
+    ],
+    "images": [
+      "assets/exam4/exam4-905-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B ①②⑥；③④⑤",
+    "answer_letters": "B",
+    "explanation": "解法一：本题为分组分类题目。元素组成不同，出现明显生活化粗线条图形，考虑部分数。观察发现，图①②⑥均由一部分组成，图③④⑤均由多部分组成。\n故正确答案为B。\n解法二：元素组成不同，图④明显出现单一圆弧，考虑曲直性。观察发现，图①②⑥均为全直线图形，图③④⑤均为既有直线又有曲线图形。\n故正确答案为B。\n注：因为出现生活化粗线条图形，部分数的考频较高，粗线条图形很少讨论曲直性，故小粉笔本题更倾向于解法一。\n\n⚡ 最快解法：⚡ 特征优先法＋排除法：见生活化粗线条图形直接数部分数——图③雨点散落、图④圆圈与矩形分离、图⑤杯与外框分离，判③④⑤为多部分；图①②⑥均连成一体为单部分；秒选B（无需逐项数面、对称等）\n\n⚠ 易错点：\n- ⚠ 见到粗线条生活化图形习惯性先找对称性或面数量，漏掉本题高频考点'部分数'\n- ⚠ 图①折线与三角形多处穿插、图⑥两三角交叉，易误判为'多部分'，关键看线条是否实际相连\n- ⚠ 图④'÷'形中的圆易被当直线元素，曲直性验证时易数错；部分数与曲直性是两条独立规律，应分层验证而非混用",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5496041",
+    "region": "湖北",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-906",
+    "source": "exam4",
+    "origin": "2018年山东省选调应届优秀高校毕业生到基层工作笔试行政职业能力测验",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个选项中，选择最合适的一个填入问号处，使图形呈现一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-906-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "题干元素组成不相同，且无明显属性规律，优先考虑数量规律。每幅图均由多种元素组成，考虑元素的种类和个数。观察发现，题干中每幅图均由三种元素构成，排除B、D两项；继续观察可发现，题干每幅图中，每种元素的个数分别为2、2、2，3、2、1，2、2、2，3、2、1，2、2、2，为交替规律，因此“？”处三种元素的个数应分别为3、2、1。A项为2、2、2，排除；C项为3、2、1，当选。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 元素计数法＋交替规律口诀：第一步数种类排除B、D（种类超过三种），第二步数个数发现(2,2,2)↔(3,2,1)交替，问号处取(3,2,1)，排除A(2,2,2)秒选C\n\n⚠ 易错点：\n- ⚠ 只数元素种类不数个数，A项与C项外形相近，误选A（A为2、2、2，不满足交替规律）\n- ⚠ 忽略B、D中混入的新元素（五边形、正方形），误以为其也是三种元素而未优先排除\n- ⚠ 数个数时漏数某行小元素或误判交替周期，错以为问号处应填(2,2,2)",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2660500",
+    "region": "选调",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-907",
+    "source": "exam4",
+    "origin": "2016年上海市公务员录用考试《行测》题（B类）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "请从四个选项中选出最恰当的一项填在问号处，使图形呈现一定的规律性：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-907-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "第一幅和第二幅图之间的区别在空心圆和三角位置互换了，第二幅和第三幅图之间的区别在于空心圆和十字位置互换了，由此可得，规律为相邻两幅图形有两个元素位置不同。因此问号处图形必须和第四幅图有两个元素位置不一样。\nA项：四个元素位置不同，排除；\nB项：五个元素位置不同，排除；\nC项：方块和空心圆位置不同，即两个元素位置不同，符合题干规律，当选；\nD项：五个元素位置不同，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 相邻比较法＋排除法：以图4为基准，逐一数选项中位置不同的元素个数，A=4、B=5、D=5均排除，只有C恰有2个（方块↔空心圆互换），直接锁定答案\n\n⚠ 易错点：\n- ⚠ 误把规律当成'某个特定元素按固定轨迹移动'，追着空心圆找轨迹而走偏，实际规律是'相邻图恰有2个元素位置互换'这一数量规律\n- ⚠ 漏数或多数位置不同的元素（如A项右下十字相同易被忽略，需逐位置核对5个位置）\n- ⚠ 忽略'比较基准是第四幅图'，误与图1或其他图比较导致错选",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1758966",
+    "region": "上海",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-908",
+    "source": "exam4",
+    "origin": "2018年广州市公务员录用考试 《行测》题（3月24日网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "请选择最适合的一项填入问号处，使右边图形的变化规律与左边图形一致。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-908-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "图形元素组成相同，优先考虑位置规律。观察发现，第一组图中，图1左边的图形保持不变、右边的图形向上翻转得到图2，图2左边的图形保持不变、右边的图形继续向上翻转后向左平移，与左边的图形拼接为图3。第二组图形应用此规律，图1左边的黑色三角形保持不变、右边的白色三角形向上翻转得到图2，图2左边的黑色三角形保持不变、右边的白色三角形继续向上翻转后向左平移，得到的图形对应C项。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 拆分追踪法（一静一动）：只追踪'动'的右边白色三角形——连续两次'向上翻转'、末步附加'向左平移'，锁定其最终方向（正立）与位置（黑色三角形上方），直接锁定C\n\n⚠ 易错点：\n- ⚠ 把图形当整体看，忽略'左边元素始终不动、只有右边元素翻转平移'的拆分规律，凭整体轮廓相似误选B\n- ⚠ 把'向上翻转'误解为旋转180°或左右翻转，导致白色三角形最终开口方向判断错误\n- ⚠ 漏掉最后一步'向左平移'的拼接位置要求，误选A、D等左右并排图形",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2172125",
+    "region": "广州市考",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-909",
+    "source": "exam4",
+    "origin": "2017年广州市公务员录用考试《行测》题（单考区卷）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "下列选项中最适合填入图形空缺处，使整幅图形呈现一致的规律性的是（    ）。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-909-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "题干图形分为五行，观察第一行，两个黑块之间相隔一个其他元素块；第二行，两个黑块之间相隔两个其他元素块；第三行，两个黑块之间相隔三个其他元素块；第四行，两个黑块之间相隔四个其他元素块；第五行，两个黑块之间相隔五个其他元素块。根据此规律排除C、D两项。比较A、B两项，仅有第一行白圈的位置不同，观察题干图形白圈的位置，发现相邻白圈之间均分布在对角线的位置上，因此排除B项。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 两步排除法：①按黑块间隔1/2/3/4/5递增规律，第四行黑块须落回第11列，排除C、D；②A、B仅白圈差一列（第11列vs第12列），由右端既有白圈12→10→9列的对角线链锁定第11列，秒选A。\n\n⚠ 易错点：\n- ⚠ 排除C、D后不做二级辨析直接选B：A、B唯一差别是白圈差一列，必须用白圈对角线位置复核。\n- ⚠ 数黑块间隔时误把黑块自身计入间隔，或未把间隔规律延续到'？'遮住的区域，导致黑块位置验证出错。\n- ⚠ 对角线方向看反：白圈是'下一行列号减1'的左下对角线链（12→11→10→9），方向判断错会误选B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2045722",
+    "region": "广州市考",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-910",
+    "source": "exam4",
+    "origin": "2016年山东省选调应届优秀高校毕业生到基层工作考试《行测》试卷（精选）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "从所给的四个图形中选择最合适的一个填入问号处，使之呈现一定的规律性。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-910-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "元素组成不同，且无明显属性规律，优先考虑数量规律。观察发现图形明显被分割，考虑数面。面的数量依次是5、6、2、2、2、?，无规律。继续观察，每个图形均含有直线构成的多边形，考虑数直线。直线数依次是4、5、5、6、5、?，无规律。继续观察，直线构成的多边形形成很多夹角，考虑数角。角的数量依次是4、5、6、7、8、?，“?”处应选择角数量为9的图形，只有D项符合规律。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 递进数数法（面→线→角）：面5、6、2、2、2无规律，线4、5、5、6、5无规律，角数4、5、6、7、8成等差，直接在选项中找9个角的图形——D项矩形+内接三角形（顶边两角2个+底部两顶点各2个+顶边切点3个）=9个角，选D。\n\n⚠ 易错点：\n- ⚠ 数面、数线均无规律后便放弃，未想到数量考点需继续递进到'角'这一层（面→线→角的考查阶梯）\n- ⚠ 数角时漏数分割点/切点处新增的角：T字交接处应计2个角、D项三角形顶点与矩形上边相切处应计3个角，漏数则凑不出等差\n- ⚠ 被图1、图2中的圆干扰，去数曲线数或纠结圆与多边形的内外位置关系，忽略圆不产生角、仅是干扰元素",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2633371",
+    "region": "选调",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-911",
+    "source": "exam4",
+    "origin": "2020年上海市行政执法类考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "下列选项中，符合所给图形的变化规律的是：        。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-911-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "解法一：元素组成相同，优先考虑位置规律。观察发现，将题干图形内外分开看，如下图所示，外圈中，1号和2号小白圆均为每次顺时针平移4格，排除B、D两项；内圈中，3号和4号小白圆均为每次顺时针平移2格，排除C项，只有A项符合。\n\n解法二：元素组成相同，优先考虑位置规律。观察发现，题干图形从左至右依次整体顺时针旋转，故？处图形应为图3整体顺时针旋转得到，只有A项符合。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 整体旋转法：发现'后图=前图整体顺时针旋转90°'，直接把图3顺时针旋转90°与选项比对（左下角圆转到左上区域、右下角圆转到左下角），秒选A；若旋转看不出，再用内外圈口诀'外圈+4格、内圈+2格'排除\n\n⚠ 易错点：\n- ⚠ 内外圈平移步长不同（外圈4格、内圈2格），误按同一格数平移会选错\n- ⚠ 整体看时误判旋转方向，把顺时针旋转与镜像翻转混淆\n- ⚠ 数外环16格、内环8格时数错格数，导致平移步长计算错误",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5660578",
+    "region": "上海",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-912",
+    "source": "exam4",
+    "origin": "2024年山西省县级纪委监委公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X12",
+    "kp_name": "图形规律",
+    "stem": "把下面六个图形分为两类，使每一类图形都有各自的共同特征或规律，分类正确的一项是：",
+    "options": [
+      "①②③，④⑤⑥",
+      "①②④，③⑤⑥",
+      "①③⑥，②④⑤",
+      "①④⑤，②③⑥"
+    ],
+    "images": [
+      "assets/exam4/exam4-912-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D ①④⑤，②③⑥",
+    "answer_letters": "D",
+    "explanation": "本题为分组分类题目。元素组成不同，且黑白球的个数没有规律。观察发现，题干图形的黑球都被分成两个部分，且图②、图④和图⑤中都出现了明显的箭头图形，考虑分开看对称性。图①④⑤中黑球个数多的部分是轴对称图形，黑球个数少的部分是中心对称图形，图②③⑥中黑球个数少的部分是轴对称图形，黑球个数多的部分是中心对称图形，如下图所示，即图①④⑤为一组，图②③⑥为一组。\n\n故正确答案为D。\n\n⚡ 最快解法：⚡ 分部对称法：先把每图黑球拆成'多、少'两部分，分别标注轴对称或中心对称→'多轴少中'归①④⑤，'多中小轴'归②③⑥；注意②④⑤的箭头只是提示拆开看对称的信号，不是分组依据\n\n⚠ 易错点：\n- ⚠ 把②④⑤出现箭头形状直接当分组依据，硬凑分组导致误选\n- ⚠ 只看黑球整体或白球整体的对称性，没有拆成两个部分分别判断，结果'找不到规律'\n- ⚠ 轴对称与中心对称混淆（如把S形、平行四边形类排布误判为轴对称），导致两组颠倒误选A、B或C",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "17097245",
+    "region": "山西",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-913",
     "source": "exam4",
     "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -19096,7 +30417,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-574-1.webp"
+      "assets/exam4/exam4-913-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19116,7 +30437,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-575",
+    "id": "exam4-914",
     "source": "exam4",
     "origin": "2022年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -19131,7 +30452,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-575-1.webp"
+      "assets/exam4/exam4-914-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19151,7 +30472,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-576",
+    "id": "exam4-915",
     "source": "exam4",
     "origin": "2017年江苏省公务员录用考试《行测》题（C类）",
     "type": "single",
@@ -19166,7 +30487,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-576-1.webp"
+      "assets/exam4/exam4-915-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19186,7 +30507,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-577",
+    "id": "exam4-916",
     "source": "exam4",
     "origin": "2017年国家公务员录用考试《行测》题（地市级）",
     "type": "single",
@@ -19201,7 +30522,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-577-1.webp"
+      "assets/exam4/exam4-916-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19221,7 +30542,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-578",
+    "id": "exam4-917",
     "source": "exam4",
     "origin": "2025年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -19236,7 +30557,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-578-1.webp"
+      "assets/exam4/exam4-917-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19256,7 +30577,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-579",
+    "id": "exam4-918",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -19271,7 +30592,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-579-1.webp"
+      "assets/exam4/exam4-918-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19291,7 +30612,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-580",
+    "id": "exam4-919",
     "source": "exam4",
     "origin": "2026年贵州省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -19306,7 +30627,7 @@ const EXAM4_DATA = [
       "②和③"
     ],
     "images": [
-      "assets/exam4/exam4-580-1.webp"
+      "assets/exam4/exam4-919-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19326,7 +30647,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-581",
+    "id": "exam4-920",
     "source": "exam4",
     "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -19341,7 +30662,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-581-1.webp"
+      "assets/exam4/exam4-920-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19361,7 +30682,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-582",
+    "id": "exam4-921",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -19376,7 +30697,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-582-1.webp"
+      "assets/exam4/exam4-921-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19396,7 +30717,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-583",
+    "id": "exam4-922",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -19411,7 +30732,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-583-1.webp"
+      "assets/exam4/exam4-922-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19431,7 +30752,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-584",
+    "id": "exam4-923",
     "source": "exam4",
     "origin": "2022年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -19446,7 +30767,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-584-1.webp"
+      "assets/exam4/exam4-923-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19466,7 +30787,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-585",
+    "id": "exam4-924",
     "source": "exam4",
     "origin": "2021年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -19481,7 +30802,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-585-1.webp"
+      "assets/exam4/exam4-924-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19501,7 +30822,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-586",
+    "id": "exam4-925",
     "source": "exam4",
     "origin": "2019年山东省选调应届优秀高校毕业生到基层工作考试《行测》试卷（网友回忆版）",
     "type": "single",
@@ -19516,7 +30837,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-586-1.webp"
+      "assets/exam4/exam4-925-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19536,7 +30857,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-587",
+    "id": "exam4-926",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -19551,7 +30872,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-587-1.webp"
+      "assets/exam4/exam4-926-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19571,7 +30892,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-588",
+    "id": "exam4-927",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -19586,7 +30907,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-588-1.webp"
+      "assets/exam4/exam4-927-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19606,7 +30927,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-589",
+    "id": "exam4-928",
     "source": "exam4",
     "origin": "2018年421联考《行测》题（江西卷）（网友回忆版）",
     "type": "single",
@@ -19621,7 +30942,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-589-1.webp"
+      "assets/exam4/exam4-928-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19641,7 +30962,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-590",
+    "id": "exam4-929",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -19656,7 +30977,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-590-1.webp"
+      "assets/exam4/exam4-929-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19676,7 +30997,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-591",
+    "id": "exam4-930",
     "source": "exam4",
     "origin": "2021年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -19691,7 +31012,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-591-1.webp"
+      "assets/exam4/exam4-930-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19711,7 +31032,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-592",
+    "id": "exam4-931",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -19726,7 +31047,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-592-1.webp"
+      "assets/exam4/exam4-931-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19746,7 +31067,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-593",
+    "id": "exam4-932",
     "source": "exam4",
     "origin": "2018年广州市公务员录用考试 《行测》题（3月24日网友回忆版）",
     "type": "single",
@@ -19761,7 +31082,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-593-1.webp"
+      "assets/exam4/exam4-932-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19781,7 +31102,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-594",
+    "id": "exam4-933",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -19796,7 +31117,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-594-1.webp"
+      "assets/exam4/exam4-933-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19816,7 +31137,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-595",
+    "id": "exam4-934",
     "source": "exam4",
     "origin": "2020年广东省公务员录用考试《行测》试题（县级卷）（网友回忆版）",
     "type": "single",
@@ -19831,7 +31152,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-595-1.webp"
+      "assets/exam4/exam4-934-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19851,7 +31172,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-596",
+    "id": "exam4-935",
     "source": "exam4",
     "origin": "2017年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -19866,7 +31187,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-596-1.webp"
+      "assets/exam4/exam4-935-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19886,7 +31207,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-597",
+    "id": "exam4-936",
     "source": "exam4",
     "origin": "2026年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -19901,7 +31222,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-597-1.webp"
+      "assets/exam4/exam4-936-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19921,7 +31242,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-598",
+    "id": "exam4-937",
     "source": "exam4",
     "origin": "2020年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -19936,7 +31257,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-598-1.webp"
+      "assets/exam4/exam4-937-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19956,7 +31277,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-599",
+    "id": "exam4-938",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -19971,7 +31292,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-599-1.webp"
+      "assets/exam4/exam4-938-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -19991,7 +31312,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-600",
+    "id": "exam4-939",
     "source": "exam4",
     "origin": "2020年四川省公务员考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -20006,7 +31327,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-600-1.webp"
+      "assets/exam4/exam4-939-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20026,7 +31347,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-601",
+    "id": "exam4-940",
     "source": "exam4",
     "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -20041,7 +31362,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-601-1.webp"
+      "assets/exam4/exam4-940-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20061,7 +31382,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-602",
+    "id": "exam4-941",
     "source": "exam4",
     "origin": "2016年江苏省公务员录用考试《行测》题（B类）",
     "type": "single",
@@ -20076,7 +31397,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-602-1.webp"
+      "assets/exam4/exam4-941-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20096,7 +31417,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-603",
+    "id": "exam4-942",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -20111,7 +31432,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-603-1.webp"
+      "assets/exam4/exam4-942-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20131,7 +31452,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-604",
+    "id": "exam4-943",
     "source": "exam4",
     "origin": "2022年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -20146,7 +31467,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-604-1.webp"
+      "assets/exam4/exam4-943-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20166,7 +31487,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-605",
+    "id": "exam4-944",
     "source": "exam4",
     "origin": "2019年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -20181,7 +31502,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-605-1.webp"
+      "assets/exam4/exam4-944-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20201,42 +31522,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-606",
-    "source": "exam4",
-    "origin": "2016年青海省选调生行测题（精选）",
-    "type": "single",
-    "subject": "图形推理",
-    "kp": "KP-X13",
-    "kp_name": "立体图形",
-    "stem": "根据所给图形的现有规律，选出一个最合理的答案：",
-    "options": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "images": [
-      "assets/exam4/exam4-606-1.webp"
-    ],
-    "option_images": [],
-    "material": null,
-    "material_title": null,
-    "answer": "A A",
-    "answer_letters": "A",
-    "explanation": "将原展开图标上序号如下图，逐一进行分析。\n\nA项：与题干展开图一致，当选；\nB项：选项中包含面a，题干中面a和面c是相对面，不能同时出现，故选项正面和侧面为面e、面b，展开图中这三个面的公共点引出1条线，选项中公共点引出2条线，选项与题干不一致，排除；\nC项：选项包含面b、面c、面e，构成直角的两条边是公共边，故题干中这三个面的公共点引出1条线，选项中这三个面的公共点引出0条线，选项与题干不一致，排除；\nD项：选项正面为面d或面f，假设正面为面f，题干中面f中直角三角形的短直角边挨着面d，选项中该边没有挨着面d，假设不成立；同理，假设正面为面d，题干中面d中直角三角形的短直角边挨着面f，选项中该边没有挨着面f，故假设不成立，选项和题干不一致，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 排除法+公共点法：先用“相对面不同现”排 combo（面a与面c），再对含相邻三面的选项数公共点引出线条数（题干1条为基准），最后对剩余项用直角三角形短直角边的相邻面做快速假设验证，两步内锁定A\n\n⚠ 易错点：\n- ⚠ 只核对每个面上的线条图案、忽略公共点引出线条数这一核心验证（B、C项的陷阱均在此）\n- ⚠ 相对面判断失误：面a与面c在同排隔一个，误当成相邻面而未用排除\n- ⚠ 面内直角三角形的短直角边与相邻面的挨靠关系（细节方向）漏看，导致D项误判为正确",
-    "difficulty": 3,
-    "confidence": "high",
-    "defects": [],
-    "tags": [
-      "真题",
-      "考公真题库"
-    ],
-    "origin_qid": "2262900",
-    "region": "选调",
-    "year": "2016"
-  },
-  {
-    "id": "exam4-607",
+    "id": "exam4-945",
     "source": "exam4",
     "origin": "2026年上海市公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -20251,7 +31537,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-607-1.webp"
+      "assets/exam4/exam4-945-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20271,7 +31557,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-608",
+    "id": "exam4-946",
     "source": "exam4",
     "origin": "2024年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -20286,7 +31572,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-608-1.webp"
+      "assets/exam4/exam4-946-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20306,7 +31592,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-609",
+    "id": "exam4-947",
     "source": "exam4",
     "origin": "2018年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -20321,7 +31607,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-609-1.webp"
+      "assets/exam4/exam4-947-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20341,7 +31627,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-610",
+    "id": "exam4-948",
     "source": "exam4",
     "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -20356,7 +31642,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-610-1.webp"
+      "assets/exam4/exam4-948-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20376,7 +31662,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-611",
+    "id": "exam4-949",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -20391,7 +31677,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-611-1.webp"
+      "assets/exam4/exam4-949-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20411,7 +31697,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-612",
+    "id": "exam4-950",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -20426,7 +31712,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-612-1.webp"
+      "assets/exam4/exam4-950-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20446,7 +31732,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-613",
+    "id": "exam4-951",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -20461,7 +31747,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-613-1.webp"
+      "assets/exam4/exam4-951-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20481,42 +31767,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-614",
-    "source": "exam4",
-    "origin": "2016年广东省公务员录用考试《行测》题（县级以上）",
-    "type": "single",
-    "subject": "图形推理",
-    "kp": "KP-X13",
-    "kp_name": "立体图形",
-    "stem": "从所给四个选项中，选择最合适的一个填入问号处，使之呈现一定的规律性。",
-    "options": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "images": [
-      "assets/exam4/exam4-614-1.webp"
-    ],
-    "option_images": [],
-    "material": null,
-    "material_title": null,
-    "answer": "C C",
-    "answer_letters": "C",
-    "explanation": "观察题干图形全都是6个正方形组成，且全都可以折成一个正六面体（即题干图形都可以看成是一个正六面体的展开图形），观察选项：\nA选项：如图，根据相对面特征可知，面1与面2是相对面，且面1与面3也是相对面，不符合六面体折合特征，排除。\n\nB选项：如图，根据相对面特征可知，面1与面3是相对面，面2与面3也是相对面，不符合六面体折合特征，排除。\n\nC选项：如图，根据相对面特征可知，面1与面4，面2与面5，面3与面6分别为三组相对面，符合六面体折合特征，为正确选项。\n\nD选项：如图，根据相对面特征可知，面1与面2是相对面，且面1与面3也是相对面，不符合六面体折合特征，排除。\n\nA、B、D均不能折成正六面体，只有C选项可以折成。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 排除法＋相对面唯一性口诀'一面两相对，折合必重叠'：先扫L形/T形拐角面，A、D的拐角面同时与两面相对直接排除，B含2×2方块折叠必重叠，锁定C\n\n⚠ 易错点：\n- ⚠ 只数图形都由6个正方形组成就默认都能折合，忽略'数量相同≠能折成正六面体'\n- ⚠ 相对面判定不熟：漏用'每个面只能有一个相对面'的约束，误以为A、D的L/T形也能折合\n- ⚠ 误选与题干阶梯形外观相似的D项，凭形状直觉而非折合规则作答",
-    "difficulty": 3,
-    "confidence": "high",
-    "defects": [],
-    "tags": [
-      "真题",
-      "考公真题库"
-    ],
-    "origin_qid": "1796676",
-    "region": "广东",
-    "year": "2016"
-  },
-  {
-    "id": "exam4-615",
+    "id": "exam4-952",
     "source": "exam4",
     "origin": "2024年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -20531,7 +31782,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-615-1.webp"
+      "assets/exam4/exam4-952-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20551,7 +31802,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-616",
+    "id": "exam4-953",
     "source": "exam4",
     "origin": "2023年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -20566,7 +31817,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-616-1.webp"
+      "assets/exam4/exam4-953-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20586,7 +31837,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-617",
+    "id": "exam4-954",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -20601,7 +31852,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-617-1.webp"
+      "assets/exam4/exam4-954-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20621,7 +31872,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-618",
+    "id": "exam4-955",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -20636,7 +31887,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-618-1.webp"
+      "assets/exam4/exam4-955-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20656,7 +31907,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-619",
+    "id": "exam4-956",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -20671,7 +31922,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-619-1.webp"
+      "assets/exam4/exam4-956-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20691,7 +31942,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-620",
+    "id": "exam4-957",
     "source": "exam4",
     "origin": "2018年贵州省选调高校优秀毕业生到基层工作考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -20706,7 +31957,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-620-1.webp"
+      "assets/exam4/exam4-957-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20726,7 +31977,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-621",
+    "id": "exam4-958",
     "source": "exam4",
     "origin": "2016年上海市公务员录用考试《行测》题（A类）",
     "type": "single",
@@ -20741,7 +31992,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-621-1.webp"
+      "assets/exam4/exam4-958-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20761,7 +32012,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-622",
+    "id": "exam4-959",
     "source": "exam4",
     "origin": "2016年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -20776,7 +32027,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-622-1.webp"
+      "assets/exam4/exam4-959-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20796,7 +32047,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-623",
+    "id": "exam4-960",
     "source": "exam4",
     "origin": "2021年新疆生产建设兵团行政执法类公务员考试《行测》题（网友回忆版）",
     "type": "single",
@@ -20811,7 +32062,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-623-1.webp"
+      "assets/exam4/exam4-960-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20831,7 +32082,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-624",
+    "id": "exam4-961",
     "source": "exam4",
     "origin": "2018年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -20846,7 +32097,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-624-1.webp"
+      "assets/exam4/exam4-961-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20866,7 +32117,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-625",
+    "id": "exam4-962",
     "source": "exam4",
     "origin": "2018年四川省公务员录用考试《行测》题（下半年）（网友回忆版）",
     "type": "single",
@@ -20881,7 +32132,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-625-1.webp"
+      "assets/exam4/exam4-962-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20901,7 +32152,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-626",
+    "id": "exam4-963",
     "source": "exam4",
     "origin": "2017年上海市行政执法类考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -20916,7 +32167,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-626-1.webp"
+      "assets/exam4/exam4-963-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20936,7 +32187,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-627",
+    "id": "exam4-964",
     "source": "exam4",
     "origin": "2016年国家公务员录用考试《行测》题（副省级）",
     "type": "single",
@@ -20951,7 +32202,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-627-1.webp"
+      "assets/exam4/exam4-964-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -20971,7 +32222,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-628",
+    "id": "exam4-965",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -20986,7 +32237,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-628-1.webp"
+      "assets/exam4/exam4-965-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21006,7 +32257,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-629",
+    "id": "exam4-966",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -21021,7 +32272,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-629-1.webp"
+      "assets/exam4/exam4-966-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21041,7 +32292,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-630",
+    "id": "exam4-967",
     "source": "exam4",
     "origin": "2019年甘肃省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -21056,7 +32307,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-630-1.webp"
+      "assets/exam4/exam4-967-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21076,7 +32327,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-631",
+    "id": "exam4-968",
     "source": "exam4",
     "origin": "2023年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -21091,7 +32342,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-631-1.webp"
+      "assets/exam4/exam4-968-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21111,7 +32362,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-632",
+    "id": "exam4-969",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -21126,7 +32377,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-632-1.webp"
+      "assets/exam4/exam4-969-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21146,7 +32397,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-633",
+    "id": "exam4-970",
     "source": "exam4",
     "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -21161,7 +32412,7 @@ const EXAM4_DATA = [
       "D"
     ],
     "images": [
-      "assets/exam4/exam4-633-1.webp"
+      "assets/exam4/exam4-970-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21181,7 +32432,993 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-634",
+    "id": "exam4-971",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边给定的是多面体的外表面，右边哪一项能由它折叠而成? 请把它找出来。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-971-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "将原展开图标上序号，如下图所示，逐一进行分析。\n\nA项：选项为面a、面b和面e，题干展开图中面a和面b的公共边（如上图绿线所示）挨着面a中2个小矩形，而选项中二者的公共边挨着面a中2个大矩形，选项与题干展开图不一致，排除；\nB项：选项为面a、面e和面f，题干展开图中面a和面f为相对面，不能同时出现，选项与题干展开图不一致，排除；\nC项：选项为面a、面d与面e，选项与题干展开图一致，当选；\nD项：选项为面b、面c和面f，以面c中空白矩形的一条长边作为起始边，顺时针进行画边（如上图所示），题干展开图中边2对应面a，而选项中边2对应面f，选项与题干展开图不一致，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 相对面排除法+公共边特征法：先排除同时含相对面a与f的B项；再比对公共边紧挨'小矩形/大矩形'的细节排除A项；最后用画边法（以面c空白矩形长边为起点顺时针数边）排除D项，锁定C。\n\n⚠ 易错点：\n- ⚠ 相对面判定失误：展开图中相隔出现的面a与面f是相对面，误以为可同时出现在立体图中而漏排B项\n- ⚠ 忽略公共边细节：公共边紧挨的是面内'2个小矩形'还是'2个大矩形'需精确比对，粗看图案相似易误判A项\n- ⚠ 画边法起点或时针方向搞错：须以指定起始边按同一顺时针方向逐边数，边2的对应面才可比对无误",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651685",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-972",
+    "source": "exam4",
+    "origin": "2021年上海市行政执法类考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "下列选项中，能由左边的图形折叠而成的是        。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-972-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "本题考查六面体。将题干展开图标上序号，如下图，逐一进行分析。\n\nA项：选项由面g、面h与面i组成，选项与题干展开图一致，当选；\nB项：选项由面e、面f与面k组成，题干展开图中，面e与面k的公共边挨着面k中的三个×，而选项中，面e与面k的公共边没有挨着面k中的三个×，选项与题干展开图不一致，排除；\nC项：选项由面g、面i与面k组成，面i与面k是相对面，由于相对面不能同时出现，选项与题干展开图不一致，排除；\nD项：选项由面g、面h与面i组成，以三个面的公共点为起始点在面g内顺时针画边，题干展开图中，边1挨着面h，而选项中，边1挨着面i，选项与题干展开图不一致，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 相对面排除法＋画边（时针）法：先数清各面×个数并找三组相对面（两组隔一面＋空白面与5个×这组上下挂面），用'空白与5个×同现'秒杀C项；再用'e-k公共边挨三个×'排B；最后以公共点起笔在g面内顺时针画边验证，边1应挨4个×面，D项挨空白面，排除D锁定A\n\n⚠ 易错点：\n- ⚠ 漏判'一上一下两端挂面（空白面与5个×面）互为相对面'，把C项当成相邻位置问题纠结\n- ⚠ 只核对选项出现哪三个面、不核对公共边图案位置或时针方向，D项与A项三面种类完全相同而误选D\n- ⚠ 各面×的个数与排布（2/3/4/5个×）易看混，把A项右面（4个×）误认成其他多×面导致对应错乱",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19889517",
+    "region": "上海",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-973",
+    "source": "exam4",
+    "origin": "2026年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边给定的是纸盒外表面的展开图，右边哪一项能由它折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-973-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "本题为空间重构类题目，将题干展开图标上序号，如下图所示，逐一进行分析。\n\nA项：选项正面为面e，题干展开图中面e的两侧分别与面f和面g相邻，而选项中面e的两侧相邻面中没有面g，选项与题干展开图不一致，排除；\n\nB项：选项正面为面g，右侧面与面g形状相同，但题干展开图中面g形状的面只有1个，故选项右侧面为无中生有的面，选项与题干展开图不一致，排除；\n\nC项：选项右侧面为面k，题干展开图中面k与其左侧相邻面上方的公共点引出两条面上的线，而选项中面k与其左侧相邻面上方的公共点只引出一条面上的线，选项与题干展开图不一致，排除；\n\nD项：选项与题干展开图一致，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 排除法三连击：①先看唯一形状面——展开图中面g形状仅1个，B项右侧面却与面g同形，无中生有秒排B；②再看相邻面——面e两侧必邻面f和面g，A项缺面g秒排A；③最后看公共点——面k与左侧相邻面上方公共点应引出两条线，C项只引一条线排除，锁定D\n\n⚠ 易错点：\n- ⚠ 只核对单个面的图案是否出现，忽略该面两侧相邻面的组合关系（A项面e图案对但邻居错）\n- ⚠ 未清点展开图中每种形状/图案面的数量，识别不出'无中生有'的重复面（B项）\n- ⚠ 公共点引出线条的条数看错或漏数（C项两条线误看为一条）",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12019748",
+    "region": "浙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-974",
+    "source": "exam4",
+    "origin": "2024年吉林省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "右边哪项不能由左侧展开图折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-974-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "将题干展开图标上序号，如下图所示，逐一分析选项。\n\nA项：选项由面e、面g和面h构成，选项与题干展开图一致，排除；\nB项：选项由面f、面g和面k构成，选项与题干展开图一致，排除；\nC项：选项正面为面h，顶面为面k，左侧面为面g或面i。如果选项左侧面为面g，选项中面g中的线与面g和面h的公共边平行，而题干展开图中面g中的线与二者的公共边垂直；如果选项左侧面为面i，选项中三个面的公共点引出两条线，而题干展开图中三个面的公共点仅引出一条线。两种情况下，选项与题干展开图均不一致，当选；\n\nD项：选项由面e、面f和面g构成，选项与题干展开图一致，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 公共边法＋公共点法组合排除：先锁定C项特征面（正面h、顶面k），再看左侧面两种可能——若为g，一眼看线条与g-h公共边'平行vs垂直'即矛盾，直接选C，无需再验i的情况\n\n⚠ 易错点：\n- ⚠ 选非题审题失误：把'不能折叠'当成'能折叠'，误选A、B、D等一致项\n- ⚠ 只核对图案形状、忽略线条与公共边的方向关系（平行/垂直），漏掉面g的矛盾\n- ⚠ 左侧面有g、i两种可能时只验证其一便下结论，需两证皆伪才能锁定C",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19181439",
+    "region": "吉林",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-975",
+    "source": "exam4",
+    "origin": "2019年四川省公务员录用考试《行测》题（下半年）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "下边给定的是正方体的外表面展开图，下面哪一项不能由它折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-975-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "将原展开图标上序号如下图，逐一选项进行分析。\n\nA项：因为面c和面e是相对面，所以选项出现的是面c、面f和面b，选项与展开图一致，排除；\nB项：因为面e和面c是相对面，所以选项出现的是面e、面b和面f，选项与展开图一致，排除；\nC项：因为面d和面b是相对面，所以选项出现的是面d、面a和面e，如上图所示，在展开图中只有面d中的小黑三角脚踩斜线面e，面a中的小黑三角脚踩的是斜线面b，而选项中面a和面d中的小黑三角都脚踩斜线面e，选项与展开图不一致，当选；\nD项：因为面f和面a是相对面，所以选项出现的是面f、面c和面d，选项与展开图一致，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 相对面排除法+公共边法：先由三组相对面（c—e、d—b、f—a）快速排除相对面同现的选项；对剩余C项用'小黑三角踩哪个斜线面'这一公共边特征判定——展开图仅面d踩e、面a踩b，而C中两者同踩e，矛盾当选\n\n⚠ 易错点：\n- ⚠ 忽略'不能折叠'的选非问法，误选能折叠的一项\n- ⚠ 只做相对面排除，未对小黑三角与斜线面的公共边指向做二级验证，导致C项漏判\n- ⚠ 面a与面d图案相似且可旋转，误以为面a的小黑三角也能踩面e",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2444719",
+    "region": "四川",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-976",
+    "source": "exam4",
+    "origin": "2023年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边给定的是多面体的外表面展开图，右边哪一项能由它折叠而成?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-976-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "将原展开图标上序号，如下图所示，逐一进行分析。\n\nA项：选项由面e、面i和面m构成，展开图中面e和面i的公共边为展开图左右两端的两条边，且公共边挨着面i中较大的三角形，而选项中面e和面i的公共边没有挨着面i中较大的三角形，选项与题干展开图不一致，排除；\n\nB项：选项由面f、面g和面m构成，选项与题干展开图一致，当选；\nC项：选项中左侧面为无中生有面，选项与题干展开图不一致，排除；\nD项：选项由面e、面i和面k构成，展开图中面e和面k的公共边挨着面k中的等腰三角形，而选项中面e与面k的公共边没有挨着面k中的等腰三角形，选项与题干展开图不一致，排除。\n\n故正确答案为B。\n\n⚡ 最快解法：⚡ 公共边法+排除法：先识别每个选项由哪三个面构成，再只看一个细节——相邻面公共边'挨着哪个三角形'（大三角形/等腰三角形），A、D均与展开图相反可直接排除，C项左侧面图案展开图中没有，秒选B\n\n⚠ 易错点：\n- ⚠ 忽略公共边与三角形图案的相对位置（挨着大三角形还是小三角形），仅凭图案相同的面就判定选项正确\n- ⚠ 展开图左右两端看似分离的两条边，折叠后实为面e与面i的公共边，容易漏判这组相邻关系\n- ⚠ 面k中的等腰三角形与普通三角形图案相似，二级辨析缺位导致D项误判",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5797484",
+    "region": "浙江",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-977",
+    "source": "exam4",
+    "origin": "广东省2019年选调优秀大学毕业生笔试 思维能力测验（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "下列各项中不可能是如图所示立方体组成部分的是（  ）。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-977-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "本题考查立体拼合。题干正六面体中包含8个小方块，将小方块依次标号，能通过题干图形看到7个小方块，如下图所示，看不到的小方块为⑧号。\n\nA项：如下图所示，两个小黑块可能对应题干中的③号和⑦号，看不到的小黑块为⑧号，有可能是题干的组成部分，排除；\n\nB项：如下图所示，两个小黑块可能对应题干中的⑥号和⑦号，看不到的小黑块为⑧号，有可能是题干的组成部分，排除；\n\nC项：根据题干所给图形，不可能存在两个小白块相连，不可能是如图所示立方体组成部分，当选；\nD项：如下图所示，可以对应题干中的①号、②号和④号小方块，是题干图形的组成部分，排除；\n\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 立体拼合标号法+排除法：先给可见7个小方块标号并记颜色，逐项将选项『放回』立方体找对应；A、B可借盲区⑧号块补位放回，D直接对应①②④，唯C要求『两个小白块相连』与题干白色分布矛盾，秒选C\n\n⚠ 易错点：\n- ⚠ 忽略视线盲区中的⑧号小方块，误认为只有7块可用而错判A、B\n- ⚠ 只看形状能否拼合、忽略颜色（黑/白/浅灰）对应关系，漏掉『两白不相连』这一关键约束\n- ⚠ 选非题惯性思维：把『可能是组成部分』的A、B、D误选，忘了要选『不可能』的一项",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2262006",
+    "region": "广东",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-978",
+    "source": "exam4",
+    "origin": "2020年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边给定的是纸盒外表面的展开图，下列哪项能由它折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-978-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "将题干展开图中的面依次标注为面a、b、c、d，如下图：\n\nA项：由面b和面c构成，以面c中的点1为起点，顺时针画边，如下图：\n\n题干展开图中与边2相邻的面是面d，而选项中与边2相邻的面是面b，与题干不符，排除；\nB项：选项与题干一致，当选；\nC项：由面c和面d构成，以面d中的点3为起点，顺时针画边，如下图：\n\n题干展开图中与边4相邻的面是面a，而选项中与边4相邻的面是面c，与题干不符，排除；\nD项：由面a和面d构成，以面a中的点5为起点，顺时针画边，如下图：\n\n题干展开图中与边6相邻的面是面b，而选项中与边6相邻的面是面d，与题干不符，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 起点画边法（时针路径法）：先由图案特征给四面标号，针对每个选项所示两面，从一面的图案端点（点1/点3/点5）为起点顺时针画边，直接比对'该边在展开图中挨着哪个面'与'选项中挨着哪个面'，不一致立即排除，四个选项三次排除后剩B。\n\n⚠ 易错点：\n- ⚠ 只比对面上图案形状、不核对边与面的相邻关系——四面体四面图案相近（虚实线组合），最易误选镜像选项\n- ⚠ 画边方向出错：须沿选项立体图的观察方向顺时针描边，方向反了会把相邻面判反\n- ⚠ 展开图四面标号错位：b、c、d面均含线条，标号错则后续逐项核验全错，应先用最独特的图案（如内嵌小三角形加竖线的面c）锚定",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2725345",
+    "region": "四川",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-979",
+    "source": "exam4",
+    "origin": "2022年国家公务员录用考试《行测》题（副省级网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左图给定的是由相同正方体堆叠而成的多面体。该多面体可以由①、②和③三个多面体组合而成，以下哪项能填入问号处？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-979-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "本题考查立体拼合。\n观察题干给出的多面体可知，图形可分为3层，由上至下第一层有2个小立方体，第二层有7个小立方体，第三层有9个小立方体。观察发现，图②共有3层，由上至下第一层有2个小立方体，第二层有1个小立方体，第三层有3个小立方体，可以拼合在多面体右侧，如下图所示，则题干多面体第二层还剩余6个小立方体，第三层还剩余6个小立方体。图①最下层的5个小立方体排列形状与题干多面体第二层剩余的形状相似，故图①最下层可以拼合在多面体第二层，最上层可以拼合在多面体第三层，如下图所示。根据凹凸一致的原则，剩余的形状只有D项符合。具体组合方式如下图所示：\n\n故正确答案为D。\n\n⚡ 最快解法：⚡ 分层计数扣除法＋凹凸一致口诀：先数出主体18个、②6个、①7个（最下层5个+上层2个），扣除得③应为5个且分布为'第二层1个+第三层4个'，再按凹凸互补比对剩余形状，仅D契合，直接锁定。\n\n⚠ 易错点：\n- ⚠ 只匹配小立方体总个数、忽略各层数量分布与凹凸形状，易误选数量相同但拼合不上缝隙的选项\n- ⚠ 忘记拼合时图块可以旋转（①最下层对应的是主图形第二层而非同层对齐），按原图方向硬套会错排正确项\n- ⚠ 数立方体时漏数被前面立方体遮挡的部分，导致总量守恒扣除出错",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4637338",
+    "region": "国考",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-980",
+    "source": "exam4",
+    "origin": "2016年江苏省公务员录用考试《行测》题（C类）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "上边这个图形是由下边四个图形中的某一个作为外表面折叠而成，请指出它是哪一个？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-980-1.webp",
+      "assets/exam4/exam4-980-2.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "本题考查四面体结构。四面体可用箭头法，公共边和公共点等方法来进行解题。\n\n如上图所示，相同边用相同颜色进行标示。\nA项：题干中所给图形箭头标示面与非箭头标示面二者相对关系正确，为正确选项，当选；\nB项：题干中非箭头标示面在箭头标示面的左，而选项中非箭头标示面在箭头标示面的下，选项与题干不对应，排除；\nC项：题干中非箭头标示面在箭头标示面的左，而选项中非箭头标示面在箭头标示面的右，选项与题干不对应，排除；\nD项：题干中非箭头标示面在箭头标示面的左，而选项中非箭头标示面在箭头标示面的下，选项与题干不对应（D选项只是B选项旋转了方向），排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 箭头法：在深色面画箭头定方向，记住'点状面在箭头面左侧'这一条方位关系，一次排除B（下）、C（右）、D（下），直接锁定A\n\n⚠ 易错点：\n- ⚠ 不先在面上画箭头定向，直接按展开图原始上下左右看位置，误把旋转后的B、D当作正确\n- ⚠ B与D仅是整体旋转关系，图案几乎相同，不画箭头极易误判为两个不同选项或漏排除\n- ⚠ 四面体展开图可以旋转拼接，忽略'展开图整体旋转后相对方位不变'这一性质会导致重复验证浪费时间",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1791822",
+    "region": "江苏",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-981",
+    "source": "exam4",
+    "origin": "2025年重庆市定向选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "以下为纸盒的外表面展开图，问哪一个折叠成的纸盒和其他三个不一样？（    ）",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-981-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "A项：内部为“少”和“R”的两个面为相对面，内部为“何”和“K”的两个面为相对面，内部为“由”和“U”的两个面为相对面；\nB项：内部为“少”和“R”的两个面为相对面，内部为“何”和“K”的两个面为相对面，内部为“由”和“U”的两个面为相对面；\nC项：内部为“少”和“R”的两个面为相对面，内部为“何”和“K”的两个面为相对面，内部为“由”和“U”的两个面为相对面；\nD项：内部为“少”和“K”的两个面为相对面，内部为“何”和“R”的两个面为相对面，内部为“由”和“U”的两个面为相对面。\n综上，D项的两组相对面与其他三项不同。\n本题为选非题，故正确答案为D。\n\n⚡ 最快解法：⚡ 相对面口诀法（隔一相对、Z端相对）+排除对比：只需盯住'少'字面的相对面——A、B、C中'少'的对面都是'R'，D中'少'的对面是'K'，一组相对面即可锁定D，无需逐面模拟折叠\n\n⚠ 易错点：\n- ⚠ 相对面判定出错：把'Z'字形两端（隔面相对）误当作相邻面，或在拐弯处看错行列导致找错对面\n- ⚠ 四个展开图图案相同、视觉相似，误以为都能折成同一纸盒，未对每组相对面逐一比对\n- ⚠ 本题为选非题（找'不一样'的一项），按惯性去选'相同'的三项之一会选错",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "18650003",
+    "region": "选调",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-982",
+    "source": "exam4",
+    "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "上边四张纸片，每张纸片一面是黑色，另一面是白色，下边仅有一项能由其拼合（可以平移、旋转、翻转）而成，请把它找出来。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-982-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "本题考查平面拼合，可以平移、旋转、翻转，且每张纸片一面是黑色，另一面是白色，需要考虑翻转后的颜色变化。将题干图形标上序号如下图，逐一进行分析。\n\nA项：左下角的三角形是由图①平移过去的，颜色应该是白色，而选项是黑色，排除；\nB项：左上角的三角形是由图①旋转后平移过去的，颜色应该是白色，而选项是黑色，排除；\nC项：左下角的三角形是由图①翻转且旋转后平移过去的，翻转后的面颜色应该是黑色，而选项是白色。右侧的三角形是由图②翻转后平移过去的，翻转后的面颜色应该是黑色，而选项是白色，排除；\nD项：可以由题干图形拼合而成，拼合方式如图所示，当选。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 翻面变色追踪法（形状拼合+颜色双验证）：先按三角形/四边形轮廓把每块安放到选项中的位置并确定'是否翻转'，再用口诀'不翻保色、翻必变色'核对黑白，颜色矛盾直接排除\n\n⚠ 易错点：\n- ⚠ 只顾形状拼合、忽略翻面变色：A、B两项形状能对上但颜色矛盾，易误选\n- ⚠ 误以为同一块纸片可'不翻面也换颜色'：是否翻面由轮廓方向（是否需要镜像）唯一决定，颜色不能自由选择\n- ⚠ 忽视①（白）与③（黑）形状相近但轮廓/角度有差异，把选项中黑色小三角形的来源认错，导致验证错位",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4651690",
+    "region": "江苏",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-983",
+    "source": "exam4",
+    "origin": "2019年辽宁省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边给出的是纸盒的外表图，由它折叠而成的一项是：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-983-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "将展开图的面标上序号，如下图所示：\n\nA项：与题干展开图一致，当选；\nB项：正面是c面，从c面画边， 如下图所示：\n\n展开图中边1对应是的d面，而B项中边1对应的不是d面，选项与题干不一致，排除；\nC项：选项中顶面和右面为面b和面e，如下图所示，题干展开图中面b和面e的公共边挨着面b中带箭头的三角形和面e中的空白三角形：\n\n而选项中两个面的公共边挨着两个面中的空白三角形：\n\n选项与题干展开图不一致，排除；\nD项：顶面为c面，从c面开始画边，如下图所示：\n\n展开图中，边3对应的是b面，而D项中边3对应的不是b面，选项与题干不一致，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 画边法+公共边法：先找图案最独特的面（c面）定位，从该面按统一时针方向给边编号，逐一核对选项中各边对应的相邻面（排除B、D）；再对含三角形的两面看公共边两侧图案（箭头/空白/阴影，排除C），剩余A即正确。\n\n⚠ 易错点：\n- ⚠ 画边时针方向不一致：展开图与立体图必须从同一起点、按同一方向画边，方向反了会误判相邻面对应关系\n- ⚠ 公共边图案细节看错：C项易忽略‘b面带箭头的三角形’与‘空白三角形’在公共边一侧的区别\n- ⚠ 只看图案是否出现、不核对图案的指向与相对位置，漏掉B、D中边与面对应关系的错误",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2443009",
+    "region": "辽宁",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-984",
+    "source": "exam4",
+    "origin": "2026年黑龙江公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左图的立体图形，将其展开后，右边哪一项可能是该立体图形的展开图？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-984-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "本题考查多面体的空间重构。\n\n观察发现，若将题干多面体展开成平面图，应该合计有13个黑色方块面、11个白色方块面。A项展开图中有12个黑色方块面、12个白色方块面，排除；对比B、C、D三项，发现仅左右两侧的“十字形”结构不同，该“十字形”结构共5个方块面，说明展开图中左右两侧的“十字形”结构，折叠后分别对应立体图形左右两侧的单独突出小方块。观察题干立体图形，左侧单独突出的小方块为纯白色，对应展开图左侧“十字形”的5个方块面也应为纯白色；右侧单独突出的小方块为纯黑色，对应展开图右侧“十字形”的5个方块面也应为纯黑色，排除C、D两项。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 排除法＋局部对应法：第一步数黑白方块面总数（应为13黑11白）秒杀排除A；第二步对比剩余三项唯一差异——左右'十字形'5格的颜色，抓住立体图中'左突出块全白、右突出块全黑'，排除十字形混色的C、D，锁定B。\n\n⚠ 易错点：\n- ⚠ 忽略数黑白方块面总数这一硬性筛选条件，A项与正确答案仅差1个格子，不数面极易误判\n- ⚠ 不理解'十字形5格'折叠后恰好构成一个单独突出小立方体的5个外露面，找不到展开图局部与立体的对应关系\n- ⚠ 只看整体轮廓相似就作答，忽略立体图中左右突出小方块的黑白属性，被C、D的局部相似性迷惑",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833758",
+    "region": "黑龙江",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-985",
+    "source": "exam4",
+    "origin": "2022年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边的立体图形是由①、②和③组成的，下列哪项可以填入问号处？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-985-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "本题考查立体拼合。观察题干给出的图形可知，图形可分为3层，由上至下第一层有2个小立方体，第二层有8个小立方体，共2排，第三层有10个小立方体，共3排。图①共有2层，最上层有2个小立方体，可以拼在多面体的第一层和第二层（如下图所示），则题干多面体第二层还剩余1个小立方体，第三层还剩余10个小立方体。图②共有2层，可以拼在多面体的第二层和第三层（如下图所示），则题干多面体仅第三层还剩余7个小立方体。根据凹凸一致原则对立体图形进行拼合可知，第三层应有3排，对应B项。具体拼合方式如下图所示，左侧立体图形可以由图①、②以及B项拼合而成。\n\n故正确答案为B。\n\n⚡ 最快解法：⚡ 分层计数法＋排除法：先清点各层数量2+8+10=20；图①占一、二层后第二层剩1，图②占二、三层后仅第三层剩7个→③必为单层7块，排除带凸起的C、D；再按第三层空缺为3排排除2排的A，锁定B。\n\n⚠ 易错点：\n- ⚠ 只数外露可见的小立方体、漏算被遮挡部分，导致图①②在各层的扣减数算错，剩余块数出错\n- ⚠ 忽略①②所跨层位不同（①占第一、二层，②占第二、三层），误以为问号块还需补齐上面两层\n- ⚠ 只比对小立方体总数、忽略凹凸一致原则，在排数形状相近的A、B之间误选",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4927995",
+    "region": "选调",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-986",
+    "source": "exam4",
+    "origin": "2021年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左图是给定的立体图形，下面选项哪个是该立体图形的外表面展开图？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-986-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "本题为空间重构题。观察选项，主要区别在于左下角的小矩形和右下角的矩形位置不同。\n \n回到原图中观察G面（从正面看到的七边形面），如上图，在其面上以凸出的三角底边为起点，顺时针分别标出序号1、2、3，边3对应相邻矩形面的短边，而在A、D项中边3对应的是矩形的长边,如下图，排除A、D项；\n  \n再次观察题干立体图形，边1对应的是H面（最左侧的面），H面与其相邻的较大的长矩形面F（立体图中标阴影的面）有一条等长且完全重合的公共边4，对比B、C项，C选项中两个面的公共边等长且完全重合，而B选项中两个面的公共边不完全重合，排除B项。\n \n故正确答案为C。\n\n⚡ 最快解法：⚡ 公共边法+排除法：先锁定带凸出三角的七边形面G，核对边3应接相邻矩形的'短边'，排除接长边的A、D；再核对最左H面与阴影F面的公共边4是否'等长且完全重合'，B不重合排除，锁定C\n\n⚠ 易错点：\n- ⚠ 忽略公共边必须等长：只看展开图轮廓相似，未核对七边形边3对应的是矩形短边还是长边，误选A或D\n- ⚠ 只验证等长未验证'完全重合'：B项两面公共边等长但错位不重合，粗看易误判为正确\n- ⚠ 特征面在展开图中被旋转/翻转后，未重新标定边的顺时针序号，导致边1、2、3与立体图对应关系弄错",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2741630",
+    "region": "山东",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-987",
+    "source": "exam4",
+    "origin": "2020年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边给定的是纸盒的外表面，下面哪一项能由它折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-987-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "将原展开图标上序号如下图，逐一进行分析。\n\nA项：选项中出现了面b、面c和面a，其中面b与面c有公共边（如下图中蓝边所示），选项中的公共边挨着面c的大黑块，展开图中的公共边挨着面c的小黑块，选项与题干不一致，排除；\n\nB项：选项与题干一致，当选；\nC项：选项中出现了面e、面b和面f，其中面b与面f有公共边（如下图中蓝边所示），选项中的公共边挨着面b的长黑块，展开图中的公共边挨着面b的小黑块，选项与题干不一致，排除；\n\nD项：选项中出现了面f、面a和面c，其中面f和面a是相对面，相对面不能同时出现，选项与题干不一致，排除。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 排除法：先用'相对面不共现'秒排D项（面f与面a为相对面），再对A、C项用'公共边法'——看公共边挨着的是大黑块、小黑块还是长黑块，A项公共边应挨面c小黑块却挨大黑块、C项公共边应挨面b小黑块却挨长黑块，均排除，锁定B\n\n⚠ 易错点：\n- ⚠ 黑块形状相近（大黑块/小黑块/长黑块），'挨着大黑块'与'挨着小黑块'一字之差即错判，需仔细比对公共边两侧具体黑块\n- ⚠ 忽略相对面排除这一快速入口，逐面画展开浪费时间（D项可一步秒杀）\n- ⚠ 折叠后相邻面方向会旋转，不能只看面内图案相同就认定正确，必须验证公共边两侧图案的相对位置",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2571760",
+    "region": "山东",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-988",
+    "source": "exam4",
+    "origin": "2025年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "以下是同一个立方体的不同视角，则“？”处的图形是：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-988-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "本题为空间重构题，如下图所示。\n\n根据图1和图3中“T”字的方向可知，图1中“E”字面和“T”字面的公共边平行于“T”字面中“T”字的横线，图3中“T”字面和“X”字面的公共边垂直于“T”字面中“T”字的竖线，故“E”字面与“X”字面为相对面，同理，根据图1和图2中“E”的方向可知，“T”字面和“V”字面也为相对面。由于相对面不可能同时出现，也不可能同时不出现，故？处应为“T”字或“V”字，结合选项可知，？处应为“V”字，排除B、C两项。根据图2可知，“V”字中“V”的开口指向的面不是“X”字，排除D项，只有A项符合。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 公共边法+指向法：由T字与E字的公共边方向快速定出(E,X)、(T,V)两组相对面，图4中？必为T或V，直接排除B、C；再看图2中V开口指向N面，而图4中N面在右侧，故V开口应朝右呈'＜'，秒选A\n\n⚠ 易错点：\n- ⚠ 只判断？处字母种类而不校验方向，误选开口朝上的D项（其开口指向X面，与图2中开口指向N面矛盾）\n- ⚠ 把图4右面横置的N（形似Z）误认为新字母Z，打乱相对面配对关系\n- ⚠ 忽略'相对面必见其一定理'：由顶面X、右面N即知？只能是T或V，未做此排除会盲目比对方向",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11226898",
+    "region": "上海",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-989",
+    "source": "exam4",
+    "origin": "2017年河南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左边是给定的正方体的外表面展开图，右边哪一项能由它折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-989-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "本题考查六面体的空间重构。如下图所示，先对题干展开图的6个面进行标号：\n\nA项：如上图所示，同时对选项和题干展开图中面g进行画边，选项中第4条边对应的是面e中小直角三角形的直角边，而题干展开图中第4条边对应的是面e中直角梯形的长底边，选项和题干展开图不一致，排除；\nB项：如上图所示，同时对选项和题干展开图中面g进行画边，选项中第2条边对应面h，而题干展开图中第2条边对应面j，选项和题干展开图不一致，排除；\nC项：选项和题干展开图一致，当选；\nD项：面e与面j为相对面，不能同时出现，选项和题干展开图不一致，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 相对面排除法+画边法：先排除D（面e与面j为相对面），再以图案最独特的面g为基准，按同一时针方向对选项和题干画边，逐边比对公共边两侧图案特征排A、B\n\n⚠ 易错点：\n- ⚠ 相对面误判：面e与面j在展开图中的排布易被误认为相邻，从而误选D\n- ⚠ 画边基准不统一：对选项与题干须以同一面（面g）、同一时针方向画边比较，否则公共边对应关系错乱\n- ⚠ 图案近似混淆：面e中小直角三角形的直角边与直角梯形的长底边形状相近，仅看轮廓不比对公共边细节易误选A",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2136764",
+    "region": "河南",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-990",
+    "source": "exam4",
+    "origin": "2018年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "选项四个图形中，哪个可由左边图形折叠而成？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-990-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "题干图形从上至下分别标上面a、b、c、d。 \n\nA项：由面c和面d构成，题干沿面c蓝色的点顺时针画边，题干边1挨着面b，选项沿相同点顺时针画边，边1挨着面d，选项与题干不一致，排除；\n\nB项：由面c和面a构成，与题干一致，当选；\n\nC项：由面a和面d构成，题干沿面a黄色的点顺时针画边，题干边2挨着面c,选项沿相同点顺时针画边，边2挨着面d，选项与题干不一致，排除；\n\nD项：由面a和面b构成，题干沿面a黄色的点顺时针画边，题干边2挨着面c，选项沿相同点顺时针画边，边2挨着面b，选项与题干不一致，排除。\n\n故正确答案为B。\n\n⚡ 最快解法：⚡ 画边法：先认准展开图中含特征点（面c蓝点、面a黄点）的面，从特征点起顺时针给三边标1、2、3号；再对每个选项沿同一特征点同向画边，比较公共边编号两侧的面/图案是否与题干同序，不 同序即排除——A、C、D均异序，唯B同序。\n\n⚠ 易错点：\n- ⚠ 忽略折叠后面的旋转与翻转，只凭图案形状配对面（如误认为A的面c+面d可拼合）\n- ⚠ 特征点找错或起画方向不一致（蓝点与黄点混淆、顺/逆时针用错），导致边序全错\n- ⚠ 展开图中'挨着'关系须经公共边判读，直接按平面上下左右相邻记忆，误判公共边两侧图案",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2172474",
+    "region": "江苏",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-991",
+    "source": "exam4",
+    "origin": "2022年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "以下为2个正方体纸盒的外表面展开图，其折叠后不可能的是：",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-991-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "将展开图标上序号（如下图所示），逐一进行分析。\n\nA项：选项对应题干右侧展开图的面①、面②和面③，与题干一致，排除；\nB项：选项对应题干左侧展开图的面④、面⑤和面⑥，与题干一致，排除；\nC项：根据两斜线面中的斜线相交于一点可以判断出选项上面和正面对应题干右侧展开图的面③和面④，选项右侧为面⑤，在选项中面③④⑤的公共点挨着面⑤中的小三角形，但题干右侧展开图中三个面的公共点没有挨着面⑤中的小三角形，与题干不一致，当选；\nD项：选项对应题干左侧展开图的面①、面③和面④，与题干一致，排除。\n本题为选非题，故正确答案为C。\n\n⚡ 最快解法：⚡ 公共点法+排除法：先按图案特征（如“两斜线面斜线相交于一点”）快速锁定C项三面编号为右图③④⑤，再直接比较三面公共点与面⑤小三角形的位置——选项中挨着、展开图中不挨着，一处矛盾即可秒定答案\n\n⚠ 易错点：\n- ⚠ 把“不可能的是”当成“可能的是”来选（选非题审错问法）\n- ⚠ 只核对三个面的图案形状、忽略方向与公共点细节，把C误判为一致\n- ⚠ 题干有两个展开图，只盯一图排查，漏掉选项可能对应另一图而误选",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5408662",
+    "region": "四川",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-992",
+    "source": "exam4",
+    "origin": "2023年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "一正方体沿某棱角展开的平面图形如下所示：\n\n请根据其平面图形各面上的图案，判断这个正方体可能是：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [
+      "assets/exam4/exam4-992-1.webp"
+    ],
+    "option_images": [
+      "assets/exam4/exam4-992-optA.webp",
+      "assets/exam4/exam4-992-optB.webp",
+      "assets/exam4/exam4-992-optC.webp",
+      "assets/exam4/exam4-992-optD.webp"
+    ],
+    "material": null,
+    "material_title": null,
+    "answer": "C",
+    "answer_letters": "C",
+    "explanation": "本题为空间重构题。对展开图进行编号，如下图所示：\n\nA项：选项由面a、面d和面f构成，题干展开图中面a与面f为相对面，不能同时出现，选项与题干展开图不一致，排除；\nB项：选项由面a、面d和面f构成，题干展开图中面a与面f为相对面，不能同时出现，选项与题干展开图不一致，排除；\nC项：选项由面a、面c和面d构成，选项与题干展开图一致，当选；\nD项：选项由面a、面c和面d构成，选项中三个面的公共点（如下图红点所示）引出一条直线，题干展开图中三个面的公共点没有引出直线，选项与题干展开图不一致，排除。\n\n故正确答案为C。\n\n⚡ 最快解法：⚡ 相对面排除法＋公共点法：一眼锁定1-4-1展开图中上、下两面（两圆面a与f）为相对面，A、B同时出现两圆面直接排除；再对C、D观察三个面的公共顶点——展开图中公共点不引出任何直线，D中公共点引出一条直线，排除D，选C。\n\n⚠ 易错点：\n- ⚠ 忽略“1-4-1展开图中上、下两面必为相对面”，误以为黑圆面与白圆面相邻而误选A或B\n- ⚠ C、D选项出现的三个面完全相同，只比对图案不看位置，未用公共点（顶点）引线关系区分而误选D\n- ⚠ 折叠时搞反三角形/斜线图案的指向或面的内外朝向，错判公共边、公共点处的线条衔接",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5496046",
+    "region": "湖北",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-993",
+    "source": "exam4",
+    "origin": "2025年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "上边四张纸片，每张纸片一面是黑色，另一面是白色，下边仅有一项能由它们拼合（可以平移、旋转、翻转）而成，请把它找出来。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-993-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A A",
+    "answer_letters": "A",
+    "explanation": "本题考查平面拼合，可以平移、旋转、翻转，且每张纸片一面是黑色，另一面是白色，需要考虑翻转后的颜色变化。将题干图形标上序号，如下图所示，逐一进行分析。\n\nA项：可以由题干图形拼合而成，拼合方式如图所示，当选；\nB项：右上角的两个三角形是由图②和图③旋转后平移过去的，颜色都应该是黑色，而选项是白色，排除；\nC项：右上角的三角形是图②，颜色无误，但其下方的白块与题干图形的形状均不相同，无法由题干图形拼合而成，排除；\nD项：右上角的三角形是图②，颜色无误，但其下方的白块无法由题干图形拼合而成，排除。\n故正确答案为A。\n\n⚡ 最快解法：⚡ 颜色排除法＋形状核对：先用'翻面才变色'查颜色——B项中由图②③（原黑色面）仅旋转平移而来的三角形竟呈白色，颜色矛盾秒排；再核形状——C、D项中三角下方的白块形状与题干四片均对不上，排除；A项形状、颜色双匹配，选A。\n\n⚠ 易错点：\n- ⚠ 忽略'一面黑一面白'设定，误以为翻转不改变颜色，把图②③④随意当白色使用（B项正是此坑）\n- ⚠ 只核形状不核颜色、或只核颜色不核形状，漏掉B项颜色矛盾与C/D项形状不符这两类不同性质的错误\n- ⚠ 误以为平移或旋转也会改变颜色，忘记只有'翻转'才导致黑白互换",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12101015",
+    "region": "江苏",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-994",
+    "source": "exam4",
+    "origin": "2020年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左图给定的是由相同正方体堆叠而成多面体的正视图和后视图。该多面体可以由①、②和③三个多面体组合而成，问以下哪一项能填入问号处？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-994-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B B",
+    "answer_letters": "B",
+    "explanation": "本题考查立体拼合。\n\n观察题干给出的多面体可知，横行和竖列最多均有4个正方体，其中②最下方为4个正方体，①最下方可以拼为4个正方体，则①和②正方体数量最多的行列会放置在主视图的左后方。根据题干后视图可知，第二层最多有3个小立方体，①第二行有3个小立方体，所以①在后视图的最前面，并且②最下面多出来的正方体可以和①最下方缺少的正方体进行拼合，如上图所示。拼合后可知，第二层缺少3个正方体，排除C、D两项。对比A、B两项可知，下层的正方体位置不同，①②拼合后最左侧不缺正方体，据此B项当选。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 分层扣除法：先读后视图定各层块数上限（底层4、第二层最多3），将①②按'最长行靠后、第二行3块的①靠前'定位并底层互补拼合；逐层扣除得'第二层缺3块'排除C、D；再对A、B做底层缺角位置二级辨析（最左侧不缺块），锁定B。\n\n⚠ 易错点：\n- ⚠ 只比较选项与①②的总块数，不逐层扣除第二层'缺3个正方体'，误选块数相近但层级分布不符的C或D\n- ⚠ 忽视后视图为背面观察（左右与正视图相反），把①'第二行3块'的朝向定位放反，导致缺口方向判断错误\n- ⚠ A、B差异仅在底层正方体位置，未做'①②拼合后最左侧不缺正方体'的二级辨析而误选A",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2448496",
+    "region": "国考",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-995",
+    "source": "exam4",
+    "origin": "2016年江苏省公务员录用考试《行测》题（A类）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "右边四个图形中，只有一个是左侧图形的展开图，请把它找出来。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-995-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "本题考查四面体的空间重构。对平面展开图中的面进行标记，用排除法解题。\n \n观察题干所给的立体图形，可以看到两个面，采用画边法，以黑色三角形所在面的顶点E为唯一点，顺时针画边。观察可知，立体图形中边1所对的面为灰色三角形所在面。 \nA项：边1对应空白面，题干中边1对应灰三角所在的面，与题干不一致，排除。 \nB项：边1对应空白面，题干中边1对应灰三角所在的面，与题干不一致，排除。 \nC项：边1对应空白面，题干中边1对应灰三角所在的面，与题干不一致，排除。 \nD项：与题干一致，当选。 \n故正确答案为D。\n\n⚡ 最快解法：⚡ 画边法：从黑三角面的顶点E（唯一点）出发顺时针画边，锁定边1——立体图中边1邻接灰色三角形面；四个选项中A、B、C的边1均邻接空白面，只有D相符，直接锁定答案\n\n⚠ 易错点：\n- ⚠ 三角形图案在面上有方向性，选项通过旋转/翻转图案设置干扰，只看'黑白灰三图案是否齐全'而不看相邻关系会误选\n- ⚠ 唯一点选取错误（未选黑三角面顶点E）会导致画边起点错位，边1找不到对应关系\n- ⚠ 画边方向弄反（逆时针而非顺时针），会导致相邻面判定全部颠倒",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "1789614",
+    "region": "江苏",
+    "year": "2016"
+  },
+  {
+    "id": "exam4-996",
+    "source": "exam4",
+    "origin": "2021年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "下方分别是一个由长方体堆积而成的立体图形和该立体图形的左视图、后视图，那么该立体图形的俯视图是（    ）。",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-996-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C C",
+    "answer_letters": "C",
+    "explanation": "本题考查三视图，逐一分析选项。\nA项：若选项左上角的小方块从俯视处可看见，则该立体图形从前至后第3行、从左至右第1列相交处存在一个较矮的小立体图形，因此后视图最右边的长方形应当存在一条横线，与题干中后视图不符，排除；\nB项：与A项同理，排除；\nC项：与题干一致，当选；\nD项：若选项从上至下第2行、从左至右第1列处的小方块从俯视图处可看见，则该立体图形从前至后第2行、从左至右第1列相交处存在一个较矮的小立体图形，因此后视图最右边的长方形应当存在一条横线，与题干中后视图不符，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 排除法——抓住后视图'内部无横线（尤其最右列无横线）'这一特征：A、B项左上角方块和D项第2行左1方块一旦可见，都会使后视图最右列出现分层横线，三项一并排除，直接锁定C\n\n⚠ 易错点：\n- ⚠ 混淆左视图与后视图的观察方向，搞错'从前至后第几行、从左至右第几列'与视图列的对应关系（后视图左右与正面相反）\n- ⚠ 只比对俯视图外轮廓形状是否与选项相似，忽略'被遮挡的较矮长方体会在已知视图中留下分层横线'这一投影规则\n- ⚠ 误以为俯视图只画最高层轮廓，把可见方块与实际占位方块混淆",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "3018863",
+    "region": "广东",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-997",
+    "source": "exam4",
+    "origin": "2021年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "下列哪个选项可与①和②组成一个长方体？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-997-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "本题考查立体拼合。根据题干可知组成的是一个4×2×3的长方体，图①有3层，11个小方块，且最下面一层不缺方块，图②有3个小方块，可知要找一个有2层，10个小方块的图形，B项有13个小方块，C项有3层，排除B、C两项。从下向上逐层分析题干图形，第一层放了8个小方块，对比A、D两项图形，均有一层含有7个小方块，可以与图①中顶层的一个小方块拼成一整层，观察这两项剩余的三个小方块，只有D项剩余的三个小方块呈“L”形，可以与图②一起拼入图①的中间层，具体拼合方式如下图所示，排除A项。\n\n故正确答案为D。\n\n⚡ 最快解法：⚡ 计数排除法+剩余形状比对：先算24−11−3=10块且须2层，秒排除B（13块）、C（3层）；再盯A、D各自'7块层+3块剩余'中的3块形状——A为直条、D为'L'形，能与图②咬合拼层的只有D\n\n⚠ 易错点：\n- ⚠ 跳过总数计算，对四个选项逐块硬数小方块，费时且极易数错\n- ⚠ 只验证到'7块层与①顶层1块拼成整层'就误选A，忽略第二步：剩余3块的形状必须与图②咬合（L形与直条形的二级辨析缺位）\n- ⚠ 忽略立体块可三维旋转：图②竖放的L形三连块需旋转放平才能拼入中间层，凭平面直觉误判拼不上",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2776149",
+    "region": "浙江",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-998",
+    "source": "exam4",
+    "origin": "2024年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "图形推理",
+    "kp": "KP-X13",
+    "kp_name": "立体图形",
+    "stem": "左图为8个白色正方体和4个黑色正方体粘接而成的长方体，问以下哪一个不可能是其外表面展开图？",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "images": [
+      "assets/exam4/exam4-998-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D D",
+    "answer_letters": "D",
+    "explanation": "将长方体的外表面依次标上序号，如下图所示，面e为正面、面f为顶面、面k为右侧面、面i为左侧面，面g为背面，面h为底面，逐一分析选项。\n\nA项：展开图的6个面（如上图所示）与长方体的外表面一一对应，选项与题干一致，排除；\nB项：展开图的6个面（如上图所示）与长方体的外表面一一对应，选项与题干一致，排除；\nC项：展开图的6个面（如上图所示）与长方体的外表面一一对应，选项与题干一致，排除；\nD项：展开图中左下角的面和右侧的面为无中生有的面，选项与题干不一致，当选。\n本题为选非题，故正确答案为D。\n\n⚡ 最快解法：⚡ 无中生有排除法（标号对照）：先给立体图6个外表面标号并记下各面黑白图案，再快速扫视四个展开图——D项左下角的面和右侧面的黑白图案在6个标号面中均无对应，直接锁定D，无需逐面折叠验证\n\n⚠ 易错点：\n- ⚠ 审题忽略'不可能是'为选非题，排除A/B/C后误选成'可能'的项\n- ⚠ 只核对黑白格总数量、不比对每个面的完整图案形状，把陌生面误当作背面或底面的图案\n- ⚠ 忽略面的方向性：展开图中面经旋转后图案须与标号面一致，易把D中不存在的面误判为可翻转对应的合法面",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5893661",
+    "region": "国考",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-999",
     "source": "exam4",
     "origin": "2023年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -21196,8 +33433,8 @@ const EXAM4_DATA = [
       "2014～2021年，全国零售药店终端药品销售额同比增量最高的年份，实体药店市场药品同比增量也最高"
     ],
     "images": [
-      "assets/exam4/exam4-634-1.webp",
-      "assets/exam4/exam4-634-2.webp"
+      "assets/exam4/exam4-999-1.webp",
+      "assets/exam4/exam4-999-2.webp"
     ],
     "option_images": [],
     "material": "零售药店终端包含实体药店和网上药店两大市场。2021年，全国零售药店终端药品销售额4774亿元，同比增长10.3%。其中，实体药店市场药品销售额4405亿元，同比增长7.8%；网上药店市场药品销售额368亿元，同比增长51.5%。",
@@ -21217,7 +33454,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-635",
+    "id": "exam4-1000",
     "source": "exam4",
     "origin": "2020年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -21232,8 +33469,8 @@ const EXAM4_DATA = [
       "在线交通预订"
     ],
     "images": [
-      "assets/exam4/exam4-635-1.webp",
-      "assets/exam4/exam4-635-2.webp"
+      "assets/exam4/exam4-1000-1.webp",
+      "assets/exam4/exam4-1000-2.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21253,7 +33490,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-636",
+    "id": "exam4-1001",
     "source": "exam4",
     "origin": "2018年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -21286,7 +33523,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-637",
+    "id": "exam4-1002",
     "source": "exam4",
     "origin": "2025年河北省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -21319,7 +33556,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-638",
+    "id": "exam4-1003",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -21334,7 +33571,7 @@ const EXAM4_DATA = [
       "2023年我国发电机组和内燃机零部件出口额之和的增长率一定高于5.9%"
     ],
     "images": [
-      "assets/exam4/exam4-638-1.webp"
+      "assets/exam4/exam4-1003-1.webp"
     ],
     "option_images": [],
     "material": "2023年我国机电产品进出口总额29025亿美元，比上年增长0.1%，占货物进出口总额的比重为49.0%。其中，出口19750亿美元，增长2.6%，占货物出口总额的比重为58.5%；进口9275亿美元，下降5.5%，占货物进口总额的比重为36.3%。",
@@ -21354,7 +33591,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-639",
+    "id": "exam4-1004",
     "source": "exam4",
     "origin": "2022年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
     "type": "single",
@@ -21369,7 +33606,7 @@ const EXAM4_DATA = [
       "2019年，全行业运输航空公司完成运输起飞不到400万架次"
     ],
     "images": [
-      "assets/exam4/exam4-639-1.webp"
+      "assets/exam4/exam4-1004-1.webp"
     ],
     "option_images": [],
     "material": "2020年，受新冠肺炎疫情影响，我国民航全行业完成旅客运输量41777.82万人次，比上年下降36.7%。国内航线完成旅客运输量40821.30万人次，比上年下降30.3%，其中港澳台航线完成旅客运输量96.13万人次，比上年下降91.3%，国际航线完成旅客运输量956.51万人次，比上年下降87.1%。尽管如此，我国国内航空运输市场在全球范围内恢复最快、运行最好。\n        2020年，全行业运输航空公司完成运输飞行时长876.22万小时，比上年下降28.8%。国内航线完成运输飞行时长788.22万小时，比上年下降20.5%，其中港澳台航线完成运输飞行时长3.55万小时，比上年下降82.3%，国际航线完成运输飞行时长87.99万小时，比上年下降63.3%。\n        2020年，全行业运输航空公司完成运输起飞371.09万架次，比上年下降25.3%。国内航线完成运输起飞357.29万架次，比上年下降20.2%，其中港澳台航线完成运输起飞1.65万架次，比上年下降80.3%，国际航线完成运输起飞13.79万架次，比上年下降71.8%。",
@@ -21389,7 +33626,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-640",
+    "id": "exam4-1005",
     "source": "exam4",
     "origin": "2023年广东省公务员录用考试《行测》题（县级卷）（网友回忆版）",
     "type": "single",
@@ -21404,7 +33641,7 @@ const EXAM4_DATA = [
       "与2020年相比，2021年在全省财政科学技术支出中比重有所增加的分类科目有7个"
     ],
     "images": [
-      "assets/exam4/exam4-640-1.webp"
+      "assets/exam4/exam4-1005-1.webp"
     ],
     "option_images": [],
     "material": "2021年，广东省财政科学技术支出为982.76亿元，占当年全省财政一般公共预算支出的比重为5.4%。其中，省本级财政科学技术支出为102.05亿元，占省本级财政一般公共预算支出的比重为6.6%，同比增加0.84个百分点。珠江三角洲核心区财政科学技术支出845.09亿元，同比增长2.6%。",
@@ -21424,7 +33661,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-641",
+    "id": "exam4-1006",
     "source": "exam4",
     "origin": "2024年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -21439,7 +33676,7 @@ const EXAM4_DATA = [
       "2022年新增电站中，锂离子、铅酸/铅碳和液流电池以外的类型能量占总能量的比重不到5%"
     ],
     "images": [
-      "assets/exam4/exam4-641-1.webp"
+      "assets/exam4/exam4-1006-1.webp"
     ],
     "option_images": [],
     "material": "截至2022年末，全国累计投运各类电化学储能电站（包括大、中、小型电站）472座，总能量14.05GWh。其中大型电站26座，总能量5.99GWh；中型电站275座，总能量7.23GWh。2022年新增投运电化学储能电站194座，总能量达7.86GWh。其中大型电站19座，总能量4.64GWh；中型电站114座，总能量2.92GWh。\n        2022年末累计投运的各类电化学储能电站中，锂离子电池电站435座，总能量占比达到89.2%（磷酸铁锂电池占88.7%，三元锂电池和钛酸锂电池分别占0.3%和0.2%），铅酸/铅碳电池总能量占比4.0%，液流电池总能量占比3.7%。在新增投运的电化学储能电站中，锂离子电池总能量占比达到86.5%，全部为磷酸铁锂电池。此外，铅酸/铅碳电池总能量占2.7%，液流电池总能量占5.6%。",
@@ -21459,7 +33696,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-642",
+    "id": "exam4-1007",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -21474,8 +33711,8 @@ const EXAM4_DATA = [
       "H市"
     ],
     "images": [
-      "assets/exam4/exam4-642-1.webp",
-      "assets/exam4/exam4-642-2.webp"
+      "assets/exam4/exam4-1007-1.webp",
+      "assets/exam4/exam4-1007-2.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21495,7 +33732,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-643",
+    "id": "exam4-1008",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -21510,8 +33747,8 @@ const EXAM4_DATA = [
       "2013-2022年，Z省农村低保标准同比增长最快的是2017年"
     ],
     "images": [
-      "assets/exam4/exam4-643-1.webp",
-      "assets/exam4/exam4-643-2.webp"
+      "assets/exam4/exam4-1008-1.webp",
+      "assets/exam4/exam4-1008-2.webp"
     ],
     "option_images": [],
     "material": "截止2022年底，Z省人均城乡低保标准全部达到12996元/年，各个地市低保年标准全部达到12420元以上，并实现市城同标，全省特困供养标准第一年实现城乡统筹，人均年标准达到21072元。全年开展临时救助9.06万人次。全省累计发放最低生活保障资金61.48亿元，特困资金8.09亿元，临时救助资金2.56亿元。",
@@ -21531,7 +33768,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-644",
+    "id": "exam4-1009",
     "source": "exam4",
     "origin": "2024年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -21564,7 +33801,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-645",
+    "id": "exam4-1010",
     "source": "exam4",
     "origin": "2024年辽宁省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -21597,7 +33834,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-646",
+    "id": "exam4-1011",
     "source": "exam4",
     "origin": "2024年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -21612,13 +33849,13 @@ const EXAM4_DATA = [
       ""
     ],
     "images": [
-      "assets/exam4/exam4-646-1.webp"
+      "assets/exam4/exam4-1011-1.webp"
     ],
     "option_images": [
-      "assets/exam4/exam4-646-optA.webp",
-      "assets/exam4/exam4-646-optB.webp",
-      "assets/exam4/exam4-646-optC.webp",
-      "assets/exam4/exam4-646-optD.webp"
+      "assets/exam4/exam4-1011-optA.webp",
+      "assets/exam4/exam4-1011-optB.webp",
+      "assets/exam4/exam4-1011-optC.webp",
+      "assets/exam4/exam4-1011-optD.webp"
     ],
     "material": "2022年我省教育事业稳步推进。年末全省共有普通高等学校168所（含独立学院）。普通高等教育本专科招生数71.0万人，在校生数221.9万人，毕业生数57.4万人；研究生招生数10.0万人，在校生数30.0万人，毕业生数6.7万人。中等职业教育（不含技工学校）招生数23.5万人，在校生数67.3万人。全省共有幼儿园8143所，比上年增加27所；在园幼儿237.1万人，比上年减少15.4万人。",
     "material_title": null,
@@ -21637,7 +33874,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-647",
+    "id": "exam4-1012",
     "source": "exam4",
     "origin": "2023年黑龙江省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -21670,7 +33907,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-648",
+    "id": "exam4-1013",
     "source": "exam4",
     "origin": "2022年浙江省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -21703,7 +33940,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-649",
+    "id": "exam4-1014",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
@@ -21718,8 +33955,8 @@ const EXAM4_DATA = [
       "8"
     ],
     "images": [
-      "assets/exam4/exam4-649-1.webp",
-      "assets/exam4/exam4-649-2.webp"
+      "assets/exam4/exam4-1014-1.webp",
+      "assets/exam4/exam4-1014-2.webp"
     ],
     "option_images": [],
     "material": "2024年，我国企业发明专利产业化平均收益（平均每件已产业化的有效专利产生的收益）为869.5万元/件，较上年增长4.8％。其中，战略性新兴产业和未来产业领域的企业发明专利产业化平均收益分别为939.1万元/件和1132.7万元/件。分企业规模看，中型企业发明专利产业化平均收益最高，为991.9万元/件，其次为大型企业和小型企业，分别为953.9万元/件和752.4万元/件，微型企业相对最低，为260.1万元/件。",
@@ -21739,7 +33976,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-650",
+    "id": "exam4-1015",
     "source": "exam4",
     "origin": "2024年广东省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -21754,8 +33991,8 @@ const EXAM4_DATA = [
       "2021年，科学研究和技术服务业在中国对外直接投资流量中的占比超过4%"
     ],
     "images": [
-      "assets/exam4/exam4-650-1.webp",
-      "assets/exam4/exam4-650-2.webp"
+      "assets/exam4/exam4-1015-1.webp",
+      "assets/exam4/exam4-1015-2.webp"
     ],
     "option_images": [],
     "material": "2022年，全球对外直接投资流量1.5万亿美元，比上年下降14%。其中发达经济体对外直接投资1.03万亿美元，比上年下降17.2%；发展中经济体对外直接投资4589亿美元，比上年下降5.4%。\n        2022年，中国对外直接投资流量1631.2亿美元，与上年历史次高值相比，下降8.8%，占全球份额的10.9%。\n\n        2022年，中国对外直接投资涵盖了国民经济的18个行业大类，其中流向租赁和商务服务、制造、金融、批发和零售、采矿、交通运输/仓储和邮政业的投资均超过百亿美元，租赁和商务服务业保持首位，制造业由上年第三位上升至第二位。",
@@ -21775,7 +34012,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-651",
+    "id": "exam4-1016",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -21790,7 +34027,7 @@ const EXAM4_DATA = [
       "2020年下半年~2023年上半年，江苏省、设区市国资委监管企业半年营业收入同比与环比增速具有相同的变动趋势"
     ],
     "images": [
-      "assets/exam4/exam4-651-1.webp"
+      "assets/exam4/exam4-1016-1.webp"
     ],
     "option_images": [],
     "material": "2023年上半年，江苏省、设区市国资委监管企业实现营业收入、利润分别为6121亿元、678亿元，同比分别增长8.3%、16.1%，其中，省国资委监管企业实现营业收入、利润分别为2091亿元、306亿元，分别增长4%、30.4%。\n        2023年6月末，江苏省、设区市国资委监管企业资产总额89864亿元，同比增长7.7%；资产负债率63.6%，较上年末上升0.8个百分点。其中省国资委监管企业资产总额24049亿元，增长6.7%，资产负债率64.8%，下降0.1个百分点。",
@@ -21810,7 +34047,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-652",
+    "id": "exam4-1017",
     "source": "exam4",
     "origin": "2019年青海省法院、检察院录用考试《行测》题",
     "type": "single",
@@ -21825,33 +34062,33 @@ const EXAM4_DATA = [
       "2018年10月末，在商品房待售面积中，住宅待售面积环比变化最小"
     ],
     "images": [
-      "assets/exam4/exam4-652-1.webp",
-      "assets/exam4/exam4-652-2.webp",
-      "assets/exam4/exam4-652-3.webp",
-      "assets/exam4/exam4-652-4.webp",
-      "assets/exam4/exam4-652-5.webp",
-      "assets/exam4/exam4-652-6.webp",
-      "assets/exam4/exam4-652-7.webp",
-      "assets/exam4/exam4-652-8.webp",
-      "assets/exam4/exam4-652-9.webp",
-      "assets/exam4/exam4-652-10.webp",
-      "assets/exam4/exam4-652-11.webp",
-      "assets/exam4/exam4-652-12.webp",
-      "assets/exam4/exam4-652-13.webp",
-      "assets/exam4/exam4-652-14.webp",
-      "assets/exam4/exam4-652-15.webp",
-      "assets/exam4/exam4-652-16.webp",
-      "assets/exam4/exam4-652-17.webp",
-      "assets/exam4/exam4-652-18.webp",
-      "assets/exam4/exam4-652-19.webp",
-      "assets/exam4/exam4-652-20.webp",
-      "assets/exam4/exam4-652-21.webp",
-      "assets/exam4/exam4-652-22.webp",
-      "assets/exam4/exam4-652-23.webp"
+      "assets/exam4/exam4-1017-1.webp",
+      "assets/exam4/exam4-1017-2.webp",
+      "assets/exam4/exam4-1017-3.webp",
+      "assets/exam4/exam4-1017-4.webp",
+      "assets/exam4/exam4-1017-5.webp",
+      "assets/exam4/exam4-1017-6.webp",
+      "assets/exam4/exam4-1017-7.webp",
+      "assets/exam4/exam4-1017-8.webp",
+      "assets/exam4/exam4-1017-9.webp",
+      "assets/exam4/exam4-1017-10.webp",
+      "assets/exam4/exam4-1017-11.webp",
+      "assets/exam4/exam4-1017-12.webp",
+      "assets/exam4/exam4-1017-13.webp",
+      "assets/exam4/exam4-1017-14.webp",
+      "assets/exam4/exam4-1017-15.webp",
+      "assets/exam4/exam4-1017-16.webp",
+      "assets/exam4/exam4-1017-17.webp",
+      "assets/exam4/exam4-1017-18.webp",
+      "assets/exam4/exam4-1017-19.webp",
+      "assets/exam4/exam4-1017-20.webp",
+      "assets/exam4/exam4-1017-21.webp",
+      "assets/exam4/exam4-1017-22.webp",
+      "assets/exam4/exam4-1017-23.webp"
     ],
     "option_images": [
       "",
-      "assets/exam4/exam4-652-optB.webp",
+      "assets/exam4/exam4-1017-optB.webp",
       "",
       ""
     ],
@@ -21872,7 +34109,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-653",
+    "id": "exam4-1018",
     "source": "exam4",
     "origin": "2021年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -21887,8 +34124,8 @@ const EXAM4_DATA = [
       "2020年12月我国动力电池装车量中纯电动车电池装车量占比超95%"
     ],
     "images": [
-      "assets/exam4/exam4-653-1.webp",
-      "assets/exam4/exam4-653-2.webp"
+      "assets/exam4/exam4-1018-1.webp",
+      "assets/exam4/exam4-1018-2.webp"
     ],
     "option_images": [],
     "material": "2020年1~12月，中国新能源汽车市场共计72家动力电池企业实现装车配套，其中排名前3家、前5家、前10家的企业动力电池装车量分别占总装车量的71.3%、82.1%和91.8%。",
@@ -21908,7 +34145,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-654",
+    "id": "exam4-1019",
     "source": "exam4",
     "origin": "2020年重庆市选调优秀大学生到基层工作考试《行测》题",
     "type": "single",
@@ -21923,7 +34160,7 @@ const EXAM4_DATA = [
       "广义政府存款"
     ],
     "images": [
-      "assets/exam4/exam4-654-1.webp"
+      "assets/exam4/exam4-1019-1.webp"
     ],
     "option_images": [],
     "material": null,
@@ -21943,7 +34180,424 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-655",
+    "id": "exam4-1020",
+    "source": "exam4",
+    "origin": "2023年重庆市选调优秀大学生到基层工作考试《行测》题",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "能够从上述资料中推出的是（    ）。",
+    "options": [
+      "2020年城镇常住居民工资性收入低于2020年全市居民人均消费支出",
+      "2021年城镇常住居民财产性收入增长率高于农村常住居民财产性收入增长率",
+      "2019年农村常住居民人均可支配收入增长率高于城镇常住居民人均可支配收入增长率",
+      "2021年城镇居民人均可支配收入增长率高于农村居民人均可支配收入增长率"
+    ],
+    "images": [
+      "assets/exam4/exam4-1020-1.webp",
+      "assets/exam4/exam4-1020-2.webp"
+    ],
+    "option_images": [],
+    "material": "2021年重庆市全市居民人均消费支出24598元，比上年增长13.5%。按常住地分，城镇常住居民人均消费支出29850元，同比增长12.8%；农村常住居民人均消费支出16096元，同比增长13.8%。",
+    "material_title": null,
+    "answer": "C 2019年农村常住居民人均可支配收入增长率高于城镇常住居民人均可支配收入增长率",
+    "answer_letters": "C",
+    "explanation": "A项：定位统计表可得，2021年重庆市城镇常住居民工资性收入为25396元，同比增长8.7%；定位文字材料可得，2021年重庆市全市居民人均消费支出24598元，比上年增长13.5%。根据公式：基期量，可得2020年重庆市城镇常住居民工资性收入为；2021年重庆市全市居民人均消费支出为。因的分子大且分母小，根据“分子分母一大一小，分子大的分数大”，故>，即2020年城镇常住居民工资性收入高于2020年全市居民人均消费支出，错误；\nB项：定位统计表可得，2021年城镇常住居民财产性收入同比增长8.6%，农村常住居民财产性收入同比增长9.9%，8.6%<9.9%，错误；\nC项：定位统计图可得，2019年农村常住居民人均可支配收入和城镇常住居民人均可支配收入分别为15133元和37938元，2018年分别为13781元和34889元。根据公式：增长率，可得：2019年农村常住居民人均可支配收入增长率；城镇常住居民人均可支配收入增长率，即2019年农村常住居民人均可支配收入增长率高于城镇常住居民人均可支配收入增长率，正确；\nD项：定位统计图可得，2021年城镇常住居民人均可支配收入和农村常住居民人均可支配收入分别为43502元和18100元，2020年分别为40006元和16361元。根据公式：增长率，可得：2021年城镇常住居民人均可支配收入增长率；农村常住居民人均可支配收入增长率，即2021年城镇常住居民人均可支配收入增长率低于农村常住居民人均可支配收入增长率，错误。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 综合分析按“先读数、后轻计算”顺序：B项纯读表2（城镇8.6%<农村9.9%）秒排除；C项用“增长量÷基期量”截位直除比增速——农村1352/13781首位商9（≈9.8%）、城镇3049/34889首位商8（≈8.7%），农村大，直接锁定C；A、D计算量较大可不再验算\n\n⚠ 易错点：\n- ⚠ A项基期换算陷阱：两个量均为2021年现期值，必须都除以(1+增长率)换算到2020年再比较，且2020年消费支出图中没有、只能用文字段24598÷1.135倒推，若拿现期值或只换算一个量都会出错\n- ⚠ C项基期年份错位：2019年增长率必须以2018年为基期（15133/13781、37938/34889），错用2017年或相邻年份数据会算错增速\n- ⚠ D项直觉陷阱：城镇收入绝对量大≠增速高，且图1纵轴从10000起非零起点、柱高视觉差被放大，必须以标注数值计算——实际农村增速10.6%高于城镇8.7%，D方向恰好说反",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "13255455",
+    "region": "选调",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-1021",
+    "source": "exam4",
+    "origin": "2026年湖北省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "以下折线图中，最能准确反映2022-2025年间Q市法律热线咨询量第二季度环比增量变化趋势的是：",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "images": [
+      "assets/exam4/exam4-1021-1.webp"
+    ],
+    "option_images": [
+      "assets/exam4/exam4-1021-optA.webp",
+      "assets/exam4/exam4-1021-optB.webp",
+      "assets/exam4/exam4-1021-optC.webp",
+      "assets/exam4/exam4-1021-optD.webp"
+    ],
+    "material": "2025年上半年，Q市12348公共法律服务热线有效接听解答咨询量（以下简称法律热线咨询量）为102428人次。按咨询事项分类统计，前十事项的咨询量合计占法律热线咨询量的85.85%，同比提升0.65个百分点。法律热线咨询量超过1万人次的共四项：咨询量最多的事项是民事诉讼程序，数量为20846人次，同比增长38.3%；其次为经济合同，数量为16819人次；第三名劳动合同与第四名劳动报酬相差无几，分别为10708人次、10682人次。",
+    "material_title": null,
+    "answer": "A",
+    "answer_letters": "A",
+    "explanation": "根据题干“······第二季度环比增量变化趋势的是”，可判定本题为增长量比较问题。定位统计图可知：2022年第一季度、第二季度Q市法律热线咨询量分别为34658人次、34027人次；2023年第一季度、第二季度Q市法律热线咨询量分别为47010人次、49483人次；2024年第一季度、第二季度Q市法律热线咨询量分别为42504人次、50085人次；2025年第一季度Q市法律热线咨询量为52802人次。定位文字材料可得：2025年上半年，Q市法律热线咨询量为102428人次。则2025年第二季度Q市法律热线咨询量为102428-52802=49626人次。（说明：2025年第二季度Q市法律热线咨询量本材料第一小题已计算过，本题求解时可直接用）。根据公式：增长量=现期量-基期量，可得2022-2025年Q市法律热线咨询量第二季度环比增量分别为：\n2022年第二季度，人次；\n2023年第二季度，人次；\n2024年第二季度，人次；\n2025年第二季度，人次。\n综上可知，环比增量呈先上升后下降趋势，且2022年第二季度环比增量（-600人次）>2025年第二季度环比增量（-3000人次），与A项变化趋势一致。\n故正确答案为A。\n速算提示：\n观察数据可知，2022年、2025年第二季度环比增量均为负，2023年、2024年第二季度环比增量均为正，即折线图第一个点和第四个点应处于较低的两个位置，排除C、D两项；2022年第二季度，人次，2025年第二季度，人次，则第四个点应为最低点，排除B项。\n\n⚡ 最快解法：⚡ 定性排除+粗算：第一步看正负——2022、2025年增量为负（Q2＜Q1），2023、2024年为正，折线首末两点应处低位，排除C、D；第二步粗算两端——2022年约34000−34700≈−600，2025年约49600−52800≈−3200，末点更低为最低点，排除B，锁定A，全程不需精算中间两年\n\n⚠ 易错点：\n- ⚠ '环比增量'误当'环比增速/同比增速'处理：本题只作减法（Q2−Q1），不需要除以基期\n- ⚠ 图中2025年只有一季度虚线柱（52802），Q2无现成数据，必须用文字'上半年102428'倒推出49626；漏掉这一步或误用2024年Q2的50085即全盘皆错\n- ⚠ '上半年102428'是累计值、图中各柱是当季值，累计与当期混排，比较前必须先拆分（总量−Q1）；且虚线柱是2025年实际数据而非预测，易被当成无效数据忽略\n- ⚠ 首点−631与末点−3176均为负，粗看同处低位易把B（末点非最低）误选，必须比较两端负值的高低",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070277",
+    "region": "湖北",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-1022",
+    "source": "exam4",
+    "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "根据上述资料，以下说法不正确的是：",
+    "options": [
+      "截至2018年11月底，至少七个类别应用下载量超过千亿次",
+      "2018年1-11月，互联网业务收入同比增长率：",
+      "截至2018年11月底，移动应用程序（APP）数量方面，游戏类应用领先",
+      "截至2018年11月底，排名前三的APP数量之和占移动应用程序总量的一半以上"
+    ],
+    "images": [
+      "assets/exam4/exam4-1022-1.webp",
+      "assets/exam4/exam4-1022-2.webp",
+      "assets/exam4/exam4-1022-3.webp",
+      "assets/exam4/exam4-1022-4.webp",
+      "assets/exam4/exam4-1022-5.webp",
+      "assets/exam4/exam4-1022-6.webp",
+      "assets/exam4/exam4-1022-7.webp",
+      "assets/exam4/exam4-1022-8.webp",
+      "assets/exam4/exam4-1022-9.webp",
+      "assets/exam4/exam4-1022-10.webp"
+    ],
+    "option_images": [
+      "",
+      "assets/exam4/exam4-1022-optB.webp",
+      "",
+      ""
+    ],
+    "material": "2018年1-11月，我国互联网和相关服务业发展态势良好，业务收入保持较快增长，盈利状况基本稳定。分领域看，网络销售、影音直播等应用深受用户欢迎，市场规模稳步扩大，网络生活服务市场活跃。\n一、总体运行情况\n        1-11月，我国规模以上互联网和相关服务企业（简称互联网企业）完成业务收入8518亿元，同比增长，增速较1-10月提高1.7个百分点，与去年同期基本持平。主要省份保持良好增长态势，互联网业务收入总量居前三位的广东、上海、北京互联网业务收入分别增长、和。\n二、分业务运行情况\n（一）信息服务业务\n        1-11月，信息服务收入达7615亿元，同比增长，其中，电子商务平台收入3212亿元，同比增长；网络游戏（包括客户端游戏、手机游戏、网页游戏等）业务收入1628亿元，同比增长。\n（二）互联网数据中心业务\n        1-11月，互联网企业完成互联网数据中心业务收入137亿元，同比增长；截至11月末，部署的服务器数量达138万台，同比增长。\n（三）互联网接入业务\n        1-11月，互联网企业完成互联网接入业务收入129亿元，同比下降，降幅较上半年和前三季度分别收窄6.9个和5个百分点。\n三、移动应用程序（APP）数量情况\n        我国市场上移动互联网应用数量小幅增长。截至11月底，我国市场上监测到的移动应用为447万款。11月份，我国第三方应用商店与苹果应用商店中新上架14.3万款移动应用。截至11月底，我国本土第三方应用商店移动应用数量超过266万款，苹果商店（中国区）移动应用数量超过181万款。\n        截至11月底，游戏类应用数量为137.6万款。生活服务类应用规模达54万款，排名第二。排名第三和第四的分别是电子商务类应用和主题壁纸类应用，规模分别为42万款和37.1万款。在市场热点类应用当中，以物流企业应用、货运运输服务应用和具有自有物流服务能力的电子商城为代表的智慧物流类应用数量超过2.4万款；而提供二维码扫码、转账等金融支付功能的网络支付类应用数量约为2.5万款。\n        截至11月底，第三方应用商店分发累计数量超过1.75万亿次。游戏类、系统工具类、影音播放类、社交通讯类、日常工具类、生活服务类和金融类应用下载量均超过千亿次，分别为3014亿次、2892亿次、2264亿次、1911亿次、1212亿次、1143亿次和1911亿次，其中游戏类、系统工具类和影音播放类应用下载量均突破两千亿次。其余各类应用中，下载总量超过500亿次的应用还有电子商务类（999亿次）、资讯阅读类（931亿次）和主题壁纸类（754亿次）。",
+    "material_title": null,
+    "answer": "B 2018年1-11月，互联网业务收入同比增长率：",
+    "answer_letters": "B",
+    "explanation": "A项：定位文字材料最后一段，“截至（2018年）11月底，第三方应用商店···。游戏类、系统工具类、影音播放类、社交通讯类、日常工具类、生活服务类和金融类应用下载量均超过千亿次，分别为···。其余各类应用中，下载总量超过500亿次的应用还有电子商务类（999亿次）、资讯阅读类（931亿次）和主题壁纸类（754亿次）。”可以看出，截至2018年11月底，共有游戏类······金融类，七个类别应用下载量超过千亿次。这仅仅是第三方应用商店的七类，还包括其他应用商店的，所以“至少七类”，正确；\nB项：定位文字材料第二段，“（2018年）1-11月，…互联网业务收入总量居前三位的广东、上海、北京互联网业务收入分别增长、和。”可知2018年1-11月，互联网业务收入同比增长率，错误；\nC项：定位文字材料倒数第二段，“截至（2018年）11月底，游戏类应用数量为137.6万款。生活服务类···54万款，排名第二。”可知，截至（2018年）11月底，移动应用程序（APP）数量方面，，故游戏类应用领先，正确；\nD项：定位文字材料倒数第二段，截至（2018年）11月底，游戏类应用数量为137.6万款。生活服务类排名第二为54万款。电子商务类应用排名第三为42万款。定位文字材料倒数第三段，截至（2018年）11月底，我国市场上监测到的移动应用为447万款。根据公式：比重，可计算出截至2018年11月底，排名前三的APP数量之和占移动应用程序总量的比重，即一半以上，正确。\n本题为选非题，故正确答案为B。\n\n⚡ 最快解法：⚡ 半数基准法+数值断言排除：D项不精算比重，直接比 137.6+54+42=233.6万款 与总量之半 447/2=223.5万款，233.6＞223.5 秒判'过半'成立；A（七类超千亿次且'至少'留余地）、C（游戏137.6万款居首）均为原文直查成立；B是唯一断言具体增速数值的选项，原文该数值空缺无法成立——选非题优先锁定'数值断言型'选项，答案B\n\n⚠ 易错点：\n- ⚠ A项'至少七类'的约数缓冲：七类超千亿次仅统计第三方商店口径，苹果等其他渠道未计入，勿因只数出七类就按'恰好七类'误判A错\n- ⚠ D项口径勿混：233.6万款与447万款同为'截至11月底'的APP数量（款）口径；若误用下载量（亿次）或与累计分发1.75万亿次混比即错，且社交通讯与金融下载量同为1911亿次，抄数易串行\n- ⚠ B项增速数值在所给文本中空缺，易因'找不到数据'而犹豫不选；选非题中给出具体数值/公式断言的选项最可疑，应以官方判定其与材料不符为准",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2456378",
+    "region": "浙江",
+    "year": "2020"
+  },
+  {
+    "id": "exam4-1023",
+    "source": "exam4",
+    "origin": "2019年福建省选调生考试《行政职业能力测验》",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "关于2017年不同行业实征税收和归宿税收，以下说法不正确的是（    ）。",
+    "options": [
+      "第二产业是营业税的主要转入产业",
+      "第三产业是营业税的主要转出产业",
+      "在所有行业中，营业税转出比例最大的是房地产行业",
+      "建筑业属于营业税的转入行业"
+    ],
+    "images": [
+      "assets/exam4/exam4-1023-1.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 在所有行业中，营业税转出比例最大的是房地产行业",
+    "answer_letters": "C",
+    "explanation": "A项：定位统计表，第一产业、第二产业、第三产业营业税的实征税收分别为3亿元、2065.97亿元、6946.22亿元；归宿税收分别为52.52亿元、3399.78亿元、5562.88亿元。三大产业营业税的转入规模分别为52.52-3=49.52亿元、3399.78-2065.97=1333.81亿元、5562.88-6946.22=-1383.34亿元，第二产业营业税的转入规模最大，为主要转入产业，正确；\nB项：定位统计表，第一产业、第二产业、第三产业营业税的实征税收分别为3亿元、2065.97亿元、6946.22亿元；归宿税收分别为52.52亿元、3399.78亿元、5562.88亿元。三大产业中只有第三产业的实征税收大于归宿税收，是主要转出产业，正确；\nC项：定位统计表，金融业营业税的实征税收和归宿税收分别为1478.54亿元、661.84亿元；房地产业营业税的实征税收和归宿税收分别为2368.8亿元、2265.24亿元。金融业的营业税转出比例，房地产业的营业税转出比例，房地产行业不是营业税转出比例最大的行业，错误；\nD项：定位统计表，建筑业营业税的实征税收和归宿税收分别为1921.7亿元、2376.54亿元，归宿税收大于实征税收，是营业税的转入行业，正确。\n本题为选非题，故正确答案为C。\n注：结合本篇材料第二题及第三题，可引申出转入产业/行业为归宿税收大于实征税收的产业/行业、转出产业/行业为实征税收大于归宿税收的产业/行业、转入规模为（归宿税收-实征税收）、转出比例为。\n\n⚡ 最快解法：⚡ 综合判断排除法+方向口算+截位直除：A/B/D三项只需一眼比较实征与归宿两数大小（第二产业正差1333.81最大→主要转入；第三产业三大产业中唯一实征>归宿→主要转出；建筑业1921.7<2376.54→转入），全部口算级；真正的计算只落在C——金融业与房地产业转出比例对比，分子差值816.7约为103.6的8倍而分母反而更小，量级碾压，一个反例即锁定答案C，无需逐行精算全部行业比例\n\n⚠ 易错点：\n- ⚠ 双口径四列串读：金融业实征增值税2.95与营业税1478.54、房地产业增值税1.66与营业税2368.8同列相邻极易取错，必须先锁定'营业税×实征/归宿'两列再读数\n- ⚠ '转出规模大'≠'转出比例大'：房地产业转出规模103.56亿元不算小，易误判其比例最大；实际转出比例仅约4.4%，被金融业约55%、交通运输约45.9%碾压，C项正是用'比例'替换'规模'设坑\n- ⚠ 双重陷阱叠加：方向上实征>归宿才叫转出（差为正）、归宿>实征为转入，勿把符号搞反；且本题为选'不正确'项，惯性选正确说法会错选A/B/D",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4708194",
+    "region": "福建",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1024",
+    "source": "exam4",
+    "origin": "2026年贵州省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "以下柱状图反映了2022~2025年间，哪一类商品市场规模同比增量的变化趋势（横轴位置代表增量为0）？",
+    "options": [
+      "户外服装",
+      "时尚服装",
+      "功能鞋类",
+      "时尚鞋类"
+    ],
+    "images": [
+      "assets/exam4/exam4-1024-1.webp",
+      "assets/exam4/exam4-1024-2.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 功能鞋类",
+    "answer_letters": "C",
+    "explanation": "根据题干“以下柱状图反映了2022~2025年间······同比增量的变化趋势（横轴位置代表增量为0）”，可判定本题为增长量比较问题。定位统计表可得2021~2025年我国户外服装、时尚服装、功能鞋类、时尚鞋类各年份市场规模。根据公式：增长量=现期量-基期量，结合柱形图变化趋势分析如下：\nA项，户外服装，2022年同比增长量=260.7-221.9>0，而柱状图中2022年同比增长量为负，不符合柱状图变化趋势，排除；\nB项，时尚服装，2022年同比增长量=673.1−771.9=−98.8亿元，2023年同比增长量=753.4−673.1=80.3亿元，2022年同比增长量的绝对值（98.8亿元）>2023年同比增长量的绝对值（80.3亿元），不符合柱状图变化趋势，排除；\nC项，功能鞋类，2022年同比增长量=735.6−749.1=-13.5亿元，2023年同比增长量=857.0−735.6=121.4亿元，2024年同比增长量=915.2−857.0=58.2亿元，2025年同比增长量=973.6−915.2=58.4亿元，符合柱状图变化趋势，当选；\nD项，时尚鞋类，2022年同比增长量=1094.3−1176.7=−82.4亿元，2023年同比增长量=1185.7−1094.3=91.4亿元，2023年同比增长量的绝对值（91.4亿元）是2022年同比增长量绝对值（82.4亿元）的1倍多，而柱状图中前者是后者的好几倍，不符合柱状图变化趋势，排除。\n故正确答案为C。\n\n⚡ 最快解法：⚡ 增长量做差+首年符号优先排除法：第一步只算四选项2022年增量（2022−2021）看正负——户外服装+38.8为正立即排除A；第二步用'负柱浅、正柱翻数倍'特征筛：功能鞋类−13.5→+121.4（约9倍反转）→+58.2→+58.4，形态吻合；再用绝对值倍数排除干扰项——时尚鞋类82.4对91.4仅1.1倍、时尚服装98.8大于80.3，均不符，锁定C。\n\n⚠ 易错点：\n- ⚠ 2022年是普遍下滑年，多数指标同比增量为负、柱应画在横轴下方；若忽略负增量或把全部柱当正值读，第一步符号比对就会失手\n- ⚠ 读表陷阱：'功能/户外/时尚'挂在'运动'之下，且'服装''鞋类'为竖排合并单元格，功能鞋类数据须取鞋类板块'运动—其中：功能'行（749.1/735.6/857.0/915.2/973.6），极易错位串行到服装板块的'功能'行\n- ⚠ 增量年份口径：2022年增量=2022−2021，四选项都需用到2021年列数据；漏看2021列或误以2020年为基期会使负值判断整体错位；D项还依赖'绝对值约1.1倍 vs 图中好几倍'的细节观察，只看正负号会误判D也符合",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16069832",
+    "region": "贵州",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-1025",
+    "source": "exam4",
+    "origin": "2025年山东省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "以下四个选项正确的是：",
+    "options": [
+      "2021年高技术制造业投入强度为4.33%",
+      "2022年青岛、济南、烟台经费投入占全省经费投入的40％以下",
+      "2022年山东省地区生产总值的增长量为4500亿元",
+      "2022年试验发展经费占总经费比重不到90%"
+    ],
+    "images": [],
+    "option_images": [
+      "",
+      "assets/exam4/exam4-1025-optB.webp",
+      "",
+      "assets/exam4/exam4-1025-optD.webp"
+    ],
+    "material": "2022年，全省R&D经费投入达到2180.4亿元，比上年增长12.1%；全省R&D经费投入强度（R&D经费与地区生产总值之比）达到2.49%，比上年提高0.14个百分点。\n       分活动类型看，全省基础研究经费89.5亿元，比上年增长21.4%；应用研究经费163.8亿元，增长37.2%；试验发展经费1927.1亿元，增长10.0%。基础研究、应用研究、试验发展经费所占比重分别为4.1%、7.5%和88.4%。\n       分活动主体看，企业R&D经费1943.2亿元，比上年增长11.3%；政府属研究机构R&D经费79.1亿元，增长0.3%；高等学校R&D经费114.3亿元，增长20.5%；其他主体R&D经费43.8亿元，增长74.9%。企业、政府属研究机构、高等学校R&D经费所占比重分别为89.1%、3.6%和5.2%。\n        分行业看，规模以上工业企业R&D经费投入为1728.7亿元，增长10.4%；其中高技术制造业R&D经费363.6亿元，增长33.7%。规模以上工业企业R&D经费投入强度（R&D经费与营业收入之比）为1.59%，比上年提高0.08个百分点；其中高技术制造业投入强度达到3.86%，提高0.47个百分点。规模以上工业企业R&D经费投入超过100亿元的行业大类有6个，分别为化学原料和化学制品制造业，计算机、通信和其他电子设备制造业，医药制造业，通用设备制造业，专用设备制造业，电气机械和器材制造业。这6个行业的R&D经费占全部规模以上工业企业的比重为50.2%。\n        分地区看，R&D经费投入超过100亿元的市有8个，依次是青岛（400.2亿元）、济南（346.8亿元）、烟台（197.5亿元）、潍坊（169.1亿元）、临沂（129.6亿元）、淄博（129.4亿元）、滨州（110.7亿元）、德州（109.0亿元）。R&D经费投入强度超过全省平均水平的市有10个，依次为滨州（3.72%）、日照（3.14%）、聊城（3.13%）、德州（3.00%）、淄博（2.94%）、济南（2.88%）、青岛（2.68%）、泰安（2.63%）、威海（2.55%）、东营（2.53%）。",
+    "material_title": null,
+    "answer": "D 2022年试验发展经费占总经费比重不到90%",
+    "answer_letters": "D",
+    "explanation": "A项：定位文字材料第四段可得，（2022年）高技术制造业投入强度达到3.86%，提高0.47个百分点。则2021年高技术制造业投入强度为3.86%-0.47%=3.39%，错误；\nB项：定位文字材料第一段可得，2022年，全省R&D经费投入达到2180.4亿元。定位文字材料第五段可得，（2022年）R&D经费投入超过100亿元的市有8个，依次是青岛（400.2亿元）、济南（346.8亿元）、烟台（197.5亿元）。根据公式：比重，可知2022年青岛、济南、烟台R&D经费投入占全省经费投入的比重为，错误；\nC项：定位文字材料第一段可得，2022年，全省R&D经费投入达到2180.4亿元，比上年增长12.1%；全省R&D经费投入强度（R&D经费与地区生产总值之比）达到2.49%，比上年提高0.14个百分点。根据公式：整体，可知2022年山东省地区生产总值为亿元。\n方法一：根据公式：基期量，可知2021年全省R&D经费投入为。根据公式：增长量=现期量-基期量，可知2022年山东省地区生产总值的增长量为亿元，并非4500亿元，错误；\n方法二：根据公式：两期比重，可得：，解得，根据公式：增长量，可知2022年山东省地区生产总值的增长量为亿元，并非4500亿元，错误；\nD项：定位文字材料第一段可得，2022年，全省R&D经费投入达到2180.4亿元。定位文字材料第二段可得，试验发展经费1927.1亿元，所占比重为88.4%。根据材料数据，88.4%＜90%，正确。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 读数优先+截位直除：综合判断先扫零计算选项——D项直接读第二段比重88.4%＜90%即可锁定；再用一步口算排除A（3.86%−0.47%=3.39%≠4.33%）和B（944.5/2180.4≈43%＞40%，分子截位944/2180）；C项最耗时，用两期比重差公式0.14≈2.49×(12.1−b)/1.121速得GDP增速b≈5.8%，增长量≈87566×5.8%/1.058≈4800亿元，量级即可排除4500亿元，无需精算\n\n⚠ 易错点：\n- ⚠ A项百分点加减方向陷阱：'提高0.47个百分点'说明2021年更低，基期=3.86%−0.47%=3.39%，误做成3.86%+0.47%=4.33%即落坑；'个百分点'不能当增速用\n- ⚠ C项双重换算缺一不可：2021年经费需÷(1+12.1%)，2021年强度需减0.14个百分点，漏任何一步或把强度当增速都会算错；且求GDP分母是强度2.49%不是增速12.1%\n- ⚠ 口径陷阱：B项分母是全省R&D经费2180.4亿元而非规上工业企业经费1728.7亿元；材料两个'投入强度'分母不同（GDP vs 营业收入），C项反推GDP必须用全省强度2.49%；6个行业50.2%的分母同样是1728.7亿元，勿混淆",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "10886509",
+    "region": "山东",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-1026",
+    "source": "exam4",
+    "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "关于H省电子商务交易，能够从上述资料中推出的是：",
+    "options": [
+      "2021年，跨境电商进出口交易额同比增长16%以上",
+      "2021年，网上零售额占商品、服务类电子商务交易额的比重高于上年水平",
+      "2020年，对个人电子商务交易额占商品、服务类电子商务交易额的38%以上",
+      "2020年，省内电子商务平台收取的平台交易服务费超过2亿元"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "2021年H省商品、服务类电子商务交易额为11526.13亿元，比上年同期增长21.8%，高于全国增速2.3个百分点。H省跨境电商进出口交易额为2018.3亿元，其中，出口1475.5亿元，同比增长15.7%；进口542.8亿元，同比增长16.0%。H省网上零售额为2948.2亿元，同比增长12.5%，其中，实物商品网上零售额为2426.4亿元，同比增长10.1%。\n        从交易对象看，2021年H省商品类电子商务交易额为8896.60亿元，同比增长16.6%；服务类电子商务交易额为2629.53亿元，同比增长43.5%。从交易主体看，2021年H省对单位电子商务交易额为7254.75亿元，同比增长19.8%，占商品、服务类电子商务交易额比重为62.9%；对个人电子商务交易额为4271.38亿元，同比增长25.4%。\n        2021年H省共有电子商务平台87个，在本省电商平台上实现交易金额为5354.93亿元，同比增长41.0%，收取的平台交易服务费为3.17亿元，同比增长49.5%。从地区分布来看，2021年本地电子商务平台拥有量最多的为Z市，有44个平台，实现交易金额4239.04亿元。",
+    "material_title": null,
+    "answer": "D 2020年，省内电子商务平台收取的平台交易服务费超过2亿元",
+    "answer_letters": "D",
+    "explanation": "A项：定位材料第一段可得：（2021年）H省跨境电商进出口交易额为2018.3亿元，其中，出口1475.5亿元，同比增长15.7%；进口542.8亿元，同比增长16.0%。进出口交易额=出口额+进口额，根据混合增长率口诀“混合后居中”可知，2021年跨境电商进出口交易额的同比增速在15.7%~16.0%之间，错误；\nB项：定位材料第一段可得：2021年H省商品、服务类电子商务交易额为11526.13亿元，比上年同期增长21.8%（b）······H省网上零售额为2948.2亿元，同比增长12.5%（a）。根据两期比重比较结论：当部分增长率（a）＜整体增长率（b）时，比重下降。12.5%＜21.8%，即2021年网上零售额占商品、服务类电子商务交易额的比重低于上年水平，错误；\nC项：定位材料第一段可得：2021年H省商品、服务类电子商务交易额为11526.13亿元（B），比上年同期增长21.8%（b）；定位材料第二段可得：（2021年H省）对个人电子商务交易额为4271.38亿元（A），同比增长25.4%（a）。根据公式：基期比重，则2020年占比为，2020年对个人电子商务交易额占商品、服务类电子商务交易额的比重不足38%，错误；\nD项：定位材料第三段可得：（2021年H省）在本省电商平台上······收取的平台交易服务费为3.17亿元，同比增长49.5%。根据公式：基期量，则2020年省内电子商务平台收取的平台交易服务费为亿元，正确。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 按'先易后难'验证：先做D——3.17/1.495，由1.495×2=2.99＜3.17一步判定基期服务费＞2亿元，答案即锁定；再快速排错：A用混合增速'居中不越端'（介于15.7%~16.0%）一步排除，B用12.5%＜21.8%判比重下降排除，C用现期占比37.1%（=1−62.9%）加增速比较（25.4%＞21.8%→比重上升→基期占比更小）免套公式排除\n\n⚠ 易错点：\n- ⚠ A项混合增长率边界误判：即便混合增速偏向进口端也严格小于16.0%（实际因出口基数更大更靠近15.7%），不能写成'16%以上'；也不能将15.7%与16.0%简单平均或直接取整体增速\n- ⚠ B项两期比重升降方向记反：部分增速(12.5%)小于整体增速(21.8%)时比重是下降；且易错把跨境电商(2018.3)或平台交易金额(5354.93)当整体基数，整体必须是商品服务类交易额11526.13\n- ⚠ C项基期比重公式分子分母易颠倒：应为A/B×(1+b)/(1+a)（a=25.4%为部分增速、b=21.8%为整体增速），颠倒后约39.8%＞38%会误判C正确",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5445866",
+    "region": "国考",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-1027",
+    "source": "exam4",
+    "origin": "2022年天津市公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "2020年1～9月，进口额占机床工具进口额比重超过10%的机床工具产品有几种？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "images": [
+      "assets/exam4/exam4-1027-1.webp",
+      "assets/exam4/exam4-1027-2.webp"
+    ],
+    "option_images": [],
+    "material": "2021年1～9月，我国机床工具进出口总额242.6亿美元，同比增长32.8%。其中，机床工具商品进口105.2亿美元，同比增长23.7%；出口137.4亿美元，同比增长40.8%。\n        从进口来源来看，2021年1～9月进口来源前三位分别是：日本34.5亿美元，同比增长37.8%；德国 22.2亿美元，同比增长11.0%；中国台湾14.3亿美元，同比增长36.1%。\n        从出口去向来看，2021年1～9月出口去向前三位分别是：美国17.5亿美元，同比增长27.4%；越南10.5亿美元，同比增长35.4%；印度8.8亿美元，同比增长67.8%。",
+    "material_title": null,
+    "answer": "D 4",
+    "answer_letters": "D",
+    "explanation": "方法一：根据题干“2020年1～9月······占······比重超过10%的机床工具产品有几种”，结合材料时间为2021年1～9月，可判定本题为基期比重问题。定位文字材料第一段可得：2021年1～9月，机床工具商品进口105.2亿美元，同比增长23.7%。根据公式：基期量，则2020年1～9月机床工具商品进口额亿美元。根据公式：比重，若比重超过10%，则部分＞整体×10%，即各类机床工具产品进口额＞85×10%=8.5亿美元。定位图1可得，2020年1～9月满足条件的机床工具产品有金属切削机床（36.7亿美元）、机床功能部件（含零件）（10.7亿美元）、切削刀具（10.7亿美元）、数控装置（10.6亿美元），共4种。\n方法二：根据题干“2020年1～9月······占······比重超过10%的机床工具产品有几种”，结合材料给出2020年1-9月各类型机床工具进口额，可判定本题为基期比重问题。定位图1可知2020年1-9月各类型机床工具进口额，则2020年1-9月机床工具进口额为36.7+10.7+10.7+10.6+7.7+4.5+2.2+1.2+0.8=85.1亿美元。根据公式：比重，若比重超过10%，则部分＞整体×10%，即各类机床工具产品进口额＞85.1×10%=8.51亿美元，满足条件的有金属切削机床（36.7亿美元）、机床功能部件（含零件）（10.7亿美元）、切削刀具（10.7亿美元）、数控装置（10.6亿美元），共4种。\n故正确答案为D。\n\n⚡ 最快解法：⚡ 阈值转化法：'比重>10%'等价于'部分>整体×10%'，省去逐个算比重。基期整体最稳做法是直接把图1九项2020年数据加总=85.1（免还原、免受23.7%增速干扰），阈值8.51；一眼扫浅色条，36.7、10.7、10.7、10.6四个＞8.51，直接数出4选D\n\n⚠ 易错点：\n- ⚠ 年份/颜色陷阱：图1上下两条，浅色=2020年（所求基期）、深色=2021年；若误用深色条（47.3、14.8、12.6、10.4…）并以2021年整体105.2×10%=10.52为阈值，只能数出3种而误选C\n- ⚠ 分母口径陷阱：必须以基期(2020年)整体85.1为基准，不能拿现期整体105.2×10%=10.52当阈值去筛2020年数据，两期口径错位虽在本题碰巧同结果，但方法论错误、变式题即翻车\n- ⚠ 图形维度陷阱：本题只用图1（进口），图2是出口且产品排列顺序不同，跨图看错行或把出口数据混入即全盘皆错",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5104804",
+    "region": "天津",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-1028",
+    "source": "exam4",
+    "origin": "2023年内蒙古公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "下列关于“十三五”期间我国人口发展状况，说法错误的是：",
+    "options": [
+      "我国人口自然增长率表现向下的态势",
+      "我国少儿抚养比表现出持续上升的态势",
+      "每年都需要两个多劳动人口（15-64岁）负担一个被抚养人口",
+      "老年抚养比表现出持续下降的态势"
+    ],
+    "images": [
+      "assets/exam4/exam4-1028-1.webp",
+      "assets/exam4/exam4-1028-2.webp"
+    ],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 老年抚养比表现出持续下降的态势",
+    "answer_letters": "D",
+    "explanation": "A项：定位表2可得2016-2020年我国人口出生率及死亡率。根据公式：人口自然增长率=出生率-死亡率，则“十三五”（2016-2020年）期间，我国人口自然增长率分别为：\n2016年：12.95‰-7.09‰=5.86‰；2017年：12.43‰-7.11‰=5.32‰；2018年：10.94‰-7.13‰=3.81‰；2019年：10.48‰-7.14‰=3.34‰；2020年：8.52‰-7.10‰=1.42‰。比较可知，“十三五”期间，我国人口自然增长率表现向下的态势。正确；\nB项：定位表2可得：2016-2020年我国少儿抚养比分别为：22.9%、23.4%、23.7%、23.8%、26.2%。比较可知，“十三五”期间，我国少儿抚养比表现出持续上升的态势。正确；\nC项：定位表2可得2016-2020年我国15~64岁人口占比。两个多劳动人口（15~64岁）负担一个被抚养人口，需满足，即，化简可得：（66.7%）<15~64岁人口占比<（75%），观察发现，2016-2020年我国15~64岁人口占比均在此范围内。因此，“十三五”期间，我国每年都需要两个多劳动人口（15~64岁）负担一个被抚养人口。正确；\nD项：定位表2可得：2016-2020年我国老年抚养比分别为：15.0%、15.9%、16.8%、17.8%、19.7%。比较可知，“十三五”期间，我国老年抚养比表现出持续上升的态势，并非下降。错误。\n本题为选非题，故正确答案为D。\n\n⚡ 最快解法：⚡ 直读秒杀法：选非题先扫『趋势性说法』——D项『老年抚养比持续下降』与表2读数15.0%→19.7%（逐年上升）直接矛盾，一眼锁定D为错误项，无需精算A/B/C即可交卷；若时间充裕再用A项做差（5.86→1.42‰递减）复核\n\n⚠ 易错点：\n- ⚠ 年份口径陷阱：『十三五』=2016-2020年，若误把2015年计入，2015年自然增长率12.07−7.11=4.96‰低于2016年的5.86‰，会误判A『向下态势』不成立而错选A\n- ⚠ 选非题方向陷阱：题目问『错误的是』，A、B、C均为正确说法，若惯性按『正确项』作答会错选A或B\n- ⚠ 抚养比分母陷阱：老年抚养比（15.0%→19.7%）与『65岁及以上人口占比』（10.8%→13.5%）同为%但分母不同（前者为15~64岁人口、后者为总人口），C项判断必须用15~64岁占比列式，不能拿年龄段占比或抚养比互相替代\n- ⚠ ‰与%量级混排：自然增长率做差结果仍为‰（如1.42‰），勿与%占比混淆量级",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509930",
+    "region": "内蒙古",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-1029",
+    "source": "exam4",
+    "origin": "2017年江苏省公务员录用考试《行测》题（C类）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "下列说法不正确的是：",
+    "options": [
+      "两次调查的5年间，江苏常住人口年平均增加21万人",
+      "两次调查的5年间，江苏常住人口中15~64岁人口下降了",
+      "两次调查的5年间，江苏常住人口中65岁及以上人口的增长率高于其他年龄段",
+      "2015年11月1日零时江苏常住人口中，小学文化程度以下（不含小学）人口为902万人"
+    ],
+    "images": [
+      "assets/exam4/exam4-1029-1.webp",
+      "assets/exam4/exam4-1029-2.webp",
+      "assets/exam4/exam4-1029-3.webp",
+      "assets/exam4/exam4-1029-4.webp",
+      "assets/exam4/exam4-1029-5.webp",
+      "assets/exam4/exam4-1029-6.webp"
+    ],
+    "option_images": [
+      "",
+      "assets/exam4/exam4-1029-optB.webp",
+      "",
+      ""
+    ],
+    "material": "在以2015年11月1日零时为标准时点进行的全国人口抽样调查中。江苏最终样本量占全省常住人口总数的。调查显示：2015年11月1日零时江苏常住人口为7973万人。同以2010年11月1日零时为标准时点进行的第六次全国人口普查相比，增加107万人，增长。\n        全省常住人口中，0~14岁人口为1064万人，占；15~64岁人口为5910万人，占；65岁及以上人口为999万人，占。同第六次全国人口普查相比，0~14岁人口的比重上升0.34个百分点，15~64岁人口的比重下降1.97个百分点，65岁及以上人口的比重上升1.64个百分点。\n        全省常住人口中，大专及以上文化程度人口为1230万人，高中（含中专）文化程度人口为1356万人；初中文化程度人口为2741万人；小学文化程度人口为1744万人。",
+    "material_title": null,
+    "answer": "B 两次调查的5年间，江苏常住人口中15~64岁人口下降了",
+    "answer_letters": "B",
+    "explanation": "A项：定位材料第一段，两次调查的5年间，江苏常住人口增加107万人，平均增加：万人，正确；\nB项：定位材料第一、二段，2015年11月1日零时江苏常住人口为7973万人，同第六次全国人口普查比增加107万人，其中15~64岁人口有5910万人，占比为，同第六次全国人口普查比重下降1.97百分点。故2010年11月1日零时江苏常住人口中15~64岁人口为：万人，下降率为：，错误；\nC项：定位材料第二段，2015年11月1日零时0～14岁人口占，同第六次全国人口普查相比，比重上升0.34个百分点；15～64岁人口占，比重下降1.97个百分点；65岁及以上人口占，比重上升1.64个百分点。根据两期比重比较结论：岁和65岁及以上人口的比重上升，则增长率大于常住人口增长率；岁人口的比重下降，则增长率小于常住人口增长率，故65岁及以上人口的增长率高于15～64岁人口的增长率。\n定位材料第一段，江苏常住人口增长率为，代入两期比重差公式：\n岁人口：，解得；\n65岁及以上人口：，解得，故65岁及以上人口的增长率最大，高于其他年龄段,正确；\nD项：定位材料第一段和第三段，2015年11月1日零时江苏常住人口为7973万人，全省常住人口中，大专及以上文化程度人口为1230万人，高中（含中专）文化程度人口为1356万人；初中文化程度人口为2741万人；小学文化程度人口为1744万人。则小学文化程度以下（不含小学）人口为：万人，正确。\n本题为选非题，故正确答案为B。\n\n⚡ 最快解法：⚡ 识陷阱+口算排除：A项107/5≈21直接排除；B项抓核心'百分点≠增长率'——基期量7866×(5910/7973+1.97%)≈5986万＞现期5910万，实际仅降约1.3%，选项按1.97个百分点报下降率必错，秒锁B；C项65+比重升幅1.64个百分点远大于0~14岁的0.34且基期占比更小，增长率必最大；D项倒减7973−7071=902口算验证\n\n⚠ 易错点：\n- ⚠ 把'比重下降1.97个百分点'直接当成15~64岁人口下降1.97%——百分点只能与比重做加减，人口下降率必须先回推基期比重76.1%和基期量5986万，实际约1.27%\n- ⚠ 跨段拼数据陷阱：基期总人口(7973−107=7866万)在第1段、比重变化百分点在第2段，漏读'同第六次全国人口普查相比'引导的数据则B、C无法求解\n- ⚠ 选非题要看清'不正确的是'；D项'小学以下（不含小学）'材料未直接给出，须用总人口倒减四档学历之和得902万，且'大专及以上'已含本科、研究生，各档不重叠",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2042106",
+    "region": "江苏",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-1030",
+    "source": "exam4",
+    "origin": "2024年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "资料分析",
+    "kp": "KP-X14",
+    "kp_name": "资料分析",
+    "stem": "能够从上述材料中推出的是：",
+    "options": [
+      "从2021年到2023年，H市第14周哨点医院ILI%逐年上升",
+      "2023年第14周，H市哨点医院报告流感样病例同比减少超过6000例",
+      "2023年第13周，H市国家级哨点医院报告流感样病例占全市比例超过10%",
+      "2023年第14周H市哨点医院报告流感样病例中，占比低于20%的年龄组有3个"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "2023年第14周，H市流感哨点监测医院（哨点医院）共报告流感样病例5187例，本周监测门诊就诊病人总数86749例，比上周增加5.76%，流感样病例的就诊比例（ILI%）为5.98%。\n（一）哨点医院ILI%监测情况\n        本周哨点医院共报告流感样病例总数为5187例，比上周增加4.49%，比去年同期减少56.16%，其中国家级哨点医院455例，比上周减少6.57%，比去年同期减少55.04%。城区哨点医院1899例，比上周减少19.40%，比去年同期减少55.46%；郊区、县（市）哨点医院3288例，比上周增加26.07%，比去年同期减少56.55%。本周全市哨点医院ILI%为5.98%，比上周低0.07个百分点，其中国家级哨点医院ILI%为2.12%，比上周高0.23个百分点。城区哨点医院ILI%为4.45%，比上周低0.56个百分点；郊区、县（市）哨点医院ILI%为7.46%，比上周高0.01个百分点。\n（二）哨点医院ILI%纵向比较\n        2023年第14周全市哨点医院ILI%为5.98%，比2022年同期低7.56个百分点，比2021年同期低0.66个百分点，其中国家级哨点医院ILI%为2.12%，比2022年同期低3.36个百分点，比2021年同期低4.67个百分点。城区哨点医院ILI%为4.45%，比2022年同期低6.81个百分点，比2021年同期低2.08个百分点；郊区、县（市）哨点医院ILI%为7.46%，比2022年同期低7.82个百分点，比2021年同期高0.54个百分点。\n（三）各年龄组流感样病例构成情况\n        2023年第14周各年龄组报告的流感样病例构成情况为：0~4岁组1472例，5~14岁组1103例，15~24岁组406例，25~59岁组1266例，60岁以上组940例。",
+    "material_title": null,
+    "answer": "B 2023年第14周，H市哨点医院报告流感样病例同比减少超过6000例",
+    "answer_letters": "B",
+    "explanation": "A项：定位材料第三段可得：2023年第14周H市哨点医院ILI%为5.98%，比2022年同期低7.56个百分点，比2021年同期低0.66个百分点。因2023年第14周H市哨点医院ILI%比2022年同期低，故并非逐年上升，错误；\nB项：定位材料第二段可得：2023年第14周H市哨点医院共报告流感样病例总数为5187例，比去年同期减少56.16%。根据公式：增长量，则2023年第14周，H市哨点医院报告流感样病例同比减少量例，即减少超过6000例，正确；\nC项：定位材料第二段可得：2023年第14周H市哨点医院共报告流感样病例总数为5187例（B），比上周增加4.49%（b），其中国家级哨点医院455例（A），比上周减少6.57%（a）。根据公式：基期比重，则2023年第13周，H市国家级哨点医院报告流感样病例占全市比例＜10%，错误；\nD项：定位材料第二、四段可得：2023年第14周H市哨点医院共报告流感样病例总数为5187例；各年龄组报告的流感样病例构成情况为：0~4岁组1472例，5~14岁组1103例，15~24岁组406例，25~59岁组1266例，60岁以上组940例。根据公式：部分=整体×比重，5187×20%=1037.4例，则2023年第14周H市哨点医院报告流感样病例中，占比低于20%的年龄组即流感样病例低于1037.4例的年龄组有15~24岁组（406例）、60岁以上组（940例），共2个，错误。\n故正确答案为B。\n\n⚡ 最快解法：⚡ 综合判断按'先易后难'排查：A项只看方向，2023年比2022年低7.56个百分点→非逐年上升，秒杀；B项减少量用百化分，56.16%≈9/16，减少量≈5187×(9/16)/(7/16)=5187×9/7≈6700例>6000例，直接锁定B，C、D无需再算；验证时C可先看现期比重455/5187≈8.8%，乘约1.12的修正后仍不到10%\n\n⚠ 易错点：\n- ⚠ A项方向陷阱：'低X个百分点'须加回，2022年同期=13.54%、2021年同期=6.64%，实际是2022年最高、2023年回落，惯性认为'逐年上升'会误判A\n- ⚠ B项公式陷阱：'减少56.16%'是负增长，减少量=5187×56.16%/(1-56.16%)≈6640例；若误算成5187×56.16%≈2913例，会误判'未超6000例'\n- ⚠ 口径陷阱：导语86749例与'+5.76%'是就诊总数及环比，与B项同比无关；C项基期比重要用'比上周'的+4.49%（分母）与-6.57%（分子）两个环比增速，方向相反勿代错\n- ⚠ D项计数陷阱：临界值1037.4例，5~14岁组1103例仅略高于临界值，粗心归入'低于'会把2个数成3个",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5911375",
+    "region": "浙江",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-1031",
     "source": "exam4",
     "origin": "2020年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -21976,7 +34630,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-656",
+    "id": "exam4-1032",
     "source": "exam4",
     "origin": "2025年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -22009,7 +34663,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-657",
+    "id": "exam4-1033",
     "source": "exam4",
     "origin": "2019年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -22025,10 +34679,10 @@ const EXAM4_DATA = [
     ],
     "images": [],
     "option_images": [
-      "assets/exam4/exam4-657-optA.webp",
-      "assets/exam4/exam4-657-optB.webp",
-      "assets/exam4/exam4-657-optC.webp",
-      "assets/exam4/exam4-657-optD.webp"
+      "assets/exam4/exam4-1033-optA.webp",
+      "assets/exam4/exam4-1033-optB.webp",
+      "assets/exam4/exam4-1033-optC.webp",
+      "assets/exam4/exam4-1033-optD.webp"
     ],
     "material": null,
     "material_title": null,
@@ -22047,7 +34701,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-658",
+    "id": "exam4-1034",
     "source": "exam4",
     "origin": "2020年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -22080,7 +34734,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-659",
+    "id": "exam4-1035",
     "source": "exam4",
     "origin": "2022年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -22113,7 +34767,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-660",
+    "id": "exam4-1036",
     "source": "exam4",
     "origin": "2019年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -22146,7 +34800,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-661",
+    "id": "exam4-1037",
     "source": "exam4",
     "origin": "2020年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -22179,7 +34833,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-662",
+    "id": "exam4-1038",
     "source": "exam4",
     "origin": "2021年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -22212,7 +34866,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-663",
+    "id": "exam4-1039",
     "source": "exam4",
     "origin": "2025年湖北省选调生招录考试综合知识和行政职业能力测验试卷（网友回忆版）",
     "type": "single",
@@ -22245,7 +34899,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-664",
+    "id": "exam4-1040",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（地市级网友回忆版）",
     "type": "single",
@@ -22278,7 +34932,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-665",
+    "id": "exam4-1041",
     "source": "exam4",
     "origin": "2017年天津市选调生选拔考试 综合知识试卷（精选）",
     "type": "single",
@@ -22311,7 +34965,7 @@ const EXAM4_DATA = [
     "year": "2017"
   },
   {
-    "id": "exam4-666",
+    "id": "exam4-1042",
     "source": "exam4",
     "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -22344,7 +34998,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-667",
+    "id": "exam4-1043",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -22377,7 +35031,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-668",
+    "id": "exam4-1044",
     "source": "exam4",
     "origin": "2019年上海市公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -22410,7 +35064,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-669",
+    "id": "exam4-1045",
     "source": "exam4",
     "origin": "2021年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -22443,7 +35097,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-670",
+    "id": "exam4-1046",
     "source": "exam4",
     "origin": "2024年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
     "type": "single",
@@ -22476,7 +35130,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-671",
+    "id": "exam4-1047",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -22509,7 +35163,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-672",
+    "id": "exam4-1048",
     "source": "exam4",
     "origin": "2020年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -22542,7 +35196,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-673",
+    "id": "exam4-1049",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -22575,7 +35229,304 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-674",
+    "id": "exam4-1050",
+    "source": "exam4",
+    "origin": "2019深圳市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "自2018年开始实施的国务院机构改革，强调要着眼于转变政府职能，关于改革后国务院部门的工作职责，下列说法错误的是（  ）。",
+    "options": [
+      "军官转业安置由退役军人事务部负责",
+      "水旱灾害防治由水利部负责",
+      "森林、湿地等资源调查和确权登记管理由自然资源部负责",
+      "流域水环境保护由生态环境部负责"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 水旱灾害防治由水利部负责",
+    "answer_letters": "B",
+    "explanation": "本题考查政治常识。2018年3月21日，中共中央印发了《深化党和国家机构改革方案》就统筹推进党政军群机构改革作出了全面安排部署，深化国务院机构改革是其中的一项重要任务。\nA项正确，根据《深化党和国家机构改革方案》的规定：“ （二十九）组建退役军人事务部。将民政部的退役军人优抚安置职责，人力资源和社会保障部的军官转业安置职责，以及中央军委政治工作部、后勤保障部有关职责整合，组建退役军人事务部。” 军官转业安置由退役军人事务部负责。\nB项错误，根据《深化党和国家机构改革方案》的规定：“ （三十）组建应急管理部。将国家安全生产监督管理总局的职责，国务院办公厅的应急管理职责，公安部的消防管理职责，民政部的救灾职责，国土资源部的地质灾害防治、水利部的水旱灾害防治、农业部的草原防火、国家林业局的森林防火相关职责，中国地震局的震灾应急救援职责以及国家防汛抗旱总指挥部、国家减灾委员会、国务院抗震救灾指挥部、国家森林防火指挥部的职责整合，组建应急管理部。” 水旱灾害防治由应急管理部负责。\nC项正确，根据《深化党和国家机构改革方案》的规定：“ （二十四）组建自然资源部。将国土资源部的职责，国家发展和改革委员会的组织编制主体功能区规划职责，住房和城乡建设部的城乡规划管理职责，水利部的水资源调查和确权登记管理职责，农业部的草原资源调查和确权登记管理职责，国家林业局的森林、湿地等资源调查和确权登记管理职责，国家海洋局的职责，国家测绘地理信息局的职责整合，组建自然资源部。”森林、湿地等资源调查和确权登记管理由自然资源部负责。\nD项正确，根据《深化党和国家机构改革方案》的规定：“ （二十五）组建生态环境部。将环境保护部的职责，国家发展和改革委员会的应对气候变化和减排职责，国土资源部的监督防止地下水污染职责，水利部的编制水功能区划、排污口设置管理、流域水环境保护职责，农业部的监督指导农业面源污染治理职责，国家海洋局的海洋环境保护职责，国务院南水北调工程建设委员会办公室的南水北调工程项目区环境保护职责整合，组建生态环境部。”流域水环境保护由生态环境部负责。\n本题为选非题，故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2385129",
+    "region": "深圳市考",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1051",
+    "source": "exam4",
+    "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "关于我国航空探月技术，下列说法错误的是（    ）。",
+    "options": [
+      "空间站的温控系统采用流体回路以使温度保持适宜",
+      "嫦娥五号在月表展示的国旗采用有机刚性纤维制成",
+      "嫦娥四号的“腿”所用“嫦娥钢”兼具至刚至柔特性",
+      "鹊桥二号中继星采用前所未有的环月大椭圆冻结轨道"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 嫦娥五号在月表展示的国旗采用有机刚性纤维制成",
+    "answer_letters": "B",
+    "explanation": "本题考查科技常识。\nA项正确，中国空间站在太空运行时，会面临极端温差环境，向阳面温度极高、背阳面温度极低，为保证舱内设备与航天员适宜的工作生活温度，空间站采用了流体回路温控系统。该系统通过特殊导热流体在管路内循环流动，均匀收集、传递和散发热量，配合辐射散热、主动控温等技术，实现全舱段温度精准稳定调控，确保各类科学实验设备正常运转、航天员生命安全得到可靠保障，是空间站长期在轨运行的关键温控技术之一。\nB项错误，2020年11月24日，长征五号遥五运载火箭搭载嫦娥五号探测器成功发射升空并将其送入预定轨道。嫦娥五号搭载并在月球表面成功展示的国旗，是我国首次在月表实现独立展示的国旗。这面国旗主要采用国产高性能芳纶纤维材料，该面料在极端紫外条件下展现出优良的耐日晒牢度，同时从根本上解决了极端条件下颜料热升华及热迁移牢度的问题。故“有机刚性纤维”表述错误，应为“高性能芳纶纤维”。\nC项正确，嫦娥四号是中国探月工程二期发射的月球探测器，也是人类第一个着陆月球背面的探测器。嫦娥四号着陆器于2019年1月3日在月球背面预选区着陆，其着陆缓冲机构，也就是俗称的“腿”，采用了特制的“嫦娥钢”合金材料。这种特种钢材同时具备极高的结构强度与优异的韧性，即“至刚至柔”特性，“刚”可保证着陆支撑结构稳定可靠，“柔”能在着陆瞬间有效吸收巨大冲击能量，大幅降低着陆器与月面接触时的震动与损伤，为软着陆全过程提供关键安全保障。\nD项正确，2024年3月20日8时31分，鹊桥二号中继卫星由长征八号遥三运载火箭在中国文昌航天发射场成功发射升空。鹊桥二号中继星采用环月大椭圆冻结轨道作为使命轨道，这是中国探月工程中首次使用该类型轨道。由于月球外形结构不规则，靠近月球飞行的航天器受到月球引力等因素作用，飞行轨道易产生偏差。环月大椭圆冻结轨道是处于稳定状态的环月轨道，航天器在该轨道飞行，能够使飞行轨道的偏差最小化。选择环月大椭圆冻结轨道作为使命轨道，不仅能提高鹊桥二号的通信速率，大幅提高对月球南极区域的通信覆盖能力，还可以节省卫星燃料，让鹊桥二号可以在该轨道上长期驻留。\n本题为选非题，故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070095",
+    "region": "云南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-1052",
+    "source": "exam4",
+    "origin": "2022年广东省公务员录用考试《行测》题（乡镇卷）（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "根据《农村人居环境整治提升五年行动方案（2021-2025年）》，改善农村人居环境是实施乡村振兴战略的重点任务，事关广大农民根本福祉，事关农民群众健康。以下选项不符合“推动村容村貌整体提升”要求的是：",
+    "options": [
+      "加强传统村落和历史文化名村名镇保护",
+      "引导鼓励村民通过栽植果蔬、花木等开展庭院绿化",
+      "加快实现由政府全额支付农村生活垃圾处理等费用",
+      "开展农村生活垃圾分类与资源化利用示范县创建"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 加快实现由政府全额支付农村生活垃圾处理等费用",
+    "answer_letters": "C",
+    "explanation": "本题考查政治常识。\nA项正确，《农村人居环境整治提升五年行动方案（2021-2025年）》在“五、推动村容村貌整体提升”部分指出：“（十三）加强乡村风貌引导。大力推进村庄整治和庭院整治，编制村容村貌提升导则，优化村庄生产生活生态空间，促进村庄形态与自然环境、传统文化相得益彰。加强村庄风貌引导，突出乡土特色和地域特点，不搞千村一面，不搞大拆大建。弘扬优秀农耕文化，加强传统村落和历史文化名村名镇保护，积极推进传统村落挂牌保护，建立动态管理机制。”\nB项正确，《农村人居环境整治提升五年行动方案（2021-2025年）》在“五、推动村容村貌整体提升”部分指出：“（十二）推进乡村绿化美化。深入实施乡村绿化美化行动，突出保护乡村山体田园、河湖湿地、原生植被、古树名木等，因地制宜开展荒山荒地荒滩绿化，加强农田（牧场）防护林建设和修复。引导鼓励村民通过栽植果蔬、花木等开展庭院绿化，通过农村‘四旁’（水旁、路旁、村旁、宅旁）植树推进村庄绿化，充分利用荒地、废弃地、边角地等开展村庄小微公园和公共绿地建设。支持条件适宜地区开展森林乡村建设，实施水系连通及水美乡村建设试点。”\nC项错误，加快实现由政府全额支付农村生活垃圾处理等费用不属于《农村人居环境整治提升五年行动方案（2021-2025年）》的内容。\nD项正确，《农村人居环境整治提升五年行动方案（2021-2025年）》在“四、全面提升农村生活垃圾治理水平”部分指出：“（十）推进农村生活垃圾分类减量与利用。加快推进农村生活垃圾源头分类减量，积极探索符合农村特点和农民习惯、简便易行的分类处理模式，减少垃圾出村处理量，有条件的地区基本实现农村可回收垃圾资源化利用、易腐烂垃圾和煤渣灰土就地就近消纳、有毒有害垃圾单独收集贮存和处置、其他垃圾无害化处理。有序开展农村生活垃圾分类与资源化利用示范县创建。协同推进农村有机生活垃圾、厕所粪污、农业生产有机废弃物资源化处理利用，以乡镇或行政村为单位建设一批区域农村有机废弃物综合处置利用设施，探索就地就近就农处理和资源化利用的路径······”\n本题为选非题，故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4673238",
+    "region": "广东",
+    "year": "2022"
+  },
+  {
+    "id": "exam4-1053",
+    "source": "exam4",
+    "origin": "2019年青海省法院、检察院录用考试《行测》题",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "下列关于新民主主义革命时期大事件的表述，不正确的是：",
+    "options": [
+      "古田会议确立了人民军队建设的基本原则，重申了党对军队的绝对领导",
+      "中共二大第一次明确提出了彻底的反帝反封建的民主革命纲领",
+      "洛川会议提出了建立广泛的抗日民族统一战线，标志着党的全面抗战路线正式形成",
+      "毛泽东在党的六届六中全会上强调“共产党员应该是实事求是的模范，共产党员不论何时何地都不应该把个人利益放在第一位”"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 洛川会议提出了建立广泛的抗日民族统一战线，标志着党的全面抗战路线正式形成",
+    "answer_letters": "C",
+    "explanation": "本题考查毛中特。\nA项正确，1929年12月，红军第四军党的第九次代表大会在福建省上杭县古田村召开，即“古田会议”。会议总结了红四军成立以来军队建设方面的经验教训，确立了人民军队建设的基本原则，规定了红军的性质、宗旨和任务，重申了中国共产党对红军（军队）实行绝对领导的原则，确立了“思想建党，政治建军”的建党建军原则。会议选举毛泽东为中共红四军前敌委员会书记。\nB项正确，中共二大第一次明确提出了彻底的反帝反封建的民主革命纲领。1922年7月16日至23日，中国共产党第二次全国代表大会在上海举行。大会通过的宣言实际上制定了中国共产党的最低纲领和最高纲领。党的最低纲领，即党在民主革命阶段的纲领是：消除内乱，打倒军阀，建设国内和平；推翻国际帝国主义的压迫，达到中华民族完全独立；统一中国为真正的民主共和国。党的最高纲领是：组织无产阶级，用阶级斗争的手段，建立劳农专政的政治，铲除私有财产制度，渐次达到一个共产主义社会。\nC项错误，1935年底，中共中央在瓦窑堡召开会议。毛泽东根据会议精神，在党的活动分子会议上作了《论反对日本帝国主义的策略》的报告，确定了建立广泛的抗日民族统一战线的方针，统一了党内思想。1937年8月22日至25日，中共中央政治局在陕北洛川县冯家村召开了扩大会议，即“洛川会议”。洛川会议通过了《中共中央关于目前形势与党的任务的决定》，毛泽东代表中央政治局对会议作了总结，回答了讨论中提出的问题。他指出，必须坚持抗日民族统一战线中的独立自主原则，一定要实行党对抗战的领导，依靠人民群众，实行全面抗战，反对片面抗战、反对妥协退让、民族革命战争才能获得彻底胜利。因此，洛川会议标志着党的全面抗战路线正式形成。\nD项正确，1938年9月至11月，党的扩大的六届六中全会提出和制定的关于党的建设的一系列重要决策，对于党的建设产生了深远影响。毛泽东在会上强调：“共产党员无论何时何地都不应以个人利益放在第一位，而应以个人利益服从于民族的和人民群众的利益······共产党员应是实事求是的模范，又是具有远见卓识的模范。”\n本题为选非题，故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2439968",
+    "region": "青海",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1054",
+    "source": "exam4",
+    "origin": "2017年422联考《行测》题（内蒙古卷）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "磁共振成像系统（MRI）不可能对人体造成下列哪一伤害：",
+    "options": [
+      "强静磁场",
+      "随时间变化的梯度场",
+      "射频场导致热效应",
+      "对人体的高能辐射"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 对人体的高能辐射",
+    "answer_letters": "D",
+    "explanation": "磁共振的基本原理：是将人体置于特殊的磁场中，用无线电射频脉冲激发人体内氢原子核，引起氢原子核共振，并吸收能量。在停止射频脉冲后，氢原子核按特定频率发出射电信号，并将吸收的能量释放出来，被体外的接受器收录，经电子计算机处理获得图像，这就叫做核磁共振成像。\n它对疾病的诊断具有很大的潜在优越性。它可以直接作出横断面、矢状面、冠状面和各种斜面的体层图像，不会产生CT检测中的伪影；不需注射造影剂；无电离辐射。MRI对检测脑内血肿、脑外血肿、脑肿瘤、颅内动脉瘤、动静脉血管畸形、脑缺血、椎管内肿瘤、脊髓空洞症和脊髓积水等颅脑常见疾病非常有效，同时对腰椎椎间盘后突、原发性肝癌等疾病的诊断也很有效。\n核磁共振虽然广泛应用于疾病的检测，但它存在许多可能的伤害。MRI可能对人体造成的伤害主要包括以下方面：（1）强静磁场的危害。强静磁场是在有铁磁性物质存在的情况下，不论是埋植在患者体内还是在磁场范围内，都可能是危险因素。尤其是在高强度的静磁场中工作的员工，高强磁场有可能引起周围电子仪器和设备失效，影响带有心脏起搏器和胰岛素泵（或其他金属植入物）的人员健康。\n（2）随时间变化的梯度场也会对人体造成伤害，因为其在受试者体内诱导产生电场而兴奋神经或肌肉。外周神经兴奋是梯度场安全的上限指标。在足够强度下，可以产生外周神经兴奋（如刺痛或叩击感），甚至引起心脏兴奋或心室振颤。\n（3）射频场（RF）的致热效应：RF致热效应被认为是组织温度升高的唯一方式，因为它能穿透表层组织，直接加热组织内部。以眼睛为例，血管相对缺乏，因此散热慢且效率低，在RF辐射作用下有可能对视组织造成热损伤。\n（4）噪声：MRI运行过程中产生的各种噪声，可能使某些患者的听力受到损伤。患者可有烦躁、语言交流障碍、焦虑、短时失聪和潜在的永久性听力损害。\n据此可知A、B、C三项正确。\n磁共振仪在工作时，会在人体周围产生一个超强磁场，接着向人体发射电磁波。但是电磁波对人的辐射危害极小，甚至都比不上你出去晒太阳时紫外线对你的伤害，真正有害的是CT等，故D项错误。\n本题为选非题，故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2050078",
+    "region": "内蒙古",
+    "year": "2017"
+  },
+  {
+    "id": "exam4-1055",
+    "source": "exam4",
+    "origin": "2023年山东省专额定向选调生笔试 （考生回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "售卖过期兽药属于（    ）。",
+    "options": [
+      "销售伪劣产品罪",
+      "生产销售有毒有害商品罪",
+      "非法经营罪",
+      "销售过期商品罪"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 销售伪劣产品罪",
+    "answer_letters": "A",
+    "explanation": "本题考查法律常识。\nA项正确，根据《中华人民共和国刑法》第一百四十条规定：“生产者、销售者在产品中掺杂、掺假，以假充真，以次充好或者以不合格产品冒充合格产品，销售金额五万元以上不满二十万元的，处二年以下有期徒刑或者拘役，并处或者单处销售金额百分之五十以上二倍以下罚金；销售金额二十万元以上不满五十万元的，处二年以上七年以下有期徒刑，并处销售金额百分之五十以上二倍以下罚金；销售金额五十万元以上不满二百万元的，处七年以上有期徒刑，并处销售金额百分之五十以上二倍以下罚金；销售金额二百万元以上的，处十五年有期徒刑或者无期徒刑，并处销售金额百分之五十以上二倍以下罚金或者没收财产。”题干中，售卖过期兽药构成销售伪劣兽药罪，销售伪劣兽药罪属于销售伪劣产品罪类罪名。\nB项错误，根据《中华人民共和国刑法》第一百四十四条规定：“在生产、销售的食品中掺入有毒、有害的非食品原料的，或者销售明知掺有有毒、有害的非食品原料的食品的，处五年以下有期徒刑，并处罚金；对人体健康造成严重危害或者有其他严重情节的，处五年以上十年以下有期徒刑，并处罚金；致人死亡或者有其他特别严重情节的，依照本法第一百四十一条的规定处罚。”题干中，售卖过期兽药不符合生产销售有毒有害商品罪的犯罪构成。\nC项错误，根据《中华人民共和国刑法》第二百二十五条规定：“违反国家规定，有下列非法经营行为之一，扰乱市场秩序，情节严重的，处五年以下有期徒刑或者拘役，并处或者单处违法所得一倍以上五倍以下罚金；情节特别严重的，处五年以上有期徒刑，并处违法所得一倍以上五倍以下罚金或者没收财产：（一）未经许可经营法律、行政法规规定的专营、专卖物品或者其他限制买卖的物品的；（二）买卖进出口许可证、进出口原产地证明以及其他法律、行政法规规定的经营许可证或者批准文件的；（三）未经国家有关主管部门批准非法经营证券、期货、保险业务的，或者非法从事资金支付结算业务的；（四）其他严重扰乱市场秩序的非法经营行为。”题干中，售卖过期兽药不符合非法经营罪的犯罪构成。\nD项错误，刑法中没有该罪名。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12864530",
+    "region": "选调",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-1056",
+    "source": "exam4",
+    "origin": "2023年上海市公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "甲系某地不动产登记中心工作人员，利用收取买房托管资金等职务便利，采取收取托管资金不入账等方式，非法获取人民币6000多万元，并用于个人奢侈消费，至案发时已挥霍殆尽。甲的行为构成：",
+    "options": [
+      "贪污罪",
+      "挪用公款罪",
+      "私分国有资产罪",
+      "滥用职权罪"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "在长三角（上海）智慧互联网医院，居家“数字”照护、“无墙医院”等新场景正渐次落地······围绕城市数字化转型工作，以提供更具温度的高品质生活为原则，青浦区在健康领域打造“长三角数字干线样板间”，为推进健康上海行动注入新内涵，同时也为长三角医疗数字化转型探索新路。\n        家住青浦区莲湖村76岁的李大伯由于偏瘫长期卧床，家人为他申请了家庭病床，莲湖村卫生站的家庭医生通过远程监测设备发现李大伯有心脏早搏异样情况，赶紧利用移动终端“健康云”远程协同平台向上级——朱家角人民医院发起远程门诊申请，经心内科医生看诊后开具了处方，病人足不出户，在床旁就享受到了优质医疗资源下沉服务。\n        朱家角人民医院不仅仅是一家实体医院，也是长三角（上海）智慧互联网医院的所在地。在这里，数字转型赋能便捷就医的青浦“样板”，正不断释放红利：“拆掉”医院物理概念上的围墙，为更多当地百姓看病带来便利。青浦区卫生健康委主任介绍，长三角（上海）智慧互联网医院自2020年10月正式投入运营，这一健康“数字枢纽”借助长三角医疗健康数字共享与交换平台，联合市级优质医疗资源，已逐渐实现与6家三甲医院的“对接”，并向下辐射到青浦区内3家医疗机构、12家社区卫生服务中心，以及12个村卫生室（站）。\n        2021年年初，上海市“便捷就医服务”数字化转型工作吹响号角，按照工作方案提出的“便捷就医”应用场景、探索2-3个数字健康城区的规划，青浦作为本市高质量发展的数字健康城区先行区，充分运用先进技术手段、现代健康理念，筑牢数字健康城区健康“网底”。让人印象深刻的是，青浦“数字干线”的服务半径越来越大：当前，长三角（上海）智慧互联网医院已向浙江嘉善二院、江苏吴江五院、安徽霍邱一院等长三角区域辐射。家住苏州吴江的王阿姨最近发现视力模糊，选择在吴江五院就诊，由于病情较为复杂，吴江五院的医生通过长三角（上海）智慧互联网医院预约了复旦大学附属眼耳鼻喉科医院的眼科专家进行会诊。会诊时，上海专家直接调阅了患者在吴江的检查报告及医学影像，患者不用来上海就完成了就诊。确定诊疗方案后，王阿姨需要持续用药一段时间，同样在长三角（上海）智慧互联网医院在线复诊后，实现了“在线便捷配药、药品快递到家”。通过跨域的互联互通互认及新型医疗服务模式，王阿姨不出吴江，就享受到了上海的优质医疗资源。上海市卫健委提供的信息显示，在对长三角地区患者的就医需求、就诊路径、疾病谱情况进行精准分析，并以此为基础建成长三角一体化示范区试点医院间检验检查结果的互认平台后，上海已与吴江、嘉善共同研究了三地（青浦、吴江、嘉善）医疗健康信息互认的业务规范，将进一步加速推进示范区试点医院间检验检查报告的互联互通互认工作，为居民在家门口带来更多就医体验度、获得感。",
+    "material_title": null,
+    "answer": "A 贪污罪",
+    "answer_letters": "A",
+    "explanation": "本题考查法律常识。\nA项正确，根据《中华人民共和国刑法》第三百八十二条第一款规定：“国家工作人员利用职务上的便利，侵吞、窃取、骗取或者以其他手段非法占有公共财物的，是贪污罪。”第九十三条规定：“本法所称国家工作人员，是指国家机关中从事公务的人员。国有公司、企业、事业单位、人民团体中从事公务的人员和国家机关、国有公司、企业、事业单位委派到非国有公司、企业、事业单位、社会团体从事公务的人员，以及其他依照法律从事公务的人员，以国家工作人员论。”题中，甲作为国家工作人员，利用职务上的便利将6000多万元非法占为己有，构成贪污罪。\nB项错误，根据《中华人民共和国刑法》第三百八十四条第一款规定：“国家工作人员利用职务上的便利，挪用公款归个人使用，进行非法活动的，或者挪用公款数额较大、进行营利活动的，或者挪用公款数额较大、超过三个月未还的，是挪用公款罪，处五年以下有期徒刑或者拘役；情节严重的，处五年以上有期徒刑。挪用公款数额巨大不退还的，处十年以上有期徒刑或者无期徒刑。”挪用公款罪的行为人仅是挪用，不以非法占为己有为目的。题中，甲将6000多万元用于个人奢侈消费，至案发时已挥霍殆尽，明显具有非法占为己有的目的，不构成挪用公款罪。\nC项错误，根据《中华人民共和国刑法》第三百九十六条第一款规定：“国家机关、国有公司、企业、事业单位、人民团体，违反国家规定，以单位名义将国有资产集体私分给个人，数额较大的，对其直接负责的主管人员和其他直接责任人员，处三年以下有期徒刑或者拘役，并处或者单处罚金；数额巨大的，处三年以上七年以下有期徒刑，并处罚金。”题中，甲并未将国有资产私分，不构成私分国有资产罪。\nD项错误，根据《中华人民共和国刑法》第三百九十七条第一款规定：“国家机关工作人员滥用职权或者玩忽职守，致使公共财产、国家和人民利益遭受重大损失的，处三年以下有期徒刑或者拘役；情节特别严重的，处三年以上七年以下有期徒刑。本法另有规定的，依照规定。”题中，甲并未滥用职权，而是利用职务上的便利非法占有公共财物，不构成滥用职权罪。\n故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5423726",
+    "region": "上海",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-1057",
+    "source": "exam4",
+    "origin": "2019年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "下列疾病与其部分临床表现对应错误的是：",
+    "options": [
+      "糖尿病——多饮、多尿、多食、疲乏无力",
+      "水俣病——麻木、惊厥、精神迟钝、视力障碍",
+      "甲亢症——眩晕、嗜睡、厌食、肌肉无力、记忆力减退",
+      "脑中风——呕吐、流涎、意识障碍、一侧肢体感觉异常"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 甲亢症——眩晕、嗜睡、厌食、肌肉无力、记忆力减退",
+    "answer_letters": "C",
+    "explanation": "A项正确，糖尿病是一组以高血糖为特征的代谢性疾病。患者临床表现主要为：（1）多饮、多尿、多食和消瘦。严重高血糖时出现典型的“三多一少”症状，多见于1型糖尿病。（2）疲乏无力，肥胖。多见于2型糖尿病。\nB项正确，水俣病是因食入被有机汞污染河水中的鱼、贝类所引起的甲基汞为主的有机汞中毒或是孕妇吃了被有机汞污染的海产品后引起婴儿患先天性水俣病，是有机汞侵入脑神经细胞而引起的一种综合性疾病。主要是表现为神经精神症状：（1）肢体表现：感觉障碍、疼痛、麻木、无力、步行困难、共济失调、偏瘫、震颤等。（2）精神症状：精神迟钝、性格异常、智力迟钝、大发作性癫痫、发笑、意识模糊、惊厥等。（3）其他神经系统障碍：咀嚼吞咽困难、言语不清、耳聋、视力障碍、斜视、畏光等。\nC项错误，甲亢症是由多种原因引起的甲状腺激素分泌过多所致的一组常见内分泌疾病。主要临床表现为多食、消瘦、畏热、多汗、心悸、激动等高代谢症候群，神经和血管兴奋增强，以及不同程度的甲状腺肿大和眼突、手颤、胫部血管杂音等为特征，严重的可出现甲亢危相、昏迷甚至危及生命。因此，选项中临床表现说法错误。\nD项正确，脑中风是一组以脑部缺血及出血性损伤症状为主要临床表现的疾病。脑中风的症状包括：（1）头痛：无论是脑出血或脑梗死，头痛非常常见，亦是一个重要的脑中风症状和信号。（2）呕吐：一般是伴随头痛一起出现的，也非常常见，其特点是多为喷射状呕吐。如遇有呕吐咖啡色（酱油样或棕黑色）液体，表示病情非常严重。（3）眩晕：眩晕还多伴有呕吐或耳鸣，是脑中风的症状中比较常见的。（4）一侧肢体和面部的感觉异常。（5）口角流涎（流口水）：出现口角斜、流口水或食物从口角流出的现象，要引起足够的重视。（6）突发的视感障碍：表现为看不见左或右的物体或视觉缺损，也可以表现为一过性的眼前发黑或眼前突然飞过一只蚊子的感觉。（7）突发的言语不清和吞咽呛咳症状：表现为病人说话不清，吐词困难，喝水或吞咽时呛咳。（8）意识障碍：表现为神志模糊不清、呼吸不应、打呼噜，严重的可出现深度昏迷。\n本题为选非题，故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2387677",
+    "region": "浙江",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1058",
+    "source": "exam4",
+    "origin": "2019年湖北省选调生招录考试《综合知识和行政职业能力测验》题",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X15",
+    "kp_name": "历史常识",
+    "stem": "关于我国现行个人所得税法，下列表述不正确的是：",
+    "options": [
+      "我国个人所得税实行超额累进税率",
+      "继续教育支出可以在个人所得税应纳税所得中扣除",
+      "个人取得单位发放的实物不属于个人所得税的应纳税所得",
+      "非独生子女在进行个人所得税的赡养老人专项附加扣除时最高不超过1000元"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": "2018年6月，某市发生重大洪涝灾害。市领导亲临现场指挥，并由市政府授权市水利局全权负责抢险救灾实施工作。在严重的自然灾害面前，市水利局局长黄某勇于担当，积极组织当地干部群众，团结一心，奋力抢险救灾。黄某多次到相关街道进行宣传教育、沟通协调，保证了救灾工作的顺利进行，圆满地完成了抢险救灾任务。2018年水利局绩效考核中，群众满意度位居前列。",
+    "material_title": null,
+    "answer": "C 个人取得单位发放的实物不属于个人所得税的应纳税所得",
+    "answer_letters": "C",
+    "explanation": "本题考查法律常识。\nA项正确，《个人所得税法》第三条规定：“个人所得税的税率：（一）综合所得，适用百分之三至百分之四十五的超额累进税率；（二）经营所得，适用百分之五至百分之三十五的超额累进税率；（三）利息、股息、红利所得，财产租赁所得，财产转让所得和偶然所得，适用比例税率，税率为百分之二十。”因此，我国个人所得税实行超额累进税率。此外，超额累进税率是把征税对象的数额划分为若干等级，对每个等级部分的数额分别规定相应税率，分别计算税额，各级税额之和为应纳税额。\nB项正确，《个人所得税法》第六条第四款规定：“本条第一款第一项规定的专项扣除，包括居民个人按照国家规定的范围和标准缴纳的基本养老保险、基本医疗保险、失业保险等社会保险费和住房公积金等；专项附加扣除，包括子女教育、继续教育、大病医疗、住房贷款利息或者住房租金、赡养老人等支出，具体范围、标准和实施步骤由国务院确定，并报全国人民代表大会常务委员会备案。”\nC项错误，《个人所得税法实施条例》第八条规定：“个人所得的形式，包括现金、实物、有价证券和其他形式的经济利益；所得为实物的，应当按照取得的凭证上所注明的价格计算应纳税所得额，无凭证的实物或者凭证上所注明的价格明显偏低的，参照市场价格核定应纳税所得额；所得为有价证券的，根据票面价格和市场价格核定应纳税所得额；所得为其他形式的经济利益的，参照市场价格核定应纳税所得额。”因此，个人取得单位发放的实物属于个人所得税的应纳税所得。\nD项正确，《个人所得税专项附加扣除暂行办法》第二十二条规定：“纳税人赡养一位及以上被赡养人的赡养支出，统一按照以下标准定额扣除：（一）纳税人为独生子女的，按照每月2000元的标准定额扣除；（二）纳税人为非独生子女的，由其与兄弟姐妹分摊每月2000元的扣除额度，每人分摊的额度不能超过每月1000元。可以由赡养人均摊或者约定分摊，也可以由被赡养人指定分摊。约定或者指定分摊的须签订书面分摊协议，指定分摊优先于约定分摊。具体分摊方式和额度在一个纳税年度内不能变更。”\n本题为选非题，故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2365908",
+    "region": "湖北",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1059",
     "source": "exam4",
     "origin": "2024年宁夏公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -22608,7 +35559,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-675",
+    "id": "exam4-1060",
     "source": "exam4",
     "origin": "安徽省2019年面向全国重点高校定向招录选调生《行测》题（网友回忆版）",
     "type": "single",
@@ -22641,7 +35592,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-676",
+    "id": "exam4-1061",
     "source": "exam4",
     "origin": "2019年福建省选调生考试《行政职业能力测验》",
     "type": "single",
@@ -22674,7 +35625,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-677",
+    "id": "exam4-1062",
     "source": "exam4",
     "origin": "2020年海南公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -22707,7 +35658,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-678",
+    "id": "exam4-1063",
     "source": "exam4",
     "origin": "2021年广西区考公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -22740,7 +35691,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-679",
+    "id": "exam4-1064",
     "source": "exam4",
     "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -22773,7 +35724,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-680",
+    "id": "exam4-1065",
     "source": "exam4",
     "origin": "2023年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -22806,7 +35757,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-681",
+    "id": "exam4-1066",
     "source": "exam4",
     "origin": "2025年江苏名校优生选调素质测试（网友回忆版）",
     "type": "single",
@@ -22839,7 +35790,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-682",
+    "id": "exam4-1067",
     "source": "exam4",
     "origin": "2024年新疆公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -22872,7 +35823,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-683",
+    "id": "exam4-1068",
     "source": "exam4",
     "origin": "2020年海南公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -22905,7 +35856,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-684",
+    "id": "exam4-1069",
     "source": "exam4",
     "origin": "2024年四川省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -22938,7 +35889,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-685",
+    "id": "exam4-1070",
     "source": "exam4",
     "origin": "2021年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -22971,7 +35922,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-686",
+    "id": "exam4-1071",
     "source": "exam4",
     "origin": "2023年山东省专额定向选调生笔试 （考生回忆版）",
     "type": "single",
@@ -23004,7 +35955,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-687",
+    "id": "exam4-1072",
     "source": "exam4",
     "origin": "安徽省2019年面向全国重点高校定向招录选调生《行测》题（网友回忆版）",
     "type": "single",
@@ -23037,7 +35988,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-688",
+    "id": "exam4-1073",
     "source": "exam4",
     "origin": "2023年山东省公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -23070,7 +36021,7 @@ const EXAM4_DATA = [
     "year": "2023"
   },
   {
-    "id": "exam4-689",
+    "id": "exam4-1074",
     "source": "exam4",
     "origin": "2021年陕西省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23103,7 +36054,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-690",
+    "id": "exam4-1075",
     "source": "exam4",
     "origin": "2026年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
@@ -23136,7 +36087,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-691",
+    "id": "exam4-1076",
     "source": "exam4",
     "origin": "2024年度浙江省党政机关选调应届优秀大学毕业生《行测》题（网友回忆版）",
     "type": "single",
@@ -23169,7 +36120,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-692",
+    "id": "exam4-1077",
     "source": "exam4",
     "origin": "2026年云南省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23202,7 +36153,271 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-693",
+    "id": "exam4-1078",
+    "source": "exam4",
+    "origin": "2018年四川省公务员录用考试《行测》题（下半年）（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "关于我国省会城市，下列说法正确的是：",
+    "options": [
+      "昆明是我国海拔最高的省会城市",
+      "乌鲁木齐位于准噶尔盆地的南缘",
+      "武汉的水运很发达是因为淮河流经该城市",
+      "杭州日出时间早于太原是由于其纬度更低"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 乌鲁木齐位于准噶尔盆地的南缘",
+    "answer_letters": "B",
+    "explanation": "A项错误，拉萨是西藏自治区的首府，位于西藏高原的中部、喜马拉雅山脉北侧，地势由东向西倾斜，是西藏的政治、经济、文化和科教中心，也是藏传佛教圣地，有“日光城”之美称，海拔3650米。而昆明位于云南省中部，是云南省的省会，是我国面向东南亚、南亚乃至中东、南欧、非洲的前沿和门户，具有“东连黔桂通沿海，北经川渝进中原，南下越老达泰柬，西接缅甸连印巴”的独特区位优势。市域地处云贵高原，总体地势北部高，南部低，由北向南呈阶梯状逐渐降低。昆明市中心海拔约1891m，大部分地区海拔在1500～2800m之间。\nB项正确，乌鲁木齐市，简称乌市，位于新疆维吾尔自治区中部，天山中段北麓、准噶尔盆地南缘，西部和东部与昌吉回族自治州接壤，南部与巴音郭楞蒙古自治州相邻，东南部与吐鲁番地区交界，是新疆维吾尔自治区首府，是全疆政治、经济、文化、科技的中心。\nC项错误，武汉是湖北省的省会城市，位于长江、汉水的交汇处。自古以来，长江就是我国东西运输的大动脉，有“黄金水道”之称。而淮河位于中国东部，介于长江与黄河之间，发源于河南省南阳市桐柏县西部的桐柏山主峰太白顶西北侧河谷，干流流经河南、安徽、江苏三省，不流经武汉。\nD项错误，地球自西向东自转，所以越靠东，越早看到日出。杭州位于我国东部沿海，因此看到日出要早。经度表示东西位置，而纬度表示南北位置，因此杭州日出时间早于太原是因为其经度靠东，与纬度无关。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2280950",
+    "region": "四川",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-1079",
+    "source": "exam4",
+    "origin": "2026年河南省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "下列李白所作诗句描述的名山与现在我国的地理分区对应错误的是（    ）。",
+    "options": [
+      "西上太白峰，夕阳穷登攀——西北地区",
+      "我有万古宅，嵩阳玉女峰——华中地区",
+      "日照香炉生紫烟，遥看瀑布挂前川——华东地区",
+      "衡山苍苍入紫冥，下看南极老人星——华南地区"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 衡山苍苍入紫冥，下看南极老人星——华南地区",
+    "answer_letters": "D",
+    "explanation": "本题考查地理国情。\nA项正确，“西上太白峰，夕阳穷登攀”出自唐代李白的《登太白峰》，意思是向西攀登太白峰，在日落时分才登上峰巅。诗句中的“太白峰”即太白山，又称太乙山、太一山，是秦岭山脉的主峰，位于陕西省宝鸡市眉县、太白县、周至县交界处，按照通用行政地理分区标准，陕西省属于西北五省之一（陕、甘、宁、青、新）。\nB项正确，“我有万古宅，嵩阳玉女峰”出自唐代李白的《送杨山人归嵩山》，意思是我有万古不坏的仙宅，那就是嵩山之阳的玉女峰。诗句中“嵩阳”指嵩山之南；“玉女峰”为嵩山支脉太皇山二十四峰之一，因峰北有石如女而得此名。嵩山主体位于河南省登封市境内，按照通用分区标准，河南省属于华中三省之一（豫、鄂、湘）。\nC项正确，“日照香炉生紫烟，遥看瀑布挂前川”出自唐代李白的《望庐山瀑布》，意思是太阳照耀香炉峰生出袅袅紫烟，远远望去瀑布像长河悬挂山前。诗句描述的主体是庐山，位于江西省九江市庐山市境内，按照通用分区标准，江西省属于华东七省一市之一（上海、江苏、浙江、安徽、福建、江西、山东与台湾）。\nD项错误，“衡山苍苍入紫冥，下看南极老人星”出自唐代李白的《与诸公送陈郎将归衡阳》，意思是衡山在夜色的天空下愈发苍翠，从山上俯视着南方升起的老人星。诗句描述的主体是衡山，位于湖南省衡阳市南岳区境内，按照通用分区标准，湖南省属于华中三省之一（豫、鄂、湘）。\n本题为选非题，故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "15833811",
+    "region": "河南",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-1080",
+    "source": "exam4",
+    "origin": "2024年天津市公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "气候效应指因条件变化造成区域水分、热量等要素发生相应变化的现象，常用现象或效果命名，如热岛效应即一个地区的气温高于周围地区，如同低温的大海包围着高温的岛屿。梨果仙人掌，原产于中美洲墨西哥，适应空气干燥、水分蒸发强烈、土地干旱等热带性质的生长环境，却在我国亚热带横断山脉的干热河谷内大量野生繁衍，由此判断影响该河谷的气候效应是：",
+    "options": [
+      "狭管效应",
+      "温室效应",
+      "阳伞效应",
+      "焚风效应"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 焚风效应",
+    "answer_letters": "D",
+    "explanation": "本题考查地理国情。\nA项错误，“狭管作用”是指当气流由开阔地带流入地形构成的峡谷时，由于空气质量不能大量堆积，于是加速流过峡谷，风速增大。当流出峡谷时，空气流速又会减缓。这种地形峡谷对气流的影响称为“狭管效应”。由狭管效应而增大的风，称为峡谷风或穿堂风。\nB项错误，“温室效应”是指透射阳光的密闭空间由于与外界缺乏热交换而形成的保温效应。太阳短波辐射可以透过大气射入地面，而地面增暖后放出的长波辐射却被大气中的二氧化碳等物质所吸收，从而产生大气变暖的效应。\nC项错误，“阳伞效应”是指由大气污染物对太阳辐射的削弱作用而引起的地面冷却效应。大气中尘埃等物质大量增加，使大气中的气溶胶物质增多，大气的反射、散射和吸收作用加强，削弱了太阳辐射，从而使地球气温下降，就像是一把太阳伞一样遮挡住了太阳，影响了地面气温变化。\nD项正确，“焚风效应”是指在山地或峡谷等地形特殊的区域，由于地形造成的气流压缩和加热，导致该区域的气温升高、干燥以及风速增大的现象。焚风是由于空气作绝热下沉运动时，因温度升高湿度降低而形成的一种干热风。它是山区特有的天气现象。在我国亚热带横断山脉的干热河谷内，由于地形的特殊性，会形成一种焚风效应，导致气流在山后的温度比山前同高度上的温度高得多、湿度也显著减少，使得该河谷的气温较高、水分蒸发强烈、土地干旱，符合梨果仙人掌适应的热带性质生长环境。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16593016",
+    "region": "天津",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-1081",
+    "source": "exam4",
+    "origin": "2018年重庆市公务员录用考试《行测》题（下半年）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "公元548-552年，长江流域中重要的政治文化中心建康城经历了一场战乱，几乎成为一片废墟，而整个南方社会都受到空前破坏，这场战乱就是著名的（    ）。",
+    "options": [
+      "董卓之乱",
+      "八王之乱",
+      "侯景之乱",
+      "安史之乱"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 侯景之乱",
+    "answer_letters": "C",
+    "explanation": "本题考查人文常识。\nA项错误，董卓之乱，指东汉中平六年（189年）至初平三年（192年）董卓入朝后实行的专权暴政。中平六年，董卓奉诏率兵进入洛阳，废汉少帝，立陈留王刘协为帝，自为相国，独揽朝政。次年关东诸侯推袁绍为盟主，讨伐董卓，卓败，挟持汉献帝刘协西走长安，并驱使洛阳数百万人口西迁长安。行前，董卓士卒大肆烧掠，洛阳周围二百里内尽成瓦砾。初平三年，董卓被王允、吕布所杀。这次祸乱，给黄河中游、下游地区造成了深重灾难。\nB项错误，八王之乱是发生于中国西晋时期的一场皇族为争夺中央政权而引发的内乱，因皇后贾南风干政弄权所引发。这次动乱始于永平元年（291年），八王在长安、洛阳及黄河两岸混战16年，至光熙元年（306年）结束，造成了极大破坏，北方地区广被战火，历史名城洛阳、长安被夷为丘墟。\nC项正确，侯景之乱，又称太清之难，是指中国南北朝时期南朝梁将领侯景发动的武装叛乱事件。侯景之乱后，江南地区的社会经济遭到毁灭性的破坏，加剧了南弱北强的形势。符合题意。\nD项错误，安史之乱是中国唐代玄宗末年至代宗初年由唐朝将领安禄山与史思明背叛唐朝后发动的战争，是同唐朝争夺统治权的内战，为唐由盛而衰的转折点。这场内战使得唐朝人口大量丧失，国力锐减。因为发起反唐叛乱的指挥官以安禄山与史思明二人为主，因此事件被冠以安史之名。又由于其爆发于唐玄宗天宝年间，也称天宝之乱。\n故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2401964",
+    "region": "重庆",
+    "year": "2018"
+  },
+  {
+    "id": "exam4-1082",
+    "source": "exam4",
+    "origin": "2024年云南公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "下列关于我国科技成就说法正确的是：\n①“三峡氢舟1号”——助推我国首次在南海海域成功开采可燃冰\n②“可持续发展科学卫星1号”——专门服务联合国2030年可持续发展议程的科学卫星\n③“蓝鲸1号”——我国首艘氢燃料电池动力示范船\n④“耕海1号”——将渔业养殖、海上旅游、科技研发等功能相结合的海洋牧场综合体",
+    "options": [
+      "①③",
+      "②③",
+      "①④",
+      "②④"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D ②④",
+    "answer_letters": "D",
+    "explanation": "本题考查科技常识。\n①③错误，“三峡氢舟1”号由三峡集团长江电力等单位共同研发建造，是国内首艘入级中国船级社氢燃料电池动力船。我国首艘氢燃料电池动力示范船“三峡氢舟1”号于2023年10月11日在长江三峡起始点湖北宜昌首航。这标志着氢燃料电池技术在我国内河船舶应用实现零的突破。2017年5月18日，在距离祖国大陆300多公里的我国南海北部神狐海域“蓝鲸一号”海上钻井平台，国土资源部部长、党组书记、国家土地总督察姜大明宣布，我国进行的首次可燃冰（天然气水合物）试采实现连续稳定产气，取得天然气水合物试开采的历史性突破，首次可燃冰试采宣告成功。\n②正确，2021年11月5日，我国在太原卫星发射中心成功发射可持续发展科学卫星1号（SDGSAT-1）。SDGSAT-1是全球首颗专门服务联合国2030年可持续发展议程的科学卫星，也是中国科学院首颗地球科学卫星。\n④正确，“耕海1号”是由山东海洋集团投资建造的全国首座综合性、示范性、集成性的智能化大型现代生态海洋牧场综合体平台，犹如一朵海上花绽放在烟台美丽的“四十里湾”海域。项目采用一、三产业深度融合的运营模式，在国内首次将渔业养殖、智慧渔业、休闲渔业、科技研发、科普教育等功能集成在统一平台，是装备型省级海洋牧场示范项目，装备型海洋牧场建设“山东标准”的唯一试点项目。\n综上，②④正确。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16593148",
+    "region": "云南",
+    "year": "2024"
+  },
+  {
+    "id": "exam4-1083",
+    "source": "exam4",
+    "origin": "2021年新疆公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "下列我国重要地理分界线对应错误的一项是：",
+    "options": [
+      "黑河——腾冲一线：人口密度分界线",
+      "秦岭——淮河一线：南方与北方地区分界线",
+      "大兴安岭——贺兰山一线：外流与内流区界线",
+      "鸭绿江口——天山—线：干旱与半干旱区界线"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 鸭绿江口——天山—线：干旱与半干旱区界线",
+    "answer_letters": "D",
+    "explanation": "本题考查地理国情。\nA项正确，黑河——腾冲一线，即瑷珲——腾冲线，又名胡焕庸线，是一条贯穿中国版图的假想直线段，是我国著名地理学家胡焕庸（1901～1998）在1935年提出的划分我国人口密度的对比线。该线从中国东北边境的黑龙江省黑河市（原名“瑷珲”）一直延伸到中国西南边境的云南省腾冲市（县级市），大致地划分出了中国人口在区域上的分布，体现了中国人口东南和西北的分布区域之悬殊差异。\nB项正确，秦岭——淮河一线是中国地理区分北方地区和南方地区的地理分界线。在此线的北面和南面，自然条件、地理风貌、农业生产或是人民生活习俗，均有明显不同。\nC项正确，外流区和内流区的界线北段大体沿大兴安岭——阴山——贺兰山——祁连山（东端）一线，南段比较接近200毫米等降水量线。最终能流入海洋的河流叫外流河，外流河的流域称为外流区。最终流入内陆湖泊或在内陆断流的河流叫内流河，内流河的流域称为内流区。主要外流河：黑龙江、辽河、海河、黄河、长江、淮河、闽江、珠江、澜沧江、怒江、雅鲁藏布江、额尔齐斯河。主要内流河：塔里木河、黑河。\nD项错误，鸭绿江口——长城(山西境内稍偏南)——祁连山——天山一线是暖温带与中温带的分界线”。干旱地区与半干旱地区分界线是从内蒙古自治区西部经河西走廊西部以及藏北高原一线，与200mm等降水量线重合。\n本题为选非题，故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4629935",
+    "region": "新疆",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-1084",
+    "source": "exam4",
+    "origin": "2021年四川下半年公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "关于地理知识，下列说法错误的是：",
+    "options": [
+      "北京的气候类型特点是夏季高温多雨，冬季寒冷干燥",
+      "南北归线之间的区域每年太阳直射两次，形成热带",
+      "欧亚地震带，环太平洋地震带分别主要影响着我国西南部、中部地区",
+      "北回归线自西向东依次穿越我国的云贵高原、东南丘陵等主要地形区"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 欧亚地震带，环太平洋地震带分别主要影响着我国西南部、中部地区",
+    "answer_letters": "C",
+    "explanation": "本题考查地理国情。\nA项正确，北京地区属于华北，气候为暖温带半湿润半干旱季风气候，夏季高温多雨，冬季寒冷干燥，春、秋短促。全年无霜期180～200天，西部山区较短。2007年平均降雨量483.9毫米，为华北地区降雨最多的地区之一。降水季节分配很不均匀，全年降水的80%集中在夏季6、7、8三个月，7、8月有大雨。\nB项正确，回归线指的是地球上南、北纬的两条纬度圈，是太阳每年在地球上直射来回移动的分界线。北纬称为北回归线，是阳光在地球上直射点的最北界线。南纬称为南回归线，是阳光在地球上直射点的最南界线。南北回归线是热带和南北温带间的分界线。北回归线和南回归线之间的地区为热带，这个区域太阳每年直射两次，获得的热量最多。\nC项错误，欧亚地震带主要分布于欧亚大陆，从印度尼西亚开始，经中南半岛西部和我国的云、贵、川、青、藏地区，以及印度、巴基斯坦、尼泊尔、阿富汗、伊朗、土耳其到地中海北岸，一直延伸到大西洋的亚速尔群岛。环太平洋地震带是一个围绕太平洋经常发生地震和火山爆发的地区，有一连串海沟、列岛和火山。它像一个巨大的环，围绕着太平洋分布，主要影响我国台湾和福建等东部地区。\nD项正确，北回归线在中国境内自西往东穿过的地区依次是：云南、广西、广东、台湾四省区，自西向东依次穿越我国的云贵高原、东南丘陵等主要地形区。\n本题为选非题，故正确答案为C。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "4658491",
+    "region": "四川",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-1085",
+    "source": "exam4",
+    "origin": "2023年四川省公务员录用考试《行测》试题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X16",
+    "kp_name": "地理常识",
+    "stem": "下列国家公园与其典型气候类型对应错误的是：",
+    "options": [
+      "美国黄石国家公园——温带季风气候",
+      "马来西亚槟城国家公园——热带雨林气候",
+      "坦桑尼亚塞伦盖蒂国家公园——热带草原气候",
+      "中国库车大峡谷国家地质公园——温带大陆性气候"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "A 美国黄石国家公园——温带季风气候",
+    "answer_letters": "A",
+    "explanation": "本题考查地理国情。\nA项错误，美国黄石国家公园地处素有号称“美洲脊梁”的落基山脉，位于美国中西部怀俄明州的西北角，并向西北方向延伸到爱达荷州和蒙大拿州，整体海拔较高。高原山地气候，指在中纬度地区的高原地区，如青藏高原，安第斯山脉，珠穆朗玛峰等地区，由于海拔较高，终年低温，形成了高原山地气候。故美国黄石国家公园属于高原山地气候。\nB项正确，马来西亚槟城国家公园，位于马来西亚西北部的槟城州。热带雨林气候，主要分布在赤道两侧南北纬10°之间的南美洲亚马逊平原，非洲刚果盆地和几内亚湾沿岸，亚洲的马来群岛大部和马来半岛南部。其显著特征有：全年高温、多雨、气温差异小。故马来西亚槟城国家公园属于热带雨林气候。\nC项正确，坦桑尼亚塞伦盖蒂国家公园位于坦桑尼亚的西北部，植被以开阔草原型植物为主，园内为热带草原气候。热带草原气候的特点有：全年气温高，年平均气温约25°C，全年高温，且分明显干季和湿季。故坦桑尼亚塞伦盖蒂国家公园属于热带草原气候。\nD项正确，中国库车大峡谷国家地质公园位于天山南麓，新疆阿克苏地区库车县北部，地处欧亚大陆深处，远离海洋，具有典型的温带大陆性气候特征。冬季严寒，夏季炎热，气温年较差很大，日较差也很大。降水稀少，蒸发量大，气候干燥，无霜期较长。故中国库车大峡谷国家地质公园属于温带大陆性气候。\n本题为选非题，故正确答案为A。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "5509788",
+    "region": "四川",
+    "year": "2023"
+  },
+  {
+    "id": "exam4-1086",
     "source": "exam4",
     "origin": "2020年广东省公务员录用考试《行测》试题（乡镇卷）（网友回忆版）",
     "type": "single",
@@ -23235,7 +36450,7 @@ const EXAM4_DATA = [
     "year": "2020"
   },
   {
-    "id": "exam4-694",
+    "id": "exam4-1087",
     "source": "exam4",
     "origin": "2022年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -23268,7 +36483,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-695",
+    "id": "exam4-1088",
     "source": "exam4",
     "origin": "2016年河南省公务员录用考试《行测》题",
     "type": "single",
@@ -23301,7 +36516,7 @@ const EXAM4_DATA = [
     "year": "2016"
   },
   {
-    "id": "exam4-696",
+    "id": "exam4-1089",
     "source": "exam4",
     "origin": "2021年四川下半年公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -23334,7 +36549,7 @@ const EXAM4_DATA = [
     "year": "2021"
   },
   {
-    "id": "exam4-697",
+    "id": "exam4-1090",
     "source": "exam4",
     "origin": "2024年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23367,7 +36582,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-698",
+    "id": "exam4-1091",
     "source": "exam4",
     "origin": "2024年深圳市考公务员录用考试《行测》试题（网友回忆版）",
     "type": "single",
@@ -23400,7 +36615,7 @@ const EXAM4_DATA = [
     "year": "2024"
   },
   {
-    "id": "exam4-699",
+    "id": "exam4-1092",
     "source": "exam4",
     "origin": "江西省2018年市县两级法院、检察院统一考录公务员笔试《行测》题（网友回忆版）",
     "type": "single",
@@ -23433,7 +36648,7 @@ const EXAM4_DATA = [
     "year": "2018"
   },
   {
-    "id": "exam4-700",
+    "id": "exam4-1093",
     "source": "exam4",
     "origin": "2022年国家公务员录用考试《行测》题（行政执法卷网友回忆版）",
     "type": "single",
@@ -23466,7 +36681,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-701",
+    "id": "exam4-1094",
     "source": "exam4",
     "origin": "2026年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23499,7 +36714,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-702",
+    "id": "exam4-1095",
     "source": "exam4",
     "origin": "2022年云南公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23532,7 +36747,7 @@ const EXAM4_DATA = [
     "year": "2022"
   },
   {
-    "id": "exam4-703",
+    "id": "exam4-1096",
     "source": "exam4",
     "origin": "2026年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23565,7 +36780,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-704",
+    "id": "exam4-1097",
     "source": "exam4",
     "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -23598,7 +36813,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-705",
+    "id": "exam4-1098",
     "source": "exam4",
     "origin": "2019年420联考《行测》题（黑龙江公检法卷）（网友回忆版）",
     "type": "single",
@@ -23631,7 +36846,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-706",
+    "id": "exam4-1099",
     "source": "exam4",
     "origin": "2019年青海省法院、检察院录用考试《行测》题",
     "type": "single",
@@ -23664,7 +36879,7 @@ const EXAM4_DATA = [
     "year": "2019"
   },
   {
-    "id": "exam4-707",
+    "id": "exam4-1100",
     "source": "exam4",
     "origin": "2026年浙江省公务员录用考试《行测》题（A类）（网友回忆版）",
     "type": "single",
@@ -23697,7 +36912,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-708",
+    "id": "exam4-1101",
     "source": "exam4",
     "origin": "2025年国家公务员录用考试《行测》题（副省级网友回忆版）",
     "type": "single",
@@ -23730,7 +36945,7 @@ const EXAM4_DATA = [
     "year": "2025"
   },
   {
-    "id": "exam4-709",
+    "id": "exam4-1102",
     "source": "exam4",
     "origin": "2026年吉林省公务员录用考试《行测》题（网友回忆版）",
     "type": "single",
@@ -23763,7 +36978,7 @@ const EXAM4_DATA = [
     "year": "2026"
   },
   {
-    "id": "exam4-710",
+    "id": "exam4-1103",
     "source": "exam4",
     "origin": "2021年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
     "type": "single",
@@ -23794,6 +37009,237 @@ const EXAM4_DATA = [
     "origin_qid": "2742093",
     "region": "江苏",
     "year": "2021"
+  },
+  {
+    "id": "exam4-1104",
+    "source": "exam4",
+    "origin": "2021年江苏省公务员录用考试《行测》题（B类）（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "某市房地产主管部门以甲公司违法经营为由，吊销了该公司的房地产开发企业资质证书。甲公司不服，向法院提起行政诉讼。关于本案，下列说法不正确的是：",
+    "options": [
+      "市房地产主管部门吊销甲公司资质证书的行为属于行政处罚",
+      "甲公司被吊销资质证书后，已不具有法人资格，应由股东向法院起诉",
+      "在市房地产主管部门作出吊销资质证书决定前，甲公司有权要求听证",
+      "市房地产主管部门适用法律错误，法院应判决撤销其吊销行为"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 甲公司被吊销资质证书后，已不具有法人资格，应由股东向法院起诉",
+    "answer_letters": "B",
+    "explanation": "本题考查法律常识。\nA项正确，《行政处罚法》第九条规定：“行政处罚的种类：（一）警告、通报批评；（二）罚款、没收违法所得、没收非法财物；（三）暂扣许可证件、降低资质等级、吊销许可证件；（四）限制开展生产经营活动、责令停产停业、责令关闭、限制从业；（五）行政拘留；（六）法律、行政法规规定的其他行政处罚。”市房地产主管部门吊销甲公司资质证书的行为属于行政处罚。\nB项错误，《公司法》第七条第一款规定：“依法设立的公司，由公司登记机关发给公司营业执照。公司营业执照签发日期为公司成立日期。”《民法典》第七十二条第三款规定：“清算结束并完成法人注销登记时，法人终止；依法不需要办理法人登记的，清算结束时，法人终止。”题中，甲公司仅是资质证书被吊销而非营业执照被吊销，仍具有法人资格，只是不能从事房地产开发经营工作。\nC项正确，《行政处罚法》第六十三条规定：“行政机关拟作出下列行政处罚决定，应当告知当事人有要求听证的权利，当事人要求听证的，行政机关应当组织听证：（一）较大数额罚款；（二）没收较大数额违法所得、没收较大价值非法财物；（三）降低资质等级、吊销许可证件；（四）责令停产停业、责令关闭、限制从业；（五）其他较重的行政处罚；（六）法律、法规、规章规定的其他情形。当事人不承担行政机关组织听证的费用。”\nD项正确，根据《房地产开发企业资质管理规定》第十六条规定：“企业未取得资质证书从事房地产开发经营的，由县级以上地方人民政府房地产开发主管部门责令限期改正，处5万元以上10万元以下的罚款；逾期不改正的，由房地产开发主管部门提请工商行政管理部门吊销营业执照。”第十七条规定：“企业超越资质等级从事房地产开发经营的，由县级以上地方人民政府房地产开发主管部门责令限期改正，处5万元以上10万元以下的罚款；逾期不改正的，”由原资质审批部门提请市场监督管理部门吊销营业执照，并依法注销资质证书。第十八条规定：“企业有下列行为之一的，由原资质审批部门按照《中华人民共和国行政许可法》等法律法规规定予以处理，并可处以1万元以上3万元以下的罚款：（一）隐瞒真实情况、弄虚作假骗取资质证书的；（二）涂改、出租、出借、转让、出卖资质证书的。”根据上述规定，违法经营不在吊销资质证书处罚的范围内，故市房地产主管部门处罚违法，法院应判决撤销其吊销行为。\n本题为选非题，故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2742091",
+    "region": "江苏",
+    "year": "2021"
+  },
+  {
+    "id": "exam4-1105",
+    "source": "exam4",
+    "origin": "2019年青海省法院、检察院录用考试《行测》题",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "关于民事诉讼证据，下列哪个选项是错误的？",
+    "options": [
+      "对于自然规律、众所周知的事实、日常经验法则等，当事人无需举证",
+      "对于涉及损害国家利益、社会公共利益、涉及身份关系等证据，属于人民法院认为案件审理需要的证据",
+      "乙向法院起诉，要求丙支付剩余的租金，返还出租的房屋。丙提出抗辩，认为双方租赁关系已经解除，并提供一份双方同意解除租赁关系的证明材料。为证明自己的主张，乙应当就其与丙存在租赁法律关系、丙提供的材料不真实等承担举证证明责任",
+      "一方当事人在答辩状中，对于己不利的事实表示认可，但人民法院在审理中发现该事实与查明事实不相符合，则不予确认"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 对于涉及损害国家利益、社会公共利益、涉及身份关系等证据，属于人民法院认为案件审理需要的证据",
+    "answer_letters": "B",
+    "explanation": "本题考查程序法。\nA项正确，根据最高人民法院《关于适用〈中华人民共和国民事诉讼法〉的解释》第九十三条规定：“下列事实，当事人无须举证证明：（一）自然规律以及定理、定律；（二）众所周知的事实；（三）根据法律规定推定的事实；（四）根据已知的事实和日常生活经验法则推定出的另一事实；（五）已为人民法院发生法律效力的裁判所确认的事实；（六）已为仲裁机构生效裁决所确认的事实；（七）已为有效公证文书所证明的事实。前款第二项至第四项规定的事实，当事人有相反证据足以反驳的除外；第五项至第七项规定的事实，当事人有相反证据足以推翻的除外。”\nB项错误，根据《最高人民法院关于民事诉讼证据的若干规定》第十五条：“《民事诉讼法》第六十四条规定的‘人民法院认为审理案件需要的证据’，是指以下情形：（一）涉及可能有损国家利益、社会公共利益或者他人合法权益的事实；（二）涉及依职权追加当事人、中止诉讼、终结诉讼、回避等与实体争议无关的程序事项。”人民法院认为审理案件需要的证据包括他人合法权益，而不是身份关系。\nC项正确，根据《最高人民法院关于民事诉讼证据的若干规定》第五条：“在合同纠纷案件中，主张合同关系成立并生效的一方当事人对合同订立和生效的事实承担举证责任；主张合同关系变更、解除、终止、撤销的一方当事人对引起合同关系变动的事实承担举证责任。”乙应当承担对其与丙存在租赁法律关系、丙提供的材料不真实的举证责任，丙承担了双方同意解除租赁关系的证明材料。\nD项正确，根据最高人民法院《关于适用〈中华人民共和国民事诉讼法〉的解释》第九十二条规定：“一方当事人在法庭审理中，或者在起诉状、答辩状、代理词等书面材料中，对于己不利的事实明确表示承认的，另一方当事人无需举证证明。对于涉及身份关系、国家利益、社会公共利益等应当由人民法院依职权调查的事实，不适用前款自认的规定。自认的事实与查明的事实不符的，人民法院不予确认。”\n本题为选非题，故正确答案为B。\n注：本题B项解析引用的《最高人民法院关于民事诉讼证据的若干规定》第十五条规定已经修改删除，相应规定见《最高人民法院关于适用<中华人民共和国民事诉讼法>的解释》第九十六条第一款规定：“民事诉讼法第六十七条第二款规定的人民法院认为审理案件需要的证据包括：(一)涉及可能损害国家利益、社会公共利益的；(二)涉及身份关系的······”",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2439922",
+    "region": "青海",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1106",
+    "source": "exam4",
+    "origin": "2025年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "《中华人民共和国消费者权益保护法实施条例》自2024年7月1日起施行。下列说法或做法符合相关法律法规的是：",
+    "options": [
+      "甲公司在消费者订购云服务前将自动续费条款放置于显著位置，消费者同意订购并勾选自动续费，甲公司可在该服务到期时自动扣费",
+      "乙加油站为消费者提供免费洗车服务时造成车身划痕，该加油站无需承担赔偿责任",
+      "丙在某直播平台上直播卖服装，称自己的服装为尾货和瑕疵品，要求大家谨慎购买，该商品不适用七天无理由退货",
+      "丁健身馆与消费者签订书面合同，约定提供为期半年的健身私教课程服务并收取3000元预付款"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 丁健身馆与消费者签订书面合同，约定提供为期半年的健身私教课程服务并收取3000元预付款",
+    "answer_letters": "D",
+    "explanation": "本题考查法律常识。\nA项错误，根据《中华人民共和国消费者权益保护法实施条例》第十条第二款规定：“经营者采取自动展期、自动续费等方式提供服务的，应当在消费者接受服务前和自动展期、自动续费等日期前，以显著方式提请消费者注意。”因此，甲公司的自动扣费业务，不仅应当在消费者接受服务前以显著方式提请消费者注意，还应当在自动续费日期前，以显著方式提请消费者注意。\nB项错误，根据《中华人民共和国消费者权益保护法实施条例》第七条第二款规定：“经营者向消费者提供商品或者服务（包括以奖励、赠送、试用等形式向消费者免费提供商品或者服务），应当保证商品或者服务符合保障人身、财产安全的要求······”因此，乙加油站虽然为消费者提供的是免费洗车服务，但仍应当保证商品或者服务符合保障人身、财产安全的要求。\nC项错误，根据《中华人民共和国消费者权益保护法实施条例》第十九条第一、二款规定：“经营者通过网络、电视、电话、邮购等方式销售商品的，应当遵守消费者权益保护法第二十五条规定，不得擅自扩大不适用无理由退货的商品范围。经营者应当以显著方式对不适用无理由退货的商品进行标注，提示消费者在购买时进行确认，不得将不适用无理由退货作为消费者默认同意的选项。未经消费者确认，经营者不得拒绝无理由退货。”根据《中华人民共和国消费者权益保护法》第二十五条第一、二款规定：“经营者采用网络、电视、电话、邮购等方式销售商品，消费者有权自收到商品之日起七日内退货，且无需说明理由，但下列商品除外：（一）消费者定作的；（二）鲜活易腐的；（三）在线下载或者消费者拆封的音像制品、计算机软件等数字化商品；（四）交付的报纸、期刊。除前款所列商品外，其他根据商品性质并经消费者在购买时确认不宜退货的商品，不适用无理由退货。”因此，在消费者权益保护法第二十五条明确规定不适用无理由退货的商品范围以外的商品，未经消费者确认，经营者不得拒绝无理由退货。\nD项正确，根据《中华人民共和国消费者权益保护法实施条例》第二十二条第一款规定：“经营者以收取预付款方式提供商品或者服务的，应当与消费者订立书面合同，约定商品或者服务的具体内容、价款或者费用、预付款退还方式、违约责任等事项。”因此，丁健身馆与消费者约定提供为期半年的健身私教课程服务并收取3000元预付款，可以通过订立书面合同的方式约定。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "19283860",
+    "region": "国考",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-1107",
+    "source": "exam4",
+    "origin": "2019年国家公务员录用考试《行测》题（地市级网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "根据我国宪法和有关法律，下列国家机关的哪一做法不符合规定？",
+    "options": [
+      "某市监察委员会决定对涉嫌行贿的某公司法定代表人实行留置",
+      "某自治州人民代表大会常务委员会制定城市环境管理的地方性法规",
+      "某县人民法院执行民事案件时要求被执行人提供手机微信记录",
+      "中国证券监督管理委员会依法制定有关上市公司的监管规章"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "C 某县人民法院执行民事案件时要求被执行人提供手机微信记录",
+    "answer_letters": "C",
+    "explanation": "本题考查法律常识。\nA项正确，根据《监察法》第二十二条第一、二款规定：“被调查人涉嫌贪污贿赂、失职渎职等严重职务违法或者职务犯罪，监察机关已经掌握其部分违法犯罪事实及证据，仍有重要问题需要进一步调查，并有下列情形之一的，经监察机关依法审批，可以将其留置在特定场所：（一）涉及案情重大、复杂的；（二）可能逃跑、自杀的；（三）可能串供或者伪造、隐匿、毁灭证据的；（四）可能有其他妨碍调查行为的。对涉嫌行贿犯罪或者共同职务犯罪的涉案人员，监察机关可以依照前款规定采取留置措施。”因此，某市监察委员会决定对涉嫌行贿的某公司法定代表人实行留置符合法律规定。\nB项正确，根据《立法法》第七十二条第五款规定：“自治州的人民代表大会及其常务委员会可以依照本条第二款规定行使设区的市制定地方性法规的职权。”《立法法》第七十二条第二款规定：“设区的市的人民代表大会及其常务委员会根据本市的具体情况和实际需要，在不同宪法、法律、行政法规和本省、自治区的地方性法规相抵触的前提下，可以对城乡建设与管理、环境保护、历史文化保护等方面的事项制定地方性法规，法律对设区的市制定地方性法规的事项另有规定的，从其规定。”因此，某自治州人大常委会有权制定城市环境管理方面的地方性法规。\nC项错误，根据《宪法》第四十条规定：“中华人民共和国公民的通信自由和通信秘密受法律的保护。除因国家安全或者追查刑事犯罪的需要，由公安机关或者检察机关依照法律规定的程序对通信进行检查外，任何组织或者个人不得以任何理由侵犯公民的通信自由和通信秘密。”微信记录属于公民的通信秘密，某县人民法院执行民事案件时无权要求被执行人提供手机微信记录。\nD项正确，《证券法》第一百六十九条规定：“国务院证券监督管理机构在对证券市场实施监督管理中履行下列职责：（一）依法制定有关证券市场监督管理的规章、规则，并依法进行审批、核准、注册，办理备案······”中国证券监督管理委员会（证监会）是国务院证券监督管理机构，有权依法制定有关上市公司的监管规章。\n本题为选非题，故正确答案为C。\n【注】本题A项所涉《中华人民共和国监察法》于2024年12月修改，解析中的第22条第一、二款在新法中为第24条第一、二款；B项《中华人民共和国立法法》于2023年3月修改，解析中的第72条第二款、第五款在新法中是第81条第二款、第五款。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "2264319",
+    "region": "国考",
+    "year": "2019"
+  },
+  {
+    "id": "exam4-1108",
+    "source": "exam4",
+    "origin": "2025年江苏省公务员录用考试《行测》题（C类）（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "党的十八大以来，以习近平同志为核心的党中央站在巩固党的执政基础和维护国家政权安全的高度，坚持和加强党对基层治理的领导，不断推进基层治理理论创新、实践创新和制度创新。习近平总书记围绕基层治理发表一系列重要论述，立意高远，内涵丰富，思想深刻，为新时代推进基层治理现代化提供了根本遵循和科学指南，关于总书记基层治理重要论述的精神实质和精髓要义，下列理解正确的有：\n①鲜明树立大抓基层的工作导向\n②深入阐述推进基层治理现代化的价值取向\n③深刻阐明基层治理在国家治理体系中的地位作用\n④科学擘画党组织领导的共建共治共享的基层治理格局\n⑤明确提出构建富有活力和效率的新型基层社会治理体系的工作要求",
+    "options": [
+      "2项",
+      "3项",
+      "4项",
+      "5项"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 5项",
+    "answer_letters": "D",
+    "explanation": "本题考查理论与政策。\n2024年5月，求是网发表题为《基层是党的执政之基、力量之源》的文章，以下简称文章。\n①正确，文章指出，鲜明树立大抓基层的工作导向。习近平总书记高度重视抓基层打基础，强调“各级都要重视基层、关心基层、支持基层”，“要树立大抓基层的鲜明导向，推动改革举措落到基层，使基层真正强起来”，同时要求“持续深化整治形式主义为基层减负，为基层干部干事创业创造良好条件”。\n②正确，文章指出，深入阐述推进基层治理现代化的价值取向。习近平总书记强调，“保障和改善民生没有终点，只有连续不断的新起点”，“创新社会治理，最终是为了让群众得实惠”······总书记“身入”基层，更“心到”基层，充分彰显了大党大国领袖深厚的人民情怀，生动诠释了以人民为中心的价值取向。\n③正确，文章指出，深刻阐明基层治理在国家治理体系中的地位作用。基础不牢，地动山摇。习近平总书记深刻指出，“基层是党的执政之基、力量之源”，“基层是一切工作的落脚点”······只有把基层党组织建设强、把基层政权巩固好，中国特色社会主义的根基才能稳固。我国国家治理体系的一个优势就是把城乡社区基础筑牢。\n④正确，文章指出，科学擘画党组织领导的共建共治共享的基层治理格局。习近平总书记强调，“基层社区事务很多很繁杂，单靠政府是干不了、也干不好的，必须充分发挥社会各方面作用，激发全社会活力”。党的十九大提出打造共建共治共享的社会治理格局，党的二十大部署建设人人有责、人人尽责、人人享有的社会治理共同体。近年来，各地区各部门坚决贯彻落实党中央决策部署，不断完善党委领导、政府负责、社会协同、公众参与、法治保障的社会治理体系，构建党组织领导的共建共治共享的城乡基层治理格局。\n⑤正确，文章指出，明确提出构建富有活力和效率的新型基层社会治理体系的工作要求。习近平总书记十分关心基层治理创新和治理效能提升，多次强调要“健全党组织领导的自治、法治、德治相结合的基层治理体系”，“要着力推进社会治理系统化、科学化、智能化、法治化”。2024年4月，总书记在重庆考察时进一步要求，“继续推动资源下沉、完善服务设施，强化网格化管理、信息化支撑，提高社区精细化治理、精准化服务水平”，“让城市治理更智能、更高效、更精准”，为提升基层治理效能指明前进方向。\n故①②③④⑤表述正确，共5项。\n故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "11226410",
+    "region": "江苏",
+    "year": "2025"
+  },
+  {
+    "id": "exam4-1109",
+    "source": "exam4",
+    "origin": "2026年福建省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "党的二十大以来，习近平总书记亲自决策部署和推动区域发展各项战略实施，擘画区域发展蓝图。下列省市与其发展方向对应不准确的是（    ）。",
+    "options": [
+      "山东——加快建设绿色低碳高质量发展先行区，打造高水平对外开放新高地",
+      "湖北——要在长江经济带高质量发展中奋勇争先，加快建成中部地区崛起的重要战略支点",
+      "重庆——主动服务和融入新发展格局，奋力打造新时代西部大开发重要战略支点、内陆开放综合枢纽",
+      "河南——在打造国家重要先进制造业高地、具有核心竞争力的科技创新高地、内陆地区改革开放高地上持续用力"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "D 河南——在打造国家重要先进制造业高地、具有核心竞争力的科技创新高地、内陆地区改革开放高地上持续用力",
+    "answer_letters": "D",
+    "explanation": "本题考查新思想。\nA项正确，2024年5月22日至24日，习近平总书记在山东考察时强调，山东要在全国发展大局中定好位、挑大梁，完整准确全面贯彻新发展理念，以进一步全面深化改革为动力，继续在服务和融入新发展格局上走在前、在增强经济社会发展创新力上走在前、在推动黄河流域生态保护和高质量发展上走在前，加快建设绿色低碳高质量发展先行区，打造高水平对外开放新高地，奋力谱写中国式现代化山东篇章。\nB项正确，2024年11月4日至6日，习近平总书记在湖北考察时强调，湖北要深入贯彻党的二十大和二十届三中全会精神，坚持稳中求进工作总基调，牢牢把握在构建新发展格局中的使命任务，充分发挥自身优势，鼓足干劲、奋发进取，久久为功、善作善成，在长江经济带高质量发展中奋勇争先，加快建成中部地区崛起的重要战略支点，奋力谱写中国式现代化湖北篇章。\nC项正确，2024年4月22日至24日，习近平总书记在重庆考察时强调，重庆要对标新时代新征程党的中心任务和党中央赋予的使命，充分发挥比较优势、后发优势，进一步全面深化改革开放，主动服务和融入新发展格局，着力推动高质量发展，奋力打造新时代西部大开发重要战略支点、内陆开放综合枢纽，在发挥“三个作用”上展现更大作为，不断谱写中国式现代化重庆篇章。\nD项错误，2024年3月18日至21日，习近平总书记在湖南考察时强调，湖南要牢牢把握自身在构建新发展格局中的战略定位，坚持稳中求进工作总基调，坚持高质量发展不动摇，坚持改革创新、求真务实，在打造国家重要先进制造业高地、具有核心竞争力的科技创新高地、内陆地区改革开放高地上持续用力，在推动中部地区崛起和长江经济带发展中奋勇争先，奋力谱写中国式现代化湖南篇章。2025年5月19日至20日，习近平总书记在河南考察时强调，河南要认真落实党中央关于中部地区加快崛起、黄河流域生态保护和高质量发展等战略部署，坚持稳中求进工作总基调，全面深化改革开放，着力建设现代化产业体系和农业强省，着力改善民生、加强社会治理，着力加强生态环境保护，着力推动文化繁荣兴盛，以高质量发展和高效能治理奋力谱写中原大地推进中国式现代化新篇章。故“在打造国家重要先进制造业高地、具有核心竞争力的科技创新高地、内陆地区改革开放高地上持续用力”对应的省份应为湖南，而非河南。\n本题为选非题，故正确答案为D。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "16070020",
+    "region": "福建",
+    "year": "2026"
+  },
+  {
+    "id": "exam4-1110",
+    "source": "exam4",
+    "origin": "2025年广东省公务员录用考试《行测》题（网友回忆版）",
+    "type": "single",
+    "subject": "常识判断",
+    "kp": "KP-X17",
+    "kp_name": "法律科技常识",
+    "stem": "坚持以人民为中心的发展思想，体现了党的理想信念、性质宗旨、初心使命，也是对党的奋斗历程和实践经验的深刻总结。领导人在不同场合多次强调，必须坚持人民至上。以下选项最能体现必须坚持人民至上这一理念的是（    ）。",
+    "options": [
+      "能用众力，则无敌于天下矣；能用众智，则无畏于圣人矣",
+      "与天下同利者，天下持之；擅天下之利者，天下谋之",
+      "贤良之士众，则国家之治厚；贤良之士寡，则国家之治薄",
+      "畏则不敢肆而德以成，无畏则从其所欲而及于祸"
+    ],
+    "images": [],
+    "option_images": [],
+    "material": null,
+    "material_title": null,
+    "answer": "B 与天下同利者，天下持之；擅天下之利者，天下谋之",
+    "answer_letters": "B",
+    "explanation": "本题考查理论与政策。\nA项错误，“能用众力，则无敌于天下矣；能用众智，则无畏于圣人矣”在2022年第20期《求是》杂志发表习主席重要文章《坚持人民至上》中引用，语出陈寿《三国志》，意思是如果能够充分发挥和凝聚众人的力量与智慧，就可以所向无敌、无所畏惧。党一路走来，紧紧依靠人民交出了优秀的历史答卷。面向未来，仍然要依靠人民创造新的历史伟业。我们要坚持人民民主，更好把人民的智慧和力量凝聚到党和人民事业中来。这体现的是人民群众的团结所带来的伟大力量。而题干中“党的理想信念、性质宗旨、初心使命”侧重强调党的最高理想和最终目标是实现共产主义，必须全心全意为人民服务，故该项不是最符合题意的。\nB项正确，“与天下同利者，天下持之；擅天下之利者，天下谋之”在2022年第20期《求是》杂志发表习主席重要文章《坚持人民至上》中引用，语出《管子》，意思是与天下人利益一致的，人民就拥护支持他；独揽天下利益的，人民就谋划对付他。习主席引用此句旨在强调，我们党没有自己特殊的利益，党在任何时候都把群众利益放在第一位。这是我们党作为马克思主义政党区别于其他政党的显著标志。自成立以来，我们党团结带领人民进行革命、建设、改革，根本目的就是为了让人民过上好日子，无论面临多大挑战和压力，无论付出多大牺牲和代价，这一点都始终不渝、毫不动摇。这与题干中的“党的理想信念、性质宗旨、初心使命”是对应的。\nC项错误，“贤良之士众，则国家之治厚；贤良之士寡，则国家之治薄”在2020年第15期《求是》杂志发表习主席重要文章《贯彻落实新时代党的组织路线 不断把党建设得更加坚强有力》中引用。语出《墨子·尚贤上》，意思是说，国家拥有的贤士良才多了，国家治理就会坚实；反之，贤士良才少了，国家治理就会薄弱。习主席引用词句旨在强调，要把党的各级领导班子和干部队伍建设好、建设强，选干部、用人才要注重德才兼备。\nD项错误，“畏则不敢肆而德以成，无畏则从其所欲而及于祸”出自明代·吕坤《呻吟语》。其含义为心中有所敬畏，言行不敢放纵，才能养成美好的德行操守。反之，心中无戒惧，就会肆意妄为，招致祸端。旨在强调领导干部务必常存敬畏之心，敬畏党、敬畏人民、敬畏法纪，敬畏历史、敬畏文化、敬畏生态，涵养如临深渊、如履薄冰的谨慎与警觉，慎重决策、慎重用权，方能行稳致远。\n故正确答案为B。",
+    "difficulty": 3,
+    "confidence": "high",
+    "defects": [],
+    "tags": [
+      "真题",
+      "考公真题库"
+    ],
+    "origin_qid": "12881944",
+    "region": "广东",
+    "year": "2025"
   }
 ];
 if (typeof globalThis !== "undefined") globalThis.EXAM4_DATA = EXAM4_DATA;
