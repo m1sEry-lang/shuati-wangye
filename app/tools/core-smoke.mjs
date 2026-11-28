@@ -22,12 +22,12 @@ function load(rel) {
   (0, eval)(fs.readFileSync(path.join(APP, rel), 'utf8'));
 }
 
-['src/data/exam1-data.js', 'src/data/exam2-data.js', 'src/data/bank-data.js', 'src/data/bank-extra-data.js', 'src/data/kp-data.js', 'src/data/kp-teach.js']
+['src/data/exam1-data.js', 'src/data/exam2-data.js', 'src/data/exam4-data.js', 'src/data/kp-data.js', 'src/data/kp-teach.js']
   .forEach(load);
 ['src/js/store.js', 'src/js/data.js', 'src/js/plan.js'].forEach(load);
 
 /* 题目总数不再写死：等于各源数组长度之和，补题后无需改测试 */
-const SRC_TOTAL = ['EXAM1_DATA', 'EXAM2_DATA', 'BANK_DATA', 'BANK_EXTRA_DATA']
+const SRC_TOTAL = ['EXAM1_DATA', 'EXAM2_DATA', 'EXAM4_DATA']
   .reduce((n, k) => n + ((globalThis[k] || []).length), 0);
 
 let pass = 0, fail = 0;
@@ -40,14 +40,14 @@ function eq(name, got, want) { ok(name, got === want, { got, want }); }
 /* ---------- Data ---------- */
 Store.load();
 eq('Data.all 与源数组总数一致', Data.all().length, SRC_TOTAL);
-eq('Data.kps = 42', Data.kps().length, 42);
+eq('Data.kps 与 KP_DATA 一致', Data.kps().length, window.KP_DATA.length);
 eq('KP_TEACH 20 张卡', (window.KP_TEACH.cards || []).length, 20);
 const suspect = Data.all().filter(Data.isSuspect);
 eq('存疑题 10 道', suspect.length, 10);
 ok('存疑含 exam1-009', suspect.some(q => q.id === 'exam1-009'));
 ok('存疑含 exam1-008（缺表格数据）', suspect.some(q => q.id === 'exam1-008'));
-ok('T18 已修：bank-math-0048 题干明确为"指定的顶点"',
-  (() => { const q = Data.byId('bank-math-0048'); return !!q && q.stem.includes('指定的顶点') && !Data.isSuspect(q); })());
+ok('T32 已修：exam1-032 正确解 1200 落在 C 项',
+  (() => { const q = Data.byId('exam1-032'); return !!q && q.answer_letters === 'C' && q.options[2] === '1200' && !Data.isSuspect(q); })());
 ok('T18 已修：exam2-011 取 A(63)、exam2-027 取 D(12/18)',
   (() => {
     const a = Data.byId('exam2-011'), b = Data.byId('exam2-027');
@@ -57,11 +57,11 @@ ok('T18 已修：exam2-011 取 A(63)、exam2-027 取 D(12/18)',
   })());
 ok('填空题 answer_letters 为空不算存疑',
   Data.all().filter(q => q.type === 'fill' && q.answer_letters === '' && !Data.isSuspect(q)).length > 0);
-eq('byId 命中', Data.byId('bank-math-0001').kp, 'KP-M13');
+eq('byId 命中', Data.byId('exam4-001').kp, 'KP-M01');
 eq('subjects 8 类', Data.subjects().length, 8);
 ok('filter 按 KP', Data.filter({ kp: 'KP-M13' }).length > 0);
 ok('filter 按 status=new 全量', Data.filter({ status: 'new' }).length === SRC_TOTAL);
-ok('filter 搜索', Data.filter({ search: '列车' }).length > 0);
+ok('filter 搜索', Data.filter({ search: '下列' }).length > 0);
 eq('stats.total', Data.stats().total, SRC_TOTAL);
 
 /* ---------- Store.recordAnswer 判分规则 ---------- */
@@ -70,9 +70,9 @@ function fresh() {
   return Store.get();
 }
 
-function rec(qid, o) { return Store.recordAnswer(qid, Object.assign({ source: 'bank' }, o)); }
+function rec(qid, o) { return Store.recordAnswer(qid, Object.assign({ source: 'exam4' }, o)); }
 
-const Q = 'bank-math-0001';
+const Q = 'exam4-001';
 fresh();
 let r = rec(Q, { correct: true, hintTotal: 0, hintLevel: 0 });
 eq('无提示答对：不进错题/不标半', [r.addedMistake, r.markedHalf].join(), 'false,false');
@@ -139,9 +139,9 @@ fresh();
 rec(Q, { correct: true, viewedSolution: true });
 eq('看完整解答 → 进错题本', !!Store.get().mistakes[Q], true);
 eq('看完整解答的入本原因 → solution', Store.get().mistakes[Q].reason, 'solution');
-rec('bank-math-0002', { correct: true, skipped: true });
-eq('跳过 → 进错题本', !!Store.get().mistakes['bank-math-0002'], true);
-eq('跳过的入本原因 → skip', Store.get().mistakes['bank-math-0002'].reason, 'skip');
+rec('exam4-002', { correct: true, skipped: true });
+eq('跳过 → 进错题本', !!Store.get().mistakes['exam4-002'], true);
+eq('跳过的入本原因 → skip', Store.get().mistakes['exam4-002'].reason, 'skip');
 
 /* ---------- 导入导出 / 同步标记 ---------- */
 fresh();
@@ -194,8 +194,8 @@ eq('学习日 25 天', plan.days.filter(d => d.type === 'learn').length, 25);
 eq('复习日 4 天', plan.days.filter(d => d.type === 'review').length, 4);
 eq('模考日 1 天', plan.days.filter(d => d.type === 'mock').length, 1);
 eq('复习日落在 7/14/21/28', plan.days.filter(d => d.type === 'review').map(d => d.day).join(), '7,14,21,28');
-eq('42 个 KP 全部排入（days+backlog）', new Set(codesIn(plan)).size, 42);
-eq('days+backlog 无重复', codesIn(plan).length, 42);
+eq('全部 KP 排入（days+backlog）', new Set(codesIn(plan)).size, window.KP_DATA.length);
+eq('days+backlog 无重复', codesIn(plan).length, window.KP_DATA.length);
 eq('排得下就不进 backlog', plan.backlog.length, 0);
 eq('起止日期', plan.days[0].date + '→' + plan.days[29].date, '2026-10-28→2026-11-26');
 ok('学习日每天 1–2 个 KP', plan.days.filter(d => d.type === 'learn').every(d => d.kps.length >= 1 && d.kps.length <= 2));
@@ -210,14 +210,14 @@ Data.kps().forEach(kp => (kp.prereq || []).forEach(p => {
 }));
 eq('前置 KP 先排（无违反）', prereqBad.length, 0);
 ok('today 是当天', !!plan.today && plan.today.date === '2026-10-28');
-eq('排期顺序覆盖全部 KP', plan.order.length, 42);
+eq('排期顺序覆盖全部 KP', plan.order.length, window.KP_DATA.length);
 
 window.__todayOverride = '2026-10-31';   // 落后 3 天，未开始的顺延
 plan = Plan.build(Store.get());
 ok('落后时 behindDays>0', plan.behindDays > 0);
-eq('落后重排后仍覆盖 42 个 KP', new Set(codesIn(plan)).size, 42);
+eq('落后重排后仍覆盖全部 KP', new Set(codesIn(plan)).size, window.KP_DATA.length);
 ok('重排后学习日单日不超 2 个', plan.days.filter(d => d.type === 'learn').every(d => d.kps.length <= 2));
-ok('落后的 KP 没被丢掉（days∪backlog）', plan.days.flatMap(d => d.kps.map(k => k.code)).concat(plan.backlog).length >= 42);
+ok('落后的 KP 没被丢掉（days∪backlog）', plan.days.flatMap(d => d.kps.map(k => k.code)).concat(plan.backlog).length >= window.KP_DATA.length);
 
 window.__todayOverride = '2026-11-20';   // 严重落后：剩余天数装不下
 Store.reset();
@@ -225,7 +225,7 @@ Store.update(s => {
   Data.kps().slice(0, 4).forEach(kp => { s.kp[kp.code] = { seen: true, attempts: 5, correct: 1, mastery: 0.3, lastAt: '' }; });
 });
 plan = Plan.build(Store.get());
-eq('严重落后：days+backlog 仍覆盖 42', new Set(codesIn(plan)).size, 42);
+eq('严重落后：days+backlog 仍覆盖全部 KP', new Set(codesIn(plan)).size, window.KP_DATA.length);
 eq('严重落后：学习日单日仍不超 2 个', Math.max(...plan.days.filter(d => d.type === 'learn').map(d => d.kps.length)), 2);
 ok('严重落后：排不下的进 backlog', plan.backlog.length > 0);
 ok('不崩：today 有对象', !!plan.today);

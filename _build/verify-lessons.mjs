@@ -9,13 +9,12 @@ import path from 'node:path';
 const ROOT = process.cwd();
 globalThis.window = globalThis;
 const load = (rel) => (0, eval)(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
-['_build/data/exam1-data.js', '_build/data/exam2-data.js', '_build/data/exam3-data.js',
-  '_build/data/bank-data.js', '_build/data/bank-extra-data.js', '_build/data/kp-data.js',
-  '_build/data/teach-steps.js'].forEach(load);
+['_build/data/exam1-data.js', '_build/data/exam2-data.js', '_build/data/exam4-data.js',
+  '_build/data/kp-data.js', '_build/data/teach-steps.js'].forEach(load);
 
 const T = globalThis.TeachSteps;
 const KPS = globalThis.KP_DATA.map((k) => k.code);
-const ALL = new Set([].concat(EXAM1_DATA, EXAM2_DATA, EXAM3_DATA, BANK_DATA, BANK_EXTRA_DATA).map((q) => q.id));
+const ALL = new Set([].concat(EXAM1_DATA, EXAM2_DATA, EXAM4_DATA).map((q) => q.id));
 
 let pass = 0, fail = 0;
 const ok = (n, c, extra) => { if (c) pass++; else { fail++; console.error('  ✗ ' + n + (extra === undefined ? '' : ' → ' + JSON.stringify(extra))); } };

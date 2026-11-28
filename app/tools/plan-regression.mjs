@@ -13,7 +13,7 @@ globalThis.localStorage = {
 globalThis.App = { emit() {}, toast() {}, todayISO() { return new Date().toISOString().slice(0, 10); } };
 
 function load(rel) { (0, eval)(fs.readFileSync(path.join(APP, rel), 'utf8')); }
-['src/data/exam1-data.js', 'src/data/exam2-data.js', 'src/data/bank-data.js', 'src/data/kp-data.js', 'src/data/kp-teach.js'].forEach(load);
+['src/data/exam1-data.js', 'src/data/exam2-data.js', 'src/data/exam4-data.js', 'src/data/kp-data.js', 'src/data/kp-teach.js'].forEach(load);
 ['src/js/store.js', 'src/js/data.js', 'src/js/plan.js'].forEach(load);
 
 let pass = 0, fail = 0;
@@ -56,8 +56,8 @@ function checkPlan(label, today) {
   ok(label + '：学习日前置顺序无倒置', bad.length === 0, bad.slice(0, 8));
 
   const all = learnCodes.concat(p.backlog);
-  ok(label + '：42 个 KP 覆盖且不重复',
-    new Set(all).size === 42 && new Set(learnCodes).size === learnCodes.length,
+  ok(label + '：全部 KP 覆盖且不重复',
+    new Set(all).size === Data.kps().length && new Set(learnCodes).size === learnCodes.length,
     { learn: learnCodes.length, dup: learnCodes.length - new Set(learnCodes).size, backlog: p.backlog.length, uniq: new Set(all).size });
 
   /* 复习日只回顾“本周原始分配”，列出顺序也应保持前置关系（同一学习日内不反向） */
@@ -99,7 +99,7 @@ ok('11-20：确实有 backlog', severe.backlog.length > 0, severe.backlog.length
 window.__todayOverride = '2026-11-26';
 baseState();
 const ending = checkPlan('11-26 收尾', '2026-11-26');
-ok('11-26：未开始的全部进 backlog', ending.backlog.length === 42, ending.backlog.length);
+ok('11-26：未开始的全部进 backlog', ending.backlog.length === Data.kps().length, ending.backlog.length);
 
 delete window.__todayOverride;
 console.log(`\nplan-regression: ${pass} 通过, ${fail} 失败`);

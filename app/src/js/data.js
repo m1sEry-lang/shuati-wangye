@@ -46,7 +46,7 @@
     if (all) return;
     var seen = {};
     var list = [];
-    [].concat(src('EXAM1_DATA'), src('EXAM2_DATA'), src('EXAM3_DATA'), src('BANK_DATA'), src('BANK_EXTRA_DATA')).forEach(function (q) {
+    [].concat(src('EXAM1_DATA'), src('EXAM2_DATA'), src('EXAM4_DATA')).forEach(function (q) {
       var n = normalize(q, seen);
       if (n) list.push(n);
     });

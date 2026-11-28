@@ -19,7 +19,7 @@ for (const f of fs.readdirSync(DATA).filter(n => n.endsWith('.js')).sort()) {
   vm.runInContext(fs.readFileSync(path.join(DATA, f), 'utf8'), ctx, { filename: f });
 }
 
-const BANKS = ['BANK_DATA', 'BANK_EXTRA_DATA', 'EXAM1_DATA', 'EXAM2_DATA', 'EXAM3_DATA'];
+const BANKS = ['EXAM1_DATA', 'EXAM2_DATA', 'EXAM4_DATA'];
 const banks = {};
 for (const n of BANKS) banks[n] = Array.isArray(ctx[n]) ? ctx[n].length : 0;
 const total = Object.values(banks).reduce((a, b) => a + b, 0);
