@@ -61,6 +61,8 @@
 
   /* 前置拓扑排序；同层按考试权重降序；环/悬空前缀按权重兜底追加 */
   function orderKps(kps) {
+    /* 2026-11-29：铁路专业知识点（plan:false）只进题库与自由漫游，不排进 30 天计划 */
+    kps = (kps || []).filter(function (k) { return k && k.plan !== false; });
     var valid = {};
     kps.forEach(function (k) { if (k && k.code) valid[k.code] = true; });
     var pool = {};

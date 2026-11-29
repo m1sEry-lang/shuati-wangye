@@ -22,12 +22,12 @@ function load(rel) {
   (0, eval)(fs.readFileSync(path.join(APP, rel), 'utf8'));
 }
 
-['src/data/exam1-data.js', 'src/data/exam2-data.js', 'src/data/exam4-data.js', 'src/data/kp-data.js', 'src/data/kp-teach.js']
+['src/data/exam1-data.js', 'src/data/exam2-data.js', 'src/data/exam4-data.js', 'src/data/exam5-data.js', 'src/data/kp-data.js', 'src/data/kp-teach.js']
   .forEach(load);
 ['src/js/store.js', 'src/js/data.js', 'src/js/plan.js'].forEach(load);
 
 /* 题目总数不再写死：等于各源数组长度之和，补题后无需改测试 */
-const SRC_TOTAL = ['EXAM1_DATA', 'EXAM2_DATA', 'EXAM4_DATA']
+const SRC_TOTAL = ['EXAM1_DATA', 'EXAM2_DATA', 'EXAM4_DATA', 'EXAM5_DATA']
   .reduce((n, k) => n + ((globalThis[k] || []).length), 0);
 
 let pass = 0, fail = 0;
@@ -58,7 +58,7 @@ ok('T18 已修：exam2-011 取 A(63)、exam2-027 取 D(12/18)',
 ok('填空题 answer_letters 为空不算存疑',
   Data.all().filter(q => q.type === 'fill' && q.answer_letters === '' && !Data.isSuspect(q)).length > 0);
 eq('byId 命中', Data.byId('exam4-001').kp, 'KP-M01');
-eq('subjects 8 类', Data.subjects().length, 8);
+eq('subjects 与知识点学科一致', Data.subjects().length, new Set(window.KP_DATA.map(k => k.subject)).size);
 ok('filter 按 KP', Data.filter({ kp: 'KP-M13' }).length > 0);
 ok('filter 按 status=new 全量', Data.filter({ status: 'new' }).length === SRC_TOTAL);
 ok('filter 搜索', Data.filter({ search: '下列' }).length > 0);
@@ -194,8 +194,8 @@ eq('学习日 25 天', plan.days.filter(d => d.type === 'learn').length, 25);
 eq('复习日 4 天', plan.days.filter(d => d.type === 'review').length, 4);
 eq('模考日 1 天', plan.days.filter(d => d.type === 'mock').length, 1);
 eq('复习日落在 7/14/21/28', plan.days.filter(d => d.type === 'review').map(d => d.day).join(), '7,14,21,28');
-eq('全部 KP 排入（days+backlog）', new Set(codesIn(plan)).size, window.KP_DATA.length);
-eq('days+backlog 无重复', codesIn(plan).length, window.KP_DATA.length);
+eq('全部可排知识点排入（days+backlog）', new Set(codesIn(plan)).size, window.KP_DATA.filter(function (k) { return k.plan !== false; }).length);
+eq('days+backlog 无重复', codesIn(plan).length, window.KP_DATA.filter(function (k) { return k.plan !== false; }).length);
 eq('排得下就不进 backlog', plan.backlog.length, 0);
 eq('起止日期', plan.days[0].date + '→' + plan.days[29].date, '2026-10-28→2026-11-26');
 ok('学习日每天 1–2 个 KP', plan.days.filter(d => d.type === 'learn').every(d => d.kps.length >= 1 && d.kps.length <= 2));
@@ -210,12 +210,12 @@ Data.kps().forEach(kp => (kp.prereq || []).forEach(p => {
 }));
 eq('前置 KP 先排（无违反）', prereqBad.length, 0);
 ok('today 是当天', !!plan.today && plan.today.date === '2026-10-28');
-eq('排期顺序覆盖全部 KP', plan.order.length, window.KP_DATA.length);
+eq('排期顺序覆盖全部可排知识点', plan.order.length, window.KP_DATA.filter(function (k) { return k.plan !== false; }).length);
 
 window.__todayOverride = '2026-10-31';   // 落后 3 天，未开始的顺延
 plan = Plan.build(Store.get());
 ok('落后时 behindDays>0', plan.behindDays > 0);
-eq('落后重排后仍覆盖全部 KP', new Set(codesIn(plan)).size, window.KP_DATA.length);
+eq('落后重排后仍覆盖全部可排知识点', new Set(codesIn(plan)).size, window.KP_DATA.filter(function (k) { return k.plan !== false; }).length);
 ok('重排后学习日单日不超 2 个', plan.days.filter(d => d.type === 'learn').every(d => d.kps.length <= 2));
 ok('落后的 KP 没被丢掉（days∪backlog）', plan.days.flatMap(d => d.kps.map(k => k.code)).concat(plan.backlog).length >= window.KP_DATA.length);
 
@@ -225,7 +225,7 @@ Store.update(s => {
   Data.kps().slice(0, 4).forEach(kp => { s.kp[kp.code] = { seen: true, attempts: 5, correct: 1, mastery: 0.3, lastAt: '' }; });
 });
 plan = Plan.build(Store.get());
-eq('严重落后：days+backlog 仍覆盖全部 KP', new Set(codesIn(plan)).size, window.KP_DATA.length);
+eq('严重落后：days+backlog 仍覆盖全部可排知识点', new Set(codesIn(plan)).size, window.KP_DATA.filter(function (k) { return k.plan !== false; }).length);
 eq('严重落后：学习日单日仍不超 2 个', Math.max(...plan.days.filter(d => d.type === 'learn').map(d => d.kps.length)), 2);
 ok('严重落后：排不下的进 backlog', plan.backlog.length > 0);
 ok('不崩：today 有对象', !!plan.today);

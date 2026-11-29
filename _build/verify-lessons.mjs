@@ -13,7 +13,7 @@ const load = (rel) => (0, eval)(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
   '_build/data/kp-data.js', '_build/data/teach-steps.js'].forEach(load);
 
 const T = globalThis.TeachSteps;
-const KPS = globalThis.KP_DATA.map((k) => k.code);
+const KPS = globalThis.KP_DATA.filter((k) => k.plan !== false).map((k) => k.code);
 const ALL = new Set([].concat(EXAM1_DATA, EXAM2_DATA, EXAM4_DATA).map((q) => q.id));
 
 let pass = 0, fail = 0;

@@ -1,4 +1,4 @@
-/* 2026-11-28 迁移：只保留真题知识点（题库改为 exam1+exam2+exam4 共 800 题），weight 重新归一化 */
+/* 2026-11-29：铁路专业知识点（R01–R05，weight=0、plan=false）+ 题量刷新 */
 const KP_DATA = [
   {
     "code": "KP-M01",
@@ -74,7 +74,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-024/026、exam2-027）。",
-    "question_count": 3,
+    "question_count": 5,
     "anchor_ids": [
       "exam1-024",
       "exam1-026",
@@ -122,7 +122,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "exam1-034 考等比构造。（2026-11-28 合并 KP-M10 递推数列）（2026-11-28 合并 KP-M11 数列求和）",
-    "question_count": 3,
+    "question_count": 4,
     "anchor_ids": [
       "exam1-034"
     ],
@@ -143,7 +143,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "high",
     "note": "真题无锚题；T04 题库安排 7 题。",
-    "question_count": 18,
+    "question_count": 28,
     "anchor_ids": [],
     "teach_ready": true
   },
@@ -166,7 +166,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-037、exam2-013/034）。",
-    "question_count": 36,
+    "question_count": 59,
     "anchor_ids": [
       "exam1-037",
       "exam2-013",
@@ -210,7 +210,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "旧应用的“盈亏”与“和差倍”合并；exam1-032 为锚题。（2026-11-28 合并 KP-M15 鸡兔同笼）",
-    "question_count": 46,
+    "question_count": 47,
     "anchor_ids": [
       "exam1-032"
     ],
@@ -258,7 +258,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 2 题（exam2-036/038）。",
-    "question_count": 28,
+    "question_count": 30,
     "anchor_ids": [
       "exam2-036",
       "exam2-038"
@@ -301,7 +301,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 2 题（exam1-038、exam2-033）；资料分析的前置。",
-    "question_count": 28,
+    "question_count": 29,
     "anchor_ids": [
       "exam1-038",
       "exam2-033"
@@ -344,7 +344,7 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "medium",
     "note": "真题无锚题；T04 题库安排 6 题。",
-    "question_count": 11,
+    "question_count": 13,
     "anchor_ids": [],
     "teach_ready": true
   },
@@ -390,7 +390,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "low",
     "note": "真题 2 题（exam1-003、exam2-003）；题库任务未安排物理，需补题。（2026-11-28 合并 KP-M25 物理·光学）",
-    "question_count": 4,
+    "question_count": 10,
     "anchor_ids": [
       "exam1-003",
       "exam2-003"
@@ -413,7 +413,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题；T07 题库安排逻辑填空 20 题。（2026-11-28 合并 KP-X01 近义与反义）",
-    "question_count": 140,
+    "question_count": 143,
     "anchor_ids": [
       "exam1-019",
       "exam2-015",
@@ -436,7 +436,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "真题 2 题（exam1-011、exam2-019）。",
-    "question_count": 40,
+    "question_count": 42,
     "anchor_ids": [
       "exam1-011",
       "exam2-019"
@@ -487,7 +487,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 5 题（exam1-018、exam2-016/018/020/026）。",
-    "question_count": 88,
+    "question_count": 90,
     "anchor_ids": [
       "exam1-018",
       "exam2-016",
@@ -539,7 +539,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "high",
     "note": "真题 3 题（exam1-020/022、exam2-028）。",
-    "question_count": 54,
+    "question_count": 55,
     "anchor_ids": [
       "exam1-020",
       "exam1-022",
@@ -631,7 +631,7 @@ const KP_DATA = [
     ],
     "teaching_priority": "medium",
     "note": "exam2-023 考假言推理。",
-    "question_count": 26,
+    "question_count": 28,
     "anchor_ids": [
       "exam2-023"
     ],
@@ -795,9 +795,94 @@ const KP_DATA = [
     "anchors": [],
     "teaching_priority": "low",
     "note": "真题无锚题；T08 的政治法律/经济/科技/铁路常识归此。",
-    "question_count": 25,
+    "question_count": 26,
     "anchor_ids": [],
     "teach_ready": true
+  },
+  {
+    "code": "KP-R01",
+    "name": "铁路规章与安全",
+    "domain": "铁路专业",
+    "subject": "铁路专业",
+    "weight": 0,
+    "target_count": 52,
+    "prereq": [],
+    "scope": "《技规》《铁路安全管理条例》《铁路法》：事故等级、施工防护、安全保护区、责任与处罚、应急处置。",
+    "anchors": [],
+    "teaching_priority": "low",
+    "note": "2026-11-29 网络题库入库时新建；本批不做教学例题，也不排进 30 天计划。",
+    "question_count": 37,
+    "anchor_ids": [],
+    "teach_ready": false,
+    "plan": false
+  },
+  {
+    "code": "KP-R02",
+    "name": "信号与通信",
+    "domain": "铁路专业",
+    "subject": "铁路专业",
+    "weight": 0,
+    "target_count": 14,
+    "prereq": [],
+    "scope": "信号显示含义、闭塞与联锁、CTCS 等级、应答器与轨道电路、无线通信。",
+    "anchors": [],
+    "teaching_priority": "low",
+    "note": "2026-11-29 网络题库入库时新建；本批不做教学例题，也不排进 30 天计划。",
+    "question_count": 10,
+    "anchor_ids": [],
+    "teach_ready": false,
+    "plan": false
+  },
+  {
+    "code": "KP-R03",
+    "name": "线路与设备",
+    "domain": "铁路专业",
+    "subject": "铁路专业",
+    "weight": 0,
+    "target_count": 30,
+    "prereq": [],
+    "scope": "轨距与线路组成、道岔号数、曲线与超高、接触网与牵引供电、机车车辆与制动。",
+    "anchors": [],
+    "teaching_priority": "low",
+    "note": "2026-11-29 网络题库入库时新建；本批不做教学例题，也不排进 30 天计划。",
+    "question_count": 24,
+    "anchor_ids": [],
+    "teach_ready": false,
+    "plan": false
+  },
+  {
+    "code": "KP-R04",
+    "name": "行车组织与调度",
+    "domain": "铁路专业",
+    "subject": "铁路专业",
+    "weight": 0,
+    "target_count": 23,
+    "prereq": [],
+    "scope": "列车分类与编组、运行图要素、区间与车站作业、客货运与运到期限、调度指挥。",
+    "anchors": [],
+    "teaching_priority": "low",
+    "note": "2026-11-29 网络题库入库时新建；本批不做教学例题，也不排进 30 天计划。",
+    "question_count": 16,
+    "anchor_ids": [],
+    "teach_ready": false,
+    "plan": false
+  },
+  {
+    "code": "KP-R05",
+    "name": "铁路时政与规划",
+    "domain": "铁路专业",
+    "subject": "铁路专业",
+    "weight": 0,
+    "target_count": 7,
+    "prereq": [],
+    "scope": "近年铁路政策与规划、智能铁路与数字化、绿色低碳、行业新规。",
+    "anchors": [],
+    "teaching_priority": "low",
+    "note": "2026-11-29 网络题库入库时新建；本批不做教学例题，也不排进 30 天计划。",
+    "question_count": 5,
+    "anchor_ids": [],
+    "teach_ready": false,
+    "plan": false
   }
 ];
 if (typeof globalThis !== "undefined") globalThis.KP_DATA = KP_DATA;

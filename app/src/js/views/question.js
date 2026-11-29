@@ -5,7 +5,7 @@
   var SS_LIST = 'bank:list';
   var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
   /* 题目来源角标：exam1/2/3 是真题，bank 是自建题库，bank-extra 是补题时自编的 */
-  var SOURCE_BADGE = { exam1: '真题', exam2: '真题', exam3: '真题', exam4: '真题', bank: '题库', 'bank-extra': '自编' };
+  var SOURCE_BADGE = { exam1: '真题', exam2: '真题', exam3: '真题', exam4: '真题', exam5: '模拟', bank: '题库', 'bank-extra': '自编' };
 
   var ctx = null;
   var offTopbar = null;

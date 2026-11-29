@@ -81,7 +81,7 @@ function precacheList() {
 function checkImageRefs() {
   const dataDir = path.join(DIST, 'data');
   const refs = new Set();
-  ['exam1-data.js', 'exam2-data.js', 'exam4-data.js'].forEach(name => {
+  ['exam1-data.js', 'exam2-data.js', 'exam4-data.js', 'exam5-data.js'].forEach(name => {
     const p = path.join(dataDir, name);
     if (!fs.existsSync(p)) return;
     const txt = fs.readFileSync(p, 'utf8');

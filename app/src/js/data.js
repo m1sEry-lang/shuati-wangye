@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var SUBJECTS = ['数量关系', '数学基础', '资料分析', '图形推理', '言语理解', '常识判断', '判断推理', '物理'];
+  var SUBJECTS = ['数量关系', '数学基础', '资料分析', '图形推理', '言语理解', '常识判断', '判断推理', '物理', '铁路专业'];
 
   var all = null;
   var byId = null;
@@ -46,7 +46,7 @@
     if (all) return;
     var seen = {};
     var list = [];
-    [].concat(src('EXAM1_DATA'), src('EXAM2_DATA'), src('EXAM4_DATA')).forEach(function (q) {
+    [].concat(src('EXAM1_DATA'), src('EXAM2_DATA'), src('EXAM4_DATA'), src('EXAM5_DATA')).forEach(function (q) {
       var n = normalize(q, seen);
       if (n) list.push(n);
     });
