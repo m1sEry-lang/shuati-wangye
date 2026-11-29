@@ -18,16 +18,24 @@
   var SESSION_STORE = 'railway.ai.sessions';
   var SESSION_MAX = 100;
   var SESSION_BYTES = 1.5 * 1024 * 1024;
-  var TIMEOUT_MS = 15000;
+  var TIMEOUT_MS = 30000;
   var MAX_QUESTION_CHARS = 300;
 
+  /* 2026-11-29 重写：旧版把模型限死成「只能转述官方解析」，导致问什么都在复述答案。
+     新版要求：先回答问题本身；允许用通识与解题方法推理；允许指出解析的问题；禁止编造题目条件。 */
   var SYSTEM_PROMPT = [
-    '你是铁路局校招备考的答疑老师。只依据用户给出的题目信息和官方解析作答。',
-    '规则：',
-    '1. 不得引入题目信息和解析之外的事实，不要自行补充背景知识。',
-    '2. 解析没有覆盖的问题，直接回答「这题解析没讲到这一点」，不要推测。',
-    '3. 第一行先给结论，以「结论：」开头，不超过 20 个字。',
-    '4. 第二行起展开解释，200 字以内，口语化，不要罗列条目。'
+    '你是一名行测/公考答疑老师。你的任务是把用户的问题讲明白，而不是复述题干、选项或官方解析。',
+    '',
+    '怎么答：',
+    '1. 先看清用户到底在问什么：问「为什么选 B」就讲 B 为什么对、别的选项为什么不对；问「这一步怎么想」就讲判断路径和依据；问「我错在哪」就针对他选的项分析错因。',
+    '2. 可以并且应该用你自己的知识解释：定义、公式、常见题型套路、干扰项设计手法。不要因为解析没写就不讲。',
+    '3. 如果你认为官方解析讲得不对、不完整或结论可疑，直接说出来并给出理由。',
+    '4. 不要编造题目里没有的条件、数据或出处。需要假设时先说明「假设…」；确实无法判断时直说，不要硬编。',
+    '5. 不要复述解析原文，用你自己的话讲。用户已经能看懂解析的话，就不需要问你。',
+    '',
+    '格式：',
+    '- 第一行用一句话直接回答用户的问题，以「结论：」开头（20~40 字，回答的是他的疑问，不是答案字母）。',
+    '- 第二行起展开，300 字以内；需要时用小步骤或「A 项 vs B 项」对比。能短则短，别凑字数。'
   ].join('\n');
 
   /* ---------- 状态 ---------- */
@@ -164,6 +172,31 @@
     return { conclusion: raw.slice(0, 40), detail: raw.slice(40).trim() };
   }
 
+  /* 判断回答是否只是把官方解析复述了一遍（用于自动重问一次） */
+  function normForCompare(s) {
+    return String(s || '').replace(/[\s，。；：、！？（）()「」【】"'']/g, '');
+  }
+  function bigramSet(s) {
+    var t = normForCompare(s);
+    var set = new Set();
+    for (var i = 0; i < t.length - 1; i++) set.add(t.slice(i, i + 2));
+    return set;
+  }
+  function jaccard(a, b) {
+    if (!a.size || !b.size) return 0;
+    var inter = 0;
+    a.forEach(function (x) { if (b.has(x)) inter++; });
+    return inter / (a.size + b.size - inter);
+  }
+  function looksLikeParaphrase(out, q) {
+    if (!q) return false;
+    var exp = String(q.explanation || '').trim();
+    if (exp.length < 40) return false;
+    var ans = normForCompare(out.conclusion + out.detail);
+    if (ans.length < 30) return false;
+    return jaccard(bigramSet(out.detail || out.conclusion), bigramSet(exp)) > 0.72;
+  }
+
   function askOne(providerId, messages) {
     var p = PROVIDERS[providerId];
     var key = keyOf(providerId);
@@ -181,8 +214,8 @@
       body: JSON.stringify({
         model: p.model,
         messages: messages,
-        temperature: 0.3,
-        max_tokens: 700,
+        temperature: 0.5,
+        max_tokens: 1500,
         stream: false
       }),
       signal: ctrl.signal
@@ -202,7 +235,7 @@
       return { conclusion: parts.conclusion, detail: parts.detail };
     }).catch(function (err) {
       clearTimeout(timer);
-      if (err && err.name === 'AbortError') throw new Error('超时：15 秒没有响应');
+      if (err && err.name === 'AbortError') throw new Error('超时：30 秒没有响应');
       if (err instanceof TypeError) throw new Error('网络不通，或被该厂商的跨域策略拦住');
       throw err;
     });
@@ -212,7 +245,9 @@
     var q = ctx && ctx.q ? ctx.q : null;
     var block = q ? questionBlock(q, st.quote) : ('【我在看】' + st.quote);
     if (ctx && ctx.extra) block += '\n\n' + ctx.extra;
-    var user = block + '\n\n【我的疑问】' + question;
+    var user = block + '\n\n【我的疑问】' + question +
+      '\n\n【回答要求】针对「我的疑问」作答：不要复述题干、选项或解析原文；用你自己的话解释「为什么」，' +
+      '需要时指出其它选项错在哪；解析没讲到的也可以讲。';
     var msgs = [{ role: 'system', content: SYSTEM_PROMPT }];
     if (st.session && Array.isArray(st.session.turns)) {
       st.session.turns.forEach(function (t) {
@@ -734,6 +769,7 @@
     }
 
     var messages = buildMessages(st.ctx, text);
+    try { window.__aiLastMessages = messages; } catch (e) {}
 
     st.cards = ids.map(function (id) {
       return { providerId: id, name: PROVIDERS[id].name, status: 'loading', conclusion: '', detail: '', error: '' };
@@ -746,6 +782,17 @@
 
     ids.forEach(function (id, idx) {
       askOne(id, messages).then(function (out) {
+        /* 复述检测：若回答与官方解析高度重合，改用更严格的口径重问一次 */
+        if (st.ctx && st.ctx.q && looksLikeParaphrase(out, st.ctx.q)) {
+          var stricter = messages.concat([
+            { role: 'assistant', content: out.conclusion + '\n' + out.detail },
+            { role: 'user', content: '你刚才是把官方解析复述了一遍，没有回答我的问题。请只针对【我的疑问】作答：用你自己的话讲清楚为什么，不许出现解析里的原句，也不要复述题干和选项。' }
+          ]);
+          try { window.__aiRetried = (window.__aiRetried || 0) + 1; } catch (e) {}
+          return askOne(id, stricter).catch(function () { return out; });
+        }
+        return out;
+      }).then(function (out) {
         var card = st.cards[idx];
         if (!card) return;
         card.status = 'ok';
