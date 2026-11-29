@@ -10,11 +10,23 @@
     deepseek: {
       name: 'DeepSeek',
       model: 'deepseek-flash',
+      /* 快速 = V4.1-Flash；深度 = V4-Pro（官方 2026-11 价格表：输出约 3.4 倍） */
+      models: { fast: 'deepseek-flash', deep: 'deepseek-v4-pro' },
       url: 'https://api.deepseek.com/v1/chat/completions'
     }
   };
   var ORDER = ['deepseek'];
   var KEY_PREFIX = 'railway.ai.key.';
+  var MODE_STORE = 'railway.ai.mode';
+
+  function readMode() {
+    try { return localStorage.getItem(MODE_STORE) === 'deep' ? 'deep' : 'fast'; } catch (e) { return 'fast'; }
+  }
+  function modelOf(providerId) {
+    var p = PROVIDERS[providerId];
+    var m = readMode();
+    return (p && p.models && p.models[m]) || (p && p.model) || '';
+  }
   var SESSION_STORE = 'railway.ai.sessions';
   var SESSION_MAX = 100;
   var SESSION_BYTES = 1.5 * 1024 * 1024;
@@ -197,9 +209,10 @@
     return jaccard(bigramSet(out.detail || out.conclusion), bigramSet(exp)) > 0.72;
   }
 
-  function askOne(providerId, messages) {
+  function askOne(providerId, messages, forceModel) {
     var p = PROVIDERS[providerId];
     var key = keyOf(providerId);
+    var model = forceModel || modelOf(providerId);
     var ctrl = new AbortController();
     st.aborts.push(ctrl);
     var timer = setTimeout(function () { ctrl.abort(); }, TIMEOUT_MS);
@@ -212,7 +225,7 @@
         'Authorization': 'Bearer ' + key
       },
       body: JSON.stringify({
-        model: p.model,
+        model: model,
         messages: messages,
         temperature: 0.5,
         max_tokens: 1500,
@@ -235,6 +248,11 @@
       return { conclusion: parts.conclusion, detail: parts.detail };
     }).catch(function (err) {
       clearTimeout(timer);
+      /* 深度模型名不可用时自动降级到快速模型，避免开关直接报错 */
+      if (err && err.status === 404 && !forceModel && readMode() === 'deep' && p.models && p.models.fast) {
+        try { window.__aiModelFallback = (window.__aiModelFallback || 0) + 1; } catch (e) {}
+        return askOne(providerId, messages, p.models.fast);
+      }
       if (err && err.name === 'AbortError') throw new Error('超时：30 秒没有响应');
       if (err instanceof TypeError) throw new Error('网络不通，或被该厂商的跨域策略拦住');
       throw err;
@@ -908,6 +926,8 @@
   document.addEventListener('mouseup', pressCancel);
 
   window.AI = {
+    getMode: readMode,
+    setMode: function (m) { try { localStorage.setItem(MODE_STORE, m === 'deep' ? 'deep' : 'fast'); } catch (e) {} return readMode(); },
     openForQuestion: function (q) { open(makeContext(q), {}); },
     openForTeach: function () { open(currentContext(), {}); },
     /* 带情境的追问：extra 会拼在题目块后面（如"我在第几步、选了哪项"），

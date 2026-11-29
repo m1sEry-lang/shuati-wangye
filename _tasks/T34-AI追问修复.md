@@ -66,3 +66,30 @@
 
 - 仍未用真实 Key 验证过模型实际话术（本机没有可用 Key）。逻辑链路已用假模型验证，话术质量需要一次真人试用。
 - 模型仍是 `deepseek-flash`。若发现回答仍偏浅，可考虑换更强的模型（成本会上升），改 `PROVIDERS.deepseek.model` 一处即可。
+
+---
+
+## 六、附：模型档位开关（2026-11-29 追加）
+
+官方价格表（2026-11，元/百万 tokens，空闲/高峰）：
+
+| 模型 | 输入（未命中缓存） | 输入（命中） | 输出 |
+|---|---|---|---|
+| \deepseek-flash\（V4.1-Flash-1017） | 1 / 2 | 0.02 / 0.04 | 4 / 8 |
+| \deepseek-v4-pro\（V4-Pro-0813） | 4.5 / 9 | 0.15 / 0.30 | 13.5 / 27 |
+
+实现：
+
+- \i.js\：\PROVIDERS.deepseek.models = { fast: 'deepseek-flash', deep: 'deepseek-v4-pro' }\，
+  模式存 \localStorage['railway.ai.mode']\（缺省 fast）；\window.AI.getMode()/setMode()\ 可读写。
+- **404 自动降级**：深度模型名不可用时，自动用快速模型重发一次，并计数 \window.__aiModelFallback\。
+- \me.js\：设置页 AI 卡片新增「模型档位」两档按钮 + 当前模型/成本提示。
+
+实测（假 fetch，不耗额度）：
+
+| 场景 | 请求体 model | 结果 |
+|---|---|---|
+| 默认（快速） | \deepseek-flash\ | 正常出回答 |
+| 切到深度 | \deepseek-v4-pro\ | 正常出回答 |
+| 深度返回 404 | \deepseek-v4-pro\ → \deepseek-flash\ | 自动降级成功，卡片显示降级后的回答 |
+| 设置页 UI | — | 「模型档位」+ 快速/深度两个按钮均渲染 |

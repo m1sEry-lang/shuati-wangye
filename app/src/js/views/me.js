@@ -299,6 +299,14 @@
     ];
     var AI_KEY_PREFIX = 'railway.ai.key.';
     var AI_PROV_STORE = 'railway.ai.provider';
+    var AI_MODE_STORE = 'railway.ai.mode';
+    var AI_MODES = [
+      { id: 'fast', label: '快速 · 便宜', model: 'deepseek-flash', note: '约 0.2~0.4 分/次' },
+      { id: 'deep', label: '深度 · 更强', model: 'deepseek-v4-pro', note: '约 0.8~1.6 分/次' }
+    ];
+    function readAiMode() {
+      try { return localStorage.getItem(AI_MODE_STORE) === 'deep' ? 'deep' : 'fast'; } catch (e) { return 'fast'; }
+    }
 
     var aiProv = 'deepseek';
     try {
@@ -321,6 +329,25 @@
     keyInput.spellcheck = false;
     keyInput.placeholder = '粘贴 API Key';
 
+    var modeRow = el('div', 'ai-providers');
+    var modeHint = el('div', 'hint', '');
+    function paintModes() {
+      var mode = readAiMode();
+      modeRow.innerHTML = '';
+      AI_MODES.forEach(function (m) {
+        var b = el('button', 'ai-provider' + (m.id === mode ? ' active' : ''), m.label);
+        b.addEventListener('click', function () {
+          try { localStorage.setItem(AI_MODE_STORE, m.id); } catch (e) {}
+          paintModes();
+          paintAi();
+          App.toast(m.id === 'deep' ? '已切换：深度模型（更会讲，也更贵）' : '已切换：快速模型', 'ok');
+        });
+        modeRow.appendChild(b);
+      });
+      var cur = AI_MODES.filter(function (m) { return m.id === mode; })[0];
+      modeHint.textContent = '当前 ' + cur.model + ' · ' + cur.note;
+    }
+
     function paintAi() {
       chipRow.innerHTML = '';
       AI_LIST.forEach(function (p) {
@@ -333,12 +360,16 @@
         chipRow.appendChild(b);
       });
       var cur = AI_LIST.filter(function (p) { return p.id === aiProv; })[0];
-      keyLabel.textContent = '钥匙 · ' + cur.name + '（' + cur.model + '）';
+      keyLabel.textContent = '钥匙 · ' + cur.name;
       keyInput.value = readAiKey(aiProv);
     }
     paintAi();
+    paintModes();
 
     aiCard.appendChild(chipRow);
+    aiCard.appendChild(el('div', 'field-label', '模型档位'));
+    aiCard.appendChild(modeRow);
+    aiCard.appendChild(modeHint);
     var keyField = el('label', 'field');
     keyField.appendChild(keyLabel);
     keyField.appendChild(keyInput);
@@ -357,7 +388,7 @@
       App.toast(raw ? '已保存到本机' : '已清除', 'ok');
     });
     aiCard.appendChild(saveKeyBtn);
-    aiCard.appendChild(el('div', 'hint', '钥匙只存在这台手机上，不上传、不进备份文件。单次追问约 6 厘，日常使用一年几十块。'));
+    aiCard.appendChild(el('div', 'hint', '钥匙只存在这台手机上，不上传、不进备份文件。深度模型讲得更细，但输出价格约为快速模型的 3.4 倍。'));
     view.appendChild(aiCard);
 
     /* 关于 */
