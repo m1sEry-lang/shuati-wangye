@@ -253,7 +253,24 @@
       var submit = el('button', 'btn btn-block',
         st.preAnswer === null ? '提交答案' : '已选 ' + letter(st.preAnswer) + '，提交');
       submit.addEventListener('click', function () {
-        App.toast(st.preAnswer === null ? '先选一个答案，也可以直接开始教学' : '已记下你的答案，开始教学', 'info');
+        if (st.preAnswer === null) {
+          App.toast('先选一个答案，也可以直接开始教学', 'info');
+          return;
+        }
+        /* 2026-11-29：先答后教分流
+           - 答对：说明这道题已经会了，直接进同类题训练，不再走一遍教学
+           - 答错：正好进入教学，跟着一步步看为什么 */
+        if (st.preAnswer === L.answer) {
+          App.toast('答对了，直接进入同类题训练', 'ok');
+          st.round = loadRound();
+          st.pIdx = 0; st.pPicked = null; st.pVerdict = ''; st.right = 0;
+          st.stage = st.round.length ? 'practice' : 'end';
+          st.showOpts = false;
+        } else {
+          App.toast('答错了，进入教学：一步步讲这道题', 'info');
+          st.stage = 'teach'; st.step = 0; st.picked = null; st.verdict = ''; st.help = ''; st.tries = 0; st.showOpts = false;
+        }
+        render(root, params);
       });
       bar.appendChild(submit);
       var start = el('button', 'btn btn-block btn-primary', '开始教学');
@@ -264,7 +281,7 @@
       });
       bar.appendChild(start);
       view.appendChild(bar);
-      view.appendChild(el('div', 'hint', '选不选都行。开始教学后，会一步一步告诉你该怎么想。'));
+      view.appendChild(el('div', 'hint', '答对就直接进同类题训练；答错才一步步讲这道题。也可以不选，直接开始教学。'));
       return;
     }
 
