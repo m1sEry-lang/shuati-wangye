@@ -524,6 +524,14 @@
       }));
     });
     dom.empty.appendChild(quick);
+    /* 首次打开还没有卡片时也要能进历史：有封存的会话就给入口 */
+    var saved = loadSessions();
+    if (saved.length) {
+      dom.empty.appendChild(btn('历史对话（' + saved.length + '）', 'ai-empty-hist', function (e) {
+        e.stopPropagation();
+        toggleHistory();
+      }));
+    }
     dom.empty.appendChild(el('div', 'ai-empty-hint', '也可以长按选项或解析里的句子，直接就那一句提问。'));
   }
 
