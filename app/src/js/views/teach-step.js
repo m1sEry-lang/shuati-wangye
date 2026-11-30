@@ -15,7 +15,7 @@
     lesson: null,
     stage: 'intro',
     step: 0, picked: null, verdict: '', help: '', tries: 0, preAnswer: null, showOpts: false,
-    round: [], pIdx: 0, pPicked: null, pVerdict: '', right: 0
+    round: [], pIdx: 0, pPicked: null, pVerdict: '', right: 0, rightSet: {}
   };
 
   function el(tag, cls, text) {
@@ -30,7 +30,7 @@
   function resetAll() {
     st.stage = 'intro'; st.step = 0; st.picked = null; st.verdict = ''; st.help = ''; st.tries = 0;
     st.preAnswer = null; st.showOpts = false;
-    st.round = []; st.pIdx = 0; st.pPicked = null; st.pVerdict = ''; st.right = 0;
+    st.round = []; st.pIdx = 0; st.pPicked = null; st.pVerdict = ''; st.right = 0; st.rightSet = {};
   }
 
   function ensureLesson(params) {
@@ -360,7 +360,20 @@
     var idx = answerIndex(q);
 
     var card = el('div', 'card tstep-q');
-    card.appendChild(el('div', 'tstep-qtag', '同类题 ' + (st.pIdx + 1) + ' / ' + st.round.length));
+    var qhead = el('div', 'tstep-qhead');
+    qhead.appendChild(el('div', 'tstep-qtag', '同类题 ' + (st.pIdx + 1) + ' / ' + st.round.length));
+    if (st.pIdx > 0) {
+      var back = el('button', 'tstep-btn tstep-btn-back', '上一题');
+      back.type = 'button';
+      back.addEventListener('click', function () {
+        st.pIdx -= 1;
+        st.pPicked = null;
+        st.pVerdict = '';
+        render(root, params);
+      });
+      qhead.appendChild(back);
+    }
+    card.appendChild(qhead);
     card.appendChild(el('div', 'tstep-stem', q.stem));
 
     var opts = el('div', 'tstep-choices');
@@ -376,7 +389,11 @@
         if (st.pVerdict === 'ok') return;
         st.pPicked = i;
         st.pVerdict = i === idx ? 'ok' : 'no';
-        if (st.pVerdict === 'ok') st.right += 1;
+        /* 用下标集合计分：返回上一题重答不会重复加分 */
+        if (st.pVerdict === 'ok' && !st.rightSet[st.pIdx]) {
+          st.rightSet[st.pIdx] = true;
+          st.right += 1;
+        }
         render(root, params);
         if (st.pVerdict === 'ok') {
           setTimeout(function () {
@@ -407,6 +424,19 @@
         render(root, params);
       });
       acts.appendChild(next);
+      var ask = el('button', 'tstep-btn', '问 AI');
+      ask.addEventListener('click', function () {
+        var extra = '【我在做同类题巩固】第 ' + (st.pIdx + 1) + ' / ' + st.round.length + ' 道，我选了 ' +
+          letter(st.pPicked) + '。';
+        if (window.AI && typeof AI.openForStep === 'function') {
+          AI.openForStep(q, extra, '这道题我错在哪里？');
+        } else if (window.AI && typeof AI.openForQuestion === 'function') {
+          AI.openForQuestion(q);
+        } else {
+          App.toast('AI 模块没加载', 'err');
+        }
+      });
+      acts.appendChild(ask);
       help.appendChild(acts);
       card.appendChild(help);
     }
@@ -415,9 +445,15 @@
     view.appendChild(card);
   }
 
-  /* 供 AI 悬浮球取当前例题上下文（本视图的路由参数是 :code，不是题目 ID） */
+  /* 供 AI 悬浮球取当前上下文（本视图的路由参数是 :code，不是题目 ID）
+     同类题巩固阶段要报当前那道同类题，否则会把例题当上下文 */
   window.TeachStepContext = function () {
-    return st.lesson ? lessonQuestion() : null;
+    if (!st.lesson) return null;
+    if (st.stage === 'practice') {
+      var q = st.round[st.pIdx];
+      if (q) return q;
+    }
+    return lessonQuestion();
   };
 
   App.registerView('teachStep', { render: render });

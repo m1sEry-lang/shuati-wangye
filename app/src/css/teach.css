@@ -635,7 +635,10 @@
 .tstep-dot.done { background: var(--ok); }
 
 .tstep-q { padding-bottom: 6px; }
-.tstep-qtag { font-size: 11px; color: var(--muted); margin-bottom: 6px; }
+.tstep-qhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.tstep-qtag { font-size: 11px; color: var(--muted); }
+.tstep-btn-back { flex: none; padding: 3px 10px; font-size: 11.5px; border: 1px solid var(--line);
+  border-radius: 8px; background: var(--card); color: var(--text); cursor: pointer; }
 .tstep-stem { font-size: 15px; line-height: 1.6; margin-bottom: 12px; }
 .tstep-opts { display: flex; flex-direction: column; gap: 8px; }
 .tstep-opt { display: flex; align-items: center; gap: 10px; text-align: left; padding: 11px 12px;

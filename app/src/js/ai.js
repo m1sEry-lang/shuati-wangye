@@ -387,7 +387,9 @@
 
   function ballVisible(route) {
     if (!route) return false;
-    return route.name === 'question' || route.name === 'teach' || route.name === 'kpDetail';
+    /* teachStep 是例题教学/同类题巩固页，上下文由视图的 TeachStepContext() 提供 */
+    return route.name === 'question' || route.name === 'teach' || route.name === 'kpDetail' ||
+      route.name === 'teachStep';
   }
 
   function syncBall() {
