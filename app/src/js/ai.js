@@ -61,7 +61,7 @@
 
   var dom = {
     root: null, ball: null, deck: null, stage: null, cards: [], input: null, send: null,
-    hist: null, histList: null
+    hist: null, histList: null, ctxPanel: null
   };
 
   /* ---------- 小工具 ---------- */
@@ -377,6 +377,11 @@
     dom.hist = hist;
     deck.appendChild(hist);
 
+    /* 上下文面板：让用户看清 AI 这次到底拿到了哪道题、哪些选项 */
+    var ctxp = el('div', 'ai-ctx');
+    dom.ctxPanel = ctxp;
+    deck.appendChild(ctxp);
+
     root.appendChild(deck);
     document.body.appendChild(root);
 
@@ -412,6 +417,10 @@
 
     var head = el('div', 'ai-card-head');
     head.appendChild(el('span', 'ai-card-who', ''));
+    head.appendChild(btn('上下文', 'ai-card-btn', function (e) {
+      e.stopPropagation();
+      toggleContext();
+    }));
     head.appendChild(btn('历史', 'ai-card-btn', function (e) {
       e.stopPropagation();
       toggleHistory();
@@ -513,7 +522,19 @@
     clear(dom.empty);
     dom.empty.classList.add('show');
 
-    if (st.ctx && st.ctx.label) dom.empty.appendChild(el('div', 'ai-empty-label', st.ctx.label));
+    if (st.ctx && st.ctx.label) {
+      var lab = el('div', 'ai-empty-label', st.ctx.label);
+      if (st.ctx.q) {
+        var see = el('button', 'ai-empty-ctx', '看上下文');
+        see.type = 'button';
+        see.addEventListener('click', function (e) {
+          e.stopPropagation();
+          toggleContext();
+        });
+        lab.appendChild(see);
+      }
+      dom.empty.appendChild(lab);
+    }
     dom.empty.appendChild(el('div', 'ai-empty-title', '你有什么疑问？'));
     if (st.quote) dom.empty.appendChild(el('div', 'ai-empty-quote', '「' + st.quote + '」'));
 
@@ -563,6 +584,48 @@
     st.view = 'hist';
     renderHistory();
     dom.hist.classList.add('show');
+    if (dom.ctxPanel) dom.ctxPanel.classList.remove('show');
+  }
+
+  /* 上下文面板：展示本次提问实际带上的题目信息 */
+  function renderContext() {
+    if (!dom.ctxPanel) return;
+    clear(dom.ctxPanel);
+    var head = el('div', 'ai-ctx-head');
+    head.appendChild(el('span', 'ai-ctx-title', '本次提问的上下文'));
+    head.appendChild(btn('返回', 'ai-card-btn', function (e) {
+      e.stopPropagation();
+      dom.ctxPanel.classList.remove('show');
+    }));
+    dom.ctxPanel.appendChild(head);
+
+    var body = el('div', 'ai-ctx-body');
+    var q = st.ctx && st.ctx.q ? st.ctx.q : null;
+    if (!q) {
+      body.appendChild(el('div', 'ai-ctx-empty', '当前页面没有可用的题目上下文。'));
+    } else {
+      body.appendChild(el('div', 'ai-ctx-item', '题目：' + (q.stem || '（无题干）')));
+      var opts = optionText(q);
+      if (opts) body.appendChild(el('div', 'ai-ctx-item', opts));
+      var ans = answerText(q);
+      if (ans) body.appendChild(el('div', 'ai-ctx-item', '正确答案：' + ans));
+      if (q.kp_name) body.appendChild(el('div', 'ai-ctx-item', '知识点：' + q.kp_name));
+      if (st.quote) body.appendChild(el('div', 'ai-ctx-item', '我在看：' + st.quote));
+      if (st.ctx.extra) body.appendChild(el('div', 'ai-ctx-item', '补充情境：' + st.ctx.extra));
+    }
+    dom.ctxPanel.appendChild(body);
+  }
+
+  function toggleContext() {
+    if (!dom.ctxPanel) return;
+    if (dom.ctxPanel.classList.contains('show')) {
+      dom.ctxPanel.classList.remove('show');
+      return;
+    }
+    if (dom.hist) dom.hist.classList.remove('show');
+    st.view = 'chat';
+    renderContext();
+    dom.ctxPanel.classList.add('show');
   }
 
   function pad2(n) { return n < 10 ? '0' + n : String(n); }
@@ -733,6 +796,7 @@
 
     if (!dom.root) buildDom();
     dom.hist.classList.remove('show');
+    if (dom.ctxPanel) dom.ctxPanel.classList.remove('show');
     dom.deck.style.transformOrigin = anchorOrigin(opts.x, opts.y);
     dom.ball.classList.remove('show');
     paintCards();
