@@ -57,6 +57,21 @@ const pool = all.filter((q) => {
   kp_name: q.kp_name || ''
 }));
 
+/* 题组：共享同一份材料的多道题绑成一组（同一篇阅读/资料的连环题）。
+   抽到组内任一题就要整组带入，否则会出现"根据上述资料"却看不到资料、
+   或前后题互相引用却缺了上下文。只有组内 ≥2 题才算是组。 */
+const gmap = new Map();
+let gid = 0;
+pool.forEach((q) => {
+  const key = (q.material || '') + '||' + (q.material_images || []).join(',');
+  if (!key.replace(/[|,]/g, '').trim()) return;
+  if (!gmap.has(key)) gmap.set(key, 'G' + (++gid));
+  q.group = gmap.get(key);
+});
+const gcount = {};
+pool.forEach((q) => { if (q.group) gcount[q.group] = (gcount[q.group] || 0) + 1; });
+pool.forEach((q) => { if (q.group && gcount[q.group] < 2) delete q.group; });
+
 const out = 'window.EXAM_POOL=' + JSON.stringify(pool) + ';\n' +
   'if(typeof globalThis!=="undefined")globalThis.EXAM_POOL=window.EXAM_POOL;\n';
 
@@ -73,5 +88,8 @@ const withImg = pool.filter((q) => (q.images || []).length).length;
 const withOptImg = pool.filter((q) => (q.option_images || []).length).length;
 const withMat = pool.filter((q) => q.material || (q.material_images || []).length).length;
 console.log('  题干带图：' + withImg + ' 题 ／ 选项带图：' + withOptImg + ' 题 ／ 带材料：' + withMat + ' 题');
+const grouped = pool.filter((q) => q.group);
+const multiGroups = new Set(grouped.map((q) => q.group)).size;
+console.log('  题组：' + multiGroups + ' 组 / ' + grouped.length + ' 题');
 console.log('  文件大小：' + (out.length / 1024).toFixed(0) + ' KB');
 if (pool.length < 45) console.log('⚠️  不足 45 题，小考会抽不满');

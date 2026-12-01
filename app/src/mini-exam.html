@@ -139,10 +139,35 @@ const STORE_KEY='railway.miniExam.v1';
 let QS=[],idx=0,ans={},opened={},locked=false;
 let deadline=Date.now()+45*60*1000,raf=null,lastText='';
 /* 抽题：单选与填空都进池；同一场固定，存本地供刷新续考 */
+/* 抽 45 题。共享同一材料的题算一组：抽到组内任一题就整组带入，
+   组里有几题就占几个位置；剩余位置放不下整组时跳过该组，继续找别的。 */
 function newPaper(){
+ const TOTAL=45;
  const pool=(window.EXAM_POOL||[]).slice();
- for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
- return pool.slice(0,45);
+ const order={};
+ pool.forEach((q,i)=>{order[q.id]=i;});
+ for(let i=pool.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  const t=pool[i];pool[i]=pool[j];pool[j]=t;
+ }
+ const byGroup={};
+ pool.forEach(q=>{ if(q.group){ (byGroup[q.group]=byGroup[q.group]||[]).push(q); } });
+ /* 组内按题池原顺序排，保证"第1题→第2题"的先后不被打乱 */
+ Object.keys(byGroup).forEach(k=>{ byGroup[k].sort((a,b)=>order[a.id]-order[b.id]); });
+ const picked=[], used={};
+ for(let i=0;i<pool.length && picked.length<TOTAL;i++){
+  const q=pool[i];
+  if(q.group){
+   if(used[q.group])continue;
+   const members=byGroup[q.group];
+   if(picked.length+members.length>TOTAL)continue;
+   for(let k=0;k<members.length;k++)picked.push(members[k]);
+   used[q.group]=1;
+  }else{
+   picked.push(q);
+  }
+ }
+ return picked;
 }
 function savePaper(){
  try{localStorage.setItem(STORE_KEY,JSON.stringify({ids:QS.map(q=>q.id),idx:idx,ans:ans,opened:opened,deadline:deadline}));}catch(e){}
