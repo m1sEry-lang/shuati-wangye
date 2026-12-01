@@ -44,14 +44,82 @@
     return L;
   }
 
-  function loadRound() {
-    var out = [];
-    var ids = (st.lesson && st.lesson.practice) || [];
-    ids.forEach(function (id) {
-      var q = window.Data ? Data.byId(id) : null;
-      if (q && Array.isArray(q.options) && q.options.length) out.push(q);
+  /* 本知识点的同类题池：排除本课例题、存疑题、无选项题，
+     按「没做过 > 答错/半掌握 > 学习中」再按难度排序。页内巩固和跳转共用这一份顺序。 */
+  function kpPool(L) {
+    if (!L || !L.code || !window.Data || typeof Data.questionsByKP !== 'function') return [];
+    var pool = Data.questionsByKP(L.code).filter(function (q) {
+      if (!q || q.id === L.qid) return false;
+      if (!Array.isArray(q.options) || !q.options.length) return false;
+      if (q.defects && q.defects.length) return false;
+      if (Data.isSuspect && Data.isSuspect(q)) return false;
+      return true;
     });
+    var s = Store.get();
+    function rank(q) {
+      var stt = Data.statusOf ? Data.statusOf(q) : 'new';
+      var p = s.progress[q.id];
+      if (stt === 'new' || !p || !p.attempts) return 0;
+      if (stt === 'wrong' || stt === 'half') return 1;
+      if (stt === 'learning') return 2;
+      return 3;
+    }
+    /* 与例题题干的字符二元组重合度：同知识点里挑"长得最像"的，而不是按录入顺序 */
+    function bigrams(t) {
+      var set = {};
+      var str = String(t || '').replace(/\s+/g, '');
+      for (var i = 0; i < str.length - 1; i++) set[str.substr(i, 2)] = true;
+      return set;
+    }
+    var baseSet = bigrams(L.stem);
+    function sim(q) {
+      var a = baseSet;
+      var b = bigrams(q.stem);
+      var inter = 0, uni = 0, k;
+      for (k in a) { if (b[k]) inter++; }
+      for (k in a) { uni++; }
+      for (k in b) { if (!a[k]) uni++; }
+      return uni ? inter / uni : 0;
+    }
+    return pool.slice().sort(function (a, b) {
+      var d = rank(a) - rank(b);
+      if (d !== 0) return d;
+      var ds = sim(b) - sim(a);
+      if (Math.abs(ds) > 1e-9) return ds;
+      return (a.difficulty || 1) - (b.difficulty || 1);
+    });
+  }
+
+  /* 同类题一轮：用知识点题池，不再照搬 teach-steps 里硬编码的 practice 列表
+     （那份是按题库录入顺序写的，不是"同类题"顺序） */
+  function loadRound() {
+    var L = st.lesson;
+    var ids = (L && L.practice) || [];
+    var want = ids.length || 3;
+    var out = kpPool(L).slice(0, want);
+
+    /* 本知识点题不够时，用原 practice 列表补足，且不重复 */
+    if (out.length < want) {
+      ids.forEach(function (id) {
+        if (out.length >= want) return;
+        var q = window.Data ? Data.byId(id) : null;
+        if (!q || !Array.isArray(q.options) || !q.options.length) return;
+        for (var i = 0; i < out.length; i++) if (out[i].id === q.id) return;
+        out.push(q);
+      });
+    }
     return out;
+  }
+
+  /* 从同类题训练跳进单题页前，把本知识点的题写进单题页的导航源。
+     否则单题页找不到列表会退回全库顺序，点"下一题"就跑到别的知识点去了。 */
+  function seedNavList(L, firstId) {
+    try {
+      var ids = kpPool(L).map(function (q) { return q.id; });
+      if (firstId && ids.indexOf(firstId) < 0) ids.unshift(firstId);
+      if (!ids.length) return;
+      window.sessionStorage.setItem('bank:list', JSON.stringify({ ids: ids, index: ids.indexOf(firstId) }));
+    } catch (e) { /* 存不进去就退回旧行为 */ }
   }
 
   function answerIndex(q) {
@@ -192,7 +260,11 @@
       drill.style.marginTop = '8px';
       drill.addEventListener('click', function () {
         var q = pickNextQuestion(L);
-        if (q) { App.navigate('question', { id: q.id }); return; }
+        if (q) {
+          seedNavList(L, q.id);
+          App.navigate('question', { id: q.id });
+          return;
+        }
         App.toast('这个知识点的题都练过了，试试下一个知识点', 'info');
         App.navigate('kp');
       });
