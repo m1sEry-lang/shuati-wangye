@@ -231,7 +231,7 @@ function paint(){
   inp.value=ans[idx]||'';
   inp.oninput=()=>{ if(locked)return; ans[idx]=inp.value; opened[idx]=true; savePaper(); };
   $('opts').appendChild(inp);
-  const tip=document.createElement('div');tip.className='fill-tip';tip.textContent='填空题需手动点「下一题」';$('opts').appendChild(tip);
+  const tip=document.createElement('div');tip.className='fill-tip';tip.textContent='填写后点下方「下一题」继续';$('opts').appendChild(tip);
  }else{
   const optImgs=q.option_images||[];
   const optCount=q.options.length||optImgs.length;
@@ -249,13 +249,14 @@ function paint(){
     im.onerror=function(){ im.classList.add('qimg-broken'); };
     b.appendChild(im);
    }
-   b.onclick=()=>{ if(locked)return; const at=idx; ans[at]=String.fromCharCode(65+i); opened[at]=true; savePaper(); paint();
-    setTimeout(function(){
-     if(locked||idx!==at)return;
-     /* 已是最后一题：没有下一题可跳，直接问要不要交卷 */
-     if(at+1>=QS.length){ askFinish(true); return; }
-     go(at+1);
-    },180); };
+   /* 选完只记录，不自动跳题——由用户点「下一题」自己决定何时前进 */
+   b.onclick=function(){
+    if(locked)return;
+    ans[idx]=String.fromCharCode(65+i);
+    opened[idx]=true;
+    savePaper();
+    paint();
+   };
    $('opts').appendChild(b);
   }
   if(!optCount){
@@ -263,6 +264,8 @@ function paint(){
   }
  }
  $('prev').disabled=idx===0;
+ const nextBtn=$('next');
+ if(nextBtn) nextBtn.textContent = (idx>=QS.length-1) ? '交卷 →' : '下一题 →';
  paintGrid();
 }
 function paintGrid(){
