@@ -139,6 +139,8 @@
   /* ---------- 图片 ---------- */
 
   function renderImage(host, src, cls) {
+    /* 有 7 道题的 option_images 是部分空串（导入时丢的），空 src 会渲染成破图 */
+    if (!src) return;
     var img = el('img', cls || 'q-img');
     img.loading = 'lazy';
     img.alt = '题目图片';

@@ -46,6 +46,11 @@ const pool = all.filter((q) => {
   type: q.type,
   stem: q.stem,
   options: q.options || [],
+  /* 图片必须带上：202 题题干图 + 46 题选项图，漏了这些小考里就成了空白题 */
+  images: (q.images || []).filter(Boolean),
+  option_images: q.option_images || [],
+  material: q.material || null,
+  material_title: q.material_title || null,
   answer: q.answer_letters || String(q.answer || ''),
   explanation: String(q.explanation || '').slice(0, 400),
   kp_name: q.kp_name || ''
@@ -63,5 +68,9 @@ const withUnder = pool.filter((q) => /_{3,}/.test(String(q.stem))).length;
 
 console.log('题池已生成：' + pool.length + ' 题（单选 ' + single + ' / 填空 ' + fill + '）');
 console.log('  含下划线题干：' + withUnder + ' 题');
+const withImg = pool.filter((q) => (q.images || []).length).length;
+const withOptImg = pool.filter((q) => (q.option_images || []).length).length;
+const withMat = pool.filter((q) => q.material).length;
+console.log('  题干带图：' + withImg + ' 题 ／ 选项带图：' + withOptImg + ' 题 ／ 带材料：' + withMat + ' 题');
 console.log('  文件大小：' + (out.length / 1024).toFixed(0) + ' KB');
 if (pool.length < 45) console.log('⚠️  不足 45 题，小考会抽不满');

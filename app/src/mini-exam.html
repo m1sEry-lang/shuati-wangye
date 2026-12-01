@@ -47,6 +47,20 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
 .opt.picked{border-color:var(--primary);background:var(--primary-soft)}
 .fill-input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-size: calc(14px * var(--fs, 1))}
 .fill-tip{font-size: calc(11px * var(--fs, 1));color:var(--muted);margin-top:8px}
+/* 题干图 / 选项图 / 材料（题库里 188+40 题带图，209 题带材料） */
+.qimgs{margin:10px 0}
+.qimgs.hidden{display:none}
+.qimg{display:block;max-width:100%;height:auto;margin-bottom:8px;border-radius:8px;border:1px solid var(--line)}
+.opt-img{display:block;max-width:100%;height:auto;margin-top:8px;border-radius:6px}
+.qimg-broken{display:none}
+.qmaterial{
+ white-space:pre-wrap;background:var(--bg);border-radius:10px;padding:12px;
+ margin-bottom:12px;max-height:45vh;overflow:auto;
+ line-height:1.7;font-size:calc(13.5px * var(--fs, 1));color:var(--text)
+}
+.qmaterial.hidden{display:none}
+.opt-label{display:block}
+
 .nav{display:flex;gap:8px;margin-top:12px}
 .nav button{flex:1;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size: calc(14px * var(--fs, 1));cursor:pointer}
 .nav .primary{background:var(--primary);border-color:var(--primary);color:#fff}
@@ -89,7 +103,13 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
    <div class="qhead"><button class="caret" id="caret">▾</button><span id="qno">第 1 / 45 题</span><span>·</span><span id="state">未作答</span></div>
    <div class="cardpanel" id="cardpanel"><div class="grid" id="grid"></div><div class="legend"><span><i></i>白=未打开</span><span><i style="background:var(--ok)"></i>绿=已做</span><span><i style="background:var(--skip)"></i>红=跳过</span></div></div>
   </div>
-  <div class="qcard"><div class="stem" id="stem"></div><div id="opts"></div><div class="nav"><button id="prev">← 上一题</button><button class="primary" id="next">下一题 →</button></div></div>
+  <div class="qcard">
+  <div class="qmaterial hidden" id="qMaterial"></div>
+  <div class="stem" id="stem"></div>
+  <div class="qimgs" id="stemImgs"></div>
+  <div id="opts"></div>
+  <div class="nav"><button id="prev">← 上一题</button><button class="primary" id="next">下一题 →</button></div>
+ </div>
  </div>
  <div id="result" class="hidden">
   <button class="endbtn" style="margin-bottom:10px" onclick="location.href='index.html#/roam'+location.search">← 返回自由漫游</button>
@@ -98,6 +118,7 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
   <div class="qcard hidden" id="reviewCard">
    <div class="review-hint" id="reviewHead"></div>
    <div class="stem" id="revStem"></div>
+   <div class="qimgs" id="revImgs"></div>
    <div id="revOpts"></div>
    <div class="explain" id="revExplain"></div>
    <div class="nav"><button id="revPrev">← 上一题</button><button class="primary" id="revNext">下一题 →</button></div>
@@ -150,11 +171,34 @@ function state(i){
  if(ans[i]!==undefined)return 'done';
  return 'skip';
 }
+/* 图片与材料：题库里 188 题题干带图、40 题选项带图、209 题带材料，
+   题池不导出这些字段时会变成空白题（2026-12-01 用户报的正方体展开图就是） */
+function renderImgs(box,list){
+ if(!box)return;
+ box.innerHTML='';
+ (list||[]).forEach(function(src){
+  if(!src)return;
+  const im=document.createElement('img');
+  im.src=src;im.alt='题图';im.loading='lazy';im.className='qimg';
+  im.onerror=function(){ im.classList.add('qimg-broken'); };
+  box.appendChild(im);
+ });
+ box.classList.toggle('hidden',!(list||[]).length);
+}
+function renderMaterial(q){
+ const box=$('qMaterial');
+ if(!box)return;
+ if(!q.material){ box.classList.add('hidden'); box.textContent=''; return; }
+ box.classList.remove('hidden');
+ box.textContent=(q.material_title?q.material_title+'\n':'')+q.material;
+}
 function paint(){
  $('qno').textContent='第 '+(idx+1)+' / '+QS.length+' 题';
  $('state').textContent=({unopen:'未打开',done:'已作答',skip:'已跳过'})[state(idx)];
  const q=QS[idx];
+ renderMaterial(q);
  $('stem').textContent=q.stem;
+ renderImgs($('stemImgs'),q.images);
  $('opts').innerHTML='';
  if(q.type==='fill'){
   const inp=document.createElement('input');
@@ -164,10 +208,22 @@ function paint(){
   $('opts').appendChild(inp);
   const tip=document.createElement('div');tip.className='fill-tip';tip.textContent='填空题需手动点「下一题」';$('opts').appendChild(tip);
  }else{
-  q.options.forEach((t,i)=>{
+  const optImgs=q.option_images||[];
+  const optCount=q.options.length||optImgs.length;
+  for(let i=0;i<optCount;i++){
+   const t=q.options[i]||'';
    const b=document.createElement('button');
    b.className='opt'+(ans[idx]===String.fromCharCode(65+i)?' picked':'');
-   b.textContent=String.fromCharCode(65+i)+'. '+t;
+   const lab=document.createElement('span');
+   lab.className='opt-label';
+   lab.textContent=String.fromCharCode(65+i)+'.'+(t?' '+t:'');
+   b.appendChild(lab);
+   if(optImgs[i]){
+    const im=document.createElement('img');
+    im.src=optImgs[i];im.alt='选项图';im.loading='lazy';im.className='opt-img';
+    im.onerror=function(){ im.classList.add('qimg-broken'); };
+    b.appendChild(im);
+   }
    b.onclick=()=>{ if(locked)return; const at=idx; ans[at]=String.fromCharCode(65+i); opened[at]=true; savePaper(); paint();
     setTimeout(function(){
      if(locked||idx!==at)return;
@@ -176,7 +232,10 @@ function paint(){
      go(at+1);
     },180); };
    $('opts').appendChild(b);
-  });
+  }
+  if(!optCount){
+   const tip=document.createElement('div');tip.className='fill-tip';tip.textContent='本题缺少选项，已跳过计分';$('opts').appendChild(tip);
+  }
  }
  $('prev').disabled=idx===0;
  paintGrid();
@@ -314,18 +373,35 @@ function showReview(i){
  head.appendChild(tag);
  head.appendChild(document.createTextNode('第 '+(i+1)+' / '+QS.length+' 题 · 你选 '+(mine||'—')+' · 正确 '+q.answer));
  $('revStem').textContent=q.stem;
+ renderImgs($('revImgs'),q.images);
  const box=$('revOpts');box.innerHTML='';
- if(q.type==='fill'||!q.options.length){
+ if(q.material){
+  const m=document.createElement('div');m.className='qmaterial';
+  m.textContent=(q.material_title?q.material_title+'\n':'')+q.material;
+  box.appendChild(m);
+ }
+ const optImgs=q.option_images||[];
+ const cnt=q.options.length||optImgs.length;
+ if(!cnt){
   const row=document.createElement('div');row.className='rev-opt';
   row.textContent='你填：'+(mine||'（空）');box.appendChild(row);
  }else{
-  q.options.forEach((t,k)=>{
+  for(let k=0;k<cnt;k++){
    const L=String.fromCharCode(65+k);
+   const t=q.options[k]||'';
    const row=document.createElement('div');
    row.className='rev-opt'+(L===q.answer?' correct':'')+(L===mine&&!ok?' wrong':'');
-   row.textContent=L+'. '+t+(L===q.answer?'  ✓':(L===mine?'  ✗':''));
+   const lab=document.createElement('div');
+   lab.textContent=L+(t?' . '+t:' .')+(L===q.answer?'  ✓':(L===mine?'  ✗':''));
+   row.appendChild(lab);
+   if(optImgs[k]){
+    const im=document.createElement('img');
+    im.src=optImgs[k];im.alt='选项图';im.loading='lazy';im.className='opt-img';
+    im.onerror=function(){ im.classList.add('qimg-broken'); };
+    row.appendChild(im);
+   }
    box.appendChild(row);
-  });
+  }
  }
  const ex=$('revExplain');ex.innerHTML='';
  const eb=document.createElement('b');eb.textContent='正确答案：'+q.answer;ex.appendChild(eb);
