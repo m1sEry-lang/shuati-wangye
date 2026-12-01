@@ -134,6 +134,15 @@
       });
       host.parentNode.insertBefore(toggle, host.nextSibling);
     }
+
+    /* 材料图：资料分析的数据图表。这类题的材料在原始库里是 <img>，
+       导入时只取了文字，图表丢失后题目无法作答，已从源库补回。 */
+    (q.material_images || []).forEach(function (src) {
+      if (!src) return;
+      var wrap = el('div', 'q-material-img');
+      renderImage(wrap, src);
+      host.appendChild(wrap);
+    });
   }
 
   /* ---------- 图片 ---------- */

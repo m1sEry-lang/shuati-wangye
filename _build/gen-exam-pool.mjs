@@ -51,6 +51,7 @@ const pool = all.filter((q) => {
   option_images: q.option_images || [],
   material: q.material || null,
   material_title: q.material_title || null,
+  material_images: (q.material_images || []).filter(Boolean),
   answer: q.answer_letters || String(q.answer || ''),
   explanation: String(q.explanation || '').slice(0, 400),
   kp_name: q.kp_name || ''
@@ -70,7 +71,7 @@ console.log('题池已生成：' + pool.length + ' 题（单选 ' + single + ' /
 console.log('  含下划线题干：' + withUnder + ' 题');
 const withImg = pool.filter((q) => (q.images || []).length).length;
 const withOptImg = pool.filter((q) => (q.option_images || []).length).length;
-const withMat = pool.filter((q) => q.material).length;
+const withMat = pool.filter((q) => q.material || (q.material_images || []).length).length;
 console.log('  题干带图：' + withImg + ' 题 ／ 选项带图：' + withOptImg + ' 题 ／ 带材料：' + withMat + ' 题');
 console.log('  文件大小：' + (out.length / 1024).toFixed(0) + ' KB');
 if (pool.length < 45) console.log('⚠️  不足 45 题，小考会抽不满');

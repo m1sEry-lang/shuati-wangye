@@ -185,13 +185,29 @@ function renderImgs(box,list){
  });
  box.classList.toggle('hidden',!(list||[]).length);
 }
-function renderMaterial(q){
- const box=$('qMaterial');
+function renderMaterialTo(box,q,hiddenClass){
  if(!box)return;
- if(!q.material){ box.classList.add('hidden'); box.textContent=''; return; }
- box.classList.remove('hidden');
- box.textContent=(q.material_title?q.material_title+'\n':'')+q.material;
+ const imgs=(q.material_images||[]).filter(Boolean);
+ if(!q.material && !imgs.length){
+  if(hiddenClass) box.classList.add('hidden');
+  box.innerHTML=''; return;
+ }
+ if(hiddenClass) box.classList.remove('hidden');
+ box.innerHTML='';
+ if(q.material){
+  const t=document.createElement('div');
+  t.textContent=(q.material_title?q.material_title+'\n':'')+q.material;
+  box.appendChild(t);
+ }
+ /* 材料图：资料分析的数据图表，导入时丢了文字版只剩图，从源库补回 */
+ imgs.forEach(function(src){
+  const im=document.createElement('img');
+  im.src=src;im.alt='材料图';im.loading='lazy';im.className='qimg';
+  im.onerror=function(){ im.classList.add('qimg-broken'); };
+  box.appendChild(im);
+ });
 }
+function renderMaterial(q){ renderMaterialTo($('qMaterial'),q,true); }
 function paint(){
  $('qno').textContent='第 '+(idx+1)+' / '+QS.length+' 题';
  $('state').textContent=({unopen:'未打开',done:'已作答',skip:'已跳过'})[state(idx)];
@@ -391,9 +407,9 @@ function showReview(i){
   else host.insertBefore(imgEl,stemEl.nextSibling);
  })();
  const box=$('revOpts');box.innerHTML='';
- if(q.material){
+ if(q.material || (q.material_images||[]).length){
   const m=document.createElement('div');m.className='qmaterial';
-  m.textContent=(q.material_title?q.material_title+'\n':'')+q.material;
+  renderMaterialTo(m,q,false);
   box.appendChild(m);
  }
  const optImgs=q.option_images||[];
