@@ -121,12 +121,13 @@ function savePaper(){
 function loadPaper(){
  try{
   const o=JSON.parse(localStorage.getItem(STORE_KEY)||'null');
+  if(o&&o.done){localStorage.removeItem(STORE_KEY);return false;}
   if(!o||!Array.isArray(o.ids)||o.ids.length!==45||!o.deadline)return false;
   if(o.deadline<=Date.now()){localStorage.removeItem(STORE_KEY);return false;}
   const byId={};(window.EXAM_POOL||[]).forEach(q=>byId[q.id]=q);
   const qs=o.ids.map(id=>byId[id]);
   if(qs.some(q=>!q)){localStorage.removeItem(STORE_KEY);return false;}
-  QS=qs;idx=o.idx||0;ans=o.ans||{};opened=o.opened||{};deadline=o.deadline;
+  QS=qs;idx=Math.min(Math.max(0,o.idx||0),qs.length-1);ans=o.ans||{};opened=o.opened||{};deadline=o.deadline;
   return true;
  }catch(e){return false;}
 }
@@ -155,7 +156,7 @@ function paint(){
    const b=document.createElement('button');
    b.className='opt'+(ans[idx]===String.fromCharCode(65+i)?' picked':'');
    b.textContent=String.fromCharCode(65+i)+'. '+t;
-   b.onclick=()=>{ if(locked)return; ans[idx]=String.fromCharCode(65+i); opened[idx]=true; savePaper(); paint(); setTimeout(()=>go(idx+1),180); };
+   b.onclick=()=>{ if(locked)return; const at=idx; ans[at]=String.fromCharCode(65+i); opened[at]=true; savePaper(); paint(); setTimeout(()=>{ if(!locked&&idx===at)go(at+1); },180); };
    $('opts').appendChild(b);
   });
  }
@@ -168,7 +169,7 @@ function paintGrid(){
   const c=document.createElement('div');
   c.className='cell '+({unopen:'',done:'done',skip:'skip'})[state(i)]+(i===idx?' cur':'');
   c.textContent=i+1;
-  c.onclick=()=>{ idx=i;opened[i]=true;paint();togglePanel(false); };
+  c.onclick=()=>{ if(locked)return; idx=i;opened[i]=true;savePaper();paint();togglePanel(false); };
   g.appendChild(c);
  });
 }
@@ -206,7 +207,7 @@ function frame(){
 }
 function restart(sec){ deadline=Date.now()+sec*1000; lastText=''; locked=false; if(raf)cancelAnimationFrame(raf); raf=requestAnimationFrame(frame); }
 function finish(){
- locked=true; clearPaper();
+ locked=true;
  $('modal').classList.remove('hidden');
  setTimeout(()=>{
   $('modal').classList.add('hidden');
@@ -224,6 +225,7 @@ function finish(){
    rg.appendChild(c);
   });
   $('scoreNum').textContent=score;
+  try{localStorage.setItem(STORE_KEY,JSON.stringify({done:true,score:score,total:QS.length*2,at:Date.now()}));}catch(e){}
  },1500);
 }
 /* 结算后的回顾模式：点答题卡数字跳到该题，显示答案与解析，按试卷顺序翻页 */
@@ -253,7 +255,10 @@ function showReview(i){
    box.appendChild(row);
   });
  }
- $('revExplain').innerHTML='<b>正确答案：'+q.answer+'</b><br>解析：'+(q.explanation||'（原题暂无解析）');
+ const ex=$('revExplain');ex.innerHTML='';
+ const eb=document.createElement('b');eb.textContent='正确答案：'+q.answer;ex.appendChild(eb);
+ ex.appendChild(document.createElement('br'));
+ ex.appendChild(document.createTextNode('解析：'+(q.explanation||'（原题暂无解析）')));
  $('revPrev').disabled=i===0;
  $('revNext').disabled=i===QS.length-1;
  $('reviewCard').scrollIntoView({behavior:'smooth',block:'start'});
@@ -264,7 +269,14 @@ $('endbtn').onclick=()=>{ $('confirmMask').classList.remove('hidden'); };
 $('confirmCancel').onclick=()=>{ $('confirmMask').classList.add('hidden'); };
 $('confirmOk').onclick=()=>{ $('confirmMask').classList.add('hidden'); restart(0); };
 opened[0]=true;
-if(!loadPaper()){QS=newPaper();idx=0;ans={};opened={};deadline=Date.now()+45*60*1000;opened[0]=true;savePaper();}
+if(!loadPaper()){
+ QS=newPaper();
+ if(!QS.length){
+  document.querySelector('.wrap').innerHTML='<div class="qcard"><div class="stem">题库加载失败，请刷新页面重试。</div></div>';
+  throw new Error('EXAM_POOL unavailable');
+ }
+ idx=0;ans={};opened={};deadline=Date.now()+45*60*1000;opened[0]=true;savePaper();
+}
 paint();
 raf=requestAnimationFrame(frame);
 </script></body></html>
