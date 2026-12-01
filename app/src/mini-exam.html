@@ -3,8 +3,11 @@
 <title>小考测试</title>
 <script src="data/exam-pool.js"></script>
 <link rel="stylesheet" href="css/ai.css">
+<script>try{var fs=localStorage.getItem("railway.ui.fs")||"sm";document.documentElement.setAttribute("data-fs",fs);}catch(e){}</script>
 <style>
-:root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000;}
+:root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000;--fs:1}
+html[data-fs="md"]{--fs:1.5}
+html[data-fs="lg"]{--fs:2.25}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
 .wrap{max-width:520px;margin:0 auto;padding:12px}
@@ -14,66 +17,66 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .timer-wrap{display:flex;align-items:center;gap:8px}
 .timer{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:96px;height:42px;overflow:hidden;border-radius:8px}
-.timer-txt{position:relative;z-index:3;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;color:var(--primary)}
-.timer-ash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:5;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(90deg,#6b6b6b 0%,#6b6b6b var(--ash,0%),rgba(107,107,107,0) var(--ash,0%));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 2px rgba(0,0,0,.2))}
+.timer-txt{position:relative;z-index:3;font-size: calc(18px * var(--fs, 1));font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;color:var(--primary)}
+.timer-ash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:5;font-size: calc(18px * var(--fs, 1));font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(90deg,#6b6b6b 0%,#6b6b6b var(--ash,0%),rgba(107,107,107,0) var(--ash,0%));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 2px rgba(0,0,0,.2))}
 .smoke{position:absolute;z-index:2;left:16px;top:-2px;width:14px;height:14px;border-radius:50%;background:rgba(110,110,110,.4);filter:blur(3px);opacity:0;animation:smoke 2.4s ease-in-out infinite}
 /* 火焰透视：火焰色只填在倒计时数字的笔画里 */
-.timer-flame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:4;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(to top,#ff3d00 0%,#ff8a00 calc(var(--flame,0%) * .6),#ffd600 var(--flame,0%),transparent var(--flame,0%));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;animation:embers .5s ease-in-out infinite alternate}
+.timer-flame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:4;font-size: calc(18px * var(--fs, 1));font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(to top,#ff3d00 0%,#ff8a00 calc(var(--flame,0%) * .6),#ffd600 var(--flame,0%),transparent var(--flame,0%));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;animation:embers .5s ease-in-out infinite alternate}
 @keyframes embers{from{filter:brightness(.85) drop-shadow(0 0 2px rgba(255,90,0,.25))}to{filter:brightness(1.25) drop-shadow(0 0 5px rgba(255,90,0,.6))}}
 @keyframes smoke{0%{transform:translateY(4px) scale(.5);opacity:0}50%{opacity:.8}100%{transform:translateY(-12px) scale(1.6);opacity:0}}
 @keyframes flick{from{transform:translateX(-50%) scaleY(.85) skewX(-3deg)}to{transform:translateX(-50%) scaleY(1.1) skewX(3deg)}}
-.endbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:9px;padding:6px 10px;font-size:12px;cursor:pointer}
-.qhead{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);margin-bottom:8px}
-.caret{border:0;background:none;color:var(--primary);font-size:13px;cursor:pointer;padding:2px 5px;transition:transform .6s ease}
+.endbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:9px;padding:6px 10px;font-size: calc(12px * var(--fs, 1));cursor:pointer}
+.qhead{display:flex;align-items:center;gap:6px;font-size: calc(12px * var(--fs, 1));color:var(--muted);margin-bottom:8px}
+.caret{border:0;background:none;color:var(--primary);font-size: calc(13px * var(--fs, 1));cursor:pointer;padding:2px 5px;transition:transform .6s ease}
 .caret.open{transform:rotate(180deg)}
 /* 答题卡 */
 .cardpanel{max-height:0;overflow:hidden;transition:max-height .6s ease,opacity .6s ease,padding .6s ease;opacity:0;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 12px}
 .cardpanel.open{max-height:520px;opacity:1;padding:12px}
 .grid{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
-.cell{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;cursor:pointer}
+.cell{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;font-size: calc(12px * var(--fs, 1));cursor:pointer}
 .cell.done{background:var(--ok);color:#fff;border-color:var(--ok)}
 .cell.skip{background:var(--skip);color:#fff;border-color:var(--skip)}
 .cell.wrong{background:var(--deep);color:#fff;border-color:var(--deep)}
 .cell.cur{outline:3px solid var(--primary);outline-offset:1px}
-.legend{display:flex;gap:12px;font-size:11px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+.legend{display:flex;gap:12px;font-size: calc(11px * var(--fs, 1));color:var(--muted);margin-top:10px;flex-wrap:wrap}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
 /* 题目 */
 .qcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
-.stem{font-size:15px;line-height:1.7;margin-bottom:14px}
-.opt{display:block;width:100%;text-align:left;padding:11px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px;cursor:pointer}
+.stem{font-size: calc(15px * var(--fs, 1));line-height:1.7;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;padding:11px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size: calc(14px * var(--fs, 1));cursor:pointer}
 .opt.picked{border-color:var(--primary);background:var(--primary-soft)}
-.fill-input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-size:14px}
-.fill-tip{font-size:11px;color:var(--muted);margin-top:8px}
+.fill-input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font-size: calc(14px * var(--fs, 1))}
+.fill-tip{font-size: calc(11px * var(--fs, 1));color:var(--muted);margin-top:8px}
 .nav{display:flex;gap:8px;margin-top:12px}
-.nav button{flex:1;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px;cursor:pointer}
+.nav button{flex:1;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size: calc(14px * var(--fs, 1));cursor:pointer}
 .nav .primary{background:var(--primary);border-color:var(--primary);color:#fff}
 /* 结算 */
-.score{font-size:15px;display:flex;align-items:baseline;justify-content:center;gap:8px;margin:14px 0}
-.score .num{font-size:54px;font-weight:800;color:var(--primary);line-height:1}
-.score .den{font-size:18px;color:var(--muted)}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:99;color:#fff;font-size:26px;font-weight:700}
+.score{font-size: calc(15px * var(--fs, 1));display:flex;align-items:baseline;justify-content:center;gap:8px;margin:14px 0}
+.score .num{font-size: calc(54px * var(--fs, 1));font-weight:800;color:var(--primary);line-height:1}
+.score .den{font-size: calc(18px * var(--fs, 1));color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:99;color:#fff;font-size: calc(26px * var(--fs, 1));font-weight:700}
 .confirm-mask{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:98}
 .confirm-box{background:var(--card);border-radius:16px;padding:20px;width:min(320px,88vw);box-shadow:0 12px 40px rgba(0,0,0,.25)}
-.confirm-title{font-size:16px;font-weight:700;margin-bottom:8px}
-.confirm-desc{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:16px}
+.confirm-title{font-size: calc(16px * var(--fs, 1));font-weight:700;margin-bottom:8px}
+.confirm-desc{font-size: calc(13px * var(--fs, 1));color:var(--muted);line-height:1.6;margin-bottom:16px}
 .confirm-acts{display:flex;gap:10px}
-.confirm-acts button{flex:1;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;cursor:pointer}
+.confirm-acts button{flex:1;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size: calc(14px * var(--fs, 1));cursor:pointer}
 .confirm-acts .danger{background:var(--skip);border-color:var(--skip);color:#fff}
 /* 结算回顾 */
-.review-hint{font-size:11.5px;color:var(--muted);margin-bottom:8px}
-.review-tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;margin-right:6px}
+.review-hint{font-size: calc(11.5px * var(--fs, 1));color:var(--muted);margin-bottom:8px}
+.review-tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size: calc(11px * var(--fs, 1));margin-right:6px}
 .review-tag.ok{background:var(--ok);color:#fff}
 .review-tag.no{background:var(--deep);color:#fff}
 .review-tag.na{background:var(--line);color:var(--muted)}
-.rev-opt{padding:8px 11px;margin-bottom:6px;border:1px solid var(--line);border-radius:9px;font-size:13.5px}
+.rev-opt{padding:8px 11px;margin-bottom:6px;border:1px solid var(--line);border-radius:9px;font-size: calc(13.5px * var(--fs, 1))}
 .rev-opt.correct{border-color:var(--ok);background:rgba(46,158,91,.08)}
 .rev-opt.wrong{border-color:var(--skip);background:rgba(217,69,69,.08)}
-.explain{margin-top:12px;padding:11px 12px;border-radius:10px;background:var(--bg);font-size:12.5px;line-height:1.7;color:var(--muted)}
+.explain{margin-top:12px;padding:11px 12px;border-radius:10px;background:var(--bg);font-size: calc(12.5px * var(--fs, 1));line-height:1.7;color:var(--muted)}
 .explain b{color:var(--text)}
-.ai-ask{margin-top:10px;padding:9px 14px;border:1px solid var(--primary);border-radius:10px;background:var(--card);color:var(--primary);font-size:13px;cursor:pointer}
+.ai-ask{margin-top:10px;padding:9px 14px;border:1px solid var(--primary);border-radius:10px;background:var(--card);color:var(--primary);font-size: calc(13px * var(--fs, 1));cursor:pointer}
 .debug{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}
-.debug button{font-size:11px;padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);cursor:pointer}
-.note{font-size:11px;color:var(--muted);margin-bottom:8px}
+.debug button{font-size: calc(11px * var(--fs, 1));padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);cursor:pointer}
+.note{font-size: calc(11px * var(--fs, 1));color:var(--muted);margin-bottom:8px}
 </style></head><body>
 <div class="wrap">
  <button class="endbtn" style="margin-bottom:10px" onclick="location.href='index.html#/roam'+location.search">← 返回自由漫游</button>
@@ -90,8 +93,8 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
  </div>
  <div id="result" class="hidden">
   <button class="endbtn" style="margin-bottom:10px" onclick="location.href='index.html#/roam'+location.search">← 返回自由漫游</button>
-  <div class="qcard"><div style="text-align:center;color:var(--muted);font-size:13px">本次得分</div><div class="score"><span class="num" id="scoreNum">0</span><span class="den">/ 90</span></div></div>
-  <div class="qcard"><div style="font-size:13px;margin-bottom:10px">答题卡（深红=错题，点数字看解析）</div><div class="grid" id="resultGrid"></div></div>
+  <div class="qcard"><div style="text-align:center;color:var(--muted);font-size: calc(13px * var(--fs, 1))">本次得分</div><div class="score"><span class="num" id="scoreNum">0</span><span class="den">/ 90</span></div></div>
+  <div class="qcard"><div style="font-size: calc(13px * var(--fs, 1));margin-bottom:10px">答题卡（深红=错题，点数字看解析）</div><div class="grid" id="resultGrid"></div></div>
   <div class="qcard hidden" id="reviewCard">
    <div class="review-hint" id="reviewHead"></div>
    <div class="stem" id="revStem"></div>
@@ -287,7 +290,7 @@ function toastLocal(msg) {
     box = document.createElement('div');
     box.id = 'ai-toast';
     box.style.cssText = 'position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:99999;' +
-      'padding:9px 16px;border-radius:10px;font-size:13px;color:#fff;background:rgba(22,32,47,.9);' +
+      'padding:9px 16px;border-radius:10px;font-size: calc(13px * var(--fs, 1));color:#fff;background:rgba(22,32,47,.9);' +
       'transition:opacity .25s;pointer-events:none;max-width:78vw;text-align:center';
     document.body.appendChild(box);
   }

@@ -25,7 +25,7 @@
   display: none;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
+  font-size: calc(22px * var(--fs, 1));
   font-weight: 500;
   line-height: 1;
   box-shadow: 0 4px 16px rgba(28, 36, 48, .22);
@@ -109,7 +109,7 @@
 }
 
 .ai-card-who {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   color: var(--muted);
   letter-spacing: .02em;
 }
@@ -118,7 +118,7 @@
   border: 0;
   background: transparent;
   color: var(--primary);
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   padding: 4px 2px;
 }
 
@@ -131,7 +131,7 @@
 }
 
 .ai-concl {
-  font-size: 15px;
+  font-size: calc(15px * var(--fs, 1));
   line-height: 1.5;
   font-weight: 600;
   color: var(--text);
@@ -141,14 +141,14 @@
 }
 
 .ai-detail {
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--fs, 1));
   line-height: 1.75;
   color: var(--text);
   white-space: pre-wrap;
 }
 
 .ai-loading {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs, 1));
   color: var(--muted);
   padding: 6px 0;
 }
@@ -160,21 +160,21 @@
 }
 
 .ai-err-title {
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--fs, 1));
   font-weight: 600;
   color: var(--bad);
   margin-bottom: 6px;
 }
 
 .ai-err-msg {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   line-height: 1.6;
   color: var(--muted);
   margin-bottom: 8px;
 }
 
 .ai-err-hint {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   line-height: 1.6;
   color: var(--warn);
   background: var(--warn-soft);
@@ -194,7 +194,7 @@
   background: var(--bg);
   color: var(--text);
   border-radius: 9px;
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   padding: 9px 0;
 }
 
@@ -215,7 +215,7 @@
   border-radius: 12px;
   background: var(--card);
   color: var(--text);
-  font-size: 14px;
+  font-size: calc(14px * var(--fs, 1));
   padding: 0 14px;
 }
 
@@ -227,7 +227,7 @@
   border-radius: 12px;
   background: var(--primary);
   color: #fff;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs, 1));
 }
 
 /* ---------- 历史 ---------- */
@@ -254,7 +254,7 @@
 }
 
 .ai-hist-title {
-  font-size: 14px;
+  font-size: calc(14px * var(--fs, 1));
   font-weight: 600;
 }
 
@@ -271,25 +271,25 @@
 }
 
 .ai-hist-label {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   color: var(--muted);
   margin-bottom: 4px;
 }
 
 .ai-hist-first {
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--fs, 1));
   line-height: 1.5;
   color: var(--text);
 }
 
 .ai-hist-when {
-  font-size: 11.5px;
+  font-size: calc(11.5px * var(--fs, 1));
   color: var(--muted);
   margin-top: 4px;
 }
 
 .ai-hist-empty {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs, 1));
   color: var(--muted);
   padding: 18px 0;
 }
@@ -306,7 +306,7 @@
   flex: 1 1 0;
   min-width: 0;
   padding: 9px 2px;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   line-height: 1.2;
   text-align: center;
   color: var(--muted);
@@ -343,7 +343,7 @@
 .ai-empty.show { display: flex; }
 
 .ai-empty-label {
-  font-size: 11.5px;
+  font-size: calc(11.5px * var(--fs, 1));
   color: var(--muted);
   margin-bottom: 8px;
   display: flex;
@@ -355,7 +355,7 @@
 .ai-empty-ctx {
   flex: none;
   padding: 3px 9px;
-  font-size: 11px;
+  font-size: calc(11px * var(--fs, 1));
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--card);
@@ -386,7 +386,7 @@
   border-bottom: 1px solid var(--line);
 }
 
-.ai-ctx-title { font-size: 13.5px; font-weight: 600; }
+.ai-ctx-title { font-size: calc(13.5px * var(--fs, 1)); font-weight: 600; }
 
 .ai-ctx-body {
   flex: 1 1 auto;
@@ -396,7 +396,7 @@
 }
 
 .ai-ctx-item {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   line-height: 1.65;
   color: var(--text);
   margin-bottom: 9px;
@@ -404,20 +404,20 @@
 }
 
 .ai-ctx-empty {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   color: var(--muted);
   padding: 18px 0;
   text-align: center;
 }
 
 .ai-empty-title {
-  font-size: 17px;
+  font-size: calc(17px * var(--fs, 1));
   font-weight: 600;
   margin-bottom: 12px;
 }
 
 .ai-empty-quote {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   line-height: 1.6;
   color: var(--muted);
   border-left: 2px solid var(--line);
@@ -433,7 +433,7 @@
 
 .ai-quick {
   text-align: left;
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--fs, 1));
   line-height: 1.4;
   color: var(--text);
   background: var(--bg);
@@ -449,12 +449,12 @@
   border-radius: 10px;
   background: var(--card);
   color: var(--primary);
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   cursor: pointer;
 }
 
 .ai-empty-hint {
-  font-size: 11.5px;
+  font-size: calc(11.5px * var(--fs, 1));
   line-height: 1.6;
   color: var(--muted);
   margin-top: 14px;
@@ -495,7 +495,7 @@
 .ai-hist-detail.show { display: block; }
 
 .ai-hist-q {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   line-height: 1.5;
   color: var(--muted);
   padding: 9px 0 6px;
@@ -506,19 +506,19 @@
 .ai-hist-a { margin: 4px 0 8px; }
 
 .ai-hist-a-who {
-  font-size: 11px;
+  font-size: calc(11px * var(--fs, 1));
   color: var(--muted);
   margin-bottom: 3px;
 }
 
 .ai-hist-a-concl {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs, 1));
   font-weight: 600;
   line-height: 1.5;
 }
 
 .ai-hist-a-detail {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs, 1));
   line-height: 1.7;
   color: var(--text);
   white-space: pre-wrap;
@@ -528,7 +528,7 @@
 .ai-hist-again {
   margin-top: 8px;
   padding: 6px 12px;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   color: var(--primary);
   background: var(--bg);
   border: 1px solid var(--line);

@@ -2,7 +2,7 @@
 
 .kp-view { padding-bottom: 8px; }
 
-.kp-overview .muted:first-child { font-size: 13px; margin-bottom: 8px; }
+.kp-overview .muted:first-child { font-size: calc(13px * var(--fs, 1)); margin-bottom: 8px; }
 .kp-stats { margin-bottom: 4px; }
 .kp-overview .hint { margin-top: 8px; }
 
@@ -37,9 +37,9 @@
   border-bottom: 1px solid var(--line);
 }
 
-.kp-group-title { font-size: 14px; font-weight: 700; color: var(--text); }
+.kp-group-title { font-size: calc(14px * var(--fs, 1)); font-weight: 700; color: var(--text); }
 
-.kp-group-count { font-size: 12px; color: var(--muted); }
+.kp-group-count { font-size: calc(12px * var(--fs, 1)); color: var(--muted); }
 
 /* 手机 2 列网格 */
 .kp-grid {
@@ -73,7 +73,7 @@
 
 /* 名称只用 class，避免和 base.css 的 .task-kp .kp-name 冲突 */
 .kp-card-name {
-  font-size: 14px;
+  font-size: calc(14px * var(--fs, 1));
   font-weight: 700;
   line-height: 1.35;
   display: -webkit-box;
@@ -82,9 +82,9 @@
   overflow: hidden;
 }
 
-.kp-card-code { font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+.kp-card-code { font-size: calc(11px * var(--fs, 1)); color: var(--muted); letter-spacing: .3px; }
 
-.kp-card-sub { font-size: 12px; color: var(--muted); }
+.kp-card-sub { font-size: calc(12px * var(--fs, 1)); color: var(--muted); }
 
 .kp-card-badges {
   display: flex;
@@ -99,7 +99,7 @@
   border-radius: 6px;
   background: #eef1f6;
   color: var(--muted);
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   white-space: nowrap;
 }
 
@@ -128,7 +128,7 @@
   transition: width .25s ease;
 }
 
-.kp-bar-text { font-size: 11px; color: var(--muted); white-space: nowrap; }
+.kp-bar-text { font-size: calc(11px * var(--fs, 1)); color: var(--muted); white-space: nowrap; }
 
 .kp-bar.l0 .kp-bar-fill { background: #b9c2d0; }
 .kp-bar.l1 .kp-bar-fill { background: var(--warn); }
@@ -148,25 +148,25 @@
 
 /* ---------- 详情 ---------- */
 
-.kp-d-name { font-size: 18px; margin-bottom: 4px; }
+.kp-d-name { font-size: calc(18px * var(--fs, 1)); margin-bottom: 4px; }
 
-.kp-d-meta { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.kp-d-meta { font-size: calc(12px * var(--fs, 1)); color: var(--muted); margin-bottom: 6px; }
 
-.kp-d-count { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.kp-d-count { font-size: calc(13px * var(--fs, 1)); color: var(--muted); margin-top: 8px; }
 
 .kp-d-actions { gap: 8px; margin-bottom: 12px; }
 
 .kp-d-actions .btn { flex: 1 1 auto; }
 
-.kp-d-scope { font-size: 14px; line-height: 1.7; }
+.kp-d-scope { font-size: calc(14px * var(--fs, 1)); line-height: 1.7; }
 
 .kp-link-row { margin-bottom: 10px; }
 
-.kp-link-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.kp-link-label { font-size: calc(12px * var(--fs, 1)); color: var(--muted); margin-bottom: 6px; }
 
 .kp-link {
   min-height: 34px;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   text-align: left;
 }
 
@@ -198,12 +198,12 @@
   margin-bottom: 2px;
 }
 
-.kp-q-id { font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+.kp-q-id { font-size: calc(11px * var(--fs, 1)); color: var(--muted); letter-spacing: .3px; }
 
-.kp-q-kp { font-size: 11px; color: var(--primary); }
+.kp-q-kp { font-size: calc(11px * var(--fs, 1)); color: var(--primary); }
 
 .kp-q-stem {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs, 1));
   line-height: 1.5;
   display: -webkit-box;
   -webkit-line-clamp: 2;

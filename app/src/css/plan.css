@@ -27,7 +27,7 @@
 .plan-today-kp-main { flex: 1 1 auto; min-width: 0; }
 
 .plan-today-kp-name {
-  font-size: 15px;
+  font-size: calc(15px * var(--fs, 1));
   font-weight: 700;
   line-height: 1.35;
   display: -webkit-box;
@@ -38,7 +38,7 @@
 
 .plan-today-kp .badge { flex: none; }
 
-.plan-today-kp-btn { flex: none; min-height: 36px; padding: 0 10px; font-size: 13px; }
+.plan-today-kp-btn { flex: none; min-height: 36px; padding: 0 10px; font-size: calc(13px * var(--fs, 1)); }
 
 .plan-today-progress { margin-top: 12px; }
 
@@ -52,12 +52,12 @@
 
 .plan-list-head .card-title { margin: 0; }
 
-.plan-toggle { min-height: 36px; padding: 0 10px; font-size: 13px; }
+.plan-toggle { min-height: 36px; padding: 0 10px; font-size: calc(13px * var(--fs, 1)); }
 
 .plan-week { margin-bottom: 14px; }
 
 .plan-week-head {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   color: var(--muted);
   margin-bottom: 6px;
   padding-bottom: 4px;
@@ -101,11 +101,11 @@
   min-width: 0;
 }
 
-.plan-day-num { font-size: 13px; font-weight: 700; }
+.plan-day-num { font-size: calc(13px * var(--fs, 1)); font-weight: 700; }
 
-.plan-day-date { font-size: 12px; color: var(--muted); }
+.plan-day-date { font-size: calc(12px * var(--fs, 1)); color: var(--muted); }
 
-.plan-day-type { font-size: 11px; color: var(--muted); }
+.plan-day-type { font-size: calc(11px * var(--fs, 1)); color: var(--muted); }
 
 .plan-day-right {
   display: flex;
@@ -114,20 +114,20 @@
   flex: none;
 }
 
-.plan-day-count { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.plan-day-count { font-size: calc(12px * var(--fs, 1)); color: var(--muted); white-space: nowrap; }
 
-.plan-day-caret { font-size: 11px; color: var(--muted); width: 12px; text-align: center; }
+.plan-day-caret { font-size: calc(11px * var(--fs, 1)); color: var(--muted); width: 12px; text-align: center; }
 
 .plan-day-body {
   padding: 4px 10px 12px;
   border-top: 1px solid var(--line);
 }
 
-.plan-day-lead { font-size: 12px; color: var(--muted); margin: 6px 0; }
+.plan-day-lead { font-size: calc(12px * var(--fs, 1)); color: var(--muted); margin: 6px 0; }
 
 .plan-kp-chip {
   min-height: 34px;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs, 1));
   text-align: left;
   max-width: 100%;
   overflow: hidden;

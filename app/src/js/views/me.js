@@ -131,7 +131,7 @@
         var name = el('span', 'muted', s);
         name.style.flex = 'none';
         name.style.width = '76px';
-        name.style.fontSize = '13px';
+        name.style.fontSize = 'calc(13px * var(--fs, 1))';
         var bar = el('div', 'progress');
         bar.style.flex = '1';
         var fill = el('span');
@@ -142,7 +142,7 @@
         val.style.flex = 'none';
         val.style.width = '78px';
         val.style.textAlign = 'right';
-        val.style.fontSize = '12px';
+        val.style.fontSize = 'calc(12px * var(--fs, 1))';
         rowEl.appendChild(name);
         rowEl.appendChild(bar);
         rowEl.appendChild(val);
@@ -391,6 +391,36 @@
     aiCard.appendChild(saveKeyBtn);
     aiCard.appendChild(el('div', 'hint', '钥匙只存在这台手机上，不上传、不进备份文件。深度模型讲得更细，但输出价格约为快速模型的 3.4 倍。'));
     view.appendChild(aiCard);
+
+    /* 字体大小：只放大文字，按钮和间距不动 */
+    var fsCard = el('div', 'card');
+    fsCard.appendChild(el('div', 'card-title', '字体大小'));
+    fsCard.appendChild(el('div', 'hint', '只放大题干、选项、解析这些文字，按钮和间距不变。中档是小的 1.5 倍，大档是中的 1.5 倍（即小的 2.25 倍）。'));
+
+    var FS_STORE = 'railway.ui.fs';
+    function readFs() {
+      try { return localStorage.getItem(FS_STORE) || 'sm'; } catch (e) { return 'sm'; }
+    }
+
+    var seg = el('div', 'fs-seg');
+    var FS_OPTS = [['sm', '小'], ['md', '中'], ['lg', '大']];
+    FS_OPTS.forEach(function (pair) {
+      var b = el('button', 'fs-seg-btn', pair[1]);
+      b.setAttribute('data-v', pair[0]);
+      if (pair[0] === readFs()) b.className = 'fs-seg-btn on';
+      b.addEventListener('click', function () {
+        try { localStorage.setItem(FS_STORE, pair[0]); } catch (e) {}
+        document.documentElement.setAttribute('data-fs', pair[0]);
+        Array.prototype.forEach.call(seg.children, function (x) {
+          x.className = 'fs-seg-btn' + (x.getAttribute('data-v') === pair[0] ? ' on' : '');
+        });
+        App.toast('字号已切换', 'ok');
+      });
+      seg.appendChild(b);
+    });
+    fsCard.appendChild(seg);
+    fsCard.appendChild(el('div', 'hint', '切换后立即生效，下次打开也会记住。'));
+    view.appendChild(fsCard);
 
     /* 关于 */
     var about = el('div', 'card');
