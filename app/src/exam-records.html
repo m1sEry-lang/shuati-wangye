@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>考试记录</title>
+<link rel="stylesheet" href="css/ai.css">
 <style>
 :root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
@@ -62,7 +63,12 @@ recs.forEach(function(r,n){
   var e=document.createElement('div');e.className='exp';e.textContent='正确答案：'+q.answer+'　解析：'+(q.explanation||'（无）');
   qbox.appendChild(e);
   var ask=document.createElement('button');ask.textContent='问 AI';ask.style.marginTop='8px';
-  ask.onclick=function(){location.href='index.html#/q/'+encodeURIComponent(q.id);};
+  ask.onclick=function(){
+   ensureAI(function(ok){
+    if(!ok){toastLocal('AI 模块加载失败，请检查网络后重试');return;}
+    window.AI.openForQuestion(q);
+   });
+  };
   qbox.appendChild(ask);
   detail.appendChild(qbox);
   c.onclick=function(){
@@ -77,4 +83,26 @@ recs.forEach(function(r,n){
  box.appendChild(left);box.appendChild(right);
  list.appendChild(box);list.appendChild(detail);
 });
+
+/* AI 追问按需加载：记录页平时不带 ai.js，点"问 AI"才注入 */
+var aiLoading=null;
+function ensureAI(cb){
+ if(window.AI&&typeof AI.openForQuestion==='function'){cb(true);return;}
+ if(aiLoading){aiLoading.then(cb);return;}
+ aiLoading=new Promise(function(resolve){
+  var sc=document.createElement('script');sc.src='js/ai.js';
+  sc.onload=function(){resolve(!!(window.AI&&typeof AI.openForQuestion==='function'));};
+  sc.onerror=function(){aiLoading=null;resolve(false);};
+  document.body.appendChild(sc);
+ });
+ aiLoading.then(cb);
+}
+function toastLocal(msg){
+ var box=document.getElementById('ai-toast');
+ if(!box){box=document.createElement('div');box.id='ai-toast';
+  box.style.cssText='position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:99999;padding:9px 16px;border-radius:10px;font-size:13px;color:#fff;background:rgba(22,32,47,.9);transition:opacity .25s;pointer-events:none;max-width:78vw;text-align:center';
+  document.body.appendChild(box);}
+ box.textContent=msg;box.style.opacity='1';clearTimeout(box.__t);
+ box.__t=setTimeout(function(){box.style.opacity='0';},2200);
+}
 </script></body></html>

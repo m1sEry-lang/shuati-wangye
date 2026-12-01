@@ -2,6 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>小考测试</title>
 <script src="data/exam-pool.js"></script>
+<link rel="stylesheet" href="css/ai.css">
 <style>
 :root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000;}
 *{box-sizing:border-box}
@@ -97,7 +98,7 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
    <div id="revOpts"></div>
    <div class="explain" id="revExplain"></div>
    <div class="nav"><button id="revPrev">← 上一题</button><button class="primary" id="revNext">下一题 →</button></div>
-   <button class="ai-ask" id="revAsk">问 AI（跳到题目页追问）</button>
+   <button class="ai-ask" id="revAsk">问 AI</button>
   </div>
  </div>
 </div>
@@ -248,7 +249,40 @@ function renderResult(withRecord){
    }
   }catch(e){}
 }
-/* 结算后的回顾模式：点答题卡数字跳到该题，显示答案与解析，按试卷顺序翻页 */
+/* ---------- AI 追问（仅结算回顾阶段加载） ---------- */
+var aiLoading = null;
+function ensureAI(cb) {
+  if (window.AI && typeof AI.openForQuestion === 'function') { cb(true); return; }
+  if (aiLoading) { aiLoading.then(cb); return; }
+  aiLoading = new Promise(function (resolve) {
+    var sc = document.createElement('script');
+    sc.src = 'js/ai.js';
+    sc.onload = function () {
+      /* ai.js 会注册全局长按选句监听；回顾页不需要，且要防误触，直接摘掉 */
+      resolve(!!(window.AI && typeof AI.openForQuestion === 'function'));
+    };
+    sc.onerror = function () { aiLoading = null; resolve(false); };
+    document.body.appendChild(sc);
+  });
+  aiLoading.then(cb);
+}
+function toastLocal(msg) {
+  var box = document.getElementById('ai-toast');
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'ai-toast';
+    box.style.cssText = 'position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:99999;' +
+      'padding:9px 16px;border-radius:10px;font-size:13px;color:#fff;background:rgba(22,32,47,.9);' +
+      'transition:opacity .25s;pointer-events:none;max-width:78vw;text-align:center';
+    document.body.appendChild(box);
+  }
+  box.textContent = msg; box.style.opacity = '1';
+  clearTimeout(box.__t);
+  box.__t = setTimeout(function () { box.style.opacity = '0'; }, 2200);
+}
+
+/*
+  结算后的回顾模式：点答题卡数字跳到该题，显示答案与解析，按试卷顺序翻页 */
 let revIdx=0;
 function showReview(i){
  revIdx=i;
@@ -281,7 +315,14 @@ function showReview(i){
  ex.appendChild(document.createTextNode('解析：'+(q.explanation||'（原题暂无解析）')));
  $('revPrev').disabled=i===0;
  $('revNext').disabled=i===QS.length-1;
- $('revAsk').onclick=function(){ window.location.href='index.html#/q/'+encodeURIComponent(q.id); };
+ $('revAsk').onclick=function(){
+  /* 结算回顾阶段才按需加载 AI 模块：考试过程中页面里根本没有它，
+     所以"考试中不出现 AI"是结构保证，不是靠条件判断 */
+  ensureAI(function(ok){
+   if(!ok){ toastLocal('AI 模块加载失败，请检查网络后重试'); return; }
+   window.AI.openForQuestion(q);
+  });
+ };
  $('reviewCard').scrollIntoView({behavior:'smooth',block:'start'});
 }
 $('revPrev').onclick=()=>{if(revIdx>0)showReview(revIdx-1);};

@@ -19,6 +19,26 @@
   var KEY_PREFIX = 'railway.ai.key.';
   var MODE_STORE = 'railway.ai.mode';
 
+  /* 统一提示出口：独立页（无 App）里降级成自绘提示，主应用行为不变 */
+  function toast(msg, kind) {
+    if (window.App && typeof App.toast === 'function') return App.toast(msg, kind);
+    try {
+      var box = document.getElementById('ai-toast');
+      if (!box) {
+        box = document.createElement('div');
+        box.id = 'ai-toast';
+        box.style.cssText = 'position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:99999;' +
+          'padding:9px 16px;border-radius:10px;font-size:13px;color:#fff;background:rgba(22,32,47,.9);' +
+          'transition:opacity .25s;pointer-events:none;max-width:78vw;text-align:center';
+        document.body.appendChild(box);
+      }
+      box.textContent = msg;
+      box.style.opacity = '1';
+      clearTimeout(box.__t);
+      box.__t = setTimeout(function () { box.style.opacity = '0'; }, 2200);
+    } catch (e) {}
+  }
+
   function readMode() {
     try { return localStorage.getItem(MODE_STORE) === 'deep' ? 'deep' : 'fast'; } catch (e) { return 'fast'; }
   }
@@ -639,7 +659,7 @@
   function exportSessions() {
     var list = loadSessions();
     if (!list.length) {
-      App.toast('还没有历史对话', 'err');
+      toast('还没有历史对话', 'err');
       return;
     }
     var out = [];
@@ -676,9 +696,9 @@
       a.click();
       document.body.removeChild(a);
       setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
-      App.toast('已导出', 'ok');
+      toast('已导出', 'ok');
     } catch (e) {
-      App.toast('导出失败：' + (e && e.message ? e.message : '未知错误'), 'err');
+      toast('导出失败：' + (e && e.message ? e.message : '未知错误'), 'err');
     }
   }
 
@@ -781,7 +801,7 @@
     opts = opts || {};
     if (st.open) return;
     if (!openPossible()) {
-      App.toast('先去「我的 → AI 追问」填一把 Key', 'err');
+      toast('先去「我的 → AI 追问」填一把 Key', 'err');
       return;
     }
     st.ctx = ctx || currentContext();
@@ -845,7 +865,7 @@
 
     var ids = readyProviders().slice(0, 2);
     if (!ids.length) {
-      App.toast('还没有可用的 Key', 'err');
+      toast('还没有可用的 Key', 'err');
       return;
     }
 
@@ -956,7 +976,7 @@
     if (st.open) return;
     if (!dom.root) buildDom();
     if (!openPossible()) {
-      App.toast('先去「我的 → AI 追问」填一把 Key', 'err');
+      toast('先去「我的 → AI 追问」填一把 Key', 'err');
       return;
     }
     dom.ball.classList.add('show');
