@@ -19,11 +19,11 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
 .timer{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:96px;height:42px;overflow:hidden;border-radius:8px}
 .timer-txt{position:relative;z-index:3;font-size: calc(18px * var(--fs, 1));font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;color:var(--primary)}
 .timer-ash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:5;font-size: calc(18px * var(--fs, 1));font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(90deg,#6b6b6b 0%,#6b6b6b var(--ash,0%),rgba(107,107,107,0) var(--ash,0%));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 2px rgba(0,0,0,.2))}
-.smoke{position:absolute;z-index:2;left:16px;top:-2px;width:14px;height:14px;border-radius:50%;background:rgba(110,110,110,.4);filter:blur(3px);opacity:0;animation:smoke 2.4s ease-in-out infinite}
+.smoke{position:absolute;z-index:2;left:16px;top:-2px;width:14px;height:14px;border-radius:50%;background:rgba(110,110,110,.4);filter:blur(3px);opacity:0;--smoke:0;animation:smoke 2.4s ease-in-out infinite}
 /* 火焰透视：火焰色只填在倒计时数字的笔画里 */
 .timer-flame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:4;font-size: calc(18px * var(--fs, 1));font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(to top,#ff3d00 0%,#ff8a00 calc(var(--flame,0%) * .6),#ffd600 var(--flame,0%),transparent var(--flame,0%));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;animation:embers .5s ease-in-out infinite alternate}
 @keyframes embers{from{filter:brightness(.85) drop-shadow(0 0 2px rgba(255,90,0,.25))}to{filter:brightness(1.25) drop-shadow(0 0 5px rgba(255,90,0,.6))}}
-@keyframes smoke{0%{transform:translateY(4px) scale(.5);opacity:0}50%{opacity:.8}100%{transform:translateY(-12px) scale(1.6);opacity:0}}
+@keyframes smoke{0%{transform:translateY(4px) scale(.5);opacity:0}50%{opacity:calc(var(--smoke, 0) * .9)}100%{transform:translateY(-12px) scale(1.6);opacity:0}}
 @keyframes flick{from{transform:translateX(-50%) scaleY(.85) skewX(-3deg)}to{transform:translateX(-50%) scaleY(1.1) skewX(3deg)}}
 .endbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:9px;padding:6px 10px;font-size: calc(12px * var(--fs, 1));cursor:pointer}
 .qhead{display:flex;align-items:center;gap:6px;font-size: calc(12px * var(--fs, 1));color:var(--muted);margin-bottom:8px}
@@ -305,7 +305,8 @@ function frame(){
  }
  const smoke=$('smoke'),flame=$('flame'),ash=$('timerAsh');
  const pct=rem<=600?(600-rem)/600:0;
- smoke.style.opacity=rem<=600?Math.min(.9,.25+pct):0;
+ /* 只有剩余 ≤10 分钟才冒烟；强度写进变量，避免被 keyframes 的 opacity 覆盖 */
+ smoke.style.setProperty('--smoke', rem<=600 ? Math.min(.9,.25+pct).toFixed(3) : '0');
  const fs=rem<=540?Math.min(1,(540-rem)/510):0;
  flame.style.setProperty('--flame',(fs*100).toFixed(2)+'%');
  flame.style.opacity=fs>0?1:0;
