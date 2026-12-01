@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小考测试</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding:12px}
+.hidden{display:none!important}
+/* 顶部计时：火焰与灰烬都在数字内部 */
+.top{position:sticky;top:0;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px;box-shadow:0 4px 16px rgba(15,23,36,.06)}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.timer-wrap{display:flex;align-items:center;gap:8px}
+.timer{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:96px;height:42px;overflow:hidden;border-radius:8px}
+.timer-txt{position:relative;z-index:3;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;color:var(--primary)}
+.timer-ash{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:5;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(90deg,#6b6b6b 0%,#6b6b6b var(--ash,0%),rgba(107,107,107,0) var(--ash,0%));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 2px rgba(0,0,0,.2))}
+.smoke{position:absolute;z-index:2;left:16px;top:-2px;width:14px;height:14px;border-radius:50%;background:rgba(110,110,110,.4);filter:blur(3px);opacity:0;animation:smoke 2.4s ease-in-out infinite}
+/* 火焰透视：火焰色只填在倒计时数字的笔画里 */
+.timer-flame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:4;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.5px;background:linear-gradient(to top,#ff3d00 0%,#ff8a00 calc(var(--flame,0%) * .6),#ffd600 var(--flame,0%),transparent var(--flame,0%));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;animation:embers .5s ease-in-out infinite alternate}
+@keyframes embers{from{filter:brightness(.85) drop-shadow(0 0 2px rgba(255,90,0,.25))}to{filter:brightness(1.25) drop-shadow(0 0 5px rgba(255,90,0,.6))}}
+@keyframes smoke{0%{transform:translateY(4px) scale(.5);opacity:0}50%{opacity:.8}100%{transform:translateY(-12px) scale(1.6);opacity:0}}
+@keyframes flick{from{transform:translateX(-50%) scaleY(.85) skewX(-3deg)}to{transform:translateX(-50%) scaleY(1.1) skewX(3deg)}}
+.endbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:9px;padding:6px 10px;font-size:12px;cursor:pointer}
+.qhead{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);margin-bottom:8px}
+.caret{border:0;background:none;color:var(--primary);font-size:13px;cursor:pointer;padding:2px 5px;transition:transform .6s ease}
+.caret.open{transform:rotate(180deg)}
+/* 答题卡 */
+.cardpanel{max-height:0;overflow:hidden;transition:max-height .6s ease,opacity .6s ease,padding .6s ease;opacity:0;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:0 12px}
+.cardpanel.open{max-height:520px;opacity:1;padding:12px}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
+.cell{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;cursor:pointer}
+.cell.done{background:var(--ok);color:#fff;border-color:var(--ok)}
+.cell.skip{background:var(--skip);color:#fff;border-color:var(--skip)}
+.cell.wrong{background:var(--deep);color:#fff;border-color:var(--deep)}
+.cell.cur{outline:3px solid var(--primary);outline-offset:1px}
+.legend{display:flex;gap:12px;font-size:11px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+/* 题目 */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.stem{font-size:15px;line-height:1.7;margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;padding:11px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px;cursor:pointer}
+.opt.picked{border-color:var(--primary);background:var(--primary-soft)}
+.nav{display:flex;gap:8px;margin-top:12px}
+.nav button{flex:1;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px;cursor:pointer}
+.nav .primary{background:var(--primary);border-color:var(--primary);color:#fff}
+/* 结算 */
+.score{font-size:15px;display:flex;align-items:baseline;justify-content:center;gap:8px;margin:14px 0}
+.score .num{font-size:54px;font-weight:800;color:var(--primary);line-height:1}
+.score .den{font-size:18px;color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;z-index:99;color:#fff;font-size:26px;font-weight:700}
+.confirm-mask{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:98}
+.confirm-box{background:var(--card);border-radius:16px;padding:20px;width:min(320px,88vw);box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.confirm-title{font-size:16px;font-weight:700;margin-bottom:8px}
+.confirm-desc{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:16px}
+.confirm-acts{display:flex;gap:10px}
+.confirm-acts button{flex:1;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;cursor:pointer}
+.confirm-acts .danger{background:var(--skip);border-color:var(--skip);color:#fff}
+/* 结算回顾 */
+.review-hint{font-size:11.5px;color:var(--muted);margin-bottom:8px}
+.review-tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11px;margin-right:6px}
+.review-tag.ok{background:var(--ok);color:#fff}
+.review-tag.no{background:var(--deep);color:#fff}
+.review-tag.na{background:var(--line);color:var(--muted)}
+.rev-opt{padding:8px 11px;margin-bottom:6px;border:1px solid var(--line);border-radius:9px;font-size:13.5px}
+.rev-opt.correct{border-color:var(--ok);background:rgba(46,158,91,.08)}
+.rev-opt.wrong{border-color:var(--skip);background:rgba(217,69,69,.08)}
+.explain{margin-top:12px;padding:11px 12px;border-radius:10px;background:var(--bg);font-size:12.5px;line-height:1.7;color:var(--muted)}
+.explain b{color:var(--text)}
+.debug{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}
+.debug button{font-size:11px;padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);cursor:pointer}
+.note{font-size:11px;color:var(--muted);margin-bottom:8px}
+</style></head><body>
+<div class="wrap">
+ <div id="exam">
+  <div class="top">
+   <div class="top-row">
+    <div class="timer-wrap"><div class="timer"><div class="smoke" id="smoke"></div><span class="timer-txt" id="timer">45:00</span><span class="timer-flame" id="flame">45:00</span><span class="timer-ash" id="timerAsh">45:00</span></div></div>
+    <button class="endbtn" id="endbtn">结束考试</button>
+   </div>
+   <div class="qhead"><button class="caret" id="caret">▾</button><span id="qno">第 1 / 45 题</span><span>·</span><span id="state">未作答</span></div>
+   <div class="cardpanel" id="cardpanel"><div class="grid" id="grid"></div><div class="legend"><span><i></i>白=未打开</span><span><i style="background:var(--ok)"></i>绿=已做</span><span><i style="background:var(--skip)"></i>红=跳过</span></div></div>
+  </div>
+  <div class="qcard"><div class="stem" id="stem"></div><div id="opts"></div><div class="nav"><button id="prev">← 上一题</button><button class="primary" id="next">下一题 →</button></div></div>
+ </div>
+ <div id="result" class="hidden">
+  <div class="qcard"><div style="text-align:center;color:var(--muted);font-size:13px">本次得分</div><div class="score"><span class="num" id="scoreNum">0</span><span class="den">/ 90</span></div></div>
+  <div class="qcard"><div style="font-size:13px;margin-bottom:10px">答题卡（深红=错题，点数字看解析）</div><div class="grid" id="resultGrid"></div></div>
+  <div class="qcard hidden" id="reviewCard">
+   <div class="review-hint" id="reviewHead"></div>
+   <div class="stem" id="revStem"></div>
+   <div id="revOpts"></div>
+   <div class="explain" id="revExplain"></div>
+   <div class="nav"><button id="revPrev">← 上一题</button><button class="primary" id="revNext">下一题 →</button></div>
+  </div>
+ </div>
+</div>
+<div class="confirm-mask hidden" id="confirmMask">
+ <div class="confirm-box">
+  <div class="confirm-title">结束考试？</div>
+  <div class="confirm-desc">结束后会立即结算，未作答的题目按跳过计入。</div>
+  <div class="confirm-acts"><button id="confirmCancel">取消</button><button class="danger" id="confirmOk">确认结束</button></div>
+ </div>
+</div>
+<div class="modal hidden" id="modal">考试结束</div>
+<script>
+const QS=[{"id": "exam1-010", "stem": "某体检环节，需检测血常规和肝功能两项指标，血常规合格的人数占总人数的75%，肝功能合格的人数占总人数的80%，两项都合格的人数占总人数的65%，两项都不合格的人数有20人，参加体检的总人数是（ ）人。", "options": ["200", "250", "300", "350"], "answer": "A", "kp_name": "容斥原理", "explanation": "至少一项合格的占比=75%+80%-65%=90%, 两项都不合格=10%, 20人占10%, 总人数=200."}, {"id": "exam1-011", "stem": "下列句子中，没有语病且表意明确的一项是：()", "options": ["能否保持积极乐观的心态，是一个人能否战胜困难的关键因素", "通过这次社会实践活动，使我们深刻地认识到团队合作的重要性", "这篇文章的观点和内容，不得不说非常深刻，见解独特", "为了防止这类交通事故不再发生，我们加强了交通安全教育"], "answer": "C", "kp_name": "病句与语法", "explanation": "A 两面对一面错; B 主语残缺; C 观点和内容...深刻基本通顺, 其它更错; D 防止不再双重否定错."}, {"id": "exam1-014", "stem": "立方体棱长不相等（非正方体），体对角线为黑色线段（标注“体对角线”），紫色平面经过体对角线且平行于立方体的一组对面的边，平面切割立方体形成的截面标注“截面”。下列选项中与截面形状一致的是（ ）。", "options": ["等腰三角形", "菱形", "长方形", "正方形"], "answer": "C", "kp_name": "立体图形", "explanation": "截面过体对角线且平行一对对面边, 两组邻边垂直, 故截面为长方形."}, {"id": "exam1-015", "stem": "中国古代雕塑在表现人体方面多采用装饰化、图案化的手法，富有象征性和寓意性。西方现代派雕塑日益走向抽象化，是寓意化的进一步发展，它常常以大块几何形体的组合来表现一种朦胧的情绪。这段文字理解恰当的是（ ）。", "options": ["我国传统雕塑造型生动、表情丰富，以及装饰化、图画化的表现手法", "西方雕塑具有一种行云流水的温婉之美", "西方雕塑宜追求写实化和具象化", "中国古代雕塑过于多样而失去了它所再现的内容的明确含义"], "answer": "A", "kp_name": "片段阅读·细节", "explanation": "A 中装饰化、图画化与原文装饰化、图案化对应; B 温婉无依据; C 与原文抽象化矛盾; D 与富有象征寓意矛盾. 选 A."}, {"id": "exam1-016", "stem": "汉字是世界文明史上的一大奇迹，汉字起源于远古刻画符号，历经商朝的甲骨文、周代的金文、秦朝的小篆、汉代的隶书、唐代的楷书等演变过程，形成今日所用的规范汉字。对于这段文字，以下理解不准确的是（ ）。", "options": ["每一个汉字都是劳动的产物，是古代中国人对大自然的认识和描摹", "汉字的演变过程是汉字形体逐步规范化、稳定化的过程", "汉字简化失去了最根本的传统文化", "汉字确定了中国古代的历史叙述"], "answer": "C", "kp_name": "片段阅读·细节", "explanation": "原文未提简化与失去传统文化, C 属于无中生有."}, {"id": "exam1-019", "stem": "平台经济的规范发展，既要____其创新活力，也要____其可能带来的风险挑战。", "options": ["释放 应对", "激发 防范", "增强 规避", "保持 化解"], "answer": "B", "kp_name": "选词填空", "explanation": "搭配创新活力用激发; 搭配风险挑战用防范. 选 B."}, {"id": "exam1-020", "stem": "夸张是运用丰富的想象力，在客观现实的基础上有目的地放大或缩小事物的形象特征，以增强表达效果的修辞手法，也叫夸饰或铺张。根据上述定义，下列诗句中使用了夸张的是（    ）。", "options": ["白发三千丈，缘愁似个长", "玉阶生白露，夜久侵罗袜", "柴门闻犬吠，风雪夜归人", "我有所念人，隔在远远乡"], "answer": "A", "kp_name": "定义判断", "explanation": "白发三千丈极言白发之长, 是夸张; BCD 均为写实或叙事, 非夸张."}, {"id": "exam1-024", "stem": "推演下列数字之间的规律，填入最为符合的一项：3，7，16，35，74，(    )。", "options": ["153", "159", "155", "157"], "answer": "A", "kp_name": "数字推理", "explanation": "a_n=2a_{n-1}+(n-1): 3→7→16→35→74→153. 选 A."}, {"id": "exam1-025", "stem": "推演下列三角形数阵中数字之间的规律，填入中心处最为符合的一项（三角形三个顶点分别为4，5，6），即第一行：4；第二行：5 (   ) 6。", "options": ["36", "32", "38", "34"], "answer": "D", "kp_name": "数阵规律", "explanation": "中心 = 5×6 + 4 = 34, 选 D."}, {"id": "exam1-026", "stem": "推演下列数字各位和决定增量的数列中数字之间的规律，填入括号内最为符合的一项：12，15，21，30，42，(    )。", "options": ["59", "58", "57", "60"], "answer": "C", "kp_name": "数字推理", "explanation": "差分为 3,6,9,12,...递增 3, 故下一项=42+15=57."}, {"id": "exam1-027", "stem": "推演下列数阵中数字之间的规律，填入第三行第三个位置最为符合的一项，其中，第一行：1，3，5；第二行：2，6，10；第三行：3，9，（    ）", "options": ["17", "15", "13", "12"], "answer": "B", "kp_name": "数阵规律", "explanation": "每行递增差递增: 第3行 3, 3+6=9, 9+6=15, 选 B."}, {"id": "exam1-029", "stem": "推演下列数阵中数字之间的规律，填入问号处最为符合的一项：第一行：2，5，11；第二行：3，7，15；第三行：4，9，(     )。", "options": ["21", "23", "19", "17"], "answer": "C", "kp_name": "数阵规律", "explanation": "每行差递增: 第3行 4, 4+5=9, 9+10=19, 选 C."}, {"id": "exam1-030", "stem": "氨基酸：蛋白质，相当于（     ）。", "options": ["大豆：豆浆", "老师：学校", "树木：森林", "蚂蚁：蚁穴"], "answer": "C", "kp_name": "类比推理", "explanation": "氨基酸→蛋白质是单体→高聚物的关系; 树木→森林是个体→集合, 类似. 选 C."}, {"id": "exam1-031", "stem": "小明发现，将自己的出生日期中，月份乘13，日期乘36，所得的两数再进行相加得到660。则可以推测，小明出生在第（    ）季度。", "options": ["一", "二", "四", "三"], "answer": "C", "kp_name": "日期与年龄", "explanation": "设月份 m、日期 d: 13m+36d=660, 得 m=12, d=14. 12 月属第四季度, 选 C."}, {"id": "exam1-032", "stem": "某楼盘公开发售当天就很火爆，当天下午3点统计发现，如果再卖出100套，则已卖出的数量与未卖出的数量相等；如果再卖出300套，则剩下的是已卖出的数量的一半，问该楼盘一共有（     ）套房子。", "options": ["2800", "3000", "1200", "2600"], "answer": "C", "kp_name": "和差倍与盈亏", "explanation": "设已售 x 套、未售 y 套：由 x+100=y-100 得 y=x+200；代入 y-300=(x+300)/2，得 x=500、y=700，总数 T=1200。原解析解出的 550/750 代回第二个条件不成立（450≠425），选项 C 原印 1300 系笔误，按答案字母 C 修正为 1200。"}, {"id": "exam1-033", "stem": "已知数列kn​的通项公式为kn=-1n×(2n−1)，该数列的前8项和S8​的值是（    ）。", "options": ["9", "11", "10", "8"], "answer": "D", "kp_name": "数列", "explanation": "k_n=(-1)^n·(2n-1): -1,3,-5,7,-9,11,-13,15. S₈=2+2+2+2=8."}, {"id": "exam1-034", "stem": "已知数列{wn}{wn​}满足w1=2w1​=2，且wn+1=2wn−1wn+1​=2wn​−1，若数列{wn+k}{wn​+k}为等比数列，则kk的值是（     ）。", "options": ["1", "2", "-1", "0"], "answer": "C", "kp_name": "等比数列", "explanation": "w_n=2^{n-1}+1, w_n+k 等比要求 w_1+k=1+k=0, 故 k=-1. 此时 w_n-1: 1,2,4,8,...公比 2."}, {"id": "exam1-035", "stem": "某工厂生产的零件尺寸服从正态分布N(50,2²)(单位：mm)，则尺寸在48-52mm之间的零件占比约为（     ）。", "options": ["0.9973", "0.9999", "0.9545", "0.6827"], "answer": "D", "kp_name": "概率与统计", "explanation": "P(|Z|<1)=2Φ(1)-1≈0.6827."}, {"id": "exam1-036", "stem": "某数字密码由4位数字组成，每位数字可从0-9中任选，且数字可重复，同时密码的第一位不能为0，该密码能被5整除的概率是（     ）。", "options": ["13/45", "1/5", "17/90", "11/45"], "answer": "B", "kp_name": "概率与统计", "explanation": "总数 9×10³=9000; 能被 5 整除(末位 0 或 5): 9×10²×2=1800; 概率 1800/9000=1/5."}, {"id": "exam1-038", "stem": "某餐厅今年接待人数比去年增加了20%，平均每位用餐费用下降了10%，去年餐厅的全年收入1000万元，今年收入（     ）万元。", "options": ["1000", "1080", "980", "1100"], "answer": "B", "kp_name": "比例与增长率", "explanation": "今年收入=1.2×0.9×去年=1.08×1000=1080 万元."}, {"id": "exam2-012", "stem": "正四面体 ABCD（四个面均为正三角形），棱 AB 的中点标记 M、棱 CD 的中点标记 N，平面经过 M、N 两点且与棱 AC、BD 相交，平面与正四面体形成的截面如图。下列选项中与截面形状一致的是（    ）。", "options": ["正三角形", "菱形", "长方形", "梯形"], "answer": "B", "kp_name": "立体图形", "explanation": "截面四顶点为 AB、AC、CD、BD 的中点。由中位线：MP∥NQ 且 PN∥MQ，是平行四边形；又各边分别等于正四面体棱长的一半，四边相等，故为菱形（该平面过对棱中点时实为正方形，正方形是特殊菱形）。"}, {"id": "exam2-013", "stem": "甲、乙两人在 400 米的环形跑道上进行校园招聘体能测试，甲的速度是每秒 6 米，乙的速度是每秒 4 米。两人同时从同一地点出发，同向而行，甲第 3 次追上乙时，甲跑的总路程是（    ）米。", "options": ["3600", "2000", "1800", "2200"], "answer": "A", "kp_name": "行程问题", "explanation": "追及一次需多跑 400 米，速度差 2 m/s，第 3 次追上用时 3×400÷2=600 s，甲跑 6×600=3600 m。"}, {"id": "exam2-014", "stem": "瑕不掩瑜 之于 白璧微瑕 相当于 瑕瑜互见 之于（    ）", "options": ["乏善可陈", "优劣参半", "尽善尽美", "美中不足"], "answer": "B", "kp_name": "类比推理", "explanation": "瑕不掩瑜与白璧微瑕都表达\"有瑕疵但整体好\"，为近义关系；瑕瑜互见与优劣参半同样为近义关系（优缺点并存）。"}, {"id": "exam2-015", "stem": "他的演讲____，深入浅出，让听众们在轻松愉快的氛围中接受了深刻的教育。", "options": ["饶有风趣", "趣味盎然", "妙趣横生", "谈笑风生"], "answer": "C", "kp_name": "选词填空", "explanation": "\"妙趣横生\"形容讲话或文章充满美妙情趣，与\"演讲\"搭配且与\"深入浅出\"呼应最恰当；\"谈笑风生\"侧重谈话谈笑，\"趣味盎然\"多形容景象、文章。"}, {"id": "exam1-012", "stem": "请将以下句子重新排列，语意连贯的一项是：()①这些数据不仅为城市交通规划提供依据，还能帮助网约车平台优化派单效率②随着智慧城市建设的推进，城市交通流量数据的收集与分析愈发重要③例如，通过实时采集主干道车流速度、拥堵时长等数据，可动态调整交通信号灯时长④同时，交通数据还能为市民出行提供参考，如避开高峰路段，选择最优路线⑤目前，多数城市已通过摄像头、传感器等设备实现交通数据的实时采集", "options": ["⑤③②①④", "⑤②③④①", "②⑤③①④", "②③⑤①④"], "answer": "C", "kp_name": "语句衔接", "explanation": "②总起→⑤现状→③举例→①进一步应用→④补充市民出行. 顺序:②⑤③①④, 选 C."}, {"id": "exam1-013", "stem": "小潘周一至周五每天跑步，当天若6点准时下班，则跑5公里；若6点至7点间下班，则跑4公里；若7点及以后下班，则跑2公里。运动软件显示，小潘两周内共跑了43公里，且3种下班时间的情况均存在，问小潘这两周内可能有几天未准时下班？(   )", "options": ["2", "3", "1", "4"], "answer": "B", "kp_name": "和差倍与盈亏（含鸡兔同笼）", "explanation": "设准时 a 天、6-7点 b 天、7点后 c 天. 5a+4b+2c=43, a+b+c=10, 解得 (a,b,c)=(5,4,1)→未准时 5 天 或 (7,1,2)→未准时 3 天. 选项中 3 符合, 选 B."}, {"id": "exam1-017", "stem": "科学界在之前的研究中评估世界范围内的CO₂指数将在80年后达到700ppm，如果这一假设是真的，2400年海洋环流将会崩溃。欧洲海洋研究所的研究显示，此前的气候模型可能彻底低估了海洋环流崩溃的可能性。根据以上文字，2400年海洋环流崩溃的可能性比之前的研究（ ）。", "options": ["更小", "一样", "更大", "无法判断"], "answer": "C", "kp_name": "片段阅读·细节", "explanation": "原文明确指出此前研究低估了崩溃的可能性, 故实际可能性更大."}, {"id": "exam1-018", "stem": "马斯洛认为需要层次越低，力量越大，潜力越大。随着需要层次的上升，需要的力量相应减弱。高级需要出现之前，必须先满足低级需要。在从动物到人的进化中，高级需要出现得比较晚，婴儿有生理需要和安全需要，但自我实现需要在成人后出现；所有生物都需要食物和水分，但是只有人类才有自我实现的需要。这段文字旨在强调（     ）。", "options": ["低级需要只有人类才有", "低级需要的潜力大", "低级需要和高级需要的关系", "婴儿有生理需要和安全需要"], "answer": "C", "kp_name": "片段阅读·主旨", "explanation": "段旨在说明低层次需要与高层次需要的关系(低级力量大、潜力大, 高级前须先满足低级), 选 C."}, {"id": "exam1-021", "stem": "动物睡觉的时候也会做梦。神经学家利用老鼠进行了动物做梦的实验，他先让老鼠在一个迷宫里乱跑，同时记录老鼠此时的脑电波。等老鼠睡着后，他发现此时老鼠大脑内负责记忆的海马体的活动情况跟在迷宫里跑的时候基本一致。这表明，老鼠梦见的就是睡觉前在迷宫里的场景。因此，神经学家得出结论，动物的做梦内容与白天的经历有关。以下哪项如果为真，最能加强上述结论？(    )", "options": ["在白天经历过打斗的猫，往往在梦境中会出现攻击行为", "鸟类动物都会做梦，不过大多数种类只做短暂的梦", "人并非是唯一会做梦、有意识并拥有道德地位的生物", "老鼠可能会失眠，原因与人类相同，即源于压力和焦虑"], "answer": "A", "kp_name": "加强削弱", "explanation": "A 直接用猫的实验加强动物做梦与白天经历有关; BCD 与结论无关."}, {"id": "exam1-022", "stem": "自我意识是人格的重要组成部分，其内涵包括认识自己的身体状况（如身高、体重、体态等）、心理特征（如兴趣、能力、气质、性格等）以及自己与他人的关系（如自己与周围人相处的关系、自己在集体中的位置与作用等）。根据上述定义，下列不属于自我意识的是（    ）。", "options": ["韩某认为自己的体态需要矫正", "崔某觉得自己的性格偏内向", "李某觉得自己不适合创业", "赵某觉得自己在公司几乎没有真心的朋友"], "answer": "C", "kp_name": "定义判断", "explanation": "C 不适合创业涉及外部行动选择, 非单纯心理特征, 不属于自我意识范畴."}, {"id": "exam1-023", "stem": "自行车制造商的技术保守主义反映了他们试图满足的需求类型。唯一对创新真正感兴趣并愿意为此付费的骑自行车的人是自行车赛车手。因此，自行车技术的创新受到当局为自行车比赛竞争目的所接受的标准的限制。以下哪一项是得出上述结论所做的假设？(    )", "options": ["除非高性能竞赛自行车的市场扩大，否则廉价传统自行车的市场无法扩大。", "自行车制造商的技术保守主义主要源于他们希望生产一种无需改变就能适应不同国家市场的产品。", "自行车赛车手不会对官方认可的竞赛标准之外的创新产生强烈需求。", "高性能自行车更有可能因小作坊开发的技术创新而得到改进，而不是因大型制造企业开发的技术创新而得到改进。"], "answer": "C", "kp_name": "前提假设", "explanation": "结论依赖赛车手只关心官方标准内创新这一前提, 即赛车手对标准外创新无强烈需求, 选 C."}, {"id": "exam1-028", "stem": "有研究表明芹菜中含有的芹菜素、3-n-丁基苯酞等降压成分可以舒张血管，具有潜在的降低血压功效，并且芹菜当中含有的钾离子比较丰富，对于高血压患者来说，多吃钾离子含量高的食物，是有助于控制血压的。因此，有人认为一天一杯芹菜汁可以降低血压。以下能够削弱上述结论的有几项？(    )①芹菜中有可降低血压的成分，但通过日常食用所摄取的量还远远不够②含钾离子比较高的蔬菜、水果都能起到降低血压的效果③芹菜降低血压的功效只存在于理论阶段，实际实验所达到的降压效果微乎其微④高血压患者只要遵照医嘱，并保持健康的生活习惯就能控制好自己的血压", "options": ["3项", "1项", "4项", "2项"], "answer": "D", "kp_name": "加强削弱", "explanation": "①削弱(量不足)、③削弱(效果微); ②支持(其他含钾也降压反而间接支持芹菜); ④无关. 共削弱 2 项."}, {"id": "exam1-037", "stem": "某天早晨，小明从家中骑自行车出发，经过一段平路和一个斜坡后到达学校。一到校门口，他发现自己忘带了课本，立刻骑车返回家中。从家到校门口再返回家，一共用了1个小时。假设当天小明在平路上的骑行速度为8公里/小时，上坡速度为6公里/小时，下坡速度为12公里/小时。那么，小明的家距离学校有多远?（     ）", "options": ["8", "4", "6", "5"], "answer": "B", "kp_name": "行程问题", "explanation": "设平路 p、坡 s. t=p/8+s/6+s/12+p/8=p/4+s/4=(p+s)/4=1, 故 p+s=4."}, {"id": "exam2-010", "stem": "农业现代化不仅是\"机器替代人力\"的技术升级，更是\"生产方式与经营理念\"的系统性变革。在传统小农经济模式下，农民分散经营、抗风险能力弱，难以适应市场需求变化。而现代农业强调规模化种植、集约化管理、品牌化运营，（    ）。例如，某地通过\"合作社+农户\"模式，整合零散土地资源，统一开展病虫害防治、农产品溯源，既降低了生产成本，又让农产品卖出了更高价格，实现了\"小农户与大市场的有效衔接\"。填入括号部分最恰当的一项是（    ）。", "options": ["目的是通过产业链延伸实现农业价值最大化", "这意味着农民角色需从\"生产者\"转向\"经营者\"", "其核心是通过资源整合提升农业的市场竞争力", "关键在于打破传统小农经济的分散化格局"], "answer": "C", "kp_name": "语句衔接", "explanation": "空格后紧接\"整合零散土地资源……降低生产成本、卖出更高价格\"的例证，C 项\"通过资源整合提升市场竞争力\"与例证直接呼应，承上启下最紧密；A 项\"产业链延伸\"、B 项\"角色转变\"文段未涉及，D 项只强调\"打破分散\"，未涵盖整合后的效果。"}, {"id": "exam2-011", "stem": "某班学生参加语文、数学、英语三科竞赛，参加语文的有 32 人，参加数学的有 35 人，参加英语的有 36 人，同时参加语文和数学的有 16 人，同时参加数学和英语的有 18 人，同时参加语文和英语的有 14 人，三科都参加的有 8 人。该班参加竞赛的总人数是（    ）。", "options": ["63", "71", "74", "68"], "answer": "A", "kp_name": "容斥原理", "explanation": "容斥原理：32+35+36−16−18−14+8=63（人）。原卷 A 项印作 65，与任何算法都对不上（若英语为 38 人才得 65），判为选项印刷错误，已按计算值更正为 63。"}, {"id": "exam2-016", "stem": "教育是人类进步的阶梯，是点亮心灵的火炬。它宛如一座灯塔，在知识的海洋中为学子指引方向。优质的教育，不仅传授知识，更培养品德和能力。从启蒙的基础教育到高等教育，每个阶段都是成长的关键。教师如同辛勤的园丁，精心呵护着每一株幼苗。在课堂上，思维的火花碰撞，新的理念传播。教育资源的公平分配，让更多人有就会改变命运。无论是偏远山区还是繁华都市，教育都在发挥着神奇的作用，让希望的种子生根发芽，为社会的发展输送源源不断的动力。最适合做这段文字的标题是（    ）。", "options": ["教育之光，照亮未来之路", "教育不仅传授知识，更培养品德和能力", "教育为社会的发展输送动力", "教育发挥着神奇的作用"], "answer": "A", "kp_name": "片段阅读·主旨", "explanation": "文段围绕教育的整体作用展开（灯塔、园丁、公平、输送动力），A 项概括全面且贴合全文主旨；B、C、D 均只对应文段局部内容。"}, {"id": "exam2-009", "stem": "推演下列图片之间的规律，填入空白方框内最合适的选项（    ）。[序列：一、了、□、丰]", "options": ["干", "好", "天", "夫"], "answer": "A", "kp_name": "图形规律", "explanation": "按笔画数递增：一(1画)、了(2画)、□(3画)、丰(4画)。选项中只有\"干\"为 3 画。"}, {"id": "exam2-017", "stem": "优秀传统文化承载的是华夏民族继往开来的底气与毅力。应该通过年轻人（    ）的方式让优秀传统文化\"破壁\"，使越来越多的年轻人喜欢传统文化、礼敬传统文化，进而愿意投身到传播传统文化的行列中去。", "options": ["脍炙人口", "喜闻乐见", "雅俗共赏", "薪火相传"], "answer": "B", "kp_name": "选词填空", "explanation": "\"喜闻乐见\"指喜欢听、乐意看，\"年轻人喜闻乐见的方式\"是固定搭配；脍炙人口多形容诗文，雅俗共赏侧重雅俗都能欣赏，薪火相传指技艺代代相传。"}, {"id": "exam2-018", "stem": "近年来，一些影视作品带火了不少传统村落，吸引很多人前去打卡。传统村落进入公共场域，并非坏事——让更多人了解传统村落，走进传统村落，感受传统村落的特点，体会兴于此的一些非遗，更激发人们的保护自觉，也能更好地弘扬传统文化。下列与这段文字表达的意思最恰当的一项是（    ）。", "options": ["保护历史建筑，不仅不会影响乡村发展，还能够提升传统村落的魅力", "积极守护好一方水土一方人，要保护传统村落，还原村容村貌，可以牺牲便利性", "要从以人为本的视角出发，注重倾听广大游客真实反馈及诉求", "既然要保护传统村落，更需要把传统村落自身资源放在首位，而不需要加入现代元素"], "answer": "A", "kp_name": "片段阅读·主旨", "explanation": "文段主旨是传统村落进入公众视野\"并非坏事\"，反而能激发保护自觉、弘扬文化，与 A 项\"不会影响发展、还能提升魅力\"一致；B、C、D 均为文段未涉及或无中生有的推断。"}, {"id": "exam2-019", "stem": "\"且乐生前一杯酒，何须身后千载名\"的意思是：选择享受生前的一杯酒的快乐，不需要追逐身后千年的名声，诗句之间体现了（    ）的句式关系。", "options": ["对比", "递进", "因果", "选择"], "answer": "D", "kp_name": "病句与语法", "explanation": "\"且……何须……\"表示在两者之间做出取舍：宁可享受当下之乐，不必追求身后虚名，属选择关系。"}, {"id": "exam2-020", "stem": "科学技术的发展加速了生产、贸易和消费的跨国化，从而最终导致民族国家的某些功能性变化。但是，在分析这一过程时应该防止过分地夸大民族国家的衰亡。事实上，全球化的经济过程仍然是以民族国家体系作为其政治保障的。这段文字作者最有可能认同（    ）：", "options": ["民族国家正在以积极的姿态干预经济过程", "民族国家在全球化过程中仍具有重要作用", "民族国家全面地介入当代世界的社会关系", "科学技术的发展使民族国家走向衰亡"], "answer": "B", "kp_name": "片段阅读·主旨", "explanation": "作者强调不应夸大民族国家的衰亡，全球化经济仍以民族国家体系为政治保障，即民族国家仍有重要作用。D 是作者反对的观点。"}, {"id": "exam2-021", "stem": "某城市为推动绿色出行，在市区新建了 100 公里自行车专用道，设置物理隔离护栏与交通指示牌，同时推出\"自行车+公交\"换乘优惠，市民骑行至公交站可凭骑行记录减免公交车费，还通过 APP 实时更新自行车道拥堵情况与公交到站信息。然而，运行 3 个月后发现，自行车专用道使用率不足 40%，部分市民反映专用道部分路段被机动车占用、\"换乘优惠流程繁琐\"。____。比如，交管部门可加强专用道巡查，处罚占道机动车；交通部门可简化优惠兑换流程，实现骑行记录与公交系统自动对接。填入横线处最恰当的句子是（    ）。", "options": ["解决这些问题需要多部门协同采取措施", "专用道被占用是影响使用率的主要原因", "市民对绿色出行优惠政策的知晓率较低", "这些问题导致绿色出行推动效果未达预期"], "answer": "A", "kp_name": "语句衔接", "explanation": "横线后以\"比如\"列举交管部门、交通部门分别采取的措施，说明需要多部门协同解决，A 项为总起句最恰当。"}, {"id": "exam2-022", "stem": "近年来，农村电商直播成为助农新方式，农户通过直播展示农产品生长过程，如园采摘、茶园采茶，实时回答网友关于\"农药使用\"\"发货时效\"的疑问，采用\"直播间下单立减 10 元\"\"满 200 元包邮\"的促销方式。但部分农户直播效果不佳，原因在于缺乏专业直播设备（画面模糊、声音嘈杂）、不懂直播话术（无法突出农产品卖点）、物流合作不稳定（发货延迟导致差评）。接下来最可能讲述的内容是（    ）。", "options": ["农产品在直播中的包装与展示技巧", "城市电商直播与农村电商直播的差异", "农村电商直播的发展历程与现状", "如何帮助农户解决直播设备、话术与物流问题"], "answer": "D", "kp_name": "语句衔接", "explanation": "文段末句列举了三类问题（设备、话术、物流），下文应顺承提出解决办法，D 项直接对应。"}, {"id": "exam2-023", "stem": "如果甲穿黑色正装，那么乙、丙、丁将一起穿黑色正装。若上述内容为真，则下列（    ）也为真。", "options": ["若丙没穿黑色正装，那么甲和丁不会都穿黑色正装", "若甲没穿黑色正装，那么乙、丙、丁三人都没穿黑色正装", "若乙、丙、丁三人都穿了黑色正装，那么甲也穿了黑色正装", "若甲没穿黑色正装，那么乙、丙、丁三人中至少有一人没穿黑色正装"], "answer": "A", "kp_name": "假言与朴素逻辑", "explanation": "题干：甲→(乙∧丙∧丁)。逆否：¬乙∨¬丙∨¬丁→¬甲。A 项由 ¬丙 推出 ¬甲，故\"甲和丁不会都穿\"成立；B、D 是逆命题的否定式，C 是逆命题，均不必然成立。"}, {"id": "exam2-024", "stem": "下列选项中在空白处最符合规律的一项是（    ）。[第一组：4 个实心圆→左上、右下变白→右上、左下变白；第二组：含两条对角线+十字中线+左上角小折线的正方形→只剩十字中线+一条对角线→?]", "options": ["一条对角线（左上—右下）+ 左上角小折线", "十字中线+右上象限短对角线", "竖中线+左侧折线+右半两条斜线（K 形）", "竖中线+左上—右下对角线+右上短线+左上小横线"], "answer": "D", "kp_name": "图形规律", "explanation": "两段式图形推理：第一组的规律是元素沿对角线交替变换；类比到第二组，第三图应保留十字结构的一条中线并让对角线换向（左上—右下），同时保留图 1 中的小折线特征，D 项最符合。"}];
+let idx=0,ans={},opened={},locked=false;
+let deadline=Date.now()+45*60*1000,raf=null,lastText='';
+const $=id=>document.getElementById(id);
+function state(i){
+ if(!opened[i])return 'unopen';
+ if(ans[i]!==undefined)return 'done';
+ return 'skip';
+}
+function paint(){
+ $('qno').textContent='第 '+(idx+1)+' / '+QS.length+' 题';
+ $('state').textContent=({unopen:'未打开',done:'已作答',skip:'已跳过'})[state(idx)];
+ const q=QS[idx];
+ $('stem').textContent=q.stem;
+ $('opts').innerHTML='';
+ q.options.forEach((t,i)=>{
+  const b=document.createElement('button');
+  b.className='opt'+(ans[idx]===String.fromCharCode(65+i)?' picked':'');
+  b.textContent=String.fromCharCode(65+i)+'. '+t;
+  b.onclick=()=>{ if(locked)return; ans[idx]=String.fromCharCode(65+i); opened[idx]=true; paint(); setTimeout(()=>go(idx+1),180); };
+  $('opts').appendChild(b);
+ });
+ $('prev').disabled=idx===0;
+ paintGrid();
+}
+function paintGrid(){
+ const g=$('grid');g.innerHTML='';
+ QS.forEach((q,i)=>{
+  const c=document.createElement('div');
+  c.className='cell '+({unopen:'',done:'done',skip:'skip'})[state(i)]+(i===idx?' cur':'');
+  c.textContent=i+1;
+  c.onclick=()=>{ idx=i;opened[i]=true;paint();togglePanel(false); };
+  g.appendChild(c);
+ });
+}
+function go(i){ if(i<0||i>=QS.length||locked)return; idx=i;opened[i]=true;paint(); }
+function togglePanel(force){
+ const p=$('cardpanel');
+ const open=force===undefined?!p.classList.contains('open'):force;
+ p.classList.toggle('open',open);$('caret').classList.toggle('open',open);
+}
+$('caret').onclick=()=>togglePanel();
+$('prev').onclick=()=>go(idx-1);
+$('next').onclick=()=>go(idx+1);
+/* 数字、火焰、灰化统一由 deadline 计算，保证灰化到 100% 的瞬间数字正好归零 */
+function frame(){
+ if(locked)return;
+ const rem=Math.max(0,(deadline-Date.now())/1000);
+ const shown=Math.ceil(rem);
+ const txt=String(Math.floor(shown/60)).padStart(2,'0')+':'+String(shown%60).padStart(2,'0');
+ if(txt!==lastText){
+  $('timer').textContent=txt;
+  $('timerAsh').textContent=txt;
+  $('flame').textContent=txt;
+  lastText=txt;
+ }
+ const smoke=$('smoke'),flame=$('flame'),ash=$('timerAsh');
+ const pct=rem<=600?(600-rem)/600:0;
+ smoke.style.opacity=rem<=600?Math.min(.9,.25+pct):0;
+ const fs=rem<=540?Math.min(1,(540-rem)/510):0;
+ flame.style.setProperty('--flame',(fs*100).toFixed(2)+'%');
+ flame.style.opacity=fs>0?1:0;
+ const burn=rem<=10?(10-rem)/10:0;
+ ash.style.setProperty('--ash',(burn*100).toFixed(2)+'%');
+ if(rem<=0){ finish(); return; }
+ raf=requestAnimationFrame(frame);
+}
+function restart(sec){ deadline=Date.now()+sec*1000; lastText=''; locked=false; if(raf)cancelAnimationFrame(raf); raf=requestAnimationFrame(frame); }
+function finish(){
+ locked=true;
+ $('modal').classList.remove('hidden');
+ setTimeout(()=>{
+  $('modal').classList.add('hidden');
+  $('exam').classList.add('hidden');
+  $('result').classList.remove('hidden');
+  let score=0;
+  const rg=$('resultGrid');rg.innerHTML='';
+  QS.forEach((q,i)=>{
+   const ok=ans[i]===q.answer;
+   if(ok)score+=2;
+   const c=document.createElement('div');
+   c.className='cell '+(ans[i]===undefined?'skip':(ok?'done':'wrong'));
+   c.textContent=i+1;
+   c.onclick=()=>showReview(i);
+   rg.appendChild(c);
+  });
+  $('scoreNum').textContent=score;
+ },1500);
+}
+/* 结算后的回顾模式：点答题卡数字跳到该题，显示答案与解析，按试卷顺序翻页 */
+let revIdx=0;
+function showReview(i){
+ revIdx=i;
+ $('reviewCard').classList.remove('hidden');
+ const q=QS[i],mine=ans[i],ok=mine===q.answer;
+ const head=$('reviewHead');
+ head.innerHTML='';
+ const tag=document.createElement('span');
+ tag.className='review-tag '+(mine===undefined?'na':(ok?'ok':'no'));
+ tag.textContent=mine===undefined?'未作答':(ok?'答对':'答错');
+ head.appendChild(tag);
+ head.appendChild(document.createTextNode('第 '+(i+1)+' / '+QS.length+' 题 · 你选 '+(mine||'—')+' · 正确 '+q.answer));
+ $('revStem').textContent=q.stem;
+ const box=$('revOpts');box.innerHTML='';
+ q.options.forEach((t,k)=>{
+  const L=String.fromCharCode(65+k);
+  const row=document.createElement('div');
+  row.className='rev-opt'+(L===q.answer?' correct':'')+(L===mine&&!ok?' wrong':'');
+  row.textContent=L+'. '+t+(L===q.answer?'  ✓':(L===mine?'  ✗':''));
+  box.appendChild(row);
+ });
+ $('revExplain').innerHTML='<b>正确答案：'+q.answer+'</b><br>解析：'+(q.explanation||'（原题暂无解析）');
+ $('revPrev').disabled=i===0;
+ $('revNext').disabled=i===QS.length-1;
+ $('reviewCard').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('revPrev').onclick=()=>{if(revIdx>0)showReview(revIdx-1);};
+$('revNext').onclick=()=>{if(revIdx<QS.length-1)showReview(revIdx+1);};
+$('endbtn').onclick=()=>{ $('confirmMask').classList.remove('hidden'); };
+$('confirmCancel').onclick=()=>{ $('confirmMask').classList.add('hidden'); };
+$('confirmOk').onclick=()=>{ $('confirmMask').classList.add('hidden'); restart(0); };
+opened[0]=true;
+paint();
+raf=requestAnimationFrame(frame);
+</script></body></html>

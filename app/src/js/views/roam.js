@@ -55,6 +55,12 @@
       '选知识点开始学',
       function () { App.navigate('kp'); }
     ));
+    view.appendChild(entryCard(
+      '小考测试',
+      '从题库随机抽 45 题，限时 45 分钟。作答时不显示对错，交卷后看分数、错题和解析。',
+      '开始小考',
+      function () { window.location.hash = ''; window.location.href = 'mini-exam.html'; }
+    ));
   }
 
   App.registerView('roam', { render: render });
