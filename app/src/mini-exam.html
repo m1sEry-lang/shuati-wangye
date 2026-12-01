@@ -199,6 +199,15 @@ function paint(){
  renderMaterial(q);
  $('stem').textContent=q.stem;
  renderImgs($('stemImgs'),q.images);
+ /* 资料分析的图表是材料的一部分：有材料时把图挪到题干上面，
+    没有材料时（如正方体展开图）图跟在题干后面 */
+ (function(){
+  const stemEl=$('stem'),imgEl=$('stemImgs');
+  if(!stemEl||!imgEl||!stemEl.parentNode)return;
+  const host=stemEl.parentNode;
+  if(q.material) host.insertBefore(imgEl,stemEl);
+  else host.insertBefore(imgEl,stemEl.nextSibling);
+ })();
  $('opts').innerHTML='';
  if(q.type==='fill'){
   const inp=document.createElement('input');
@@ -374,6 +383,13 @@ function showReview(i){
  head.appendChild(document.createTextNode('第 '+(i+1)+' / '+QS.length+' 题 · 你选 '+(mine||'—')+' · 正确 '+q.answer));
  $('revStem').textContent=q.stem;
  renderImgs($('revImgs'),q.images);
+ (function(){
+  const stemEl=$('revStem'),imgEl=$('revImgs');
+  if(!stemEl||!imgEl||!stemEl.parentNode)return;
+  const host=stemEl.parentNode;
+  if(q.material) host.insertBefore(imgEl,stemEl);
+  else host.insertBefore(imgEl,stemEl.nextSibling);
+ })();
  const box=$('revOpts');box.innerHTML='';
  if(q.material){
   const m=document.createElement('div');m.className='qmaterial';
