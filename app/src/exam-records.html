@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考试记录</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.title{font-size:15px;font-weight:700;margin-bottom:10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.meta{font-size:12px;color:var(--muted)}
+.score{font-size:17px;font-weight:800;color:var(--primary)}
+.empty{font-size:13px;color:var(--muted);padding:18px 0;text-align:center}
+button{font-size:13px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--primary);cursor:pointer}
+.back{display:block;width:100%;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:10px}
+.cell{aspect-ratio:1;border-radius:7px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:11px;cursor:pointer}
+.cell.done{background:var(--ok);color:#fff}.cell.wrong{background:var(--deep);color:#fff}.cell.skip{background:var(--skip);color:#fff}
+.q{display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.q.show{display:block}
+.stem{font-size:14px;line-height:1.65;margin-bottom:10px}
+.opt{padding:7px 10px;margin-bottom:5px;border:1px solid var(--line);border-radius:8px;font-size:13px}
+.opt.correct{border-color:var(--ok);background:rgba(46,158,91,.08)}
+.opt.wrong{border-color:var(--skip);background:rgba(217,69,69,.08)}
+.exp{font-size:12.5px;line-height:1.7;color:var(--muted);margin-top:8px}
+.hidden{display:none!important}
+</style></head><body>
+<div class="wrap">
+ <button class="back" onclick="location.href='index.html#/me'">← 返回我的</button>
+ <div class="card"><div class="title">考试记录</div><div id="list"></div></div>
+</div>
+<script>
+var KEY='railway.miniExam.records';
+var recs=[];try{recs=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){}
+if(!Array.isArray(recs))recs=[];
+var list=document.getElementById('list');
+if(!recs.length){list.innerHTML='<div class="empty">还没有考试记录。</div>';}
+recs.forEach(function(r,n){
+ var box=document.createElement('div');box.className='row';
+ var d=new Date(r.at);
+ var left=document.createElement('div');
+ left.innerHTML='<div>'+d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+'</div><div class="meta">'+r.detail.length+' 题</div>';
+ var right=document.createElement('div');right.style.textAlign='right';
+ var sc=document.createElement('div');sc.className='score';sc.textContent=r.score+' / '+r.total;
+ var btn=document.createElement('button');btn.textContent='查看详情';btn.style.marginTop='4px';
+ var detail=document.createElement('div');detail.className='q';
+ var grid=document.createElement('div');grid.className='grid';
+ r.detail.forEach(function(q,i){
+  var c=document.createElement('div');c.className='cell '+(q.mine==null?'skip':(q.mine===q.answer?'done':'wrong'));
+  c.textContent=i+1;
+  var qbox=document.createElement('div');qbox.className='q'+(i===0?' show':'');
+  qbox.innerHTML='<div class="stem">'+(i+1)+'. '+q.stem+'</div>';
+  (q.options||[]).forEach(function(t,k){
+   var L=String.fromCharCode(65+k);
+   var o=document.createElement('div');
+   o.className='opt'+(L===q.answer?' correct':'')+(L===q.mine&&q.mine!==q.answer?' wrong':'');
+   o.textContent=L+'. '+t+(L===q.answer?'  ✓':(L===q.mine?'  ✗':''));
+   qbox.appendChild(o);
+  });
+  if(!q.options||!q.options.length){var o2=document.createElement('div');o2.className='opt';o2.textContent='你填：'+(q.mine||'（空）');qbox.appendChild(o2);}
+  var e=document.createElement('div');e.className='exp';e.textContent='正确答案：'+q.answer+'　解析：'+(q.explanation||'（无）');
+  qbox.appendChild(e);
+  var ask=document.createElement('button');ask.textContent='问 AI';ask.style.marginTop='8px';
+  ask.onclick=function(){location.href='index.html#/q/'+encodeURIComponent(q.id);};
+  qbox.appendChild(ask);
+  detail.appendChild(qbox);
+  c.onclick=function(){
+   grid.parentNode.querySelectorAll('.q').forEach(function(x){x.classList.remove('show');});
+   qbox.classList.add('show');qbox.scrollIntoView({behavior:'smooth',block:'start'});
+  };
+  grid.appendChild(c);
+ });
+ detail.insertBefore(grid,detail.firstChild);
+ btn.onclick=function(){detail.classList.toggle('show');};
+ right.appendChild(sc);right.appendChild(btn);
+ box.appendChild(left);box.appendChild(right);
+ list.appendChild(box);list.appendChild(detail);
+});
+</script></body></html>

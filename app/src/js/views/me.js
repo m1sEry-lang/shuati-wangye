@@ -174,6 +174,7 @@
     var entry = el('div', 'card');
     entry.appendChild(el('div', 'card-title', '功能入口'));
     entry.appendChild(listItem('错题本', t.wrong + ' 题待清', function () { App.navigate('mistakes'); }));
+    entry.appendChild(listItem('考试记录', '', function () { window.location.href = 'exam-records.html'; }));
     entry.appendChild(listItem('荣誉与称号', '', function () { App.navigate('honor'); }));
     entry.appendChild(listItem('无尽模式', '', function () { App.navigate('run'); }));
     entry.appendChild(listItem('30 天计划', '', function () { App.navigate('plan'); }));

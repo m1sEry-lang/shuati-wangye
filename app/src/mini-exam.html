@@ -69,11 +69,13 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
 .rev-opt.wrong{border-color:var(--skip);background:rgba(217,69,69,.08)}
 .explain{margin-top:12px;padding:11px 12px;border-radius:10px;background:var(--bg);font-size:12.5px;line-height:1.7;color:var(--muted)}
 .explain b{color:var(--text)}
+.ai-ask{margin-top:10px;padding:9px 14px;border:1px solid var(--primary);border-radius:10px;background:var(--card);color:var(--primary);font-size:13px;cursor:pointer}
 .debug{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}
 .debug button{font-size:11px;padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);cursor:pointer}
 .note{font-size:11px;color:var(--muted);margin-bottom:8px}
 </style></head><body>
 <div class="wrap">
+ <button class="endbtn" style="margin-bottom:10px" onclick="location.href='index.html#/roam'+location.search">← 返回自由漫游</button>
  <div id="exam">
   <div class="top">
    <div class="top-row">
@@ -86,6 +88,7 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
   <div class="qcard"><div class="stem" id="stem"></div><div id="opts"></div><div class="nav"><button id="prev">← 上一题</button><button class="primary" id="next">下一题 →</button></div></div>
  </div>
  <div id="result" class="hidden">
+  <button class="endbtn" style="margin-bottom:10px" onclick="location.href='index.html#/roam'+location.search">← 返回自由漫游</button>
   <div class="qcard"><div style="text-align:center;color:var(--muted);font-size:13px">本次得分</div><div class="score"><span class="num" id="scoreNum">0</span><span class="den">/ 90</span></div></div>
   <div class="qcard"><div style="font-size:13px;margin-bottom:10px">答题卡（深红=错题，点数字看解析）</div><div class="grid" id="resultGrid"></div></div>
   <div class="qcard hidden" id="reviewCard">
@@ -94,6 +97,7 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
    <div id="revOpts"></div>
    <div class="explain" id="revExplain"></div>
    <div class="nav"><button id="revPrev">← 上一题</button><button class="primary" id="revNext">下一题 →</button></div>
+   <button class="ai-ask" id="revAsk">问 AI（跳到题目页追问）</button>
   </div>
  </div>
 </div>
@@ -121,7 +125,10 @@ function savePaper(){
 function loadPaper(){
  try{
   const o=JSON.parse(localStorage.getItem(STORE_KEY)||'null');
-  if(o&&o.done){localStorage.removeItem(STORE_KEY);return false;}
+  if(o&&o.done){
+   QS=o.qs||[];ans=o.ans||{};opened=o.opened||{};locked=true;
+   return 'done';
+  }
   if(!o||!Array.isArray(o.ids)||o.ids.length!==45||!o.deadline)return false;
   if(o.deadline<=Date.now()){localStorage.removeItem(STORE_KEY);return false;}
   const byId={};(window.EXAM_POOL||[]).forEach(q=>byId[q.id]=q);
@@ -211,22 +218,35 @@ function finish(){
  $('modal').classList.remove('hidden');
  setTimeout(()=>{
   $('modal').classList.add('hidden');
+  renderResult(true);
+ },1500);
+}
+function renderResult(withRecord){
   $('exam').classList.add('hidden');
   $('result').classList.remove('hidden');
-  let score=0;
   const rg=$('resultGrid');rg.innerHTML='';
   QS.forEach((q,i)=>{
    const ok=ans[i]===q.answer;
-   if(ok)score+=2;
    const c=document.createElement('div');
    c.className='cell '+(ans[i]===undefined?'skip':(ok?'done':'wrong'));
    c.textContent=i+1;
    c.onclick=()=>showReview(i);
    rg.appendChild(c);
   });
+  const score=QS.filter((q,i)=>ans[i]===q.answer).length*2;
   $('scoreNum').textContent=score;
-  try{localStorage.setItem(STORE_KEY,JSON.stringify({done:true,score:score,total:QS.length*2,at:Date.now()}));}catch(e){}
- },1500);
+  /* 交卷快照：刷新后仍停在本场结算页；只有自由漫游点"开始小考"才清 */
+  try{
+   localStorage.setItem(STORE_KEY,JSON.stringify({done:true,score:score,total:QS.length*2,at:Date.now(),
+    qs:QS.map(q=>({id:q.id,type:q.type,stem:q.stem,options:q.options,answer:q.answer,explanation:q.explanation,kp_name:q.kp_name})),
+    ans:ans,opened:opened}));
+   if(withRecord){
+    var recs=[];try{recs=JSON.parse(localStorage.getItem('railway.miniExam.records')||'[]');}catch(e){}
+    if(!Array.isArray(recs))recs=[];
+    recs.unshift({at:Date.now(),score:score,total:QS.length*2,detail:QS.map(function(q,i){return {id:q.id,stem:q.stem,options:q.options,answer:q.answer,explanation:q.explanation,type:q.type,kp_name:q.kp_name,mine:ans[i]===undefined?null:ans[i]};})});
+    localStorage.setItem('railway.miniExam.records',JSON.stringify(recs.slice(0,20)));
+   }
+  }catch(e){}
 }
 /* 结算后的回顾模式：点答题卡数字跳到该题，显示答案与解析，按试卷顺序翻页 */
 let revIdx=0;
@@ -261,6 +281,7 @@ function showReview(i){
  ex.appendChild(document.createTextNode('解析：'+(q.explanation||'（原题暂无解析）')));
  $('revPrev').disabled=i===0;
  $('revNext').disabled=i===QS.length-1;
+ $('revAsk').onclick=function(){ window.location.href='index.html#/q/'+encodeURIComponent(q.id); };
  $('reviewCard').scrollIntoView({behavior:'smooth',block:'start'});
 }
 $('revPrev').onclick=()=>{if(revIdx>0)showReview(revIdx-1);};
@@ -269,7 +290,13 @@ $('endbtn').onclick=()=>{ $('confirmMask').classList.remove('hidden'); };
 $('confirmCancel').onclick=()=>{ $('confirmMask').classList.add('hidden'); };
 $('confirmOk').onclick=()=>{ $('confirmMask').classList.add('hidden'); restart(0); };
 opened[0]=true;
-if(!loadPaper()){
+var loaded=loadPaper();
+if(loaded==='done'){
+ $('exam').classList.add('hidden');
+ $('result').classList.remove('hidden');
+ renderResult();
+ raf=requestAnimationFrame(function(){});
+}else if(!loaded){
  QS=newPaper();
  if(!QS.length){
   document.querySelector('.wrap').innerHTML='<div class="qcard"><div class="stem">题库加载失败，请刷新页面重试。</div></div>';
