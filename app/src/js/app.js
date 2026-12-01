@@ -476,7 +476,7 @@
     /* updateViaCache:'none' 让浏览器每次都回源取 sw.js，不受 HTTP 缓存影响。
        否则发布新版本后用户可能长期跑旧代码，强刷也未必生效。 */
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
-      try { reg.update(); } catch (e) {}
+      try { reg.update().catch(function () {}); } catch (e) {}
 
       function notifyUpdate() {
         if (document.getElementById('app-update-tip')) return;
@@ -501,6 +501,23 @@
       });
     }).catch(function (e) {
       console.info('[App] service worker 未注册：' + (e && e.message));
+    });
+
+    /* sw.js 用了 skipWaiting + clients.claim，新版本会立刻接管，
+       waiting 状态转瞬即逝，靠 updatefound 容易漏。controllerchange 更可靠：
+       首次安装不提示，之后再变说明是更新。 */
+    var hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadController) { hadController = true; return; }
+      if (document.getElementById('app-update-tip')) return;
+      var bar = document.createElement('div');
+      bar.id = 'app-update-tip';
+      bar.textContent = '有新版本，点此刷新';
+      bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:76px;z-index:9999;' +
+        'padding:11px 14px;border-radius:12px;background:#1b3a6b;color:#fff;font-size:13px;' +
+        'text-align:center;cursor:pointer;box-shadow:0 6px 20px rgba(15,23,36,.28)';
+      bar.addEventListener('click', function () { location.reload(); });
+      document.body.appendChild(bar);
     });
   }
 
