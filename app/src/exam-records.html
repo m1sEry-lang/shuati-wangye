@@ -36,22 +36,32 @@ var KEY='railway.miniExam.records';
 var recs=[];try{recs=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){}
 if(!Array.isArray(recs))recs=[];
 var list=document.getElementById('list');
-if(!recs.length){list.innerHTML='<div class="empty">还没有考试记录。</div>';}
+if(!recs.length){var em=document.createElement('div');em.className='empty';em.textContent='还没有考试记录。';list.appendChild(em);}
 recs.forEach(function(r,n){
+ /* 老版本记录可能没有 detail / total，缺字段时降级而不是整页报错 */
+ var items=Array.isArray(r.detail)?r.detail:[];
+ var total=(typeof r.total==='number'&&r.total>0)?r.total:(items.length*2)||0;
+ /* 旧记录可能 total 与 score 不自洽，别显示成 40/2 这种 */
+ if((r.score||0)>total) total=r.score||0;
  var box=document.createElement('div');box.className='row';
- var d=new Date(r.at);
+ var d=new Date(r.at||Date.now());
  var left=document.createElement('div');
- left.innerHTML='<div>'+d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+'</div><div class="meta">'+r.detail.length+' 题</div>';
+ var dt=document.createElement('div');
+ dt.textContent=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+ var cnt=document.createElement('div');cnt.className='meta';cnt.textContent=items.length+' 题';
+ left.appendChild(dt);left.appendChild(cnt);
  var right=document.createElement('div');right.style.textAlign='right';
- var sc=document.createElement('div');sc.className='score';sc.textContent=r.score+' / '+r.total;
+ var sc=document.createElement('div');sc.className='score';sc.textContent=(r.score||0)+' / '+total;
  var btn=document.createElement('button');btn.textContent='查看详情';btn.style.marginTop='4px';
  var detail=document.createElement('div');detail.className='q';
  var grid=document.createElement('div');grid.className='grid';
- r.detail.forEach(function(q,i){
+ items.forEach(function(q,i){
   var c=document.createElement('div');c.className='cell '+(q.mine==null?'skip':(q.mine===q.answer?'done':'wrong'));
   c.textContent=i+1;
   var qbox=document.createElement('div');qbox.className='q'+(i===0?' show':'');
-  qbox.innerHTML='<div class="stem">'+(i+1)+'. '+q.stem+'</div>';
+  var qs=document.createElement('div');qs.className='stem';
+  qs.textContent=(i+1)+'. '+(q.stem||'');
+  qbox.appendChild(qs);
   (q.options||[]).forEach(function(t,k){
    var L=String.fromCharCode(65+k);
    var o=document.createElement('div');

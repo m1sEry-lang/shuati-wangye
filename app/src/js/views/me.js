@@ -395,7 +395,37 @@
     /* 关于 */
     var about = el('div', 'card');
     about.appendChild(el('div', 'card-title', '关于'));
-    about.appendChild(el('div', 'muted', '版本 ' + App.version));
+
+    /* 版本号取自 sw.js（构建时写入），比写死的 App.version 准；
+       旁边给「检查更新」，用来解决"已经发布了但手机上还是旧版" */
+    var verLine = el('div', 'muted', '版本 ' + App.version);
+    about.appendChild(verLine);
+    try {
+      fetch('sw.js', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
+        var m = /VERSION = '([^']+)'/.exec(t);
+        if (m) verLine.textContent = '版本 ' + m[1];
+      }).catch(function () {});
+    } catch (e) {}
+
+    var updBtn = el('button', 'btn btn-ghost', '检查更新');
+    updBtn.style.marginTop = '8px';
+    updBtn.addEventListener('click', function () {
+      updBtn.textContent = '正在更新…';
+      var done = function () { window.location.reload(); };
+      if (!window.caches || !caches.keys) { done(); return; }
+      caches.keys().then(function (keys) {
+        return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+      }).then(function () {
+        if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+          return navigator.serviceWorker.getRegistrations();
+        }
+        return [];
+      }).then(function (regs) {
+        return Promise.all((regs || []).map(function (r) { return r.unregister(); }));
+      }).then(done).catch(done);
+    });
+    about.appendChild(updBtn);
+
     about.appendChild(el('div', 'muted', '数据来源：真题一 ' + (stats.bySource.exam1 || 0) + ' 题 + 真题二 ' + (stats.bySource.exam2 || 0) + ' 题 + 开源真题库 ' + (stats.bySource.exam4 || 0) + ' 题，共 ' + stats.total + ' 题；' + Data.kps().length + ' 个知识点。'));
     about.appendChild(el('div', 'hint', '免责声明：题目答案与解析经独立复核，仍可能有误；标“存疑”的题不计分。AI 助手只作学习参考，一切以题目解析为准。'));
     view.appendChild(about);

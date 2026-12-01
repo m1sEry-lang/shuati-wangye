@@ -799,7 +799,31 @@
 
   function open(ctx, opts) {
     opts = opts || {};
-    if (st.open) return;
+    /* 面板已开时：同一题忽略；换了题就原地切换上下文，不播关闭动画。
+       否则用户在结算回顾里点下一题的「问 AI」会毫无反应。 */
+    if (st.open) {
+      var next = ctx || currentContext();
+      var sameQ = !!(st.ctx && next && st.ctx.q && next.q && st.ctx.q.id === next.q.id);
+      if (sameQ) return;
+      if (!openPossible()) {
+        toast('先去「我的 → AI 追问」填一把 Key', 'err');
+        return;
+      }
+      st.aborts.forEach(function (c) { try { c.abort(); } catch (e) {} });
+      st.aborts = [];
+      commitSession();
+      st.ctx = next;
+      st.quote = opts.quote || '';
+      st.question = opts.question || '';
+      st.cards = [];
+      st.front = 0;
+      st.sending = false;
+      st.view = 'chat';
+      if (dom.ctxPanel) dom.ctxPanel.classList.remove('show');
+      if (dom.hist) dom.hist.classList.remove('show');
+      paintCards();
+      return;
+    }
     if (!openPossible()) {
       toast('先去「我的 → AI 追问」填一把 Key', 'err');
       return;

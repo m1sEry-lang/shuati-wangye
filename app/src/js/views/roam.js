@@ -34,6 +34,18 @@
     intro.appendChild(el('div', 'muted', '不按计划走。想刷哪个科目、哪个知识点、哪个难度，自己挑。'));
     view.appendChild(intro);
 
+    /* 小考放在第一张：之前排在最末，小屏手机首屏看不到，容易被认为没有入口 */
+    view.appendChild(entryCard(
+      '小考测试',
+      '从题库随机抽 45 题，限时 45 分钟。作答时不显示对错，交卷后看分数、错题和解析。',
+      '开始小考',
+      function () {
+       /* 开始小考：清掉上场结算快照，才开新卷 */
+       try { localStorage.removeItem('railway.miniExam.v1'); } catch (e) {}
+       window.location.href = 'mini-exam.html' + window.location.search;
+      }
+    ));
+
     view.appendChild(entryCard(
       '题库',
       stats
@@ -54,16 +66,6 @@
       '步骤化引导：先看题，再一步一步带你分析，每步都要你作答。' + Data.kps().length + ' 个知识点都已配好脚本。',
       '选知识点开始学',
       function () { App.navigate('kp'); }
-    ));
-    view.appendChild(entryCard(
-      '小考测试',
-      '从题库随机抽 45 题，限时 45 分钟。作答时不显示对错，交卷后看分数、错题和解析。',
-      '开始小考',
-      function () {
-       /* 开始小考：清掉上场结算快照，才开新卷 */
-       try { localStorage.removeItem('railway.miniExam.v1'); } catch (e) {}
-       window.location.href = 'mini-exam.html' + window.location.search;
-      }
     ));
   }
 

@@ -104,8 +104,8 @@ body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-sy
 </div>
 <div class="confirm-mask hidden" id="confirmMask">
  <div class="confirm-box">
-  <div class="confirm-title">结束考试？</div>
-  <div class="confirm-desc">结束后会立即结算，未作答的题目按跳过计入。</div>
+  <div class="confirm-title" id="confirmTitle">结束考试？</div>
+  <div class="confirm-desc" id="confirmDesc">结束后会立即结算，未作答的题目按跳过计入。</div>
   <div class="confirm-acts"><button id="confirmCancel">取消</button><button class="danger" id="confirmOk">确认结束</button></div>
  </div>
 </div>
@@ -127,7 +127,8 @@ function loadPaper(){
  try{
   const o=JSON.parse(localStorage.getItem(STORE_KEY)||'null');
   if(o&&o.done){
-   QS=o.qs||[];ans=o.ans||{};opened=o.opened||{};locked=true;
+   if(!Array.isArray(o.qs)||!o.qs.length){localStorage.removeItem(STORE_KEY);return false;}
+   QS=o.qs;ans=o.ans||{};opened=o.opened||{};locked=true;
    return 'done';
   }
   if(!o||!Array.isArray(o.ids)||o.ids.length!==45||!o.deadline)return false;
@@ -164,7 +165,13 @@ function paint(){
    const b=document.createElement('button');
    b.className='opt'+(ans[idx]===String.fromCharCode(65+i)?' picked':'');
    b.textContent=String.fromCharCode(65+i)+'. '+t;
-   b.onclick=()=>{ if(locked)return; const at=idx; ans[at]=String.fromCharCode(65+i); opened[at]=true; savePaper(); paint(); setTimeout(()=>{ if(!locked&&idx===at)go(at+1); },180); };
+   b.onclick=()=>{ if(locked)return; const at=idx; ans[at]=String.fromCharCode(65+i); opened[at]=true; savePaper(); paint();
+    setTimeout(function(){
+     if(locked||idx!==at)return;
+     /* 已是最后一题：没有下一题可跳，直接问要不要交卷 */
+     if(at+1>=QS.length){ askFinish(true); return; }
+     go(at+1);
+    },180); };
    $('opts').appendChild(b);
   });
  }
@@ -189,7 +196,11 @@ function togglePanel(force){
 }
 $('caret').onclick=()=>togglePanel();
 $('prev').onclick=()=>go(idx-1);
-$('next').onclick=()=>go(idx+1);
+$('next').onclick=function(){
+ if(locked)return;
+ if(idx+1>=QS.length){ askFinish(true); return; }
+ go(idx+1);
+};
 /* 数字、火焰、灰化统一由 deadline 计算，保证灰化到 100% 的瞬间数字正好归零 */
 function frame(){
  if(locked)return;
@@ -216,6 +227,10 @@ function frame(){
 function restart(sec){ deadline=Date.now()+sec*1000; lastText=''; locked=false; if(raf)cancelAnimationFrame(raf); raf=requestAnimationFrame(frame); }
 function finish(){
  locked=true;
+ /* 时间到与手动交卷可能同时发生：先清掉确认框，避免盖在结算页上 */
+ var cm=$('confirmMask'); if(cm)cm.classList.add('hidden');
+ /* AI 面板若开着，一并收起，否则会浮在结算页之上 */
+ try { if(window.AI && AI.isOpen && AI.isOpen()) AI.close(); } catch(e) {}
  $('modal').classList.remove('hidden');
  setTimeout(()=>{
   $('modal').classList.add('hidden');
@@ -327,10 +342,19 @@ function showReview(i){
 }
 $('revPrev').onclick=()=>{if(revIdx>0)showReview(revIdx-1);};
 $('revNext').onclick=()=>{if(revIdx<QS.length-1)showReview(revIdx+1);};
-$('endbtn').onclick=()=>{ $('confirmMask').classList.remove('hidden'); };
+/* 交卷确认：lastOne=true 表示刚答完最后一题，文案不同 */
+function askFinish(lastOne){
+ if(locked)return;
+ $('confirmTitle').textContent=lastOne?'已完成最后一题':'结束考试？';
+ $('confirmDesc').textContent=lastOne
+  ?'这是最后一题，现在交卷？也可以再回去检查一遍。'
+  :'结束后会立即结算，未作答的题目按跳过计入。';
+ $('confirmOk').textContent=lastOne?'交卷':'确认结束';
+ $('confirmMask').classList.remove('hidden');
+}
+$('endbtn').onclick=function(){ askFinish(false); };
 $('confirmCancel').onclick=()=>{ $('confirmMask').classList.add('hidden'); };
 $('confirmOk').onclick=()=>{ $('confirmMask').classList.add('hidden'); restart(0); };
-opened[0]=true;
 var loaded=loadPaper();
 if(loaded==='done'){
  $('exam').classList.add('hidden');

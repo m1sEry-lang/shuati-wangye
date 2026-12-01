@@ -472,7 +472,34 @@
     var secure = location.protocol === 'https:' ||
       location.hostname === 'localhost' || location.hostname === '127.0.0.1';
     if (!secure) return;
-    navigator.serviceWorker.register('sw.js').catch(function (e) {
+
+    /* updateViaCache:'none' 让浏览器每次都回源取 sw.js，不受 HTTP 缓存影响。
+       否则发布新版本后用户可能长期跑旧代码，强刷也未必生效。 */
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+      try { reg.update(); } catch (e) {}
+
+      function notifyUpdate() {
+        if (document.getElementById('app-update-tip')) return;
+        var bar = document.createElement('div');
+        bar.id = 'app-update-tip';
+        bar.textContent = '有新版本，点此刷新';
+        bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:76px;z-index:9999;' +
+          'padding:11px 14px;border-radius:12px;background:#1b3a6b;color:#fff;font-size:13px;' +
+          'text-align:center;cursor:pointer;box-shadow:0 6px 20px rgba(15,23,36,.28)';
+        bar.addEventListener('click', function () { location.reload(); });
+        document.body.appendChild(bar);
+      }
+
+      /* 只有"已装过旧版"才提示；首次安装不打扰 */
+      if (reg.waiting && navigator.serviceWorker.controller) notifyUpdate();
+      reg.addEventListener('updatefound', function () {
+        var sw = reg.installing;
+        if (!sw) return;
+        sw.addEventListener('statechange', function () {
+          if (sw.state === 'installed' && navigator.serviceWorker.controller) notifyUpdate();
+        });
+      });
+    }).catch(function (e) {
       console.info('[App] service worker 未注册：' + (e && e.message));
     });
   }
