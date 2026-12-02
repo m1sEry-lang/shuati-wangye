@@ -53,7 +53,9 @@ const pool = all.filter((q) => {
   material_title: q.material_title || null,
   material_images: (q.material_images || []).filter(Boolean),
   answer: q.answer_letters || String(q.answer || ''),
-  explanation: String(q.explanation || '').slice(0, 400),
+  /* 解析不能截断。2026-12-02 之前这里写 slice(0,400)，1319 题里有 877 道
+     解析被拦腰砍断（用户反馈"解析缺失内容"就是它）。多带 22 万字符，值。 */
+  explanation: String(q.explanation || ''),
   kp_name: q.kp_name || ''
 }));
 

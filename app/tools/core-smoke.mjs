@@ -43,9 +43,13 @@ eq('Data.all 与源数组总数一致', Data.all().length, SRC_TOTAL);
 eq('Data.kps 与 KP_DATA 一致', Data.kps().length, window.KP_DATA.length);
 ok('KP_TEACH 卡片存在且不超出知识点数', (window.KP_TEACH.cards || []).length > 0 && (window.KP_TEACH.cards || []).length <= window.KP_DATA.length);
 const suspect = Data.all().filter(Data.isSuspect);
-eq('存疑题 10 道', suspect.length, 10);
+/* 2026-12-01：新增 9 道「缺材料」存疑（原题表格未随题入库，单独看题干无法作答），
+   由 _build/fix-materials.py 标记 defects，已从小考题池剔除。10 → 19 */
+eq('存疑题 19 道', suspect.length, 19);
 ok('存疑含 exam1-009', suspect.some(q => q.id === 'exam1-009'));
 ok('存疑含 exam1-008（缺表格数据）', suspect.some(q => q.id === 'exam1-008'));
+ok('存疑含 exam5-073（缺材料，小考抽到过）', suspect.some(q => q.id === 'exam5-073'));
+ok('存疑含 exam4-137（统计表未入库）', suspect.some(q => q.id === 'exam4-137'));
 ok('T32 已修：exam1-032 正确解 1200 落在 C 项',
   (() => { const q = Data.byId('exam1-032'); return !!q && q.answer_letters === 'C' && q.options[2] === '1200' && !Data.isSuspect(q); })());
 ok('T18 已修：exam2-011 取 A(63)、exam2-027 取 D(12/18)',
