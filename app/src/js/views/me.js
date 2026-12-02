@@ -395,7 +395,7 @@
     /* 字体大小：只放大文字，按钮和间距不动 */
     var fsCard = el('div', 'card');
     fsCard.appendChild(el('div', 'card-title', '字体大小'));
-    fsCard.appendChild(el('div', 'hint', '只放大题干、选项、解析这些文字，按钮和间距不变。中档比小档大 20%，大档比中档再大 20%。'));
+    fsCard.appendChild(el('div', 'hint', '只放大题干、选项、解析这些文字，按钮和间距不变。中档比小档大 20%，大档比小档大 40%。'));
 
     var FS_STORE = 'railway.ui.fs';
     function readFs() {

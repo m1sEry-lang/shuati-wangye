@@ -6,7 +6,7 @@
 <style>
 :root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000;--fs:1}
 html[data-fs="md"]{--fs:1.2}
-html[data-fs="lg"]{--fs:1.44}
+html[data-fs="lg"]{--fs:1.4}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
 .wrap{max-width:520px;margin:0 auto;padding:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
@@ -27,7 +27,13 @@ button{font-size: calc(13px * var(--fs, 1));padding:8px 12px;border:1px solid va
 .opt{padding:7px 10px;margin-bottom:5px;border:1px solid var(--line);border-radius:8px;font-size: calc(13px * var(--fs, 1))}
 .opt.correct{border-color:var(--ok);background:rgba(46,158,91,.08)}
 .opt.wrong{border-color:var(--skip);background:rgba(217,69,69,.08)}
-.exp{font-size: calc(12.5px * var(--fs, 1));line-height:1.7;color:var(--muted);margin-top:8px}
+.exp{font-size: calc(12.5px * var(--fs, 1));line-height:1.7;color:var(--muted);margin-top:8px;white-space:pre-wrap}
+.mtl{background:#f7f9fc;border:1px solid var(--line);border-radius:9px;padding:10px 11px;font-size: calc(12.5px * var(--fs, 1));line-height:1.75;color:#3b4657;margin-bottom:10px;white-space:pre-wrap}
+.mtl-t{font-size: calc(11.5px * var(--fs, 1));color:var(--muted);margin-bottom:6px}
+.qimg{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:8px;border:1px solid var(--line)}
+.navb{display:flex;gap:8px;margin-top:10px}
+.navb button{flex:1}
+.navb button:disabled{opacity:.38;cursor:default}
 .hidden{display:none!important}
 </style></head><body>
 <div class="wrap">
@@ -39,6 +45,68 @@ var KEY='railway.miniExam.records';
 var recs=[];try{recs=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){}
 if(!Array.isArray(recs))recs=[];
 var list=document.getElementById('list');
+
+/* ---------- 图片 / 材料 ---------- */
+function imgEl(src){
+ var im=document.createElement('img');im.className='qimg';im.src=src;im.alt='题目图';
+ im.loading='lazy';
+ im.onerror=function(){im.style.display='none';};
+ return im;
+}
+/* 把一题的「材料 + 材料图 + 题干图」拼成一块，没有内容返回 null */
+function buildMedia(q){
+ var frag=document.createElement('div');
+ var any=false;
+ if(q.material&&String(q.material).trim()){
+  var mt=document.createElement('div');mt.className='mtl';
+  if(q.material_title){var t=document.createElement('div');t.className='mtl-t';t.textContent=q.material_title;mt.appendChild(t);}
+  mt.appendChild(document.createTextNode(String(q.material)));
+  frag.appendChild(mt);any=true;
+ }
+ (q.material_images||[]).forEach(function(s){frag.appendChild(imgEl(s));any=true;});
+ (q.images||[]).forEach(function(s){frag.appendChild(imgEl(s));any=true;});
+ return any?frag:null;
+}
+/* 老记录没有图片字段：按 id 去小考题池补一次。池子 1MB，只在点开详情时才拉。 */
+var POOL=null,PLOAD=null;
+function loadPool(cb){
+ if(POOL){cb();return;}
+ if(PLOAD){PLOAD.push(cb);return;}
+ PLOAD=[cb];
+ var sc=document.createElement('script');sc.src='data/exam-pool.js';
+ sc.onload=function(){
+  POOL={};
+  (window.EXAM_POOL||[]).forEach(function(q){POOL[q.id]=q;});
+  var q=PLOAD;PLOAD=null;(q||[]).forEach(function(f){try{f();}catch(e){}});
+ };
+ sc.onerror=function(){POOL={};var q=PLOAD;PLOAD=null;(q||[]).forEach(function(f){try{f();}catch(e){}});};
+ document.body.appendChild(sc);
+}
+function fillMedia(){
+ if(!POOL)return;
+ Array.prototype.forEach.call(document.querySelectorAll('.media[data-qid]'),function(box){
+  var q=POOL[box.getAttribute('data-qid')];
+  if(!q)return;
+  box.removeAttribute('data-qid');
+  var built=buildMedia(q);
+  if(built)box.appendChild(built);
+  (q.option_images||[]).forEach(function(src,k){
+   var row=box.parentNode.querySelector('.optlist .opt[data-k="'+k+'"]');
+   if(row&&!row.querySelector('.qimg')){var im=imgEl(src);im.style.margin='6px 0 0';row.appendChild(im);}
+  });
+ });
+ /* 解析：老记录存的是 400 字截断版，题池里是完整的，取长的那个 */
+ Array.prototype.forEach.call(document.querySelectorAll('.q[data-qid]'),function(qbox){
+  var q=POOL[qbox.getAttribute('data-qid')];
+  if(!q||!q.explanation)return;
+  var had=Number(qbox.getAttribute('data-el')||0);
+  if(q.explanation.length<=had)return;
+  var e=qbox.querySelector('.exp');
+  if(e)e.textContent='正确答案：'+qbox.getAttribute('data-ans')+'　解析：'+q.explanation;
+  qbox.setAttribute('data-el',String(q.explanation.length));
+ });
+}
+
 if(!recs.length){var em=document.createElement('div');em.className='empty';em.textContent='还没有考试记录。';list.appendChild(em);}
 recs.forEach(function(r,n){
  /* 老版本记录可能没有 detail / total，缺字段时降级而不是整页报错 */
@@ -58,23 +126,53 @@ recs.forEach(function(r,n){
  var btn=document.createElement('button');btn.textContent='查看详情';btn.style.marginTop='4px';
  var detail=document.createElement('div');detail.className='q';
  var grid=document.createElement('div');grid.className='grid';
+ var boxes=[];
+ function showAt(k){
+  if(k<0||k>=boxes.length)return;
+  boxes.forEach(function(b,j){b.classList.toggle('show',j===k);});
+  boxes[k].scrollIntoView({behavior:'smooth',block:'start'});
+ }
  items.forEach(function(q,i){
   var c=document.createElement('div');c.className='cell '+(q.mine==null?'skip':(q.mine===q.answer?'done':'wrong'));
   c.textContent=i+1;
   var qbox=document.createElement('div');qbox.className='q'+(i===0?' show':'');
+  /* 老记录的解析是当年按 400 字截断存的（题池生成器的锅），
+     这里记下原始长度，点开详情时用题池的完整版覆盖 */
+  qbox.setAttribute('data-qid', q.id||'');
+  qbox.setAttribute('data-ans', q.answer||'');
+  qbox.setAttribute('data-el', String((q.explanation||'').length));
+  /* 材料与图：新记录自带；老记录（2026-12-02 前存的）没有这些字段，
+     点开详情时按 id 去小考题池补——所以这里留一个 data-qid 占位。 */
+  var media=document.createElement('div');media.className='media';
+  var built=buildMedia(q);
+  if(built) media.appendChild(built); else media.setAttribute('data-qid', q.id||'');
+  qbox.appendChild(media);
   var qs=document.createElement('div');qs.className='stem';
   qs.textContent=(i+1)+'. '+(q.stem||'');
   qbox.appendChild(qs);
+  var optlist=document.createElement('div');optlist.className='optlist';
   (q.options||[]).forEach(function(t,k){
    var L=String.fromCharCode(65+k);
    var o=document.createElement('div');
    o.className='opt'+(L===q.answer?' correct':'')+(L===q.mine&&q.mine!==q.answer?' wrong':'');
+   o.setAttribute('data-k',k);
    o.textContent=L+'. '+t+(L===q.answer?'  ✓':(L===q.mine?'  ✗':''));
-   qbox.appendChild(o);
+   var oi=(q.option_images||[])[k];
+   if(oi){var im=imgEl(oi);im.style.margin='6px 0 0';o.appendChild(im);}
+   optlist.appendChild(o);
   });
-  if(!q.options||!q.options.length){var o2=document.createElement('div');o2.className='opt';o2.textContent='你填：'+(q.mine||'（空）');qbox.appendChild(o2);}
+  if(!q.options||!q.options.length){var o2=document.createElement('div');o2.className='opt';o2.textContent='你填：'+(q.mine||'（空）');optlist.appendChild(o2);}
+  qbox.appendChild(optlist);
   var e=document.createElement('div');e.className='exp';e.textContent='正确答案：'+q.answer+'　解析：'+(q.explanation||'（无）');
   qbox.appendChild(e);
+  /* 翻页：以前这里只有答题卡可以点，做错想看下一题得先回忆格子在哪 */
+  var nb=document.createElement('div');nb.className='navb';
+  var pb=document.createElement('button');pb.textContent='← 上一题';pb.disabled=(i===0);
+  var nbtn=document.createElement('button');nbtn.textContent='下一题 →';nbtn.disabled=(i===items.length-1);
+  pb.onclick=function(){showAt(i-1);};
+  nbtn.onclick=function(){showAt(i+1);};
+  nb.appendChild(pb);nb.appendChild(nbtn);
+  qbox.appendChild(nb);
   var ask=document.createElement('button');ask.textContent='问 AI';ask.style.marginTop='8px';
   ask.onclick=function(){
    ensureAI(function(ok){
@@ -83,15 +181,15 @@ recs.forEach(function(r,n){
    });
   };
   qbox.appendChild(ask);
-  detail.appendChild(qbox);
-  c.onclick=function(){
-   grid.parentNode.querySelectorAll('.q').forEach(function(x){x.classList.remove('show');});
-   qbox.classList.add('show');qbox.scrollIntoView({behavior:'smooth',block:'start'});
-  };
+  boxes.push(qbox);detail.appendChild(qbox);
+  c.onclick=function(){showAt(i);};
   grid.appendChild(c);
  });
  detail.insertBefore(grid,detail.firstChild);
- btn.onclick=function(){detail.classList.toggle('show');};
+ btn.onclick=function(){
+  detail.classList.toggle('show');
+  if(detail.classList.contains('show')) loadPool(fillMedia);
+ };
  right.appendChild(sc);right.appendChild(btn);
  box.appendChild(left);box.appendChild(right);
  list.appendChild(box);list.appendChild(detail);

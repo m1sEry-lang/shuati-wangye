@@ -17,13 +17,13 @@
   --topbar-h: 52px;
   --nav-h: 58px;
 
-  /* 字号档位：小=1（现状），中=1.2，大=1.44（每档比前一档大 20%）。
+  /* 字号档位：小=1（现状），中=1.2（比小大 20%），大=1.4（比小大 40%）。
      全站 font-size 都写成 calc(Npx * var(--fs, 1))，只放大文字不动布局。 */
   --fs: 1;
 }
 
 html[data-fs="md"] { --fs: 1.2; }
-html[data-fs="lg"] { --fs: 1.44; }
+html[data-fs="lg"] { --fs: 1.4; }
 
 * { box-sizing: border-box; }
 

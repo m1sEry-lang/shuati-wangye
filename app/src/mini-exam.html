@@ -7,7 +7,7 @@
 <style>
 :root{--bg:#f4f6fa;--card:#fff;--line:#e2e7ef;--muted:#6b7688;--primary:#1b3a6b;--ok:#2e9e5b;--skip:#d94545;--deep:#8b0000;--fs:1}
 html[data-fs="md"]{--fs:1.2}
-html[data-fs="lg"]{--fs:1.44}
+html[data-fs="lg"]{--fs:1.4}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:#16202f;font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
 .wrap{max-width:520px;margin:0 auto;padding:12px}
@@ -367,15 +367,22 @@ function renderResult(withRecord){
   });
   const score=QS.filter((q,i)=>ans[i]===q.answer).length*2;
   $('scoreNum').textContent=score;
+  /* 存快照/存记录时要把图带材料一起带上。
+     2026-12-02 之前这里只存了题干/选项/答案/解析，导致历史记录里看回顾时
+     "解析没有图、材料也没了"——图不是解析的一部分，是题目自带的字段。 */
+  var SNAP_KEYS=['id','type','stem','options','images','option_images','material','material_title','material_images','answer','explanation','kp_name','group'];
+  function snapshot(q){
+   var o={};SNAP_KEYS.forEach(function(k){if(q[k]!==undefined&&q[k]!==null)o[k]=q[k];});return o;
+  }
   /* 交卷快照：刷新后仍停在本场结算页；只有自由漫游点"开始小考"才清 */
   try{
    localStorage.setItem(STORE_KEY,JSON.stringify({done:true,score:score,total:QS.length*2,at:Date.now(),
-    qs:QS.map(q=>({id:q.id,type:q.type,stem:q.stem,options:q.options,answer:q.answer,explanation:q.explanation,kp_name:q.kp_name})),
+    qs:QS.map(snapshot),
     ans:ans,opened:opened}));
    if(withRecord){
     var recs=[];try{recs=JSON.parse(localStorage.getItem('railway.miniExam.records')||'[]');}catch(e){}
     if(!Array.isArray(recs))recs=[];
-    recs.unshift({at:Date.now(),score:score,total:QS.length*2,detail:QS.map(function(q,i){return {id:q.id,stem:q.stem,options:q.options,answer:q.answer,explanation:q.explanation,type:q.type,kp_name:q.kp_name,mine:ans[i]===undefined?null:ans[i]};})});
+    recs.unshift({at:Date.now(),score:score,total:QS.length*2,detail:QS.map(function(q,i){var o=snapshot(q);o.mine=ans[i]===undefined?null:ans[i];return o;})});
     localStorage.setItem('railway.miniExam.records',JSON.stringify(recs.slice(0,20)));
    }
   }catch(e){}
